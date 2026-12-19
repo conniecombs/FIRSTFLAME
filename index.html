@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="first-flame">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The First Flame Codex — Complete Unified History of the Dark Souls Trilogy</title>
+  <meta name="description" content="Complete offline primary-source history, character encyclopedia, cross-trilogy lineage, 11 canonical endings, verbatim dialogue, and item compendium of Dark Souls, Dark Souls II: Scholar of the First Sin, and Dark Souls III.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0d'/%3E%3Ccircle cx='32' cy='30' r='17' fill='none' stroke='%23e06b2d' stroke-width='4'/%3E%3Ccircle cx='32' cy='30' r='14' fill='%230a0a0d' stroke='%23d8a657' stroke-width='1.5' stroke-dasharray='6 3'/%3E%3Cpath d='M29 46 C30 53, 31 58, 32 61 C33 58, 34 53, 35 46 Z' fill='%23e06b2d'/%3E%3Cpath d='M32 7 C29 11, 35 12, 32 14 C36 12, 35 9, 32 7 Z' fill='%23d8a657'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-active-game="all" data-active-dlc="all">
+  <!-- Inline Vector SVG Sprite Sheet (100% Offline, Zero External Requests) -->
+  <svg id="ds-svg-sprites" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+    <defs>
+      <!-- Bespoke Darksign Eclipse Ring -->
+      <symbol id="icon-darksign" viewBox="0 0 64 64">
+        <circle cx="32" cy="29" r="20" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="4.5"/>
+        <path d="M32 7 C27 9, 25 12, 22 13 C15 16, 11 22, 11 29 C11 40.6, 20.4 50, 32 50 C43.6 50, 53 40.6, 53 29 C53 21.5, 48.5 15.2, 41.5 12.5 C38 11, 35 9, 32 7 Z" fill="none" stroke="#e06b2d" stroke-width="2.8"/>
+        <circle cx="32" cy="29" r="16.5" fill="#0a0a0d" stroke="#d8a657" stroke-width="1.4"/>
+        <path d="M22 15 C25 11, 29 8, 32 4 C34 8, 38 10, 42 15" fill="none" stroke="#f28a4b" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M28.5 45.5 C29.5 52, 30.8 57.5, 32 62 C33.2 57.5, 34.5 52, 35.5 45.5" fill="#e06b2d"/>
+      </symbol>
+
+      <!-- Bespoke Coiled Bonfire Sword -->
+      <symbol id="icon-bonfire" viewBox="0 0 64 64">
+        <path d="M16 54 Q32 47 48 54 L52 58 L12 58 Z" fill="#2a2623" stroke="#d8a657" stroke-width="1.3"/>
+        <path d="M22 53 C20 44, 26 39, 25 32 C28 36, 30 41, 29 46 C32 39, 37 35, 35 26 C40 32, 43 40, 40 52" fill="none" stroke="#e06b2d" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="32" y1="10" x2="32" y2="54" stroke="#ece6dc" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M23 19 Q32 23 41 19" fill="none" stroke="#d8a657" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="32" cy="9" r="2.6" fill="#d8a657"/>
+        <path d="M29 24 L35 28 M29 31 L35 35 M29 38 L35 42" stroke="#d8a657" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Bespoke Lordvessel -->
+      <symbol id="icon-lordvessel" viewBox="0 0 64 64">
+        <path d="M24 22 C23 15, 29 12, 28 6 C32 10, 35 14, 33 20 C36 15, 40 13, 39 8 C43 13, 42 19, 38 23" fill="none" stroke="#e06b2d" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M12 24 H52 C50 38, 42 45, 32 45 C22 45, 14 38, 12 24 Z" fill="rgba(216,166,87,0.16)" stroke="#d8a657" stroke-width="2.4"/>
+        <path d="M12 26 C6 26, 6 35, 15 36 M52 26 C58 26, 58 35, 49 36" fill="none" stroke="#d8a657" stroke-width="2"/>
+        <path d="M27 45 L24 55 H40 L37 45" fill="none" stroke="#d8a657" stroke-width="2.2"/>
+        <line x1="19" y1="56" x2="45" y2="56" stroke="#d8a657" stroke-width="2.6" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Bespoke Monarch Crown -->
+      <symbol id="icon-crown" viewBox="0 0 24 24">
+        <path d="M3 18h18M4 15l-1-9 5 4 4-6 4 6 5-4-1 9H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+      </symbol>
+
+      <!-- Navigation & UI Icons -->
+      <symbol id="icon-overview" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-story" viewBox="0 0 24 24">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M8 7h8M8 11h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-mysteries" viewBox="0 0 24 24">
+        <path d="M12 3l2.4 5.4L20 9.3l-4.1 3.9 1.1 5.8L12 16.2 7 19l1.1-5.8L4 9.3l5.6-.9L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-characters" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M4.5 20c1.2-3.8 4.1-6 7.5-6s6.3 2.2 7.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-lineage" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="6" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="18" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M12 7.5v4.5M12 12L6 16M12 12l6 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-endings" viewBox="0 0 24 24">
+        <path d="M12 2c2.5 3.5 5 6.3 5 10a5 5 0 1 1-10 0c0-3.7 2.5-6.5 5-10z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M12 11c1.1 1.4 2 2.5 2 3.8a2 2 0 1 1-4 0c0-1.3.9-2.4 2-3.8z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="icon-dialogue" viewBox="0 0 24 24">
+        <path d="M4 5h16v11H8l-4 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-items" viewBox="0 0 24 24">
+        <path d="M14.5 4l5.5 5.5-9.5 9.5H5v-5.5L14.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M12 6.5l5.5 5.5" stroke="currentColor" stroke-width="1.6"/>
+      </symbol>
+      <symbol id="icon-world" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3.5 9h17M3.5 15h17" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="icon-layers" viewBox="0 0 24 24">
+        <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3zM3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Persistent Top Navigation & Unified Trilogy Game Scope Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-top-row">
+      <a href="#overview" class="brand-link" aria-label="The First Flame Codex Home">
+        <svg class="brand-emblem" width="34" height="34"><use href="#icon-darksign"></use></svg>
+        <div class="brand-text">
+          <span class="brand-title">THE FIRST FLAME CODEX</span>
+          <span class="brand-subtitle">Dark Souls I · II · III Unified Primary-Source Archive</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Codex Sections">
+        <a href="#overview" class="nav-link" data-route="overview"><svg width="15" height="15"><use href="#icon-overview"></use></svg><span>Overview</span></a>
+        <a href="#story" class="nav-link" data-route="story"><svg width="15" height="15"><use href="#icon-story"></use></svg><span>Chronicle</span></a>
+        <a href="#mysteries" class="nav-link" data-route="mysteries"><svg width="15" height="15"><use href="#icon-mysteries"></use></svg><span>Mysteries</span></a>
+        <a href="#characters" class="nav-link" data-route="characters"><svg width="15" height="15"><use href="#icon-characters"></use></svg><span>Characters</span></a>
+        <a href="#lineage" class="nav-link" data-route="lineage"><svg width="15" height="15"><use href="#icon-lineage"></use></svg><span>Lineage</span></a>
+        <a href="#endings" class="nav-link" data-route="endings"><svg width="15" height="15"><use href="#icon-endings"></use></svg><span>Endings</span></a>
+        <a href="#dialogue" class="nav-link" data-route="dialogue"><svg width="15" height="15"><use href="#icon-dialogue"></use></svg><span>Dialogue</span></a>
+        <a href="#items" class="nav-link" data-route="items"><svg width="15" height="15"><use href="#icon-items"></use></svg><span>Items</span></a>
+        <a href="#world" class="nav-link" data-route="world"><svg width="15" height="15"><use href="#icon-world"></use></svg><span>World</span></a>
+        <a href="#search" class="nav-link" data-route="search"><svg width="15" height="15"><use href="#icon-search"></use></svg><span>Search</span></a>
+      </nav>
+    </div>
+
+    <!-- Persistent Game & Expansion Scope Bar ("Search & Filter by Game") -->
+    <div class="scope-bar" id="global-scope-bar" role="region" aria-label="Game and Expansion Filter Bar">
+      <div class="scope-bar-left">
+        <span class="scope-label">GAME SCOPE:</span>
+        <div class="game-scope-pills" id="global-game-selector" role="group" aria-label="Filter Codex by Game">
+          <button type="button" class="game-pill is-active" data-game-scope="all">All Trilogy</button>
+          <button type="button" class="game-pill" data-game-scope="Dark Souls"><span class="pill-dot dot-ds1"></span>Dark Souls I</button>
+          <button type="button" class="game-pill" data-game-scope="Dark Souls II"><span class="pill-dot dot-ds2"></span>Dark Souls II</button>
+          <button type="button" class="game-pill" data-game-scope="Dark Souls III"><span class="pill-dot dot-ds3"></span>Dark Souls III</button>
+        </div>
+
+        <label class="dlc-select-wrap" for="global-dlc-filter">
+          <span class="scope-label">RELEASE:</span>
+          <select id="global-dlc-filter" class="dlc-select" aria-label="Filter by Release or DLC">
+            <option value="all">All Releases</option>
+            <option value="Base Game">Base Game</option>
+            <option value="Artorias of the Abyss">Artorias of the Abyss</option>
+            <option value="Crown of the Sunken King">Crown of the Sunken King</option>
+            <option value="Crown of the Old Iron King">Crown of the Old Iron King</option>
+            <option value="Crown of the Ivory King">Crown of the Ivory King</option>
+            <option value="Ashes of Ariandel">Ashes of Ariandel</option>
+            <option value="The Ringed City">The Ringed City</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="scope-bar-right">
+        <span class="scope-live-stats" id="scope-live-stats" aria-live="polite">Loading Trilogy Corpus…</span>
+        <button type="button" class="quick-search-trigger" id="quick-search-trigger" title="Open Global Search (Ctrl+K or /)">
+          <svg width="14" height="14"><use href="#icon-search"></use></svg>
+          <span>Search Trilogy…</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Route Viewport -->
+  <main id="app-main" class="app-main" tabindex="-1">
+    <noscript>
+      <div class="empty-state">JavaScript is required to explore The First Flame Codex offline bundles.</div>
+    </noscript>
+  </main>
+
+  <!-- Slide-Over Primary-Source & Cross-Trilogy Continuity Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="source-drawer" class="source-drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <div class="drawer-header-meta" id="drawer-badges"></div>
+      <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Source Inspector (Esc)">
+        <svg width="18" height="18"><use href="#icon-close"></use></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg width="20" height="20"><use href="#icon-bonfire"></use></svg>
+        <span>The First Flame Codex — Verbatim FMG Primary-Source History of <em>Dark Souls</em>, <em>Dark Souls II: Scholar of the First Sin</em> &amp; <em>Dark Souls III</em></span>
+      </div>
+      <div class="footer-meta">100% Offline Static Archive · Zero External Dependencies · GitHub Pages Ready</div>
+    </div>
+  </footer>
+
+  <!-- Offline Precompiled Data Bundles (Strictly Relative Paths, Zero fetch() CORS) -->
+  <script src="assets/data/ds_story.js"></script>
+  <script src="assets/data/ds_characters.js"></script>
+  <script src="assets/data/ds_endings.js"></script>
+  <script src="assets/data/ds_world.js"></script>
+  <script src="assets/data/ds_items.js"></script>
+  <script src="assets/data/ds_dialogue.js"></script>
+  <script src="assets/data/ds_xref.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

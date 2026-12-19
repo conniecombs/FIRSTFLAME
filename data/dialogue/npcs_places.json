@@ -1,0 +1,3686 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Primary-Source NPC, Region & Bonfire Gazetteer of the Dark Souls Trilogy",
+    "total_npcs": 284,
+    "total_places": 114,
+    "total_bonfires": 181,
+    "by_game": {
+      "Dark Souls": {
+        "npcs": 51,
+        "places": 39,
+        "bonfires": 22
+      },
+      "Dark Souls II": {
+        "npcs": 140,
+        "places": 49,
+        "bonfires": 80
+      },
+      "Dark Souls III": {
+        "npcs": 93,
+        "places": 26,
+        "bonfires": 79
+      }
+    }
+  },
+  "npcs": [
+    {
+      "fmg_id": 600,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Knight Solaire"
+    },
+    {
+      "fmg_id": 605,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Dusk of Oolacile"
+    },
+    {
+      "fmg_id": 651,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Iron Tarkus"
+    },
+    {
+      "fmg_id": 652,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Witch Beatrice"
+    },
+    {
+      "fmg_id": 653,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Maneater Mildred"
+    },
+    {
+      "fmg_id": 655,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Paladin Leeroy"
+    },
+    {
+      "fmg_id": 656,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Knight Kirk"
+    },
+    {
+      "fmg_id": 657,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "King Jeremiah"
+    },
+    {
+      "fmg_id": 659,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Knight Lautrec"
+    },
+    {
+      "fmg_id": 2230,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Demon Firesage"
+    },
+    {
+      "fmg_id": 2231,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Stray Demon"
+    },
+    {
+      "fmg_id": 2232,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Asylum Demon"
+    },
+    {
+      "fmg_id": 2240,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Capra Demon"
+    },
+    {
+      "fmg_id": 2250,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Taurus Demon"
+    },
+    {
+      "fmg_id": 2320,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Iron Golem"
+    },
+    {
+      "fmg_id": 2360,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Executioner Smough"
+    },
+    {
+      "fmg_id": 2730,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Crossbreed Priscilla"
+    },
+    {
+      "fmg_id": 3230,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Moonlight Butterfly"
+    },
+    {
+      "fmg_id": 3320,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Pinwheel"
+    },
+    {
+      "fmg_id": 3471,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Sanctuary Guardian"
+    },
+    {
+      "fmg_id": 4100,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Knight Artorias"
+    },
+    {
+      "fmg_id": 4500,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Manus, Father of the Abyss"
+    },
+    {
+      "fmg_id": 4510,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Black Dragon Kalameet"
+    },
+    {
+      "fmg_id": 5200,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Centipede Demon"
+    },
+    {
+      "fmg_id": 5210,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Great Grey Wolf Sif"
+    },
+    {
+      "fmg_id": 5220,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Gravelord Nito"
+    },
+    {
+      "fmg_id": 5250,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Ceaseless Discharge"
+    },
+    {
+      "fmg_id": 5260,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Gaping Dragon"
+    },
+    {
+      "fmg_id": 5270,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Dragon Slayer Ornstein"
+    },
+    {
+      "fmg_id": 5280,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Chaos Witch Quelaag"
+    },
+    {
+      "fmg_id": 5290,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Seath the Scaleless"
+    },
+    {
+      "fmg_id": 5320,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Dark Sun Gwyndolin"
+    },
+    {
+      "fmg_id": 5350,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Bell Gargoyle"
+    },
+    {
+      "fmg_id": 5370,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Gwyn, Lord of Cinder"
+    },
+    {
+      "fmg_id": 5390,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Four Kings"
+    },
+    {
+      "fmg_id": 5400,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Bed of Chaos"
+    },
+    {
+      "fmg_id": 10000,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Gravelord Servant"
+    },
+    {
+      "fmg_id": 2510,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Undead Merchant (Male)"
+    },
+    {
+      "fmg_id": 2640,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Andre of Astora"
+    },
+    {
+      "fmg_id": 2750,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Anastacia of Astora"
+    },
+    {
+      "fmg_id": 2920,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Blacksmith Vamos"
+    },
+    {
+      "fmg_id": 3450,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Stone Dragon"
+    },
+    {
+      "fmg_id": 4090,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Marvelous Chester"
+    },
+    {
+      "fmg_id": 4110,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Hawkeye Gough"
+    },
+    {
+      "fmg_id": 4140,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Elizabeth"
+    },
+    {
+      "fmg_id": 5300,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Undead King Jar-Eel [Cut Prototype]"
+    },
+    {
+      "fmg_id": 5310,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Gwynevere, Princess of Sunlight"
+    },
+    {
+      "fmg_id": 5330,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Kingseeker Frampt"
+    },
+    {
+      "fmg_id": 5331,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Darkstalker Kaathe"
+    },
+    {
+      "fmg_id": 5340,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "The Fair Lady"
+    },
+    {
+      "fmg_id": 5361,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Alvina"
+    },
+    {
+      "fmg_id": 1370,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Prowling Magus"
+    },
+    {
+      "fmg_id": 1540,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Skeleton Lords"
+    },
+    {
+      "fmg_id": 2120,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Guardian Dragon"
+    },
+    {
+      "fmg_id": 2235,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Royal Rat Authority"
+    },
+    {
+      "fmg_id": 2261,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Royal Rat Vanguard"
+    },
+    {
+      "fmg_id": 3033,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Flexile Sentry"
+    },
+    {
+      "fmg_id": 3050,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Smelter Demon"
+    },
+    {
+      "fmg_id": 3096,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Last Giant"
+    },
+    {
+      "fmg_id": 3097,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Giant Lord"
+    },
+    {
+      "fmg_id": 3180,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Pursuer"
+    },
+    {
+      "fmg_id": 3240,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Belfry Gargoyles"
+    },
+    {
+      "fmg_id": 3250,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ruin Sentinel"
+    },
+    {
+      "fmg_id": 3251,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ruin Sentinel Yahim"
+    },
+    {
+      "fmg_id": 3252,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ruin Sentinel Ricce"
+    },
+    {
+      "fmg_id": 3253,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ruin Sentinel Alessia"
+    },
+    {
+      "fmg_id": 3260,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Rotten"
+    },
+    {
+      "fmg_id": 3320,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Throne Defender"
+    },
+    {
+      "fmg_id": 3330,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Velstadt, the Royal Aegis"
+    },
+    {
+      "fmg_id": 3340,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Throne Watcher"
+    },
+    {
+      "fmg_id": 5000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Covetous Demon"
+    },
+    {
+      "fmg_id": 5010,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Mytha, the Baneful Queen"
+    },
+    {
+      "fmg_id": 5030,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Scorpioness Najka"
+    },
+    {
+      "fmg_id": 5040,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Looking Glass Knight"
+    },
+    {
+      "fmg_id": 5061,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Darklurker"
+    },
+    {
+      "fmg_id": 5146,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Vendrick"
+    },
+    {
+      "fmg_id": 6000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ancient Dragon"
+    },
+    {
+      "fmg_id": 6020,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Demon of Song"
+    },
+    {
+      "fmg_id": 6030,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Duke's Dear Freja"
+    },
+    {
+      "fmg_id": 6070,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Old Iron King"
+    },
+    {
+      "fmg_id": 6110,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dragonrider"
+    },
+    {
+      "fmg_id": 6191,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Executioner's Chariot"
+    },
+    {
+      "fmg_id": 6250,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Old Dragonslayer"
+    },
+    {
+      "fmg_id": 6260,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Lost Sinner"
+    },
+    {
+      "fmg_id": 6270,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Nashandra"
+    },
+    {
+      "fmg_id": 6750,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Fume Knight"
+    },
+    {
+      "fmg_id": 6790,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Aava, the King's Pet"
+    },
+    {
+      "fmg_id": 6791,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Zallen, the King's Pet"
+    },
+    {
+      "fmg_id": 6792,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Lud, the King's Pet"
+    },
+    {
+      "fmg_id": 6800,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Sir Alonne"
+    },
+    {
+      "fmg_id": 6810,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Sinh, the Slumbering Dragon"
+    },
+    {
+      "fmg_id": 6820,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Elana, the Squalid Queen"
+    },
+    {
+      "fmg_id": 6900,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Burnt Ivory King"
+    },
+    {
+      "fmg_id": 6920,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Aldia, Scholar of the First Sin"
+    },
+    {
+      "fmg_id": 9000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Congregation"
+    },
+    {
+      "fmg_id": 9010,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Cerah the Old Explorer"
+    },
+    {
+      "fmg_id": 9011,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Ancient Soldier Varg"
+    },
+    {
+      "fmg_id": 9012,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Afflicted Graverobber"
+    },
+    {
+      "fmg_id": 3070,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Head of Vengarl"
+    },
+    {
+      "fmg_id": 5020,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Manscorpion Tark"
+    },
+    {
+      "fmg_id": 5060,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Grave Warden Agdayne"
+    },
+    {
+      "fmg_id": 6940,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Forlorn"
+    },
+    {
+      "fmg_id": 7000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Emerald Herald"
+    },
+    {
+      "fmg_id": 7040,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Laddersmith Gilligan"
+    },
+    {
+      "fmg_id": 7050,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Strowen"
+    },
+    {
+      "fmg_id": 7051,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Griant"
+    },
+    {
+      "fmg_id": 7053,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Morrel"
+    },
+    {
+      "fmg_id": 7210,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Chancellor Wellager"
+    },
+    {
+      "fmg_id": 7230,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Milibeth"
+    },
+    {
+      "fmg_id": 7240,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Captain Drummond"
+    },
+    {
+      "fmg_id": 7250,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Darkdiver Grandahl"
+    },
+    {
+      "fmg_id": 7260,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Lonesome Gavlan"
+    },
+    {
+      "fmg_id": 7410,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Crestfallen Saulden"
+    },
+    {
+      "fmg_id": 7420,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Creighton the Wanderer"
+    },
+    {
+      "fmg_id": 7430,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Benhart of Jugo"
+    },
+    {
+      "fmg_id": 7440,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Mild-mannered Pate"
+    },
+    {
+      "fmg_id": 7510,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Cartographer Cale"
+    },
+    {
+      "fmg_id": 7520,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Lucatiel of Mirrah"
+    },
+    {
+      "fmg_id": 7530,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Bell Keeper"
+    },
+    {
+      "fmg_id": 7540,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Merchant Hag Melentia"
+    },
+    {
+      "fmg_id": 7560,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Rat King"
+    },
+    {
+      "fmg_id": 7570,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Nadalia, Bride of Ash"
+    },
+    {
+      "fmg_id": 7580,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Alsanna, Silent Oracle"
+    },
+    {
+      "fmg_id": 7590,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Elana, Queen of Ruin"
+    },
+    {
+      "fmg_id": 7600,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Milfanito"
+    },
+    {
+      "fmg_id": 7602,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Imprisoned Milfanito"
+    },
+    {
+      "fmg_id": 7610,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Maughlin the Armourer"
+    },
+    {
+      "fmg_id": 7620,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Stone Trader Chloanne"
+    },
+    {
+      "fmg_id": 7630,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Rosabeth of Melfia"
+    },
+    {
+      "fmg_id": 7640,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Blacksmith Lenigrast"
+    },
+    {
+      "fmg_id": 7643,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Steady Hand McDuff"
+    },
+    {
+      "fmg_id": 7660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Carhillion of the Fold"
+    },
+    {
+      "fmg_id": 7680,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Straid of Olaphis"
+    },
+    {
+      "fmg_id": 7690,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Licia of Lindeldt"
+    },
+    {
+      "fmg_id": 7700,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Felkin the Outcast"
+    },
+    {
+      "fmg_id": 7710,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Royal Sorcerer Navlaan"
+    },
+    {
+      "fmg_id": 7720,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Magerold of Lanafir"
+    },
+    {
+      "fmg_id": 7760,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Weaponsmith Ornifex"
+    },
+    {
+      "fmg_id": 7770,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Sweet Shalquoir"
+    },
+    {
+      "fmg_id": 7830,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Titchy Gren"
+    },
+    {
+      "fmg_id": 7840,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Cromwell the Pardoner"
+    },
+    {
+      "fmg_id": 7850,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Blue Sentinel Targray"
+    },
+    {
+      "fmg_id": 7860,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dyna & Tillo"
+    },
+    {
+      "fmg_id": 8100,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Masterless Glencour"
+    },
+    {
+      "fmg_id": 8110,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Lone Hunter Schmidt"
+    },
+    {
+      "fmg_id": 8120,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Pilgrim Bellclaire"
+    },
+    {
+      "fmg_id": 8130,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Felicia the Brave"
+    },
+    {
+      "fmg_id": 8140,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Melinda the Butcher"
+    },
+    {
+      "fmg_id": 8200,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Vorgel the Sinner"
+    },
+    {
+      "fmg_id": 8210,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Merciless Roenna"
+    },
+    {
+      "fmg_id": 8220,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Peculiar Kindalur"
+    },
+    {
+      "fmg_id": 8230,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dragonfang Villard"
+    },
+    {
+      "fmg_id": 8240,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Aslatiel of Mirrah"
+    },
+    {
+      "fmg_id": 8400,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Victor's Stone"
+    },
+    {
+      "fmg_id": 8410,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Altar of Sunlight"
+    },
+    {
+      "fmg_id": 8490,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Nameless Usurper"
+    },
+    {
+      "fmg_id": 8491,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Jester Thomas"
+    },
+    {
+      "fmg_id": 8492,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Rhoy the Explorer"
+    },
+    {
+      "fmg_id": 8530,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Bowman Guthry"
+    },
+    {
+      "fmg_id": 8531,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Ashen Knight Boyd"
+    },
+    {
+      "fmg_id": 8600,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Rockshield Baldyr"
+    },
+    {
+      "fmg_id": 8630,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Stewart the Explorer"
+    },
+    {
+      "fmg_id": 8640,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Courh the Explorer"
+    },
+    {
+      "fmg_id": 8650,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Abbess Feeva"
+    },
+    {
+      "fmg_id": 8660,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Ruined Aflis"
+    },
+    {
+      "fmg_id": 8670,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Steelheart Ellie"
+    },
+    {
+      "fmg_id": 8680,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Transcendent Edde"
+    },
+    {
+      "fmg_id": 8690,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Rapacious Andrei"
+    },
+    {
+      "fmg_id": 8700,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Quicksword Rachel"
+    },
+    {
+      "fmg_id": 8710,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Maldron the Assassin"
+    },
+    {
+      "fmg_id": 8711,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Teeth-chattering Dan"
+    },
+    {
+      "fmg_id": 8720,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Evangelist Scion Waslo"
+    },
+    {
+      "fmg_id": 8730,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Swashbuckling Matelas"
+    },
+    {
+      "fmg_id": 8750,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Steel-willed Lorrie"
+    },
+    {
+      "fmg_id": 8760,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Drifter Swordsman Aidel"
+    },
+    {
+      "fmg_id": 8770,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Castaway Witch Donna"
+    },
+    {
+      "fmg_id": 8780,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Hexer Nicholai"
+    },
+    {
+      "fmg_id": 8790,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Holy Knight Aurheim"
+    },
+    {
+      "fmg_id": 8800,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Drakeblood Knight Rondor"
+    },
+    {
+      "fmg_id": 8840,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Twiggy Shei"
+    },
+    {
+      "fmg_id": 8870,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Gutter Denizen"
+    },
+    {
+      "fmg_id": 8910,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Sellsword Luet"
+    },
+    {
+      "fmg_id": 8915,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Devotee Scarlett"
+    },
+    {
+      "fmg_id": 8920,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Manhunter O'Harrah"
+    },
+    {
+      "fmg_id": 8925,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Bashful Ray"
+    },
+    {
+      "fmg_id": 8930,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Bradley of the Old Guard"
+    },
+    {
+      "fmg_id": 8960,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Woodland Child Victor"
+    },
+    {
+      "fmg_id": 8965,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Woodland Child Gully"
+    },
+    {
+      "fmg_id": 8970,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Fencer Sharron"
+    },
+    {
+      "fmg_id": 8975,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Armorer Dennis"
+    },
+    {
+      "fmg_id": 8980,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Oliver the Collector"
+    },
+    {
+      "fmg_id": 2000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Fire Keeper"
+    },
+    {
+      "fmg_id": 3000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Ludleth of Courland"
+    },
+    {
+      "fmg_id": 4000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Yuria of Londor"
+    },
+    {
+      "fmg_id": 5000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Yoel of Londor"
+    },
+    {
+      "fmg_id": 6000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Company Captain Yorshka"
+    },
+    {
+      "fmg_id": 7000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Hawkwood the Deserter"
+    },
+    {
+      "fmg_id": 8000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Sirris of the Sunless Realms"
+    },
+    {
+      "fmg_id": 9000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Ringfinger Leonhard"
+    },
+    {
+      "fmg_id": 10000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Blacksmith Andre"
+    },
+    {
+      "fmg_id": 11000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Shrine Handmaid"
+    },
+    {
+      "fmg_id": 12000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Greirat of the Undead Settlement"
+    },
+    {
+      "fmg_id": 13000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Orbeck of Vinheim"
+    },
+    {
+      "fmg_id": 14000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Cornyx of the Great Swamp"
+    },
+    {
+      "fmg_id": 15000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Karla"
+    },
+    {
+      "fmg_id": 16000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Irina of Carim"
+    },
+    {
+      "fmg_id": 17000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Eygon of Carim"
+    },
+    {
+      "fmg_id": 19000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Anri of Astora"
+    },
+    {
+      "fmg_id": 19100,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Old Woman of Londor"
+    },
+    {
+      "fmg_id": 20000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Unbreakable Patches"
+    },
+    {
+      "fmg_id": 21000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Siegward of Catarina"
+    },
+    {
+      "fmg_id": 23000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "High Priestess Emma"
+    },
+    {
+      "fmg_id": 24000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Nestling"
+    },
+    {
+      "fmg_id": 25000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Horace the Hushed"
+    },
+    {
+      "fmg_id": 120000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Holy Knight Hodrick"
+    },
+    {
+      "fmg_id": 150000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Rosaria, Mother of Rebirth"
+    },
+    {
+      "fmg_id": 620000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Sword Master"
+    },
+    {
+      "fmg_id": 630000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Yellowfinger Heysel"
+    },
+    {
+      "fmg_id": 640000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Black Hand Gotthard"
+    },
+    {
+      "fmg_id": 650000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Great Swamp Cuculus"
+    },
+    {
+      "fmg_id": 680000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Londor Pale Shade"
+    },
+    {
+      "fmg_id": 690000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Lion Knight Albert"
+    },
+    {
+      "fmg_id": 700000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Daughter of Crystal Kriemhild"
+    },
+    {
+      "fmg_id": 820000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Knight Slayer Tsorig"
+    },
+    {
+      "fmg_id": 830000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Creighton the Wanderer"
+    },
+    {
+      "fmg_id": 840000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Alva, Seeker of the Spurned"
+    },
+    {
+      "fmg_id": 850000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Longfinger Kirk"
+    },
+    {
+      "fmg_id": 890000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Altar of Sunlight"
+    },
+    {
+      "fmg_id": 890100,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Sacrificial Altar"
+    },
+    {
+      "fmg_id": 890200,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Old Wolf of Farron"
+    },
+    {
+      "fmg_id": 890300,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Archdeacon McDonnell"
+    },
+    {
+      "fmg_id": 890500,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Velka, the Goddess of Sin"
+    },
+    {
+      "fmg_id": 901320,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Crystal Sage"
+    },
+    {
+      "fmg_id": 902090,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Oceiros, the Consumed King"
+    },
+    {
+      "fmg_id": 902240,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Vordt of the Boreal Valley"
+    },
+    {
+      "fmg_id": 903040,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Abyss Watchers"
+    },
+    {
+      "fmg_id": 903050,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Old Demon King"
+    },
+    {
+      "fmg_id": 903140,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Ancient Wyvern"
+    },
+    {
+      "fmg_id": 903160,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Dragonslayer Armour"
+    },
+    {
+      "fmg_id": 905010,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Nameless King"
+    },
+    {
+      "fmg_id": 905030,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "King of the Storm"
+    },
+    {
+      "fmg_id": 905110,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Iudex Gundyr"
+    },
+    {
+      "fmg_id": 905115,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Champion Gundyr"
+    },
+    {
+      "fmg_id": 905140,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Pontiff Sulyvahn"
+    },
+    {
+      "fmg_id": 905150,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Aldrich, Devourer of Gods"
+    },
+    {
+      "fmg_id": 905160,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "High Lord Wolnir"
+    },
+    {
+      "fmg_id": 905180,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Curse-rotted Greatwood"
+    },
+    {
+      "fmg_id": 905220,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Deacons of the Deep"
+    },
+    {
+      "fmg_id": 905250,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Lorian, Elder Prince"
+    },
+    {
+      "fmg_id": 905251,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Lothric, Younger Prince"
+    },
+    {
+      "fmg_id": 905260,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Yhorm the Giant"
+    },
+    {
+      "fmg_id": 905270,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Dancer of the Boreal Valley"
+    },
+    {
+      "fmg_id": 905280,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Soul of Cinder"
+    },
+    {
+      "fmg_id": 26000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "The Painter"
+    },
+    {
+      "fmg_id": 27000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Slave Knight Gael"
+    },
+    {
+      "fmg_id": 29000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Sir Vilhelm"
+    },
+    {
+      "fmg_id": 30000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Champion's Gravetender"
+    },
+    {
+      "fmg_id": 31000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Livid Pyromancer Dunnel"
+    },
+    {
+      "fmg_id": 32000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Forlorn Corvian Settler"
+    },
+    {
+      "fmg_id": 33000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Birch Woman"
+    },
+    {
+      "fmg_id": 34000,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Drowsy Forlorn"
+    },
+    {
+      "fmg_id": 906010,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Father Ariandel"
+    },
+    {
+      "fmg_id": 906020,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Sister Friede"
+    },
+    {
+      "fmg_id": 906021,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Father Ariandel and Friede"
+    },
+    {
+      "fmg_id": 906022,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Blackflame Friede"
+    },
+    {
+      "fmg_id": 906030,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Gravetender Greatwolf"
+    },
+    {
+      "fmg_id": 27000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Slave Knight Gael"
+    },
+    {
+      "fmg_id": 37000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Amnesiac Lapp"
+    },
+    {
+      "fmg_id": 38000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Shira, Knight of Filianore"
+    },
+    {
+      "fmg_id": 40000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Stone-humped Hag"
+    },
+    {
+      "fmg_id": 45000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Halflight, Spear of the Church"
+    },
+    {
+      "fmg_id": 46000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Desert Pyromancer Zoey"
+    },
+    {
+      "fmg_id": 47000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Silver Knight Ledo"
+    },
+    {
+      "fmg_id": 48000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Seeker of the Spurned"
+    },
+    {
+      "fmg_id": 49000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Moaning Knight"
+    },
+    {
+      "fmg_id": 890600,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Divine Spear Monument"
+    },
+    {
+      "fmg_id": 890700,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Purging Monument"
+    },
+    {
+      "fmg_id": 900218,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Spear of the Church"
+    },
+    {
+      "fmg_id": 905020,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Demon from Below"
+    },
+    {
+      "fmg_id": 905021,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Demon in Pain"
+    },
+    {
+      "fmg_id": 905022,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Demon Prince"
+    },
+    {
+      "fmg_id": 905023,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Demon Prince"
+    },
+    {
+      "fmg_id": 906200,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Slave Knight Gael"
+    },
+    {
+      "fmg_id": 906210,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Darkeater Midir"
+    }
+  ],
+  "places": [
+    {
+      "fmg_id": 1000,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Depths"
+    },
+    {
+      "fmg_id": 1010,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Undead Burg"
+    },
+    {
+      "fmg_id": 1011,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Undead Parish"
+    },
+    {
+      "fmg_id": 1020,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Firelink Shrine"
+    },
+    {
+      "fmg_id": 1100,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Painted World of Ariamis"
+    },
+    {
+      "fmg_id": 1200,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Darkroot Garden"
+    },
+    {
+      "fmg_id": 1201,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Darkroot Basin"
+    },
+    {
+      "fmg_id": 1210,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Sanctuary Garden"
+    },
+    {
+      "fmg_id": 1211,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Oolacile Sanctuary"
+    },
+    {
+      "fmg_id": 1212,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Royal Wood"
+    },
+    {
+      "fmg_id": 1213,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Oolacile Township"
+    },
+    {
+      "fmg_id": 1214,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Chasm of the Abyss"
+    },
+    {
+      "fmg_id": 1215,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Battle of Stoicism"
+    },
+    {
+      "fmg_id": 1216,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Battle of Stoicism Gazebo"
+    },
+    {
+      "fmg_id": 1300,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "The Catacombs"
+    },
+    {
+      "fmg_id": 1310,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Tomb of the Giants"
+    },
+    {
+      "fmg_id": 1320,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "The Great Hollow"
+    },
+    {
+      "fmg_id": 1321,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Ash Lake"
+    },
+    {
+      "fmg_id": 1400,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Blighttown"
+    },
+    {
+      "fmg_id": 1401,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Quelaag's Domain"
+    },
+    {
+      "fmg_id": 1410,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Demon Ruins"
+    },
+    {
+      "fmg_id": 1411,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Lost Izalith"
+    },
+    {
+      "fmg_id": 1500,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Sen's Fortress"
+    },
+    {
+      "fmg_id": 1510,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Anor Londo"
+    },
+    {
+      "fmg_id": 1600,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "New Londo Ruins"
+    },
+    {
+      "fmg_id": 1601,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "The Abyss"
+    },
+    {
+      "fmg_id": 1602,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Valley of Drakes"
+    },
+    {
+      "fmg_id": 1700,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "The Duke's Archives"
+    },
+    {
+      "fmg_id": 1701,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Crystal Cave"
+    },
+    {
+      "fmg_id": 1800,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Kiln of the First Flame"
+    },
+    {
+      "fmg_id": 1801,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Firelink Altar"
+    },
+    {
+      "fmg_id": 1810,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Northern Undead Asylum"
+    },
+    {
+      "fmg_id": 2001,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Sunlight Altar"
+    },
+    {
+      "fmg_id": 2003,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Chamber of the Princess"
+    },
+    {
+      "fmg_id": 2004,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Darkmoon Tomb"
+    },
+    {
+      "fmg_id": 2006,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Daughter of Chaos"
+    },
+    {
+      "fmg_id": 2007,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Altar of the Gravelord"
+    },
+    {
+      "fmg_id": 2008,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "name": "Stone Dragon"
+    },
+    {
+      "fmg_id": 2013,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "name": "Oolacile Township Dungeon"
+    },
+    {
+      "fmg_id": 10020000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Things Betwixt"
+    },
+    {
+      "fmg_id": 10040000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Majula"
+    },
+    {
+      "fmg_id": 10100000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Forest of Fallen Giants"
+    },
+    {
+      "fmg_id": 10140000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Brightstone Cove Tseldora"
+    },
+    {
+      "fmg_id": 10140001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Lord's Private Chamber"
+    },
+    {
+      "fmg_id": 10150000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Aldia's Keep"
+    },
+    {
+      "fmg_id": 10160000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Lost Bastille"
+    },
+    {
+      "fmg_id": 10160001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Sinners' Rise"
+    },
+    {
+      "fmg_id": 10160002,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Belfry Luna"
+    },
+    {
+      "fmg_id": 10170000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Harvest Valley"
+    },
+    {
+      "fmg_id": 10170001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Earthen Peak"
+    },
+    {
+      "fmg_id": 10180000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "No-man's Wharf"
+    },
+    {
+      "fmg_id": 10190000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Iron Keep"
+    },
+    {
+      "fmg_id": 10190001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Belfry Sol"
+    },
+    {
+      "fmg_id": 10230000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Huntsman's Copse"
+    },
+    {
+      "fmg_id": 10230001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Undead Purgatory"
+    },
+    {
+      "fmg_id": 10250000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "The Gutter"
+    },
+    {
+      "fmg_id": 10250001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Black Gulch"
+    },
+    {
+      "fmg_id": 10270000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dragon Aerie"
+    },
+    {
+      "fmg_id": 10270001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dragon Shrine"
+    },
+    {
+      "fmg_id": 10300000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Heide's Tower of Flame"
+    },
+    {
+      "fmg_id": 10310001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Cathedral of Blue"
+    },
+    {
+      "fmg_id": 10320000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Shaded Woods"
+    },
+    {
+      "fmg_id": 10320001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Shrine of Winter"
+    },
+    {
+      "fmg_id": 10330000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Doors of Pharros"
+    },
+    {
+      "fmg_id": 10340000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Grave of Saints"
+    },
+    {
+      "fmg_id": 20100000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Memory of Vammar"
+    },
+    {
+      "fmg_id": 20100001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Memory of Orro"
+    },
+    {
+      "fmg_id": 20100002,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Memory of Jeigh"
+    },
+    {
+      "fmg_id": 20110000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Shrine of Amana"
+    },
+    {
+      "fmg_id": 20210000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Drangleic Castle"
+    },
+    {
+      "fmg_id": 20210001,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "King's Passage"
+    },
+    {
+      "fmg_id": 20210002,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Throne of Want"
+    },
+    {
+      "fmg_id": 20240000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Undead Crypt"
+    },
+    {
+      "fmg_id": 20260000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dragon Memories"
+    },
+    {
+      "fmg_id": 40030000,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "name": "Dark Chasm of Old"
+    },
+    {
+      "fmg_id": 50350000,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Shulva, Sanctum City"
+    },
+    {
+      "fmg_id": 50350001,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Dragon's Sanctum"
+    },
+    {
+      "fmg_id": 50350002,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Dragon's Rest"
+    },
+    {
+      "fmg_id": 50350003,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Sunken Throne"
+    },
+    {
+      "fmg_id": 50350004,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "name": "Cave of the Dead"
+    },
+    {
+      "fmg_id": 50360000,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Brume Tower"
+    },
+    {
+      "fmg_id": 50360001,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Iron Passage"
+    },
+    {
+      "fmg_id": 50360002,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "name": "Memory of the Old Iron King"
+    },
+    {
+      "fmg_id": 50370000,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Frozen Eleum Loyce"
+    },
+    {
+      "fmg_id": 50370001,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Grand Cathedral"
+    },
+    {
+      "fmg_id": 50370004,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "Frigid Outskirts"
+    },
+    {
+      "fmg_id": 50370005,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "name": "The Old Chaos"
+    },
+    {
+      "fmg_id": 50380000,
+      "game": "Dark Souls II",
+      "dlc": "Scholar of the First Sin",
+      "name": "Memory of the King"
+    },
+    {
+      "fmg_id": 3000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "High Wall of Lothric"
+    },
+    {
+      "fmg_id": 3010,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Lothric Castle"
+    },
+    {
+      "fmg_id": 3015,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Consumed King's Garden"
+    },
+    {
+      "fmg_id": 3040,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Grand Archives"
+    },
+    {
+      "fmg_id": 3100,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Undead Settlement"
+    },
+    {
+      "fmg_id": 3200,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Archdragon Peak"
+    },
+    {
+      "fmg_id": 3300,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Road of Sacrifices"
+    },
+    {
+      "fmg_id": 3305,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Farron Keep"
+    },
+    {
+      "fmg_id": 3500,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Cathedral of the Deep"
+    },
+    {
+      "fmg_id": 3700,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Irithyll of the Boreal Valley"
+    },
+    {
+      "fmg_id": 3705,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Anor Londo"
+    },
+    {
+      "fmg_id": 3800,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Catacombs of Carthus"
+    },
+    {
+      "fmg_id": 3805,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Smouldering Lake"
+    },
+    {
+      "fmg_id": 3900,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Irithyll Dungeon"
+    },
+    {
+      "fmg_id": 3905,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Profaned Capital"
+    },
+    {
+      "fmg_id": 4000,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Cemetery of Ash"
+    },
+    {
+      "fmg_id": 4005,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Firelink Shrine"
+    },
+    {
+      "fmg_id": 4010,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Untended Graves"
+    },
+    {
+      "fmg_id": 4100,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "name": "Kiln of the First Flame"
+    },
+    {
+      "fmg_id": 4500,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Painted World of Ariandel"
+    },
+    {
+      "fmg_id": 4700,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "name": "Kiln of Flame"
+    },
+    {
+      "fmg_id": 4600,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Grand Roof"
+    },
+    {
+      "fmg_id": 5000,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "The Dreg Heap"
+    },
+    {
+      "fmg_id": 5100,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "The Ringed City"
+    },
+    {
+      "fmg_id": 5300,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Dragon Ruins"
+    },
+    {
+      "fmg_id": 5400,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "name": "Round Plaza"
+    }
+  ],
+  "bonfires": [
+    {
+      "fmg_id": 2000,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Firelink Shrine",
+      "name": "Firelink Shrine"
+    },
+    {
+      "fmg_id": 2001,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Undead Burg",
+      "name": "Sunlight Altar"
+    },
+    {
+      "fmg_id": 1011,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Undead Parish",
+      "name": "Undead Parish"
+    },
+    {
+      "fmg_id": 1000,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Depths",
+      "name": "Depths"
+    },
+    {
+      "fmg_id": 2006,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Quelaag's Domain",
+      "name": "Daughter of Chaos"
+    },
+    {
+      "fmg_id": 2008,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Ash Lake",
+      "name": "Stone Dragon"
+    },
+    {
+      "fmg_id": 1300,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "The Catacombs",
+      "name": "The Catacombs"
+    },
+    {
+      "fmg_id": 1310,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Tomb of the Giants",
+      "name": "Tomb of the Giants"
+    },
+    {
+      "fmg_id": 2007,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Tomb of the Giants",
+      "name": "Altar of the Gravelord"
+    },
+    {
+      "fmg_id": 2002,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Anor Londo",
+      "name": "Anor Londo"
+    },
+    {
+      "fmg_id": 2003,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Anor Londo",
+      "name": "Chamber of the Princess"
+    },
+    {
+      "fmg_id": 2004,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Anor Londo",
+      "name": "Darkmoon Tomb"
+    },
+    {
+      "fmg_id": 1100,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Painted World of Ariamis",
+      "name": "Painted World of Ariamis"
+    },
+    {
+      "fmg_id": 1700,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "The Duke's Archives",
+      "name": "The Duke's Archives"
+    },
+    {
+      "fmg_id": 1701,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Crystal Cave",
+      "name": "Crystal Cave"
+    },
+    {
+      "fmg_id": 2005,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "The Abyss",
+      "name": "The Abyss"
+    },
+    {
+      "fmg_id": 1801,
+      "game": "Dark Souls",
+      "dlc": "Base Game",
+      "region": "Firelink Altar",
+      "name": "Firelink Altar (Lordvessel)"
+    },
+    {
+      "fmg_id": 1210,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "region": "Sanctuary Garden",
+      "name": "Sanctuary Garden"
+    },
+    {
+      "fmg_id": 1211,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "region": "Oolacile Sanctuary",
+      "name": "Oolacile Sanctuary"
+    },
+    {
+      "fmg_id": 1213,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "region": "Oolacile Township",
+      "name": "Oolacile Township"
+    },
+    {
+      "fmg_id": 2013,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "region": "Oolacile Township",
+      "name": "Oolacile Township Dungeon"
+    },
+    {
+      "fmg_id": 1214,
+      "game": "Dark Souls",
+      "dlc": "Artorias of the Abyss",
+      "region": "Chasm of the Abyss",
+      "name": "Chasm of the Abyss"
+    },
+    {
+      "fmg_id": 2650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Things Betwixt",
+      "name": "Fire Keepers' Dwelling"
+    },
+    {
+      "fmg_id": 4650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Majula",
+      "name": "The Far Fire"
+    },
+    {
+      "fmg_id": 10655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Forest of Fallen Giants",
+      "name": "Cardinal Tower"
+    },
+    {
+      "fmg_id": 10660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Forest of Fallen Giants",
+      "name": "Soldiers' Rest"
+    },
+    {
+      "fmg_id": 10665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Forest of Fallen Giants",
+      "name": "Last Rest of the Giants"
+    },
+    {
+      "fmg_id": 10670,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Forest of Fallen Giants",
+      "name": "The Crestfallen's Retreat"
+    },
+    {
+      "fmg_id": 10675,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Forest of Fallen Giants",
+      "name": "The Place Unbeknownst"
+    },
+    {
+      "fmg_id": 11650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shrine of Amana",
+      "name": "Tower of Prayer"
+    },
+    {
+      "fmg_id": 11655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shrine of Amana",
+      "name": "Crumbled Ruins"
+    },
+    {
+      "fmg_id": 11660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shrine of Amana",
+      "name": "Rhoy's Resting Place"
+    },
+    {
+      "fmg_id": 11670,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shrine of Amana",
+      "name": "Rise of the Dead"
+    },
+    {
+      "fmg_id": 14650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Brightstone Cove Tseldora",
+      "name": "Lower Brightstone Cove"
+    },
+    {
+      "fmg_id": 14655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Brightstone Cove Tseldora",
+      "name": "Royal Army Campsite"
+    },
+    {
+      "fmg_id": 14660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Brightstone Cove Tseldora",
+      "name": "Chapel Threshold"
+    },
+    {
+      "fmg_id": 14665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Brightstone Cove Tseldora",
+      "name": "Lord's Private Chamber"
+    },
+    {
+      "fmg_id": 15650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Aldia's Keep",
+      "name": "Foregarden"
+    },
+    {
+      "fmg_id": 15655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Aldia's Keep",
+      "name": "Ritual Site"
+    },
+    {
+      "fmg_id": 16650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "Straid's Cell"
+    },
+    {
+      "fmg_id": 16655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "Exile Holding Cells"
+    },
+    {
+      "fmg_id": 16660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "The Tower Apart"
+    },
+    {
+      "fmg_id": 16665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "Upper Ramparts"
+    },
+    {
+      "fmg_id": 16670,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "McDuff's Workshop"
+    },
+    {
+      "fmg_id": 16675,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "Servants' Quarters"
+    },
+    {
+      "fmg_id": 16680,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "Sinners' Rise"
+    },
+    {
+      "fmg_id": 16685,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Lost Bastille",
+      "name": "The Saltfort"
+    },
+    {
+      "fmg_id": 17650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Harvest Valley / Earthen Peak",
+      "name": "The Mines"
+    },
+    {
+      "fmg_id": 17655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Harvest Valley / Earthen Peak",
+      "name": "Lower Earthen Peak"
+    },
+    {
+      "fmg_id": 17665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Harvest Valley / Earthen Peak",
+      "name": "Poison Pool"
+    },
+    {
+      "fmg_id": 17670,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Harvest Valley / Earthen Peak",
+      "name": "Central Earthen Peak"
+    },
+    {
+      "fmg_id": 17675,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Harvest Valley / Earthen Peak",
+      "name": "Upper Earthen Peak"
+    },
+    {
+      "fmg_id": 18650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "No-man's Wharf",
+      "name": "Unseen Path to Heide"
+    },
+    {
+      "fmg_id": 19650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Iron Keep",
+      "name": "Ironhearth Hall"
+    },
+    {
+      "fmg_id": 19655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Iron Keep",
+      "name": "Threshold Bridge"
+    },
+    {
+      "fmg_id": 19660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Iron Keep",
+      "name": "Eygil's Idol"
+    },
+    {
+      "fmg_id": 19665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Iron Keep",
+      "name": "Belfry Sol Approach"
+    },
+    {
+      "fmg_id": 21650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Drangleic Castle",
+      "name": "King's Gate"
+    },
+    {
+      "fmg_id": 21655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Drangleic Castle",
+      "name": "Central Castle Drangleic"
+    },
+    {
+      "fmg_id": 21660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Drangleic Castle",
+      "name": "Forgotten Chamber"
+    },
+    {
+      "fmg_id": 21665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Drangleic Castle",
+      "name": "Under Castle Drangleic"
+    },
+    {
+      "fmg_id": 23650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Huntsman's Copse",
+      "name": "Undead Refuge"
+    },
+    {
+      "fmg_id": 23655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Huntsman's Copse",
+      "name": "Bridge Approach"
+    },
+    {
+      "fmg_id": 23660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Huntsman's Copse",
+      "name": "Undead Lockaway"
+    },
+    {
+      "fmg_id": 23665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Huntsman's Copse",
+      "name": "Undead Purgatory"
+    },
+    {
+      "fmg_id": 24650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Undead Crypt",
+      "name": "Undead Ditch"
+    },
+    {
+      "fmg_id": 24655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Undead Crypt",
+      "name": "Undead Crypt Entrance"
+    },
+    {
+      "fmg_id": 25650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Gutter / Black Gulch",
+      "name": "Black Gulch Mouth"
+    },
+    {
+      "fmg_id": 25655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Gutter / Black Gulch",
+      "name": "Central Gutter"
+    },
+    {
+      "fmg_id": 25660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Gutter / Black Gulch",
+      "name": "Hidden Chamber"
+    },
+    {
+      "fmg_id": 25665,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "The Gutter / Black Gulch",
+      "name": "Upper Gutter"
+    },
+    {
+      "fmg_id": 27650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Dragon Aerie / Dragon Shrine",
+      "name": "Dragon Aerie"
+    },
+    {
+      "fmg_id": 27655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Dragon Aerie / Dragon Shrine",
+      "name": "Shrine Entrance"
+    },
+    {
+      "fmg_id": 29650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shaded Woods",
+      "name": "Old Akelarre"
+    },
+    {
+      "fmg_id": 31650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Heide's Tower of Flame",
+      "name": "Tower of Flame"
+    },
+    {
+      "fmg_id": 31655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Heide's Tower of Flame",
+      "name": "Heide's Ruin"
+    },
+    {
+      "fmg_id": 31660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Heide's Tower of Flame",
+      "name": "The Blue Cathedral"
+    },
+    {
+      "fmg_id": 32655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shaded Woods",
+      "name": "Ruined Fork Road"
+    },
+    {
+      "fmg_id": 32660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Shaded Woods",
+      "name": "Shaded Ruins"
+    },
+    {
+      "fmg_id": 33655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Doors of Pharros",
+      "name": "Gyrm's Respite"
+    },
+    {
+      "fmg_id": 33660,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Doors of Pharros",
+      "name": "Ordeal's End"
+    },
+    {
+      "fmg_id": 34650,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Grave of Saints",
+      "name": "Grave Entrance"
+    },
+    {
+      "fmg_id": 34655,
+      "game": "Dark Souls II",
+      "dlc": "Base Game",
+      "region": "Grave of Saints",
+      "name": "Harval's Resting Place"
+    },
+    {
+      "fmg_id": 35650,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Sanctum Walk"
+    },
+    {
+      "fmg_id": 35655,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Priestess' Chamber"
+    },
+    {
+      "fmg_id": 35665,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Sanctum Nadir"
+    },
+    {
+      "fmg_id": 35670,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Hidden Sanctum Chamber"
+    },
+    {
+      "fmg_id": 35675,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Lair of the Imperfect"
+    },
+    {
+      "fmg_id": 35680,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Sanctum Interior"
+    },
+    {
+      "fmg_id": 35685,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Sunken King",
+      "region": "Shulva, Sanctum City",
+      "name": "Tower of Prayer"
+    },
+    {
+      "fmg_id": 36650,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "Throne Floor"
+    },
+    {
+      "fmg_id": 36655,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "Foyer"
+    },
+    {
+      "fmg_id": 36660,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "Upper Floor"
+    },
+    {
+      "fmg_id": 36665,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "Iron Hallway Entrance"
+    },
+    {
+      "fmg_id": 36670,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "Lowermost Floor"
+    },
+    {
+      "fmg_id": 36675,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Old Iron King",
+      "region": "Brume Tower",
+      "name": "The Smelter Throne"
+    },
+    {
+      "fmg_id": 37650,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Outer Wall"
+    },
+    {
+      "fmg_id": 37660,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Abandoned Dwelling"
+    },
+    {
+      "fmg_id": 37665,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Lower Garrison"
+    },
+    {
+      "fmg_id": 37670,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Grand Cathedral"
+    },
+    {
+      "fmg_id": 37675,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Expulsion Chamber"
+    },
+    {
+      "fmg_id": 37685,
+      "game": "Dark Souls II",
+      "dlc": "Crown of the Ivory King",
+      "region": "Frozen Eleum Loyce",
+      "name": "Inner Wall"
+    },
+    {
+      "fmg_id": 211200,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cemetery of Ash",
+      "name": "Firelink Shrine"
+    },
+    {
+      "fmg_id": 211201,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cemetery of Ash",
+      "name": "Cemetery of Ash"
+    },
+    {
+      "fmg_id": 211202,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cemetery of Ash",
+      "name": "Untended Graves"
+    },
+    {
+      "fmg_id": 211205,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cemetery of Ash",
+      "name": "Iudex Gundyr"
+    },
+    {
+      "fmg_id": 211206,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cemetery of Ash",
+      "name": "Champion Gundyr"
+    },
+    {
+      "fmg_id": 211210,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "High Wall of Lothric",
+      "name": "High Wall of Lothric"
+    },
+    {
+      "fmg_id": 211211,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "High Wall of Lothric",
+      "name": "Tower on the Wall"
+    },
+    {
+      "fmg_id": 211215,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "High Wall of Lothric",
+      "name": "Dancer of the Boreal Valley"
+    },
+    {
+      "fmg_id": 211216,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "High Wall of Lothric",
+      "name": "Vordt of the Boreal Valley"
+    },
+    {
+      "fmg_id": 211217,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "High Wall of Lothric",
+      "name": "Oceiros, the Consumed King"
+    },
+    {
+      "fmg_id": 211220,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Lothric Castle",
+      "name": "Lothric Castle"
+    },
+    {
+      "fmg_id": 211221,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Lothric Castle",
+      "name": "Dragon Barracks"
+    },
+    {
+      "fmg_id": 211222,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Lothric Castle",
+      "name": "Grand Archives"
+    },
+    {
+      "fmg_id": 211225,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Lothric Castle",
+      "name": "Dragonslayer Armour"
+    },
+    {
+      "fmg_id": 211226,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Lothric Castle",
+      "name": "Twin Princes"
+    },
+    {
+      "fmg_id": 211240,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Undead Settlement",
+      "name": "Undead Settlement"
+    },
+    {
+      "fmg_id": 211241,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Undead Settlement",
+      "name": "Cliff Underside"
+    },
+    {
+      "fmg_id": 211242,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Undead Settlement",
+      "name": "Dilapidated Bridge"
+    },
+    {
+      "fmg_id": 211243,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Undead Settlement",
+      "name": "Foot of the High Wall"
+    },
+    {
+      "fmg_id": 211245,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Undead Settlement",
+      "name": "Pit of Hollows"
+    },
+    {
+      "fmg_id": 211250,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Archdragon Peak",
+      "name": "Archdragon Peak"
+    },
+    {
+      "fmg_id": 211251,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Archdragon Peak",
+      "name": "Great Belfry"
+    },
+    {
+      "fmg_id": 211252,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Archdragon Peak",
+      "name": "Dragon-Kin Mausoleum"
+    },
+    {
+      "fmg_id": 211255,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Archdragon Peak",
+      "name": "Nameless King"
+    },
+    {
+      "fmg_id": 211260,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Halfway Fortress"
+    },
+    {
+      "fmg_id": 211261,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Farron Keep"
+    },
+    {
+      "fmg_id": 211262,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Keep Ruins"
+    },
+    {
+      "fmg_id": 211263,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Old Wolf of Farron"
+    },
+    {
+      "fmg_id": 211265,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Crystal Sage"
+    },
+    {
+      "fmg_id": 211266,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Road of Sacrifices"
+    },
+    {
+      "fmg_id": 211267,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Crucifixion Woods"
+    },
+    {
+      "fmg_id": 211268,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Farron Keep Perimeter"
+    },
+    {
+      "fmg_id": 211275,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Road of Sacrifices / Farron Keep",
+      "name": "Abyss Watchers"
+    },
+    {
+      "fmg_id": 211280,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cathedral of the Deep",
+      "name": "Cleansing Chapel"
+    },
+    {
+      "fmg_id": 211281,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cathedral of the Deep",
+      "name": "Cathedral of the Deep"
+    },
+    {
+      "fmg_id": 211285,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cathedral of the Deep",
+      "name": "Deacons of the Deep"
+    },
+    {
+      "fmg_id": 211286,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Cathedral of the Deep",
+      "name": "Rosaria's Bed Chamber"
+    },
+    {
+      "fmg_id": 211290,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Church of Yorshka"
+    },
+    {
+      "fmg_id": 211291,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Anor Londo"
+    },
+    {
+      "fmg_id": 211292,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Central Irithyll"
+    },
+    {
+      "fmg_id": 211293,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Distant Manor"
+    },
+    {
+      "fmg_id": 211294,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Water Reserve"
+    },
+    {
+      "fmg_id": 211295,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Pontiff Sulyvahn"
+    },
+    {
+      "fmg_id": 211296,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Irithyll of the Boreal Valley"
+    },
+    {
+      "fmg_id": 211297,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Prison Tower"
+    },
+    {
+      "fmg_id": 211305,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll of the Boreal Valley",
+      "name": "Aldrich, Devourer of Gods"
+    },
+    {
+      "fmg_id": 211320,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "Abandoned Tomb"
+    },
+    {
+      "fmg_id": 211321,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "Old King's Antechamber"
+    },
+    {
+      "fmg_id": 211322,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "Demon Ruins"
+    },
+    {
+      "fmg_id": 211323,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "Catacombs of Carthus"
+    },
+    {
+      "fmg_id": 211325,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "?"
+    },
+    {
+      "fmg_id": 211326,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "Old Demon King"
+    },
+    {
+      "fmg_id": 211327,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Catacombs of Carthus / Smouldering Lake",
+      "name": "High Lord Wolnir"
+    },
+    {
+      "fmg_id": 211330,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll Dungeon / Profaned Capital",
+      "name": "Irithyll Dungeon"
+    },
+    {
+      "fmg_id": 211331,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll Dungeon / Profaned Capital",
+      "name": "Profaned Capital"
+    },
+    {
+      "fmg_id": 211335,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Irithyll Dungeon / Profaned Capital",
+      "name": "Yhorm the Giant"
+    },
+    {
+      "fmg_id": 211340,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Kiln of the First Flame",
+      "name": "Flameless Shrine"
+    },
+    {
+      "fmg_id": 211341,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Kiln of the First Flame",
+      "name": "Kiln of the First Flame"
+    },
+    {
+      "fmg_id": 211345,
+      "game": "Dark Souls III",
+      "dlc": "Base Game",
+      "region": "Kiln of the First Flame",
+      "name": "The First Flame"
+    },
+    {
+      "fmg_id": 211400,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Sister Friede"
+    },
+    {
+      "fmg_id": 211401,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Snowfield"
+    },
+    {
+      "fmg_id": 211402,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Rope Bridge Cave"
+    },
+    {
+      "fmg_id": 211403,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Corvian Settlement"
+    },
+    {
+      "fmg_id": 211404,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Snowy Mountain Pass"
+    },
+    {
+      "fmg_id": 211405,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Ariandel Chapel"
+    },
+    {
+      "fmg_id": 211406,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Champion's Gravetender"
+    },
+    {
+      "fmg_id": 211407,
+      "game": "Dark Souls III",
+      "dlc": "Ashes of Ariandel",
+      "region": "The Painted World of Ariandel",
+      "name": "Depths of the Painting"
+    },
+    {
+      "fmg_id": 211500,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Dreg Heap",
+      "name": "The Demon Prince"
+    },
+    {
+      "fmg_id": 211501,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Dreg Heap",
+      "name": "The Dreg Heap"
+    },
+    {
+      "fmg_id": 211502,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Dreg Heap",
+      "name": "Earthen Peak Ruins"
+    },
+    {
+      "fmg_id": 211503,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Dreg Heap",
+      "name": "Within the Earthen Peak Ruins"
+    },
+    {
+      "fmg_id": 211510,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Church of Filianore"
+    },
+    {
+      "fmg_id": 211511,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Darkeater Midir"
+    },
+    {
+      "fmg_id": 211512,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Mausoleum Lookout"
+    },
+    {
+      "fmg_id": 211513,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Ringed Inner Wall"
+    },
+    {
+      "fmg_id": 211514,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Ringed City Streets"
+    },
+    {
+      "fmg_id": 211515,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Shared Grave"
+    },
+    {
+      "fmg_id": 211520,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Slave Knight Gael"
+    },
+    {
+      "fmg_id": 211521,
+      "game": "Dark Souls III",
+      "dlc": "The Ringed City",
+      "region": "The Ringed City",
+      "name": "Filianore's Rest"
+    }
+  ]
+}
