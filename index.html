@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The First Flame Codex — Complete Unified History of the Dark Souls Trilogy</title>
-  <meta name="description" content="Complete offline primary-source history, character encyclopedia, cross-trilogy lineage, 11 canonical endings, verbatim dialogue, and item compendium of Dark Souls, Dark Souls II: Scholar of the First Sin, and Dark Souls III.">
+  <title>The First Flame Codex — A History of the Dark Souls Trilogy</title>
+  <meta name="description" content="A history and source archive, character encyclopedia, cross-trilogy lineage, 8 ending paths and variants plus 3 expansion conclusions, verbatim dialogue, and item compendium of Dark Souls, Dark Souls II: Scholar of the First Sin, and Dark Souls III.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0d'/%3E%3Ccircle cx='32' cy='30' r='17' fill='none' stroke='%23e06b2d' stroke-width='4'/%3E%3Ccircle cx='32' cy='30' r='14' fill='%230a0a0d' stroke='%23d8a657' stroke-width='1.5' stroke-dasharray='6 3'/%3E%3Cpath d='M29 46 C30 53, 31 58, 32 61 C33 58, 34 53, 35 46 Z' fill='%23e06b2d'/%3E%3Cpath d='M32 7 C29 11, 35 12, 32 14 C36 12, 35 9, 32 7 Z' fill='%23d8a657'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/reader.css">
 </head>
 <body data-active-game="all" data-active-dlc="all">
   <!-- Inline Vector SVG Sprite Sheet (100% Offline, Zero External Requests) -->
@@ -110,6 +111,8 @@
         </div>
       </a>
 
+      <a class="compact-search" href="#search" aria-label="Search"><svg width="19" height="19" aria-hidden="true"><use href="#icon-search"></use></svg></a>
+      <button type="button" id="menu-button" class="game-pill" aria-controls="primary-nav global-scope-bar" aria-expanded="false">Menu</button>
       <nav class="primary-nav" id="primary-nav" aria-label="Primary Codex Sections">
         <a href="#overview" class="nav-link" data-route="overview"><svg width="15" height="15"><use href="#icon-overview"></use></svg><span>Overview</span></a>
         <a href="#story" class="nav-link" data-route="story"><svg width="15" height="15"><use href="#icon-story"></use></svg><span>Chronicle</span></a>
@@ -129,7 +132,7 @@
       <div class="scope-bar-left">
         <span class="scope-label">GAME SCOPE:</span>
         <div class="game-scope-pills" id="global-game-selector" role="group" aria-label="Filter Codex by Game">
-          <button type="button" class="game-pill is-active" data-game-scope="all">All Trilogy</button>
+          <button type="button" class="game-pill is-active" data-game-scope="all">All games</button>
           <button type="button" class="game-pill" data-game-scope="Dark Souls"><span class="pill-dot dot-ds1"></span>Dark Souls I</button>
           <button type="button" class="game-pill" data-game-scope="Dark Souls II"><span class="pill-dot dot-ds2"></span>Dark Souls II</button>
           <button type="button" class="game-pill" data-game-scope="Dark Souls III"><span class="pill-dot dot-ds3"></span>Dark Souls III</button>
@@ -170,9 +173,10 @@
 
   <!-- Slide-Over Primary-Source & Cross-Trilogy Continuity Drawer -->
   <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
-  <aside id="source-drawer" class="source-drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title" hidden>
+  <aside id="source-drawer" class="source-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
     <div class="drawer-header">
       <div class="drawer-header-meta" id="drawer-badges"></div>
+      <button type="button" id="copy-source" class="entity-chip">Copy source link</button>
       <button type="button" class="drawer-close-btn" id="drawer-close-btn" aria-label="Close Source Inspector (Esc)">
         <svg width="18" height="18"><use href="#icon-close"></use></svg>
       </button>
@@ -187,7 +191,7 @@
         <svg width="20" height="20"><use href="#icon-bonfire"></use></svg>
         <span>The First Flame Codex — Verbatim FMG Primary-Source History of <em>Dark Souls</em>, <em>Dark Souls II: Scholar of the First Sin</em> &amp; <em>Dark Souls III</em></span>
       </div>
-      <div class="footer-meta">100% Offline Static Archive · Zero External Dependencies · GitHub Pages Ready</div>
+      <div class="footer-meta">Explore the archive offline by opening its local index file.</div>
     </div>
   </footer>
 
@@ -200,5 +204,7 @@
   <script src="assets/data/ds_dialogue.js"></script>
   <script src="assets/data/ds_xref.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/media.js"></script>
+  <script src="assets/reader.js"></script>
 </body>
 </html>

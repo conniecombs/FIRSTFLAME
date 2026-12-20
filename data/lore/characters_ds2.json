@@ -85,19 +85,22 @@
           "speaker": "Darksign",
           "game": "Dark Souls II",
           "quote": "Do what you must to gather the pieces, scraping them into some semblance of a whole, before the will to do so fades.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_covenant_60360000"
         },
         {
           "speaker": "Giant's Kinship",
           "game": "Dark Souls II",
           "quote": "Each king has his rightful throne. And when he sits upon it, he sees what he chooses to see. Or perhaps, it is the throne, which shows the king only what he wants.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50900000"
         },
         {
-          "speaker": "Strowen (Opening Prologue)",
+          "speaker": "Opening Narrator (Things Betwixt Crone)",
           "game": "Dark Souls II",
           "quote": "Like a moth drawn to a flame. Your wings will burn in anguish. Time after time. For that is your fate. The fate of the cursed.",
-          "context": "Opening Prologue Cinematic"
+          "context": "Opening Prologue Cinematic",
+          "record_id": "ds2_opening_narrator"
         }
       ]
     },
@@ -149,22 +152,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "King Vendrick",
+          "speaker": "King Vendrick (Memory of the King)",
           "game": "Dark Souls II",
           "quote": "Seeker of fire, coveter of the throne. I am Vendrick, ruler of Drangleic.",
-          "context": "Memory of the King"
+          "context": "Memory of the King",
+          "record_id": "ds2_king_vendrick"
         },
         {
-          "speaker": "King Vendrick",
+          "speaker": "King Vendrick (Memory of the King)",
           "game": "Dark Souls II",
           "quote": "I am no king. I am more fit to be a jester... I was unaware of my own blindness.",
-          "context": "Memory of the King"
+          "context": "Memory of the King",
+          "record_id": "ds2_king_vendrick"
         },
         {
           "speaker": "King's Ring",
           "game": "Dark Souls II",
           "quote": "A soul is much like a curse. And those with strong souls must bear within themselves an even stronger curse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40510000"
         }
       ]
     },
@@ -223,19 +229,22 @@
           "speaker": "Aldia, Scholar of the First Sin",
           "game": "Dark Souls II",
           "quote": "Young Hollow, there are but two paths. Inherit the order of this world, or destroy it. But only a true monarch can make such a choice.",
-          "context": "Undead Crypt Entrance Bonfire"
+          "context": "Undead Crypt Entrance Bonfire",
+          "record_id": "ds2_aldia_scholar_of_the_first_sin"
         },
         {
           "speaker": "Aldia, Scholar of the First Sin",
           "game": "Dark Souls II",
           "quote": "Life is brilliant. Beautiful. It enchants us, to the point of obsession.",
-          "context": "Dragon Shrine Bonfire"
+          "context": "Dragon Shrine Bonfire",
+          "record_id": "ds2_aldia_scholar_of_the_first_sin"
         },
         {
           "speaker": "Aldia, Scholar of the First Sin",
           "game": "Dark Souls II",
           "quote": "There is no path. Beyond the scope of light, beyond the reach of Dark... ...what could possibly await us? And yet, we seek it, insatiably... Such is our fate.",
-          "context": "Leave the Throne Ending Narration"
+          "context": "Leave the Throne Ending Narration",
+          "record_id": "ds2_aldia_scholar_of_the_first_sin"
         }
       ]
     },
@@ -291,19 +300,22 @@
           "speaker": "Emerald Herald (Shanalotte)",
           "game": "Dark Souls II",
           "quote": "Are you...the next monarch? Or... Merely a pawn of fate? Bearer of the curse... I will remain by your side. Till this frail hope shatters...",
-          "context": "Majula Cliffside First Encounter"
+          "context": "Majula Cliffside First Encounter",
+          "record_id": "ds2_emerald_herald_shanalotte"
         },
         {
           "speaker": "Emerald Herald (Shanalotte)",
           "game": "Dark Souls II",
           "quote": "Bearer of the curse, seek misery. For misery will lead you to greater, stronger souls.",
-          "context": "Majula Dialogue"
+          "context": "Majula Dialogue",
+          "record_id": "ds2_emerald_herald_shanalotte"
         },
         {
           "speaker": "Aged Feather",
           "game": "Dark Souls II",
           "quote": "The child of the dragon, sequestered away from the world, imagined a world of boundless possibilities from the mere sight of a feather.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_60355000"
         }
       ]
     },
@@ -355,20 +367,23 @@
         {
           "speaker": "Nashandra",
           "game": "Dark Souls II",
-          "quote": "A true monarch is much more than a ruler of men. A true monarch carries the weight of their souls.",
-          "context": "Drangleic Castle Royal Chamber"
+          "quote": "A true monarch carries the weight of their souls.",
+          "context": "Drangleic Castle Royal Chamber",
+          "record_id": "ds2_nashandra"
         },
         {
           "speaker": "Nashandra",
           "game": "Dark Souls II",
           "quote": "Brave Undead, you have proven yourself to me. Now, be one, with the Dark...",
-          "context": "Throne of Want Boss Entrance"
+          "context": "Throne of Want Boss Entrance",
+          "record_id": "ds2_nashandra"
         },
         {
           "speaker": "Scythe of Want",
           "game": "Dark Souls II",
           "quote": "The old one of the Abyss was reborn in death, split into miniscule fragments, and spread across the land. After regaining their shapes, they crawled forth, yearning for strong souls, in search of greater power.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3070000"
         }
       ]
     },
@@ -420,19 +435,22 @@
           "speaker": "Soul of Velstadt",
           "game": "Dark Souls II",
           "quote": "Velstadt was always at the King's side, as if he were his lord's own shadow. After the King retired to the Undead Crypt, Velstadt followed, never to return.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64200000"
         },
         {
           "speaker": "Velstadt's Armor",
           "game": "Dark Souls II",
           "quote": "Originally imbued with the power of miracles, now soaked with dark after extended exposure in the Undead Crypt. A knight from a faraway land was lured to this accursed land, but forgot even why he came, eventually reduced to a shadow of his former self.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23330101"
         },
         {
           "speaker": "Sacred Chime Hammer",
           "game": "Dark Souls II",
           "quote": "The power of this hammer's blessing has not faded completely, despite its being exposed to the dark of the Undead Crypt.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2750000"
         }
       ]
     },
@@ -485,19 +503,22 @@
           "speaker": "Ancient Dragon",
           "game": "Dark Souls II",
           "quote": "The murk shifts and stirs. Yet another stands before us... Then so be it. For the curse of life, is the curse of want. And so, you peer... Into the fog, in hope of answers.",
-          "context": "Dragon Shrine Summit"
+          "context": "Dragon Shrine Summit",
+          "record_id": "ds2_ancient_dragon"
         },
         {
           "speaker": "Ashen Mist Heart",
           "game": "Dark Souls II",
           "quote": "Manifestation of ashen mist received from the ancient dragon. The magic of the ancient dragon allows one to delve into the memories of the withered.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50910000"
         },
         {
           "speaker": "Ancient Dragon Soul",
           "game": "Dark Souls II",
           "quote": "This powerful being stands and waits, for whoever may visit him. Use the dragon soul, created by those who peered into the essence of the soul, to acquire numerous souls, or to create something of great worth.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64230000"
         }
       ]
     },
@@ -551,19 +572,22 @@
           "speaker": "Soul of the Last Giant",
           "game": "Dark Souls II",
           "quote": "The lord of the Giants, who had brought wrack and ruin to the entire kingdom, was said to have been felled by an unknown warrior. His beaten and broken remains were then dragged beneath the stronghold, where he was sealed away.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64010000"
         },
         {
           "speaker": "Captain Drummond",
           "game": "Dark Souls II",
           "quote": "The Giants are no ordinary barbarians. A singular rage burns within their hearts. My father, and his father, both fought the Giants on this very land.",
-          "context": "Memory of Vammar"
+          "context": "Memory of Vammar",
+          "record_id": "ds2_captain_drummond"
         },
         {
           "speaker": "Seed of a Tree of Giants",
           "game": "Dark Souls II",
           "quote": "When the giants fell, they grew into great trees. Death is not the end, for anything that has ever once lived remains a part of a great cycle of regeneration.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_62170000"
         }
       ]
     },
@@ -618,19 +642,22 @@
           "speaker": "Soul of the Lost Sinner",
           "game": "Dark Souls II",
           "quote": "Soul of the Lost Sinner, prisoner of Sinner's Rise. The Lost Sinner eternally punishes herself for the sins of her past.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64060000"
         },
         {
           "speaker": "Lost Sinner's Sword",
           "game": "Dark Souls II",
           "quote": "The true nature of this sword is unknown, even to the Lost Sinner herself. Those who choose this sword will share the burden of the Lost Sinner's misdeeds.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5295000"
         },
         {
           "speaker": "Old Witch Soul",
           "game": "Dark Souls II",
           "quote": "Soul of the ineffable. This once-magnificent soul continues to exert influence over the land, even after the eons have reduced it to these remnants.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64300000"
         }
       ]
     },
@@ -684,19 +711,22 @@
           "speaker": "Soul of the Rotten",
           "game": "Dark Souls II",
           "quote": "Soul of the Rotten, who writhes deep within the Gutter. The Rotten embraces all, in his sanctuary for all things unwanted or tossed away.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64140000"
         },
         {
           "speaker": "Butcher's Knife",
           "game": "Dark Souls II",
           "quote": "Who in their right mind would create such a thing? Perhaps it is best not to dwell on how it was likely used in the past.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2090000"
         },
         {
           "speaker": "Crypt Blacksword",
           "game": "Dark Souls II",
           "quote": "Ultra greatsword symbolizing guardianship over the Undead Crypt. The sword has never seen the light of day, and is steeped in dark.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5280000"
         }
       ]
     },
@@ -751,19 +781,22 @@
           "speaker": "Soul of the Duke's Dear Freja",
           "game": "Dark Souls II",
           "quote": "The Writhing Ruin is an ancient thing whose shadow remains cast over the land. It first took possession of a solitary insect, but grew its power, feasting on the wealth of twisted souls found in the land.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64170000"
         },
         {
           "speaker": "Spider's Silk",
           "game": "Dark Souls II",
           "quote": "Supposedly, the duke himself, an eccentric soul fascinated with spiders, went on to take a form that was far from human.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1430000"
         },
         {
           "speaker": "Moonlight Greatsword",
           "game": "Dark Souls II",
           "quote": "The blade of this greatsword shines like the brilliant rays of the moon. In the oldest legends, rarely spoken of today, it is said that the sword was born of a great white being.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1871000"
         }
       ]
     },
@@ -818,19 +851,22 @@
           "speaker": "Crown of the Old Iron King",
           "game": "Dark Souls II",
           "quote": "The King sunk below the scorching iron, met the one whose name must never be repeated, and became Ichorous Earth. But these were events of long ago, and today, no one even remembers the King's name.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21630100"
         },
         {
           "speaker": "Scorching Iron Scepter",
           "game": "Dark Souls II",
           "quote": "When the Old Iron King wrested this dilapidated region from the kingdom of Venn, the act required all the resources the enfeebled lord could muster. But with the discovery of this iron-producing miracle, he was reborn as a powerful leader.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_53100000"
         },
         {
           "speaker": "Blinding Bolt",
           "game": "Dark Souls II",
           "quote": "Crafted in ancient times by the God of Sun, but later forbidden by the same deity. Was it to protect the world from hatred, or sorrow?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_32180000"
         }
       ]
     },
@@ -884,19 +920,22 @@
           "speaker": "Brightstone Key",
           "game": "Dark Souls II",
           "quote": "The eccentric Lord Tseldora, known for his fascination with spiders, built a town and a personal fortune by mining brightstone. One day, the town was overrun by spiders, but Lord Tseldora only stood by and watched, eerily contented.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50830000"
         },
         {
           "speaker": "Tseldora Robe",
           "game": "Dark Souls II",
           "quote": "The brightstone that brought prosperity to Tseldora served only to stoke the flames of its peoples' desires, eventually leading to its ruin. Those bewitching, brilliantly gleaming stones are said to be fragments of a being that once roamed the entrails of the earth.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22460101"
         },
         {
           "speaker": "Spider Fang",
           "game": "Dark Souls II",
           "quote": "Supposedly, the duke himself, an eccentric soul fascinated with spiders, went on to take a form that was far from human.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1670000"
         }
       ]
     },
@@ -949,19 +988,22 @@
           "speaker": "Darklurker Soul",
           "game": "Dark Souls II",
           "quote": "Soul of what lurks in the Dark Chasm. The Dark Chasm of Old is the remnant of some ancient, dissipated being.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64280000"
         },
         {
           "speaker": "Abyss Seal",
           "game": "Dark Souls II",
           "quote": "What is dark? Perhaps we already know. We fear dark, yet find solace in it. Those who join this covenant can see the hidden Dark Chasm.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40750000"
         },
         {
           "speaker": "Dragon Chime",
           "game": "Dark Souls II",
           "quote": "This chime sat long in the Dark Chasm, but still one senses a sublime purity. Only those with the deepest faith can wield this chime, but they will be rewarded with greatly amplified spells.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4040000"
         }
       ]
     },
@@ -1011,22 +1053,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Elana, the Squalid Queen",
+          "speaker": "Drangleic Monarchs & Companions [Cut / Unused]",
           "game": "Dark Souls II",
           "quote": "What brazen insolence!",
-          "context": "Dragon's Sanctum Boss Encounter"
+          "context": "Attributed to Elana, the Squalid Queen. The archive groups these lines with unused dialogue. Their release status is uncertain.",
+          "record_id": "ds2_cut_drangleic_unused"
         },
         {
           "speaker": "Soul of Elana, Squalid Queen",
           "game": "Dark Souls II",
           "quote": "This child of Dark accompanies the dragon, slowly amassing souls in anticipation of the coming day of vengeance.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64530000"
         },
         {
           "speaker": "Wrathful Axe",
           "game": "Dark Souls II",
           "quote": "When the Abyss dissipated, the things that called it home were fragmented and scattered across the realm. Eventually these pieces regained form, in ways that hinted at humanity's true nature.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3370000"
         }
       ]
     },
@@ -1079,19 +1124,22 @@
           "speaker": "Crown of the Sunken King",
           "game": "Dark Souls II",
           "quote": "The King erected the Eternal Sanctum below the earth to worship the great dragon, but the towering bulwark crumbled with the city shortly after the dragon's awakening. But these were events of long ago, and today, no one even remembers the King's name.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21650100"
         },
         {
           "speaker": "Sanctum Shield",
           "game": "Dark Souls II",
           "quote": "A mixture of mystical tree branch and sacred chime iron allows this shield to serve as a catalyst for miracles and sorceries. Most of the miracles and sorceries created in the Sanctum City were lost, but the quality of their armor and shields suggests highly advanced craftsmanship.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11150000"
         },
         {
           "speaker": "Yorgh's Spear",
           "game": "Dark Souls II",
           "quote": "After his defeat of the Sunken King, Sir Yorgh pierced Sinh, the slumbering dragon, with this spear to claim its blood. But Sinh immediately awoke, spewing a poisonous fog that blanketed the city in death, and Sir Yorgh disappeared into the Eternal Sanctum.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2855000"
         }
       ]
     },
@@ -1143,19 +1191,22 @@
           "speaker": "Soul of Sinh, the Slumbering Dragon",
           "game": "Dark Souls II",
           "quote": "Until Sir Yorgh disturbed it with a single great strike, and the dragon could bear its store of poison no longer. The rain of death toppled the city, but restored the dragon's purity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64500000"
         },
         {
           "speaker": "Yorgh's Ring",
           "game": "Dark Souls II",
           "quote": "When Sir Yorgh faced Sinh, the slumbering dragon, he drew blood with a flash of his steel, but Sinh responded by spewing forth the poison that had long brewed within him, blanketing the city in a miasmic cloud.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_41130000"
         },
         {
           "speaker": "Sanctum Priestess Tiara",
           "game": "Dark Souls II",
           "quote": "It is said that the priestesses sang to preserve the dragon's deep slumber, but one wonders if a single phrase of their song ever reached the dragon's ears.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26700100"
         }
       ]
     },
@@ -1210,19 +1261,22 @@
           "speaker": "Drakeblood Greatsword",
           "game": "Dark Souls II",
           "quote": "To the Drakeblood Knights, fresh dragon blood was sacrosanct. They believed that by obtaining it, they could achieve a true understanding of life, transcending their own banal existence.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1990000"
         },
         {
           "speaker": "Drakeblood Armor",
           "game": "Dark Souls II",
           "quote": "The Drakeblood Knights, who worshipped the blood of dragons, were led by Sir Yorgh in a siege of the Eternal Sanctum, but sunk into the Sanctum when the slumbering dragon awoke. The red cloth wrapped around their black armor represents the sacred blood of dragons.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21600101"
         },
         {
           "speaker": "Yorgh's Spear",
           "game": "Dark Souls II",
           "quote": "After his defeat of the Sunken King, Sir Yorgh pierced Sinh, the slumbering dragon, with this spear to claim its blood. But Sinh immediately awoke, spewing a poisonous fog that blanketed the city in death, and Sir Yorgh disappeared into the Eternal Sanctum.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2855000"
         }
       ]
     },
@@ -1276,19 +1330,22 @@
           "speaker": "Sanctum Knight Armor",
           "game": "Dark Souls II",
           "quote": "The sanctum knights renounced their own flesh to eternally guard the Sanctum from Sir Yorgh and his Drakeblood Knights.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26650101"
         },
         {
           "speaker": "Sanctum Crossbow",
           "game": "Dark Souls II",
           "quote": "These guardian knights were sentenced to eternal stewardship of the Sanctum in a clandestine ritual carried out in the great depths, but today the sanctum receives nary a visitor.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4670000"
         },
         {
           "speaker": "Focus Souls",
           "game": "Dark Souls II",
           "quote": "The development of sorceries was stunted in Shulva, as they were considered taboo. Even so, there were some occasional gems created by a group of nameless enthusiasts.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_31310000"
         }
       ]
     },
@@ -1341,19 +1398,22 @@
           "speaker": "Havel's Armor",
           "game": "Dark Souls II",
           "quote": "The origin of the name Havel is not clear. Some say it was the warrior who wore the armor, but others say that it was the name of a great kingdom ruined in a barbaric war.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21160101"
         },
         {
           "speaker": "Alva Armor",
           "game": "Dark Souls II",
           "quote": "Alva crossed many a land in search of a cure for Saint Serreta's sickness, but failed and relinquished his knighthood. Alva was once wracked with guilt and remorse, but rediscovered his purpose in life with the aid of the witch who once plotted against him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21490101"
         },
         {
           "speaker": "Flower Skirt",
           "game": "Dark Souls II",
           "quote": "While troubadours can get by on their own through wily use of their arts for the most part, they might still require a generous patron. The stunning arrangement of layered flowers on this skirt is designed to capture the attention of a candidate for the position.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21690103"
         }
       ]
     },
@@ -1406,19 +1466,22 @@
           "speaker": "Soul of Nadalia, Bride of Ash",
           "game": "Dark Souls II",
           "quote": "When Nadalia came to this land, the king she sought was no longer there. Dispirited, she forsook her own soul and clung to the heirlooms of the old king.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_53300000"
         },
         {
           "speaker": "Outcry",
           "game": "Dark Souls II",
           "quote": "This child of Dark, bearing inconceivable strength, found herself in a kingless land devoid of souls. And in journeying there, has all but condemned herself to a fate most wretched.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_33320000"
         },
         {
           "speaker": "Fume Sorcerer Mask",
           "game": "Dark Souls II",
           "quote": "After the Old Iron King sunk into the lava, scores of men were dispatched to this land to tap the replete stores of iron. But they soon lost their nerve when faced with the child of Dark, and all but the most steadfast of them became servants of the black fog.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26510100"
         }
       ]
     },
@@ -1473,19 +1536,22 @@
           "speaker": "Rebel's Greatshield",
           "game": "Dark Souls II",
           "quote": "Raime and Velstadt were known as the left- and right-arms of the King, until their wills clashed, and Raime was deemed a traitor. The black raven is despised as an augur of death, but it was Raime's favorite bird.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11740000"
         },
         {
           "speaker": "Raime's Armor",
           "game": "Dark Souls II",
           "quote": "The rebel Raime, after his defeat at the hands of Velstadt, came to Brume Tower in search of greater strength. When he found it, it came not from a regal father figure like before, but from a newfound mother, who gave him true purpose.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26750101"
         },
         {
           "speaker": "Fume Ultra Greatsword",
           "game": "Dark Souls II",
           "quote": "The exile swordsman Raime had the ability to expunge the black fog, but chose instead to live alongside it, in the company of the child of Dark that haunts his sword.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5250000"
         }
       ]
     },
@@ -1538,19 +1604,22 @@
           "speaker": "Alonne's Armor",
           "game": "Dark Souls II",
           "quote": "Sir Alonne came to this land from the east, chose to serve a little-known and unestablished lord, and helped him become the Old Iron King. Then, at the very peak of his sire's rule, Sir Alonne set out again, in search of lands yet unknown.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26800101"
         },
         {
           "speaker": "Bewitched Alonne Sword",
           "game": "Dark Souls II",
           "quote": "Alonne came from the east, and soon became the Iron King's most trusted knight. When he departed, the Old Iron King bequeathed Sir Alonne's name to his iron warriors.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1790000"
         },
         {
           "speaker": "Soul of Sir Alonne",
           "game": "Dark Souls II",
           "quote": "Soul of Sir Alonne, who once served the Old Iron King. Sir Alonne came from an eastern land, and became the King's most trusted knight.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64560000"
         }
       ]
     },
@@ -1605,19 +1674,22 @@
           "speaker": "Smelter Demon Soul",
           "game": "Dark Souls II",
           "quote": "The Old Iron King's life was taken by a mass of iron that had been given a soul. Was this metal goliath there from the beginning, or was it a product of the king's conceit?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64110000"
         },
         {
           "speaker": "Smelter Sword",
           "game": "Dark Souls II",
           "quote": "The earth spouted fire, and a beast arose from the flames. The short-sighted king was incinerated by the creature in one swing, and his castle devoured in a sea of flames.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5220000"
         },
         {
           "speaker": "Aged Smelter Sword",
           "game": "Dark Souls II",
           "quote": "When the old king acquired the power to grant life to heaps of iron, he molded a great array of metallic automatons. The iron monstrosity itself was perhaps one of the king's puppets.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5225000"
         }
       ]
     },
@@ -1670,20 +1742,23 @@
         {
           "speaker": "Alsanna, Silent Oracle",
           "game": "Dark Souls II",
-          "quote": "The old Chaos hungers still. This dead city has nothing to offer. Go back. Do not seek the old Chaos, nor its twisted flame.",
-          "context": "Disembodied warning upon entering Frozen Eleum Loyce"
+          "quote": "The old Chaos hungers still.",
+          "context": "Disembodied warning upon entering Frozen Eleum Loyce",
+          "record_id": "ds2_alsanna_silent_oracle"
         },
         {
           "speaker": "Alsanna, Silent Oracle",
           "game": "Dark Souls II",
           "quote": "I am, in fact, the incarnation of my Father's fears. I sought an anchor, and I saw that the King of this land was strong. I sought him only to sustain myself, to smother my fears... Now, I realise that he may have known all along. I was born of fear, and my Lord provided comfort.",
-          "context": "Grand Cathedral, after defeating the Burnt Ivory King"
+          "context": "Grand Cathedral, after defeating the Burnt Ivory King",
+          "record_id": "ds2_alsanna_silent_oracle"
         },
         {
           "speaker": "Soul of Alsanna, Silent Oracle",
           "game": "Dark Souls II",
           "quote": "Soul of Alsanna, oracle of Eleum Loyce, who prays in silent vigilance.\n\nThis child of Dark, in reverence of the apocalypse, devotes herself to a ritual in hopes of appeasing the raging flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64550000"
         }
       ]
     },
@@ -1737,19 +1812,22 @@
           "speaker": "Soul of the Ivory King",
           "game": "Dark Souls II",
           "quote": "The proud Ivory King was ever-merciful, and devoted himself to the protection of his great land, until he was devoured by the flames of chaos.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64580000"
         },
         {
           "speaker": "Ivory King Armor",
           "game": "Dark Souls II",
           "quote": "The land of Eleum Loyce was a vast rampart built to contain the ancient Chaos. The Ivory King placed his throne upon the very mouth of Chaos, and served as the first line of defense.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26900101"
         },
         {
           "speaker": "Crown of the Ivory King",
           "game": "Dark Souls II",
           "quote": "Far to the north, a King built a great cathedral to appease the raging flame. But when he sensed the degradation of his soul, he left without a word, leaving everything to Alsanna, who had, unbeknownst, found a place at his side.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21640100"
         }
       ]
     },
@@ -1801,19 +1879,22 @@
           "speaker": "Soul of Aava, the King's Pet",
           "game": "Dark Souls II",
           "quote": "Soul of Aava, who served the Ivory King.\n\nEach of the Ivory King's seven beasts was conferred a specific duty. Aava's was the guardianship of the King's beloved child of Dark.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64520000"
         },
         {
-          "speaker": "Alsanna, Silent Oracle",
+          "speaker": "Drangleic Monarchs & Companions [Cut / Unused]",
           "game": "Dark Souls II",
           "quote": "It was Aava that found you. The King's orders burden the poor thing yet. But without the sign, you will be repelled. You must turn back.",
-          "context": "Disembodied dialogue after encountering invisible Aava"
+          "context": "Attributed to Alsanna, Silent Oracle. The archive groups these lines with unused dialogue. Their release status is uncertain.",
+          "record_id": "ds2_cut_drangleic_unused"
         },
         {
           "speaker": "Alsanna, Silent Oracle",
           "game": "Dark Souls II",
           "quote": "Poor Aava, do you miss your king? One without the sign has arrived. Do be merciful, and end things swiftly.",
-          "context": "Entering Aava's bridge arena without the Eye of the Priestess"
+          "context": "Entering Aava's bridge arena without the Eye of the Priestess",
+          "record_id": "ds2_alsanna_silent_oracle"
         }
       ]
     },
@@ -1866,19 +1947,22 @@
           "speaker": "Soul of Lud, the King's Pet",
           "game": "Dark Souls II",
           "quote": "Soul of Lud, who served the Ivory King.\n\nEach of the Ivory King's seven beasts was conferred a specific duty. Lud's was the mercy killing of exiles.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64610000"
         },
         {
           "speaker": "Soul of Zallen, the King's Pet",
           "game": "Dark Souls II",
           "quote": "Soul of Zallen, who served the Ivory King.\n\nEach of the Ivory King's seven beasts was conferred a specific duty. Zallen's was the mercy killing of exiles.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64590000"
         },
         {
           "speaker": "Ring of the Living",
           "game": "Dark Souls II",
           "quote": "This ring jabs into the skin, creating a throbbing pain that serves as a constant reminder of one's humanity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_41120000"
         }
       ]
     },
@@ -1932,19 +2016,22 @@
           "speaker": "Loyce Greatsword",
           "game": "Dark Souls II",
           "quote": "The Knights of Loyce were commanded to strike down each malformed terror that arose from Chaos, and they would not hesitate even if it were their own king.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1995000"
         },
         {
           "speaker": "Loyce Armor",
           "game": "Dark Souls II",
           "quote": "The Knights of Loyce were devoted guardians of this land that delved valiantly into the depths of chaos, never to return.\n\nThe few that survived remain in Eleum Loyce, now frozen over, awaiting the call of their master.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26880101"
         },
         {
           "speaker": "Alsanna, Silent Oracle",
           "game": "Dark Souls II",
           "quote": "The frozen knights of Eleum Loyce. You have restored their purpose. Who are you, truly?",
-          "context": "Grand Cathedral, after awakening the frozen Loyce Knights"
+          "context": "Grand Cathedral, after awakening the frozen Loyce Knights",
+          "record_id": "ds2_alsanna_silent_oracle"
         }
       ]
     },
@@ -1999,19 +2086,22 @@
           "speaker": "Retainer Robe",
           "game": "Dark Souls II",
           "quote": "Robe of the retainers in the cathedral city.\n\nLong ago, the retainers attended to the priestesses, but with them gone, the retainers were left to wander frigid Eleum Loyce without purpose.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26770101"
         },
         {
           "speaker": "Charred Loyce Armor",
           "game": "Dark Souls II",
           "quote": "These Knights of Loyce plunged into the old Chaos with their lord, and lost their sense of self. To this day, they still burn in agony, alongside their once-proud king.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26890101"
         },
         {
           "speaker": "Charred Loyce Greatsword",
           "game": "Dark Souls II",
           "quote": "These Knights of Loyce lacked all sense of self, and were driven only by the urge to expunge any who might disturb the flame, even former compatriots.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1996000"
         }
       ]
     },
@@ -2067,19 +2157,22 @@
           "speaker": "Lucatiel of Mirrah",
           "game": "Dark Souls II",
           "quote": "My family had little fortune, and no name. I had to carve out a piece of the world for myself... ...with two things. My sword, and my loyalty to my Lord.",
-          "context": "The Lost Bastille"
+          "context": "The Lost Bastille",
+          "record_id": "ds2_lucatiel_of_mirrah"
         },
         {
           "speaker": "Lucatiel of Mirrah",
           "game": "Dark Souls II",
           "quote": "Loss frightens me no end. Loss of memory, loss of self. If I were told that by killing you, I would be freed of this curse... Then I would draw my sword without hesitation. I don't want to die, I want to exist.",
-          "context": "Black Gulch"
+          "context": "Black Gulch",
+          "record_id": "ds2_lucatiel_of_mirrah"
         },
         {
           "speaker": "Lucatiel of Mirrah",
           "game": "Dark Souls II",
           "quote": "My name is Lucatiel. I beg of you, remember my name. For I may not myself...",
-          "context": "Aldia's Keep, Foregarden Shack"
+          "context": "Aldia's Keep, Foregarden Shack",
+          "record_id": "ds2_lucatiel_of_mirrah"
         }
       ]
     },
@@ -2130,19 +2223,22 @@
           "speaker": "Old Mirrah Greatsword",
           "game": "Dark Souls II",
           "quote": "Greatsword issued to the proud knights of Mirrah's official order.\n\nThis greatsword demands advanced skill in a rare and unique sword technique.\n\nA tiny message is inscribed in the blade, a promise to someone special.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1911000"
         },
         {
           "speaker": "Lucatiel of Mirrah",
           "game": "Dark Souls II",
           "quote": "I had an older brother. We learned to fence together. He became the most decorated swordsman in all of Mirrah. I never even compared to him. In fact, I never beat him, not once. But then, one day...he was gone, lost without a trace. Now I'm certain. That he was taken, by the curse.",
-          "context": "Earthen Peak"
+          "context": "Earthen Peak",
+          "record_id": "ds2_lucatiel_of_mirrah"
         },
         {
           "speaker": "Mirrah Hat",
           "game": "Dark Souls II",
           "quote": "An elite order of knights in a far land used this hat in a ceremonial capacity. Masterfully crafted, but of little practical use on the battlefield.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27521100"
         }
       ]
     },
@@ -2196,19 +2292,22 @@
           "speaker": "Benhart of Jugo",
           "game": "Dark Souls II",
           "quote": "This sword, it's been in my family for generations. And only a real man can wield it true. I may face any manner of man or beast, but none shall be a match for my sword. Heh heh heh heh...",
-          "context": "Drangleic Castle"
+          "context": "Drangleic Castle",
+          "record_id": "ds2_benhart_of_jugo"
         },
         {
           "speaker": "Bluemoon Greatsword",
           "game": "Dark Souls II",
           "quote": "The blade of this greatsword shines like the brilliant rays of the moon. In the oldest legends, rarely spoken of today, it is said that the sword was born of a great white being.\n\nThen, what explains this lifeless weapon? Perhaps there has been some mistake...",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1870000"
         },
         {
           "speaker": "Maughlin the Armorer",
           "game": "Dark Souls II",
           "quote": "That sword that you've got... May I, um, have a look at it? Hmm, it's...yeah...it's interesting, it's... Oh, no, I'm afrai...sorry, I'm afraid this is a fake. It's not worth much at all. The original must be somewhere, I would imagine.",
-          "context": "Majula, inspecting the Bluemoon Greatsword"
+          "context": "Majula, inspecting the Bluemoon Greatsword",
+          "record_id": "ds2_maughlin_the_armorer"
         }
       ]
     },
@@ -2263,19 +2362,22 @@
           "speaker": "Mild-Mannered Pate",
           "game": "Dark Souls II",
           "quote": "Oh yes, you be cautious if you go any farther. There's treasure in there, for certain, but the entrance locks from behind.",
-          "context": "Forest of Fallen Giants"
+          "context": "Forest of Fallen Giants",
+          "record_id": "ds2_mild_mannered_pate"
         },
         {
           "speaker": "Mild-Mannered Pate",
           "game": "Dark Souls II",
           "quote": "I was with this warrior, you see, and he insisted that he go inside first. The rather brusque fellow tried to swipe the loot for himself, but it trapped him inside. I still have the gent's ring. I do hope he wasn't harmed.",
-          "context": "Forest of Fallen Giants"
+          "context": "Forest of Fallen Giants",
+          "record_id": "ds2_mild_mannered_pate"
         },
         {
           "speaker": "Pate's Spear",
           "game": "Dark Souls II",
           "quote": "A long spear wielded by Pate. This appears to be a very ordinary spear, but seems to have accumulated power over the course of countless battles.\n\nIt is not always advisable to stand out. Especially if you have something to hide.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2880000"
         }
       ]
     },
@@ -2327,19 +2429,22 @@
           "speaker": "Sweet Shalquoir",
           "game": "Dark Souls II",
           "quote": "This place is already dead. Everything will crumble and waste away, so that something new may be born. Isn't it wonderful? Hee hee hee...",
-          "context": "Majula"
+          "context": "Majula",
+          "record_id": "ds2_sweet_shalquoir"
         },
         {
           "speaker": "Sweet Shalquoir",
           "game": "Dark Souls II",
           "quote": "It reminds me of someone who lived long ago. A vainglorious liar who ended up hurling himself into the flames. Now he's Ichorous Earth, if I'm not mistaken.",
-          "context": "Majula, reflecting on the Old Iron King's inherited Lord Soul"
+          "context": "Majula, reflecting on the Old Iron King's inherited Lord Soul",
+          "record_id": "ds2_sweet_shalquoir"
         },
         {
           "speaker": "Silvercat Ring",
           "game": "Dark Souls II",
           "quote": "Legend has it that when cats grow old, a force brews within them, and they are reborn as something new.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40420000"
         }
       ]
     },
@@ -2390,19 +2495,22 @@
           "speaker": "Crestfallen Saulden",
           "game": "Dark Souls II",
           "quote": "What we call the curse is traceable to the soul. Do you see what that means? To be alive...to walk this earth... That's the real curse right there. We Undead will never die. And that's quite a predicament, really...",
-          "context": "Majula, beneath the Worldwide Death Monument"
+          "context": "Majula, beneath the Worldwide Death Monument",
+          "record_id": "ds2_crestfallen_saulden"
         },
         {
           "speaker": "Crestfallen Saulden",
           "game": "Dark Souls II",
           "quote": "Quite a hive of activity we are, these days. I'd forgotten how much comfort a little companionship can bring. Once, I'd lost everything, but now... I am grateful. For what you have taught me.",
-          "context": "Majula, after repopulating the settlement with fellow travelers"
+          "context": "Majula, after repopulating the settlement with fellow travelers",
+          "record_id": "ds2_crestfallen_saulden"
         },
         {
           "speaker": "Blue Seal",
           "game": "Dark Souls II",
           "quote": "The Way of Blue is not a developed religion. It is a humble prayer that spread naturally amongst those seeking help.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40740000"
         }
       ]
     },
@@ -2451,22 +2559,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Fire Keeper Strowen",
+          "speaker": "Strowen, Griant & Morrel (Fire Keepers of Things Betwixt)",
           "game": "Dark Souls II",
           "quote": "But remember, hold on to your souls. They're all that keep you from going Hollow. Oh, I'll fool you no longer... You'll lose your souls... All of them. Over and over again.",
-          "context": "Things Betwixt"
+          "context": "Things Betwixt",
+          "record_id": "ds2_things_betwixt_fire_keepers"
         },
         {
-          "speaker": "Housekeeper Milibeth",
+          "speaker": "Milibeth",
           "game": "Dark Souls II",
           "quote": "The old women are sisters. I am told there was a fourth. They have looked like that for as long as I have known them. Long ago, Fire Keepers were commonplace. But now they are lost, scattered to the winds.",
-          "context": "Things Betwixt"
+          "context": "Things Betwixt",
+          "record_id": "ds2_milibeth"
         },
         {
           "speaker": "Human Effigy",
           "game": "Dark Souls II",
           "quote": "Peer closely at an effigy, and one begins to perceive a human form, but whose form it takes depends on the person looking.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_60151000"
         }
       ]
     },
@@ -2517,19 +2628,22 @@
           "speaker": "Straid of Olaphis",
           "game": "Dark Souls II",
           "quote": "Feeble cursed one! Do you really think you can manage the glories that are my spells?",
-          "context": "The Lost Bastille"
+          "context": "The Lost Bastille",
+          "record_id": "ds2_straid_of_olaphis"
         },
         {
           "speaker": "Straid of Olaphis",
           "game": "Dark Souls II",
           "quote": "Many kingdoms rose and fell on this tract of earth; mine was by no means the first. Anything that has a beginning also has an end. No flame, however brilliant, does not one day splutter and fade. But then, from the ashes, the flame reignites, and a new kingdom is born, sporting a new face. It is all a curse! Heh heh heh! And it is your cursed flesh that will inherit the flame. Heh heh...",
-          "context": "The Lost Bastille"
+          "context": "The Lost Bastille",
+          "record_id": "ds2_straid_of_olaphis"
         },
         {
           "speaker": "Black Hood",
           "game": "Dark Souls II",
           "quote": "Straid was invited to the old kingdom of Olaphis for his wisdom, but its depth was such that people soon feared him, and in the end Straid was led into a dreadful trap.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27680100"
         }
       ]
     },
@@ -2583,19 +2697,22 @@
           "speaker": "Weaponsmith Ornifex",
           "game": "Dark Souls II",
           "quote": "This is my workshop. In your tongue, I believe I would be called a blacksmith. I create all manner of equipment, using an ancient technique unique to my...people.",
-          "context": "Brightstone Cove Tseldora"
+          "context": "Brightstone Cove Tseldora",
+          "record_id": "ds2_weaponsmith_ornifex"
         },
         {
           "speaker": "Weaponsmith Ornifex",
           "game": "Dark Souls II",
           "quote": "It is said that our technique originates from a strange being that inhabited this land. A pale beast that lived long, long ago. We don't even know what exactly it was. If you find a Wondrous Soul, bring it by for me to have a look.",
-          "context": "Brightstone Cove Tseldora"
+          "context": "Brightstone Cove Tseldora",
+          "record_id": "ds2_weaponsmith_ornifex"
         },
         {
           "speaker": "Aged Feather",
           "game": "Dark Souls II",
           "quote": "The child of the dragon, sequestered away from the world, imagined a world of boundless possibilities from the mere sight of a feather.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_60355000"
         }
       ]
     },
@@ -2646,25 +2763,29 @@
           "speaker": "Steady Hand McDuff",
           "game": "Dark Souls II",
           "quote": "Flame flame...I smell flame upon you. I'm McDuff the blacksmith; all I want is a little flame. So, hand that ember to me. Right now, you imbecile.",
-          "context": "The Lost Bastille, upon carrying the Dull Ember"
+          "context": "The Lost Bastille, upon carrying the Dull Ember",
+          "record_id": "ds2_steady_hand_mcduff"
         },
         {
           "speaker": "Steady Hand McDuff",
           "game": "Dark Souls II",
           "quote": "From the start of time, flame allowed man to flourish. And even now, he devises new fiery arts. But...His reason makes him doubt flame. And so we waver...and falter...",
-          "context": "The Lost Bastille, McDuff's Workshop"
+          "context": "The Lost Bastille, McDuff's Workshop",
+          "record_id": "ds2_steady_hand_mcduff"
         },
         {
           "speaker": "Steady Hand McDuff",
           "game": "Dark Souls II",
           "quote": "The power of flame, power of the gods... In the end, it is all beyond our reach. And so, flame allures us, and we attempt to harness its power. Flame, dear flame...",
-          "context": "The Lost Bastille, McDuff's Workshop"
+          "context": "The Lost Bastille, McDuff's Workshop",
+          "record_id": "ds2_steady_hand_mcduff"
         },
         {
           "speaker": "Dull Ember",
           "game": "Dark Souls II",
           "quote": "An ember radiating a dull light.\n\nThis flame seems nearly exhausted, but exhibits an eerie resilience. Perhaps this is its ordinary state?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50990000"
         }
       ]
     },
@@ -2715,25 +2836,29 @@
           "speaker": "Blacksmith Lenigrast",
           "game": "Dark Souls II",
           "quote": "I'm a blacksmith. I'm nothing without my tools.",
-          "context": "Seated outside his locked workshop in Majula"
+          "context": "Seated outside his locked workshop in Majula",
+          "record_id": "ds2_blacksmith_lenigrast"
         },
         {
           "speaker": "Blacksmith Lenigrast",
           "game": "Dark Souls II",
           "quote": "A man ought to labour with his feet planted firmly in the earth.",
-          "context": "Conversing at his anvil in Majula"
+          "context": "Conversing at his anvil in Majula",
+          "record_id": "ds2_blacksmith_lenigrast"
         },
         {
           "speaker": "Blacksmith Lenigrast",
           "game": "Dark Souls II",
           "quote": "But the whole art was lost long ago. Blacksmiths can't use embers any more.",
-          "context": "Inspecting an ember in Majula"
+          "context": "Inspecting an ember in Majula",
+          "record_id": "ds2_blacksmith_lenigrast"
         },
         {
           "speaker": "Lenigrast's Key",
           "game": "Dark Souls II",
           "quote": "Majula, the land of exiles, is comprised of abandoned old houses, one of which Lenigrast has fashioned into a workshop.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50870000"
         }
       ]
     },
@@ -2787,25 +2912,29 @@
           "speaker": "Stone Trader Chloanne",
           "game": "Dark Souls II",
           "quote": "These stones may look all the same, but to the trained eye, each is unique.",
-          "context": "Overlooking the poison pools of Harvest Valley"
+          "context": "Overlooking the poison pools of Harvest Valley",
+          "record_id": "ds2_stone_trader_chloanne"
         },
         {
           "speaker": "Stone Trader Chloanne",
           "game": "Dark Souls II",
           "quote": "Since long, long ago, many kingdoms have risen and fallen on this very spot.",
-          "context": "Conversing outside the smithy in Majula"
+          "context": "Conversing outside the smithy in Majula",
+          "record_id": "ds2_stone_trader_chloanne"
         },
         {
           "speaker": "Stone Trader Chloanne",
           "game": "Dark Souls II",
           "quote": "He sort of looks like my father. He's a blacksmith, too, you see.",
-          "context": "Remarking on Blacksmith Lenigrast in Majula"
+          "context": "Remarking on Blacksmith Lenigrast in Majula",
+          "record_id": "ds2_stone_trader_chloanne"
         },
         {
           "speaker": "Twinkling Titanite",
           "game": "Dark Souls II",
           "quote": "What cosmic event could have created such a powerful class of titanite?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_material_61000000"
         }
       ]
     },
@@ -2858,25 +2987,29 @@
           "speaker": "Merchant Hag Melentia",
           "game": "Dark Souls II",
           "quote": "Drangleic's been a pile o' rubble since the war fought long, long ago.",
-          "context": "Seated beside the Cardinal Tower bonfire in the Forest of Fallen Giants"
+          "context": "Seated beside the Cardinal Tower bonfire in the Forest of Fallen Giants",
+          "record_id": "ds2_merchant_hag_melentia"
         },
         {
           "speaker": "Merchant Hag Melentia",
           "game": "Dark Souls II",
           "quote": "They say these trees grew from the remains of the Giants.",
-          "context": "Forest of Fallen Giants"
+          "context": "Forest of Fallen Giants",
+          "record_id": "ds2_merchant_hag_melentia"
         },
         {
           "speaker": "Merchant Hag Melentia",
           "game": "Dark Souls II",
           "quote": "It's just the place... where everyone seems to end up.",
-          "context": "Describing Majula after relocating"
+          "context": "Describing Majula after relocating",
+          "record_id": "ds2_merchant_hag_melentia"
         },
         {
           "speaker": "Covetous Silver Serpent Ring",
           "game": "Dark Souls II",
           "quote": "Greed is traditionally viewed as a vice, but only a fool allows that to ruin a good opportunity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40370000"
         }
       ]
     },
@@ -2928,25 +3061,29 @@
           "speaker": "Cale the Cartographer",
           "game": "Dark Souls II",
           "quote": "But I do know one thing for certain. I have always been very fond of maps.",
-          "context": "Inside his cavern in the Forest of Fallen Giants"
+          "context": "Inside his cavern in the Forest of Fallen Giants",
+          "record_id": "ds2_cale_the_cartographer"
         },
         {
           "speaker": "Cale the Cartographer",
           "game": "Dark Souls II",
           "quote": "It seems to fulfil something very precious, deep within the soul...",
-          "context": "Observing a newly kindled flame on the stone map in Majula"
+          "context": "Observing a newly kindled flame on the stone map in Majula",
+          "record_id": "ds2_cale_the_cartographer"
         },
         {
           "speaker": "Cale the Cartographer",
           "game": "Dark Souls II",
           "quote": "Mirrah is also the home of an infamous killer, a 'knight' in name alone.",
-          "context": "Warning about Creighton the Wanderer in Majula"
+          "context": "Warning about Creighton the Wanderer in Majula",
+          "record_id": "ds2_cale_the_cartographer"
         },
         {
           "speaker": "House Key",
           "game": "Dark Souls II",
           "quote": "In the past, Majula served as a dumping ground for horrible things, but is now a gathering place for those with no better place to go.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50860000"
         }
       ]
     },
@@ -3000,25 +3137,29 @@
           "speaker": "Licia of Lindelt",
           "game": "Dark Souls II",
           "quote": "Sorry, help the gullible by teaching the good word... Hah hah...",
-          "context": "Slipping mid-sermon atop Heide's Tower of Flame"
+          "context": "Slipping mid-sermon atop Heide's Tower of Flame",
+          "record_id": "ds2_licia_of_lindelt"
         },
         {
           "speaker": "Licia of Lindelt",
           "game": "Dark Souls II",
           "quote": "At least now I can finish you off, guilt-free! Hah hah!",
-          "context": "Confronted via the Crushed Eye Orb in Majula's rotunda"
+          "context": "Confronted via the Crushed Eye Orb in Majula's rotunda",
+          "record_id": "ds2_licia_of_lindelt"
         },
         {
           "speaker": "Idol's Chime",
           "game": "Dark Souls II",
           "quote": "In any town there will be a few folk with unusual urges. They either endeavor to resist these urges, or act upon them out of the view of others. The world is not so welcoming they may bare their souls true.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4080000"
         },
         {
           "speaker": "Crushed Eye Orb",
           "game": "Dark Souls II",
           "quote": "The crushed eye writhes unsteadily, in search of dishonorable miscreants.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_51000000"
         }
       ]
     },
@@ -3072,25 +3213,29 @@
           "speaker": "Felkin the Outcast",
           "game": "Dark Souls II",
           "quote": "I feel affinity...and warmth... Something universal, nostalgia...even...",
-          "context": "Meditating outside the Undead Refuge bonfire in Huntsman's Copse"
+          "context": "Meditating outside the Undead Refuge bonfire in Huntsman's Copse",
+          "record_id": "ds2_felkin_the_outcast"
         },
         {
           "speaker": "Felkin the Outcast",
           "game": "Dark Souls II",
           "quote": "Those devoted to hexes are a lonely lot... But nevertheless...they give their lives to their art.",
-          "context": "Huntsman's Copse"
+          "context": "Huntsman's Copse",
+          "record_id": "ds2_felkin_the_outcast"
         },
         {
           "speaker": "Chaos Rapier",
           "game": "Dark Souls II",
           "quote": "Nebulous, inky and serene, the Dark holds an allure matched only by the fear it strikes in men's hearts. Could it be nature, holding a mirror to mankind?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1420000"
         },
         {
           "speaker": "Hexer's Robes",
           "game": "Dark Souls II",
           "quote": "Those who have a taste of dark are drawn into its vortex and rarely return. Perhaps it appeals to something deep within the human soul.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27700101"
         }
       ]
     },
@@ -3143,25 +3288,29 @@
           "speaker": "Carhillion of the Fold",
           "game": "Dark Souls II",
           "quote": "Their ambitions were paltry, and their smiles cloying. I was sick to the back teeth of their petty squabbles.",
-          "context": "Recalling Melfia's magic academies in Majula"
+          "context": "Recalling Melfia's magic academies in Majula",
+          "record_id": "ds2_carhillion_of_the_fold"
         },
         {
           "speaker": "Carhillion of the Fold",
           "game": "Dark Souls II",
           "quote": "Never forget, young pupil... There are no shortcuts to mastery.",
-          "context": "Instructing his apprentice on spell scrolls"
+          "context": "Instructing his apprentice on spell scrolls",
+          "record_id": "ds2_carhillion_of_the_fold"
         },
         {
           "speaker": "Carhillion of the Fold",
           "game": "Dark Souls II",
           "quote": "Before pyromancy, there were fire sorceries, but they are long forgotten.",
-          "context": "Discussing lost arcane history in Majula"
+          "context": "Discussing lost arcane history in Majula",
+          "record_id": "ds2_carhillion_of_the_fold"
         },
         {
           "speaker": "Astrologist's Robe",
           "game": "Dark Souls II",
           "quote": "Even the collective wisdom of the Melfian Magic Academy cannot pull magic out of the sky, but the ideas of the astrologists led to the creation of new and very useful magic devices.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21230101"
         }
       ]
     },
@@ -3216,25 +3365,29 @@
           "speaker": "Rosabeth of Melfia",
           "game": "Dark Souls II",
           "quote": "What we're fascinated by, and we're skilled at, are not always the same thing.",
-          "context": "Reflecting on sorcery and pyromancy inside the Shaded Woods gatehouse"
+          "context": "Reflecting on sorcery and pyromancy inside the Shaded Woods gatehouse",
+          "record_id": "ds2_rosabeth_of_melfia"
         },
         {
           "speaker": "Rosabeth of Melfia",
           "game": "Dark Souls II",
           "quote": "I need to see what I can achieve by myself.",
-          "context": "After tracking down Master Carhillion in Majula"
+          "context": "After tracking down Master Carhillion in Majula",
+          "record_id": "ds2_rosabeth_of_melfia"
         },
         {
-          "speaker": "Great Fireball",
+          "speaker": "Rosabeth's Dress",
           "game": "Dark Souls II",
           "quote": "Rosabeth adored this dress, despite the fact it has no bearing on pyromancy. If it suits your fancy, by all means, try it on.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27630101"
         },
         {
           "speaker": "Fire Seed",
           "game": "Dark Souls II",
           "quote": "Fire is a common object of worship. It can never be grasped, and its mystery stokes the human imagination.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_material_60538000"
         }
       ]
     },
@@ -3286,25 +3439,29 @@
           "speaker": "Laddersmith Gilligan",
           "game": "Dark Souls II",
           "quote": "...Countless kingdoms have risen and fallen on this very spot...",
-          "context": "Whispering prisoner lore on his ledge in Earthen Peak"
+          "context": "Whispering prisoner lore on his ledge in Earthen Peak",
+          "record_id": "ds2_laddersmith_gilligan"
         },
         {
           "speaker": "Laddersmith Gilligan",
           "game": "Dark Souls II",
           "quote": "You want to go down that awful hole? You must have lost your marbles! Heh heh!",
-          "context": "Seated beside the Great Pit in Majula"
+          "context": "Seated beside the Great Pit in Majula",
+          "record_id": "ds2_laddersmith_gilligan"
         },
         {
           "speaker": "Ladder Miniature",
           "game": "Dark Souls II",
           "quote": "This ornament does not seem to have any particular function, and should not be worth much, but is sold at an exorbitant price.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50950000"
         },
         {
           "speaker": "Melu Scimitar",
           "game": "Dark Souls II",
           "quote": "Nothing notable about this weapon, except perhaps the luxurious jewels embedded in the hilt. If your aim is to appear dazzling on the battlefield, this might just do just the trick.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1680000"
         }
       ]
     },
@@ -3358,25 +3515,29 @@
           "speaker": "Maughlin the Armorer",
           "game": "Dark Souls II",
           "quote": "A group calling themselves the Blue Sentinels have gained much power in Volgen.",
-          "context": "Recounting Volgen's merchant politics in Majula"
+          "context": "Recounting Volgen's merchant politics in Majula",
+          "record_id": "ds2_maughlin_the_armorer"
         },
         {
           "speaker": "Maughlin the Armorer",
           "game": "Dark Souls II",
           "quote": "Home...home...? Where...where is home...?",
-          "context": "Succumbing to amnesia after growing wealthy in Majula"
+          "context": "Succumbing to amnesia after growing wealthy in Majula",
+          "record_id": "ds2_maughlin_the_armorer"
         },
         {
           "speaker": "Armor of Aurous",
           "game": "Dark Souls II",
           "quote": "According to legend, the armor of Aurous is composed of a mysterious substance that cannot be seen by cowards. What do your eyes tell you?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21360101"
         },
         {
           "speaker": "Tseldora Cap",
           "game": "Dark Souls II",
           "quote": "Tseldora flourished with the discovery of brightstone, deep under the settlement. But with this prosperity came greed in equal measure, and the people were ever in search of that which they lacked.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22460100"
         }
       ]
     },
@@ -3430,25 +3591,29 @@
           "speaker": "Magerold of Lanafir",
           "game": "Dark Souls II",
           "quote": "I don't care what a thing is worth. What matters is whether it grabs me.",
-          "context": "Explaining his treasure-hunting philosophy in Iron Keep"
+          "context": "Explaining his treasure-hunting philosophy in Iron Keep",
+          "record_id": "ds2_magerold_of_lanafir"
         },
         {
           "speaker": "Magerold of Lanafir",
           "game": "Dark Souls II",
           "quote": "I didn't want to disappoint him, so I just sort of talked around it.",
-          "context": "Doubting the authenticity of Benhart's blue greatsword in Iron Keep"
+          "context": "Doubting the authenticity of Benhart's blue greatsword in Iron Keep",
+          "record_id": "ds2_magerold_of_lanafir"
         },
         {
           "speaker": "Dragon Eye",
           "game": "Dark Souls II",
           "quote": "If our human flesh is our greatest weakness, then those who seek a form that imitates the ancient dragons are the true vanguard.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_covenant_62070000"
         },
         {
           "speaker": "Petrified Egg",
           "game": "Dark Souls II",
           "quote": "Eggs are vessels that harbor life itself, and symbolize the deepest secrets of existence. But what does a petrified egg harbor?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_covenant_62190000"
         }
       ]
     },
@@ -3502,25 +3667,29 @@
           "speaker": "Lonesome Gavlan",
           "game": "Dark Souls II",
           "quote": "Gavlan wheel? Gavlan deal.",
-          "context": "Greeting customers across No-man's Wharf, Harvest Valley, and Doors of Pharros"
+          "context": "Greeting customers across No-man's Wharf, Harvest Valley, and Doors of Pharros",
+          "record_id": "ds2_lonesome_gavlan"
         },
         {
           "speaker": "Lonesome Gavlan",
           "game": "Dark Souls II",
           "quote": "Gavlan want soul. Many many soul. Gah hah!",
-          "context": "Opening trade negotiations"
+          "context": "Opening trade negotiations",
+          "record_id": "ds2_lonesome_gavlan"
         },
         {
           "speaker": "Gyrm Warrior Helm",
           "game": "Dark Souls II",
           "quote": "Most Gyrm descendants refuse contact with outsiders, and live with a sense of deep contempt for those who exiled them.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22350100"
         },
         {
           "speaker": "Gyrm Greataxe",
           "game": "Dark Souls II",
           "quote": "At first glance this greataxe appears crude, but with further examination one sees the fine craftsmanship of Gyrm blacksmiths.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2260000"
         }
       ]
     },
@@ -3573,25 +3742,29 @@
           "speaker": "Chancellor Wellager",
           "game": "Dark Souls II",
           "quote": "He vanquished the Four Great Ones... And built this kingdom upon their souls.",
-          "context": "Recounting King Vendrick's founding of Drangleic in Drangleic Castle"
+          "context": "Recounting King Vendrick's founding of Drangleic in Drangleic Castle",
+          "record_id": "ds2_chancellor_wellager"
         },
         {
           "speaker": "Chancellor Wellager",
           "game": "Dark Souls II",
           "quote": "The Queen...brought peace... to this land, and to her King.",
-          "context": "Remembering Queen Nashandra's influence in Drangleic Castle"
+          "context": "Remembering Queen Nashandra's influence in Drangleic Castle",
+          "record_id": "ds2_chancellor_wellager"
         },
         {
           "speaker": "Chancellor Wellager",
           "game": "Dark Souls II",
           "quote": "Where am I? What has happened to our castle...",
-          "context": "Momentarily sensing his spectral state in Drangleic Castle"
+          "context": "Momentarily sensing his spectral state in Drangleic Castle",
+          "record_id": "ds2_chancellor_wellager"
         },
         {
           "speaker": "Royal Dirk",
           "game": "Dark Souls II",
           "quote": "That is, until Chancellor Wellager was ordered by King Vendrick to grant the gifted blacksmith Llewellyn a lifetime contract, whatever the cost, in order to introduce the rare alloy to Drangleic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1130000"
         }
       ]
     },
@@ -3643,25 +3816,29 @@
           "speaker": "Captain Drummond",
           "game": "Dark Souls II",
           "quote": "Long ago, the King crossed the seas, pillaged the land of Giants, and brought back a \"prize\".",
-          "context": "Recounting the origin of the Giant War inside the Memory of Vammar"
+          "context": "Recounting the origin of the Giant War inside the Memory of Vammar",
+          "record_id": "ds2_captain_drummond"
         },
         {
           "speaker": "Captain Drummond",
           "game": "Dark Souls II",
           "quote": "The Giants are no ordinary barbarians. A singular rage burns within their hearts.",
-          "context": "Memory of Vammar"
+          "context": "Memory of Vammar",
+          "record_id": "ds2_captain_drummond"
         },
         {
           "speaker": "Captain Drummond",
           "game": "Dark Souls II",
           "quote": "My blade may break, my arrows fall wide, but my will shall never be broken.",
-          "context": "Vowing to face the Giant King in the Memory of Vammar"
+          "context": "Vowing to face the Giant King in the Memory of Vammar",
+          "record_id": "ds2_captain_drummond"
         },
         {
           "speaker": "Drangleic Mail",
           "game": "Dark Souls II",
           "quote": "Drummond's ancestors have served Drangleic for generations, principally as defenders of the great fort, but Captain Drummond is the last in this proud line.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27240101"
         }
       ]
     },
@@ -3715,25 +3892,29 @@
           "speaker": "Head of Vengarl",
           "game": "Dark Souls II",
           "quote": "And now I watch the days go by, and gaze at the night sky, thinking of the finer things, far removed from war.",
-          "context": "Resting among the stones in the Shaded Woods"
+          "context": "Resting among the stones in the Shaded Woods",
+          "record_id": "ds2_head_of_vengarl"
         },
         {
           "speaker": "Head of Vengarl",
           "game": "Dark Souls II",
           "quote": "I see visions; my body, headless, raging without me.",
-          "context": "Warning the Bearer about his severed torso in the Shaded Woods"
+          "context": "Warning the Bearer about his severed torso in the Shaded Woods",
+          "record_id": "ds2_head_of_vengarl"
         },
         {
           "speaker": "Vengarl's Armor",
           "game": "Dark Souls II",
           "quote": "Vengarl was known as a raging, deadly warrior. Even Forossa's Lion Knights, a motley crew of rabid fighters, kept him at arm's length.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23070101"
         },
         {
           "speaker": "Red Rust Shield",
           "game": "Dark Souls II",
           "quote": "The chisels on the face were carved by Vengarl, to count the heads he claimed.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11450000"
         }
       ]
     },
@@ -3784,25 +3965,29 @@
           "speaker": "Manscorpion Tark",
           "game": "Dark Souls II",
           "quote": "He resented those who had what he lacked, and became fully mired in hatred.",
-          "context": "Describing his creator's madness in the Shaded Ruins while wearing the Ring of Whispers"
+          "context": "Describing his creator's madness in the Shaded Ruins while wearing the Ring of Whispers",
+          "record_id": "ds2_manscorpion_tark"
         },
         {
           "speaker": "Manscorpion Tark",
           "game": "Dark Souls II",
           "quote": "But our master never dies, only changes form, so that he may seethe for all eternity.",
-          "context": "After The Duke's Dear Freja is defeated, speaking via the Ring of Whispers"
+          "context": "After The Duke's Dear Freja is defeated, speaking via the Ring of Whispers",
+          "record_id": "ds2_manscorpion_tark"
         },
         {
-          "speaker": "Manscorpion Tark",
+          "speaker": "Drangleic Monarchs & Companions [Cut / Unused]",
           "game": "Dark Souls II",
           "quote": "Since I speak the tongue of men, does this mean I was once human?",
-          "context": "Pondering his obscured origins in the Shaded Woods"
+          "context": "Attributed to Manscorpion Tark. The archive groups these lines with unused dialogue. Their release status is uncertain.",
+          "record_id": "ds2_cut_drangleic_unused"
         },
         {
           "speaker": "Black Scorpion Stinger",
           "game": "Dark Souls II",
           "quote": "Tark's past is a thing obscure. But then again, do any of us know who we are, let alone what we may have been?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1520000"
         }
       ]
     },
@@ -3855,25 +4040,29 @@
           "speaker": "Royal Sorcerer Navlaan",
           "game": "Dark Souls II",
           "quote": "Do not attempt to help me. Just let me sit here, and wither quietly away...",
-          "context": "Spoken by Navlaan's human host behind the seal in Aldia's Keep while the player is Human"
+          "context": "Spoken by Navlaan's human host behind the seal in Aldia's Keep while the player is Human",
+          "record_id": "ds2_royal_sorcerer_navlaan"
         },
         {
           "speaker": "Royal Sorcerer Navlaan",
           "game": "Dark Souls II",
           "quote": "While my vessel slept, I'd find my mark, and hunt him down.",
-          "context": "Spoken by Navlaan's alter ego in Aldia's Keep while the player is Hollow"
+          "context": "Spoken by Navlaan's alter ego in Aldia's Keep while the player is Hollow",
+          "record_id": "ds2_royal_sorcerer_navlaan"
         },
         {
           "speaker": "Royal Sorcerer Navlaan",
           "game": "Dark Souls II",
           "quote": "Now, I don't have anything against humans, but how is it that you go about defining good and evil?",
-          "context": "Spoken by Navlaan's alter ego in Aldia's Keep"
+          "context": "Spoken by Navlaan's alter ego in Aldia's Keep",
+          "record_id": "ds2_royal_sorcerer_navlaan"
         },
         {
           "speaker": "Chaos Hood",
           "game": "Dark Souls II",
           "quote": "The man claims to have sealed himself away, but who’s ever heard of sentient magic?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27710100"
         }
       ]
     },
@@ -3925,25 +4114,29 @@
           "speaker": "Cromwell the Pardoner",
           "game": "Dark Souls II",
           "quote": "Regret, anguish, disillusion, bewilderment. What wonderful gifts they are.",
-          "context": "First encounter in the chapel loft of Brightstone Cove Tseldora"
+          "context": "First encounter in the chapel loft of Brightstone Cove Tseldora",
+          "record_id": "ds2_cromwell_the_pardoner"
         },
         {
           "speaker": "Cromwell the Pardoner",
           "game": "Dark Souls II",
           "quote": "Anyone can be forgiven, as long as he is sincere.",
-          "context": "Spoken in Brightstone Cove Tseldora"
+          "context": "Spoken in Brightstone Cove Tseldora",
+          "record_id": "ds2_cromwell_the_pardoner"
         },
         {
           "speaker": "White Priest Robe",
           "game": "Dark Souls II",
           "quote": "The clerics of Drangleic were not viewed with particular reverence, and their positions were only preserved as a nod to tradition.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22060101"
         },
         {
           "speaker": "Mask of Judgment",
           "game": "Dark Souls II",
           "quote": "A mask honoring an ancient goddess. Sin was said to be her domain, but the name of this goddess is long forgotten.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21350100"
         }
       ]
     },
@@ -3996,25 +4189,29 @@
           "speaker": "Blue Sentinel Targray",
           "game": "Dark Souls II",
           "quote": "You are no longer a mere vagabond. You are now a guardian, a Knight of the Blue.",
-          "context": "Upon inducting the player into the Blue Sentinels at the Cathedral of Blue"
+          "context": "Upon inducting the player into the Blue Sentinels at the Cathedral of Blue",
+          "record_id": "ds2_blue_sentinel_targray"
         },
         {
           "speaker": "Blue Sentinel Targray",
           "game": "Dark Souls II",
           "quote": "Listen for their cries of help, and repel the malicious invaders.",
-          "context": "Spoken at the Cathedral of Blue"
+          "context": "Spoken at the Cathedral of Blue",
+          "record_id": "ds2_blue_sentinel_targray"
         },
         {
           "speaker": "Blue Knight's Halberd",
           "game": "Dark Souls II",
           "quote": "Those who put faith in an absolute good also believe in the existence of true evil. But to others, the distinction between the two can be quite unclear.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3280000"
         },
         {
           "speaker": "Targray's Helm",
           "game": "Dark Souls II",
           "quote": "Targray can appear obtuse, but the blue knight means no harm. He only wishes to offer guidance to those in need, for that is his purpose.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27950100"
         }
       ]
     },
@@ -4067,25 +4264,29 @@
           "speaker": "Titchy Gren",
           "game": "Dark Souls II",
           "quote": "You want to be drenched in blood, mired in its foul stench. Am I right? Am I?",
-          "context": "Initiation dialogue in the Undead Purgatory"
+          "context": "Initiation dialogue in the Undead Purgatory",
+          "record_id": "ds2_titchy_gren"
         },
         {
           "speaker": "Crest of Blood",
           "game": "Dark Souls II",
           "quote": "If you have taken this oath, then you know what you want. To be soaked in the blood of your kind.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40730000"
         },
         {
           "speaker": "Nahr Alma Robes",
           "game": "Dark Souls II",
           "quote": "Those who profess faith in Nahr Alma have rejected all that is this world, and vow to travel a path stained with blood.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27830101"
         },
         {
           "speaker": "Titchy Gren",
           "game": "Dark Souls II",
           "quote": "Ah, who cares? It's just another chance to spill more blood.",
-          "context": "Speaking of the Blue Sentinels in the Undead Purgatory"
+          "context": "Speaking of the Blue Sentinels in the Undead Purgatory",
+          "record_id": "ds2_titchy_gren"
         }
       ]
     },
@@ -4140,25 +4341,29 @@
           "speaker": "Darkdiver Grandahl",
           "game": "Dark Souls II",
           "quote": "What once was a great void of darkness became but fragments.",
-          "context": "Spoken to initiates of the Pilgrims of Dark"
+          "context": "Spoken to initiates of the Pilgrims of Dark",
+          "record_id": "ds2_darkdiver_grandahl"
         },
         {
           "speaker": "Darkdiver Grandahl",
           "game": "Dark Souls II",
           "quote": "The embrace of the Dark is gentle. Let it absorb your sorrows, forever.",
-          "context": "Spoken at the Dark Chasm altar"
+          "context": "Spoken at the Dark Chasm altar",
+          "record_id": "ds2_darkdiver_grandahl"
         },
         {
           "speaker": "Abyss Seal",
           "game": "Dark Souls II",
           "quote": "What is dark? Perhaps we already know. We fear dark, yet find solace in it.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40750000"
         },
         {
           "speaker": "Dragon Chime",
           "game": "Dark Souls II",
           "quote": "This chime sat long in the Dark Chasm, but still one senses a sublime purity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4040000"
         }
       ]
     },
@@ -4212,25 +4417,29 @@
           "speaker": "Grave Warden Agdayne",
           "game": "Dark Souls II",
           "quote": "I am a Fenito. We weave death, and watch over the dead.",
-          "context": "Spoken inside the Undead Crypt"
+          "context": "Spoken inside the Undead Crypt",
+          "record_id": "ds2_grave_warden_agdayne"
         },
         {
           "speaker": "Grave Warden Agdayne",
           "game": "Dark Souls II",
           "quote": "The former King of Light...He feared humans. Feared that they would usher in an age of dark.",
-          "context": "Spoken inside the Undead Crypt"
+          "context": "Spoken inside the Undead Crypt",
+          "record_id": "ds2_grave_warden_agdayne"
         },
         {
           "speaker": "Grave Warden Agdayne",
           "game": "Dark Souls II",
           "quote": "Death is equitable, accepting. We will all, one day, be welcomed by her embrace.",
-          "context": "Spoken inside the Undead Crypt"
+          "context": "Spoken inside the Undead Crypt",
+          "record_id": "ds2_grave_warden_agdayne"
         },
         {
           "speaker": "Darkdrift",
           "game": "Dark Souls II",
           "quote": "This katana was originally wielded by the one who gave us the first death, and still exists imperfectly between planes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1760000"
         }
       ]
     },
@@ -4282,25 +4491,29 @@
           "speaker": "The Rat King",
           "game": "Dark Souls II",
           "quote": "'Twas agreed, Humans would rule the lands lapped by the sun's rays, and rats, all that was below.",
-          "context": "Spoken upon reaching high devotion in the Rat King Covenant"
+          "context": "Spoken upon reaching high devotion in the Rat King Covenant",
+          "record_id": "ds2_rat_king"
         },
         {
           "speaker": "The Rat King",
           "game": "Dark Souls II",
           "quote": "There has been much honour in thy service, despite the human blood coursing thy veins.",
-          "context": "Spoken to a loyal servant in the Grave of Saints or Doors of Pharros"
+          "context": "Spoken to a loyal servant in the Grave of Saints or Doors of Pharros",
+          "record_id": "ds2_rat_king"
         },
         {
           "speaker": "Rat Tail",
           "game": "Dark Souls II",
           "quote": "The Rat King is proud and merciful, as any king true to his stature should be.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_covenant_62140000"
         },
         {
           "speaker": "The Rat King",
           "game": "Dark Souls II",
           "quote": "I know thy kind, base plotters and schemers all. Put these contraptions to thy employ 'gainst thy foe.",
-          "context": "Advising his human servant on Pharros' Lockstones"
+          "context": "Advising his human servant on Pharros' Lockstones",
+          "record_id": "ds2_rat_king"
         }
       ]
     },
@@ -4355,25 +4568,29 @@
           "speaker": "Bell Keeper's Seal",
           "game": "Dark Souls II",
           "quote": "The twin bells symbolize the bond between two lovers who could never be united. The bell keepers are their eternal guardians. For that is their love; that is their curse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40710000"
         },
         {
           "speaker": "Bell Keeper Helmet",
           "game": "Dark Souls II",
           "quote": "To this day, the forbidden love of the Prince of Alken and the Princess of Venn manipulates these marionettes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27530100"
         },
         {
-          "speaker": "Bell Keeper Dwarf",
+          "speaker": "Bell Keeper",
           "game": "Dark Souls II",
           "quote": "A long, long, long time ago, the Princess, she made me, yes, just like so!",
-          "context": "Spoken at the entrance of Belfry Luna or Belfry Sol"
+          "context": "Spoken at the entrance of Belfry Luna or Belfry Sol",
+          "record_id": "ds2_bell_keeper"
         },
         {
-          "speaker": "Bell Keeper Dwarf",
+          "speaker": "Bell Keeper",
           "game": "Dark Souls II",
           "quote": "In Alken! The bell! Of the princess! In Venn! The bell! Of the prince, yes!",
-          "context": "Spoken while sworn to the Bell Keepers"
+          "context": "Spoken while sworn to the Bell Keepers",
+          "record_id": "ds2_bell_keeper"
         }
       ]
     },
@@ -4426,25 +4643,29 @@
           "speaker": "Looking Glass Knight Soul",
           "game": "Dark Souls II",
           "quote": "Long ago, the King's Passage was a route taken by the bravest warriors to prove themselves, but now it only prevents one from pursuing the runaway king.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64180000"
         },
         {
           "speaker": "Thorned Greatsword",
           "game": "Dark Souls II",
           "quote": "Fearing something wicked, the King fled the castle and never returned. But his warrior, forever true to his command, stands ready to expunge those who would challenge him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1860000"
         },
         {
           "speaker": "King's Mirror",
           "game": "Dark Souls II",
           "quote": "The Looking Glass at the castle is said to have been a passage to another world.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11550000"
         },
         {
           "speaker": "Looking Glass Mask",
           "game": "Dark Souls II",
           "quote": "Those who fail the test are sacrificed by the merciless specular monstrosity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_25040100"
         }
       ]
     },
@@ -4497,25 +4718,29 @@
           "speaker": "Mytha, the Baneful Queen Soul",
           "game": "Dark Souls II",
           "quote": "The Queen sought the King's affection, even poisoning herself to attain beauty, despite the monstrous consequences. All for the compelling madness known as love.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64100000"
         },
         {
           "speaker": "Mytha's Bent Blade",
           "game": "Dark Souls II",
           "quote": "Mytha was the fairest queen in the land, until something unhinged her. Was it the poison found deep within the earth, or the passion that consumed her heart?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1040000"
         },
         {
           "speaker": "Manikin Mask",
           "game": "Dark Souls II",
           "quote": "A fickle queen gave them life, and tore off their faces. How else could she forgive those who dared gaze upon her?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22240100"
         },
         {
           "speaker": "Laddersmith Gilligan",
           "game": "Dark Souls II",
           "quote": "...Before long, the Princess' ire transformed her into a monster...",
-          "context": "Recounting prisoner rumors about Mytha inside Earthen Peak"
+          "context": "Recounting prisoner rumors about Mytha inside Earthen Peak",
+          "record_id": "ds2_laddersmith_gilligan"
         }
       ]
     },
@@ -4566,25 +4791,29 @@
           "speaker": "Scorpioness Najka Soul",
           "game": "Dark Souls II",
           "quote": "Najka was born of the misdeeds of an ancient being, a frail soul from the beginning, that soon succumbed to madness.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64150000"
         },
         {
           "speaker": "Manscorpion Tark",
           "game": "Dark Souls II",
           "quote": "It was at the peak of this madness that he conjured up we strange creatures.",
-          "context": "Speaking of his and Najka's creator in the Shaded Ruins"
+          "context": "Speaking of his and Najka's creator in the Shaded Ruins",
+          "record_id": "ds2_manscorpion_tark"
         },
         {
           "speaker": "Manscorpion Tark",
           "game": "Dark Souls II",
           "quote": "The only ones who even speak a human tongue are myself and my better half.",
-          "context": "Spoken while wearing the Ring of Whispers in the Shaded Ruins"
+          "context": "Spoken while wearing the Ring of Whispers in the Shaded Ruins",
+          "record_id": "ds2_manscorpion_tark"
         },
         {
           "speaker": "Manscorpion Tark",
           "game": "Dark Souls II",
           "quote": "Once, I always found her at my side. But as time went on, things went awry.",
-          "context": "Asking the player to put Najka to rest in the Shaded Ruins"
+          "context": "Asking the player to put Najka to rest in the Shaded Ruins",
+          "record_id": "ds2_manscorpion_tark"
         }
       ]
     },
@@ -4637,25 +4866,29 @@
           "speaker": "Royal Rat Vanguard Soul",
           "game": "Dark Souls II",
           "quote": "The Rat King's loyal servant judges the worthiness of those who seek royal audience.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64130000"
         },
         {
           "speaker": "Royal Rat Authority Soul",
           "game": "Dark Souls II",
           "quote": "Those who choose to serve the Rat King must have the courage to face His challenges.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64160000"
         },
         {
           "speaker": "Toxic Mist",
           "game": "Dark Souls II",
           "quote": "Whoever created this spell did not believe his enemies deserved a swift death.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_33120000"
         },
         {
           "speaker": "The Rat King",
           "game": "Dark Souls II",
           "quote": "Thou'st one of mine rat burrows conquered. This will not go unnoticed.",
-          "context": "Spoken upon presenting a Rat Tail won from either Royal Rat marshal"
+          "context": "Spoken upon presenting a Rat Tail won from either Royal Rat marshal",
+          "record_id": "ds2_rat_king"
         }
       ]
     },
@@ -4710,25 +4943,29 @@
           "speaker": "Soul of the Pursuer",
           "game": "Dark Souls II",
           "quote": "The Pursuer, who seeks the bearer of the sign, will not rest until his target is slain.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64000000"
         },
         {
           "speaker": "Pursuer's Ultra Greatsword",
           "game": "Dark Souls II",
           "quote": "The Pursuer hunts down those branded by the curse, as if each Undead soul that he claims will atone one of his sins.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5270000"
         },
         {
           "speaker": "Ring of Blades",
           "game": "Dark Souls II",
           "quote": "The Ring of Blades is modeled after the mad knight of Alken's weapon of choice.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40160000"
         },
         {
           "speaker": "Ring of Blades",
           "game": "Dark Souls II",
           "quote": "The kingdoms of Alken and Venn long ago flourished on these very grounds. They were both founded by the same man, but were reduced to rivalry and spite.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40160000"
         }
       ]
     },
@@ -4785,25 +5022,29 @@
           "speaker": "Dragonrider Greatshield",
           "game": "Dark Souls II",
           "quote": "The rank of Dragonrider was reserved for honorable warriors who helped found Drangleic. Together with the King, they crushed its former inhabitants and erected a magnificent kingdom upon their graves.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11560000"
         },
         {
           "speaker": "Dragonrider Armor",
           "game": "Dark Souls II",
           "quote": "Aspiring Dragonriders who had not the mettle to handle their training were torn apart by their wyrms, and those who survived emerged with deific strength.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26100101"
         },
         {
           "speaker": "Dragonrider Soul",
           "game": "Dark Souls II",
           "quote": "Long ago, the dragonriders mounted wyrms, and were feared on the battlefield for their unparallelled strength.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64020000"
         },
         {
           "speaker": "Dragonrider Bow",
           "game": "Dark Souls II",
           "quote": "Merely drawing this bow requires inhuman strength, but each shot has deadly potential.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4240000"
         }
       ]
     },
@@ -4856,25 +5097,29 @@
           "speaker": "Old Dragonslayer Soul",
           "game": "Dark Souls II",
           "quote": "The Old Dragonslayer is reminiscent of a certain knight that appears in old legends.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64030000"
         },
         {
           "speaker": "Dragonslayer Spear",
           "game": "Dark Souls II",
           "quote": "The spear of the knight known as the Dragonslayer was imbued with the power of lightning, and shattered the stone scales of dragons.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2896000"
         },
         {
           "speaker": "Old Leo Ring",
           "game": "Dark Souls II",
           "quote": "After many years of use, the ring's face has worn down, but close inspection reveals an engraved lion.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40295000"
         },
         {
           "speaker": "Old Leo Ring",
           "game": "Dark Souls II",
           "quote": "The beloved ring of a dragon-slaying knight. Strengthens thrust weapon counter attacks.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40295000"
         }
       ]
     },
@@ -4929,25 +5174,29 @@
           "speaker": "Executioner's Chariot Soul",
           "game": "Dark Souls II",
           "quote": "The chariot was created only to torment Undead, and it took the form of a horrendous mad steed, a window into the soul of its master.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64070000"
         },
         {
           "speaker": "Executioner Helm",
           "game": "Dark Souls II",
           "quote": "The executioner mercilessly put down countless Undead, but how could he know that it was never his own will, but that of the chariot horse?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26180100"
         },
         {
           "speaker": "Chariot Lance",
           "game": "Dark Souls II",
           "quote": "The perverse design of this spear mirrors the chariot from which it came, a merciless creation that endlessly tortured the Undead.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2940000"
         },
         {
           "speaker": "Shield Crossbow",
           "game": "Dark Souls II",
           "quote": "The merciless chariot inflicted agony upon others with utter impunity, and the crossbow created from its soul strives to protect from possible retribution.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4630000"
         }
       ]
     },
@@ -5004,19 +5253,22 @@
           "speaker": "Skeleton Lord's Soul",
           "game": "Dark Souls II",
           "quote": "The Old Iron King commanded the capture of all Undead, but those charged with the task were overcome by the curse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64080000"
         },
         {
           "speaker": "Bone Crown",
           "game": "Dark Souls II",
           "quote": "The Old Iron King led his best men on Undead hunts, but their memories were purged in rebirth.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22540100"
         },
         {
           "speaker": "Bone King Robe",
           "game": "Dark Souls II",
           "quote": "The very men who were ordered to hunt down the Undead were themselves hollowed, and founded a kingdom of bone.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22540101"
         }
       ]
     },
@@ -5071,19 +5323,22 @@
           "speaker": "Covetous Demon Soul",
           "game": "Dark Souls II",
           "quote": "Eating is an expression of desire. There once was a man whose deep affections were unrequited. He transformed into the Covetous Demon, which only made him lonelier than before.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64090000"
         },
         {
           "speaker": "Bone Scythe",
           "game": "Dark Souls II",
           "quote": "That thing that ended up as a monstrous fiend, what was it to begin with, and why did it never leave the queen? Perhaps it was entranced by some perversion of love.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3060000"
         },
         {
           "speaker": "Bone Scythe",
           "game": "Dark Souls II",
           "quote": "The curved spine of the Covetous Demon is as hard as rock, and rather than slicing through flesh, this weapon seems to grind it apart.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3060000"
         }
       ]
     },
@@ -5142,19 +5397,22 @@
           "speaker": "Flexile Sentry Soul",
           "game": "Dark Souls II",
           "quote": "The Flexile Sentry is a merciless creature whose purpose is to punish the Undead.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64040000"
         },
         {
           "speaker": "Warped Sword",
           "game": "Dark Souls II",
           "quote": "The sentry crammed inmates of the overflowing Bastille onto a rickety ship, and cast them out to the open sea.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1620000"
         },
         {
           "speaker": "Warped Sword",
           "game": "Dark Souls II",
           "quote": "The majority of them drowned or starved, but a few hardy survivors made land to the south, and imparted their knowledge of sorcery to the people there.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1620000"
         }
       ]
     },
@@ -5213,19 +5471,22 @@
           "speaker": "Ruin Sentinel Soul",
           "game": "Dark Souls II",
           "quote": "The Ruin Sentinel has no corporeal form. It is only an empty soul that haunts the armor.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64050000"
         },
         {
           "speaker": "Ruin Helm",
           "game": "Dark Souls II",
           "quote": "Stare at it for long and its seems ready to spring to life, but surely, such is an illusion.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23250100"
         },
         {
           "speaker": "Heavy Homing Soul Arrow",
           "game": "Dark Souls II",
           "quote": "One of the sorceries devised by Straid, the great mage of ancient Olaphis. Fires thick, powerful soul arrows that seek their targets to the ends of the earth.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_31060000"
         }
       ]
     },
@@ -5284,19 +5545,22 @@
           "speaker": "Belfry Gargoyle Soul",
           "game": "Dark Souls II",
           "quote": "The elaborate stone statues on the belfry mysteriously came to life.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64290000"
         },
         {
           "speaker": "Gargoyle Bident",
           "game": "Dark Souls II",
           "quote": "Gargoyles are said to guard castles and forts from ill fortune, and they have appeared in many forms in all the great lands throughout history.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2895000"
         },
         {
           "speaker": "Bastille Key",
           "game": "Dark Souls II",
           "quote": "Long ago, a bastille lord, driven to desperation by the rapid spread of curse across the land, began to see each subject as a carrier of the blight, and locked them away in droves.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_key_50800000"
         }
       ]
     },
@@ -5351,19 +5615,22 @@
           "speaker": "Demon of Song Soul",
           "game": "Dark Souls II",
           "quote": "When this demon developed a taste for human flesh, it was contained within the Shrine of Amana, but the line of priestesses who looked after the shrine and appeased the creature have died off.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64190000"
         },
         {
           "speaker": "Spotted Whip",
           "game": "Dark Souls II",
           "quote": "The Demon's sonorous voice, in stark contrast to its hideous form, is surely intended to lure people close so that it may devour them.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3630000"
         },
         {
           "speaker": "Milfanito",
           "game": "Dark Souls II",
           "quote": "You quelled that cursed singing.",
-          "context": "Shrine of Amana dialogue after defeating the Demon of Song"
+          "context": "Shrine of Amana dialogue after defeating the Demon of Song",
+          "record_id": "ds2_milfanito"
         }
       ]
     },
@@ -5422,19 +5689,22 @@
           "speaker": "Guardian Dragon Soul",
           "game": "Dark Souls II",
           "quote": "Do the dragons watch over the land of their own will, or are they in the grip of one of Aldia's spells?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64220000"
         },
         {
           "speaker": "Drakewing Ultra Greatsword",
           "game": "Dark Souls II",
           "quote": "Drakes are likely descendants of the ancient dragons, and although their strength pales in comparison to what is described in legend, to mere humans they are still mighty beasts.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5230000"
         },
         {
           "speaker": "Spitfire Spear",
           "game": "Dark Souls II",
           "quote": "The mysterious Lord Aldia secluded himself inside a manor to conduct various experiments. Those invited to the manor disappeared, replaced over time with malformed beasts that roamed its halls.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2850000"
         }
       ]
     },
@@ -5492,19 +5762,22 @@
           "speaker": "Throne Watcher Soul",
           "game": "Dark Souls II",
           "quote": "The throne of the King is sacred, and must be observed closely at all times.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64270000"
         },
         {
           "speaker": "Throne Defender Soul",
           "game": "Dark Souls II",
           "quote": "The throne of the King is sacred, and requires an appropriate guardian.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_soul_64260000"
         },
         {
           "speaker": "Watcher's Shield",
           "game": "Dark Souls II",
           "quote": "Small shield used by the Throne Watcher. Made from an old sacred chime. The Watcher has stood by the throne for ages. Will his wishes be fulfilled?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11185000"
         }
       ]
     },
@@ -5561,19 +5834,22 @@
           "speaker": "Warlock Mask",
           "game": "Dark Souls II",
           "quote": "Warlocks in Aldia gave rise to wicked things, and even cast forbidden rituals upon themselves. No one knows if they were born mad, or if their own misdeeds drove them over the edge.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22370100"
         },
         {
           "speaker": "White Priest Robe",
           "game": "Dark Souls II",
           "quote": "The clerics of Drangleic were not viewed with particular reverence, and their positions were only preserved as a nod to tradition.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22060101"
         },
         {
           "speaker": "Archdrake Staff",
           "game": "Dark Souls II",
           "quote": "In Lindelt, known for its clerics and their miracles, sorcery is believed to be a profane practice. But as with anything, such beliefs are part faith and part front, and this staff was born of that hypocrisy.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3860000"
         }
       ]
     },
@@ -5632,19 +5908,22 @@
           "speaker": "Blacksteel Katana",
           "game": "Dark Souls II",
           "quote": "Most of them were charlatans, but among the riff-raff was an unusual knight from the far east. He trained the Iron King's men in the sword, in obeisance to his new lord.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1730000"
         },
         {
           "speaker": "Alonne Knight Armor",
           "game": "Dark Souls II",
           "quote": "The bonds of the Alonne Knights, who served the Old Iron King, were mightier than the land's iron, but in the end the knights were subsumed by the flames that brought the castle down.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23061101"
         },
         {
           "speaker": "Alonne Captain Helm",
           "game": "Dark Souls II",
           "quote": "The design is styled after the armor worn by an unusual knight who trained the Iron King's men in the sword. He was said to have deserted his liege after bearing witness to his descent into depravity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23060100"
         }
       ]
     },
@@ -5704,19 +5983,22 @@
           "speaker": "Syan's Halberd",
           "game": "Dark Souls II",
           "quote": "Sir Syan was widely known as the kingdom's most loyal knight, and when the Giants invaded, he volunteered to lead the advance party, but was slaughtered most dishonorably.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3310000"
         },
         {
           "speaker": "Syan's Armor",
           "game": "Dark Souls II",
           "quote": "The King commissioned replicas of Syan's accoutrements and bestowed them to promising knights, but not long after they donned the armor did they go thoroughly mad.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22530101"
         },
         {
           "speaker": "Hollow Soldier Shield",
           "game": "Dark Souls II",
           "quote": "The accoutrements of royal soldiers feature a depiction of a brave knight from an old parable.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11420000"
         }
       ]
     },
@@ -5776,19 +6058,22 @@
           "speaker": "Milfanito",
           "game": "Dark Souls II",
           "quote": "The little ones were born from the Great Dead One. And the Great Dead One taught us song. We have sung ever since. To comfort those bound by death and Dark.",
-          "context": "Shrine of Amana dialogue"
+          "context": "Shrine of Amana dialogue",
+          "record_id": "ds2_milfanito"
         },
         {
           "speaker": "Grave Warden Agdayne",
           "game": "Dark Souls II",
           "quote": "I am a Fenito. We weave death, and watch over the dead. This task was granted to me by the one who gave us the first death.",
-          "context": "Undead Crypt dialogue"
+          "context": "Undead Crypt dialogue",
+          "record_id": "ds2_grave_warden_agdayne"
         },
         {
           "speaker": "Singer's Dress",
           "game": "Dark Souls II",
           "quote": "These enchanting singers were given song by the Great Dead One, and have little concept of self. They live only to sing, and will continue singing until they can do so no longer.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23040101"
         }
       ]
     },
@@ -5850,19 +6135,22 @@
           "speaker": "Hood of the Forlorn",
           "game": "Dark Souls II",
           "quote": "Born of Aldia's obsession with the First Sin, the Forlorn lost both their corporeal form and a world to call their own. Now they drift into other worlds, ever in search of a home.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26940100"
         },
         {
           "speaker": "Armor of the Forlorn",
           "game": "Dark Souls II",
           "quote": "But without self, one has neither beginning nor end, and so the Forlorn have only to wander.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_26940101"
         },
         {
           "speaker": "Greatsword of the Forlorn",
           "game": "Dark Souls II",
           "quote": "The King's elder brother Aldia sought to overcome the curse through means unalike his sibling's. The Forlorn were born of Aldia's sinful infatuation.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1997000"
         }
       ]
     },
@@ -5921,19 +6209,22 @@
           "speaker": "White Ring",
           "game": "Dark Souls II",
           "quote": "Makes its wearer appear as a phantom, misleading invaders. He who sets the trap must be wary. For traps are known to spring upon their owners.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40550000"
         },
         {
           "speaker": "Seed of a Tree of Giants",
           "game": "Dark Souls II",
           "quote": "A lump of something, obtainable from a Giant-tree. Makes enemies react to invaders.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_62170000"
         },
         {
           "speaker": "Heide Greatlance",
           "game": "Dark Souls II",
           "quote": "Lances are normally wielded by mounted knights, and it takes considerable training to handle one on the ground.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2920000"
         }
       ]
     },
@@ -5992,19 +6283,22 @@
           "speaker": "Jester's Robes",
           "game": "Dark Souls II",
           "quote": "Jesters are more than festival fixtures; some have a second face, hidden from public view.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21210101"
         },
         {
           "speaker": "Forbidden Sun",
           "game": "Dark Souls II",
           "quote": "What could possibly justify such excessive destructive power? In all likelihood, the madmen of Aldia never even questioned the need.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_33160000"
         },
         {
           "speaker": "Pyromancy Flame",
           "game": "Dark Souls II",
           "quote": "A flame catalyst used by pyromancers. Pyromancers rouse this flame to produce various fire arts.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5400000"
         }
       ]
     },
@@ -6062,19 +6356,22 @@
           "speaker": "Sunlight Blade",
           "game": "Dark Souls II",
           "quote": "The sun grants life to all things upon the earth, even if the worshippers of sunlight no longer bless the surface with their presence.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_32260000"
         },
         {
           "speaker": "Heide Spear",
           "game": "Dark Souls II",
           "quote": "The composition of the alloy of these spears remains a mystery, but in Drangleic the attempt to imitate it resulted in the similar bradden steel.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2870000"
         },
         {
           "speaker": "Drangleic Shield",
           "game": "Dark Souls II",
           "quote": "Captain Drummond's shield. Even with its embossing terribly worn, this shield exudes pride and authority.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11230000"
         }
       ]
     },
@@ -6136,19 +6433,22 @@
           "speaker": "Reeve's Greatshield",
           "game": "Dark Souls II",
           "quote": "They bore no weapons, only a shield split into left and right halves, which they used to playfully crush their foes until their corpses were kneaded beyond recognition.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11540000"
         },
         {
           "speaker": "Redeye Ring",
           "game": "Dark Souls II",
           "quote": "If it is tranquility that you seek, then you should never have left your home. If you seek strife, then fair enough, but no need to overdo it.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40430000"
         },
         {
           "speaker": "Binoculars",
           "game": "Dark Souls II",
           "quote": "A rare tool crafted in Volgen. These won't help you in battle, but with a little creativity, can be put to good use.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_goods_6100000"
         }
       ]
     },
@@ -6209,19 +6509,22 @@
           "speaker": "Zweihander",
           "game": "Dark Souls II",
           "quote": "As the name suggests, the Zweihander is held with two hands, but its weight is such that even wielding it in this manner requires strength worthy of the blade.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5200000"
         },
         {
           "speaker": "Varangian Armor",
           "game": "Dark Souls II",
           "quote": "The coastline stretches far in northern Drangleic. Beyond this northern sea is an unexplored continent, said to be the home of things inhuman.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22130101"
         },
         {
           "speaker": "Pilgrim's Spontoon",
           "game": "Dark Souls II",
           "quote": "A spear which also doubles as a catalyst for sorceries, making it an ideal choice for light-footed pilgrims.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3910000"
         }
       ]
     },
@@ -6280,19 +6583,22 @@
           "speaker": "Blue Flame",
           "game": "Dark Souls II",
           "quote": "Imbued with a special magic that makes the Blue Flame both a sword and magic catalyst. Execute a strong attack to emit magic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1280000"
         },
         {
           "speaker": "Soul Vortex",
           "game": "Dark Souls II",
           "quote": "One of the lost sorceries preserved only in the Undead Crypt. Fires successive homing souls. Extremely difficult sorcery to evade, making it very effective against frisky foes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_31150000"
         },
         {
           "speaker": "Puzzling Stone Sword",
           "game": "Dark Souls II",
           "quote": "A sword with a segmented blade. When swung, its segments separate and the sword strikes in a whipping slash.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1250000"
         }
       ]
     },
@@ -6351,19 +6657,22 @@
           "speaker": "Dark Greatsword",
           "game": "Dark Souls II",
           "quote": "By its nature Dark is normally tranquil, but this hex releases a focused blade of Dark in an uncharacteristic flash of brilliance.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_34300000"
         },
         {
           "speaker": "Shotel",
           "game": "Dark Souls II",
           "quote": "The curved blade is designed to reach around an opponent's shield to deal damage.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1610000"
         },
         {
           "speaker": "Awestone",
           "game": "Dark Souls II",
           "quote": "The Victor's Stone thirsts for the souls of fallen warriors, condensed within awestones, as if they were once part of the same whole.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_covenant_62150000"
         }
       ]
     },
@@ -6421,20 +6730,23 @@
         {
           "speaker": "Straid of Olaphis",
           "game": "Dark Souls II",
-          "quote": "Our king, Alvis, feared the cursed ones like the plague. Some people would rather keep dreadful things out of sight, out of mind. In the end they swept them up and corralled them here.",
-          "context": "The Lost Bastille dialogue"
+          "quote": "The people feared the cursed ones like a plague.",
+          "context": "The Lost Bastille dialogue",
+          "record_id": "ds2_straid_of_olaphis"
         },
         {
           "speaker": "Leydia Black Hood",
           "game": "Dark Souls II",
           "quote": "Leydia apostles worship Galib, god of disease. They once resided in the Undead Crypt beside Fenito. The Leydia witches grew conceited, and began to manipulate both the onset and curing of disease, making themselves the effective gatekeepers of the crypt.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_25090100"
         },
         {
           "speaker": "Magic Shield",
           "game": "Dark Souls II",
           "quote": "The Leydia apostles were inhabitants of the Undead Crypt, but failed to treat death with the proper respect. As punishment, they were denied peaceful deaths.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11130000"
         }
       ]
     },
@@ -6494,19 +6806,22 @@
           "speaker": "Faraam Armor",
           "game": "Dark Souls II",
           "quote": "The mighty Lion Knights, worshippers of the war god Faraam, wore heavy armor and were feared for their nimble two-handed swordplay. But their legacy was cut short with the fall of Forossa.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21320101"
         },
         {
           "speaker": "Head of Vengarl",
           "game": "Dark Souls II",
           "quote": "I was born in Forossa. It's a land in the distant east. When I was born, we were already mired in prolonged conflict with our neighbours. Eventually, our kingdom fell, and our people scattered.",
-          "context": "Shaded Woods dialogue"
+          "context": "Shaded Woods dialogue",
+          "record_id": "ds2_head_of_vengarl"
         },
         {
           "speaker": "Northwarder Robe",
           "game": "Dark Souls II",
           "quote": "In Forossa, the gods of war were venerated, and sages who led warriors into battle were called Northwarders. Northwarders earned their title only after completing a great journey of great hardship, after which they would be worshipped as oracles of the war gods.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21610101"
         }
       ]
     },
@@ -6566,19 +6881,22 @@
           "speaker": "Dragon Acolyte Robe",
           "game": "Dark Souls II",
           "quote": "Several of the greatest minds converged in Aldia to weave strange new rituals, but rumors suggest that during the course of their work their thoughts were not their own. This white robe is designed to bear the brunt of the ritual sacrifice's gushing blood.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23170101"
         },
         {
           "speaker": "Aldia Hammer",
           "game": "Dark Souls II",
           "quote": "Hammer used by Aldian acolytes. Not used as a weapon, but as an instrument to dissect the bodies of the victims of their experimentation.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2540000"
         },
         {
           "speaker": "Malformed Shell",
           "game": "Dark Souls II",
           "quote": "The peculiar figure known as Lord Aldia attempted to uncover the secrets of life itself, and viewed the Undead as a key to this mystery.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2700000"
         }
       ]
     },
@@ -6628,19 +6946,22 @@
           "speaker": "Name-engraved Ring",
           "game": "Dark Souls II",
           "quote": "There are countless vestiges of long-lost gods in the ruins of Drangleic. Or perhaps they are the very same gods as ours, only known by different names.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40450000"
         },
         {
           "speaker": "Hunter's Blackbow",
           "game": "Dark Souls II",
           "quote": "The hunting goddess Evlana was no goddess at all, but rather a brave and highly skilled bow huntress. Long after her demise, the passing of lore transformed her into a deity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_4290000"
         },
         {
           "speaker": "Covetous Gold Serpent Ring",
           "game": "Dark Souls II",
           "quote": "A gold ring depicting the snake, both the servant and manifestation of the god of desire, Zinder. Greed is traditionally viewed as a vice, but only a coward sees every chance as something to fear.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40360000"
         }
       ],
       "associated_items": [
@@ -6700,19 +7021,22 @@
           "speaker": "Bell Keeper's Seal",
           "game": "Dark Souls II",
           "quote": "The twin bells symbolize the bond between two lovers who could never be united. The bell keepers are their eternal guardians. For that is their love; that is their curse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40710000"
         },
         {
-          "speaker": "Bell Keeper Dwarf",
+          "speaker": "Bell Keeper",
           "game": "Dark Souls II",
-          "quote": "Keep your hands off our bell, the great Bell of Venn! The Prince and the Princess, forever, they be!",
-          "context": "Belfry Sol Encounter"
+          "quote": "Keep your hands off our bell, the great Bell of Venn!",
+          "context": "Belfry Sol Encounter",
+          "record_id": "ds2_bell_keeper"
         },
         {
           "speaker": "Bell Keeper Shield",
           "game": "Dark Souls II",
           "quote": "The bells symbolize forbidden love; the bell keepers, their faithful guardians, ever-ready to annihilate trespassers. They will stand watch, for ever and ever, these determined, if ill-fated, marionettes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11470000"
         }
       ],
       "associated_items": [
@@ -6768,19 +7092,22 @@
           "speaker": "Archdrake Robes",
           "game": "Dark Souls II",
           "quote": "Little is known about the Archdrake sect and its ancient rituals, and those who dare to indulge their curiosity have been known to simply vanish. The Archdrake sect are the keepers of Lindelt's histories, including the only record of its foundation, a tome they have good reason to keep hidden away.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22310101"
         },
         {
           "speaker": "Slumbering Dragon Shield",
           "game": "Dark Souls II",
           "quote": "The fools who woke the slumbering dragon earned not only its ire, but also the destruction of an entire country. The survivors buried their wrongdoings in the past, and in a show of terrible conceit, attempted to make amends by carrying on the knowledge of the wasted land.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11390000"
         },
         {
           "speaker": "Archdrake Mace",
           "game": "Dark Souls II",
           "quote": "The land of Lindelt is governed by stringent laws, and those who dare defy them are punished without mercy. It is often the sinful who seek piety, spurred only by a selfish desire for salvation.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2720000"
         }
       ],
       "associated_items": [
@@ -6839,19 +7166,22 @@
           "speaker": "Pharros' Lockstone",
           "game": "Dark Souls II",
           "quote": "Pharros the Vagabond was a legend who wandered the lands, creating contraptions to help those in sincere and dire need. The scope of his travels was so wide that Pharros has been mistakenly credited with many inventions that were crafted by others.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_material_60536000"
         },
         {
           "speaker": "Pharros Mask",
           "game": "Dark Souls II",
           "quote": "A mask depicting Pharros' contraption. Tears flow from the eyes of this mask, drenching its wearer. The majority of Pharros' creations are perplexing to reasoned men, and this mask is no exception.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21680100"
         },
         {
           "speaker": "Santier's Spear",
           "game": "Dark Souls II",
           "quote": "According to an old local legend, a great spear was used to defeat Santier, the walking statue. Perhaps this is that very spear...",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3250000"
         }
       ],
       "associated_items": [
@@ -6905,19 +7235,22 @@
           "speaker": "Dark Orb",
           "game": "Dark Souls II",
           "quote": "A hex modified from an old sorcery by Gilleah, the father of Hexing. Fires a heavy orb of darkness.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_34010000"
         },
         {
           "speaker": "Repel",
           "game": "Dark Souls II",
           "quote": "The hexer Gilleah took no apprentice, and it is unclear how his spells were passed down. It is even possible that hexes originated from another source altogether.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_34080000"
         },
         {
           "speaker": "Olenford's Staff",
           "game": "Dark Souls II",
           "quote": "Olenford, revered as the father of sorcery in Melfia, sought knowledge that surpassed mankind's ken, and so ventured into the Undead Crypt, and did away with his humanity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_3850000"
         }
       ],
       "associated_items": [
@@ -6973,19 +7306,22 @@
           "speaker": "Fire Snake",
           "game": "Dark Souls II",
           "quote": "Pyromancy created by the magus Eygil, loyal follower of the Old Iron King. Creates several pillars of flame in front of the caster. Eygil sought to grant fire a will of its own. This pyromancy was conjured up to behave like a snake, writhing toward its prey, with a mind to strike.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_magic_33300000"
         },
         {
           "speaker": "Minotaur Helm",
           "game": "Dark Souls II",
           "quote": "An ornamental helm commissioned by the Old Iron King. An awkwardly repurposed iron ornament, and as such, remains a stuffy, heavy thing. Wearing it gives one the sensation of being smothered in iron.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21700100"
         },
         {
           "speaker": "Smelter Sword",
           "game": "Dark Souls II",
           "quote": "The earth spouted fire, and a beast arose from the flames. The short-sighted king was incinerated by the creature in one swing, and his castle devoured in a sea of flames.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_5220000"
         }
       ],
       "associated_items": [
@@ -7039,19 +7375,22 @@
           "speaker": "Royal Dirk",
           "game": "Dark Souls II",
           "quote": "Geisteel was a precious alloy created in the eastern land of Mirrah, its composition long kept secret from foreign lands. That is, until Chancellor Wellager was ordered by King Vendrick to grant the gifted blacksmith Llewellyn a lifetime contract, whatever the cost, in order to introduce the rare alloy to Drangleic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_1130000"
         },
         {
           "speaker": "Llewellyn Armor",
           "game": "Dark Souls II",
           "quote": "Crafted by the castle's resident master smith Llewellyn, and supplied only to a select few. His work easily identified by its lack of ostentation, Llewellyn focused solely on an economy of simplicity and strength.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_27210101"
         },
         {
           "speaker": "Llewellyn Shield",
           "game": "Dark Souls II",
           "quote": "A small shield fashioned from rare geisteel. A masterpiece of the great blacksmith Llewellyn that he brought along as a gift when he left Mirrah for Drangleic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_shield_11080000"
         }
       ],
       "associated_items": [
@@ -7107,19 +7446,22 @@
           "speaker": "Dragonslayer's Crescent Axe",
           "game": "Dark Souls II",
           "quote": "The beloved black axe of the gallant Shieldless Lothian, formerly of Forossa. No warrior matched the ferocity of unbeatable Lothian, but he abruptly retired from the battlefield and was never heard from again. Some say that he grew tired of the frailty of human foes, and set off to slay the legendary dragon.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_weapon_2080000"
         },
         {
           "speaker": "Ring of Giants",
           "game": "Dark Souls II",
           "quote": "Lothian was born a peasant, and died a general. His determination and diligence were unmatched, especially on the battlefield, where he earned his name by choosing to fight without a shield.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40290000"
         },
         {
           "speaker": "Stone Ring",
           "game": "Dark Souls II",
           "quote": "The effect may seem trivial, but for those who comprehend how critical it is to exploit a hole in enemy defenses, the significance of this ring will be clear.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40230000"
         }
       ],
       "associated_items": [
@@ -7174,19 +7516,22 @@
           "speaker": "Armor of Aurous",
           "game": "Dark Souls II",
           "quote": "Armor of kings of the desert land of Jugo. First worn by Aurous, the land's heroic founder. According to legend, the armor of Aurous is composed of a mysterious substance that cannot be seen by cowards. What do your eyes tell you?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21361101"
         },
         {
           "speaker": "Durgo's Hat",
           "game": "Dark Souls II",
           "quote": "The hero Durgo, an expert bowman, and his brother-in-law defended their homeland from aggressors. In spite of Lanafir's policy of isolationism, Durgo was well known even beyond its domain.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_21430100"
         },
         {
           "speaker": "Maughlin the Armorer",
           "game": "Dark Souls II",
           "quote": "But I didn't have the funding for that, so I left home in hopes of striking gold.",
-          "context": "Majula Wealthy Hollowing Dialogue"
+          "context": "Majula Wealthy Hollowing Dialogue",
+          "record_id": "ds2_maughlin_the_armorer"
         }
       ],
       "associated_items": [
@@ -7241,19 +7586,22 @@
           "speaker": "Desert Sorceress Hood",
           "game": "Dark Souls II",
           "quote": "Appears to be a plain, thin fabric, but is permeated with powerful magic. Desert Sorceresses have enchanting looks, and they use them to catch people off guard. Oddly enough, even those who are perceptive enough to realize the ploy fall prey to their seductions with alarming regularity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_23160100"
         },
         {
           "speaker": "Manikin Mask",
           "game": "Dark Souls II",
           "quote": "Mask of the manikins of Harvest Valley. A fickle queen gave them life, and tore off their faces. How else could she forgive those who dared gaze upon her?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_armor_22240100"
         },
         {
           "speaker": "Lingering Dragoncrest Ring",
           "game": "Dark Souls II",
           "quote": "A ring used long, long ago in a land that existed where Drangleic does now. Extends length of spell effect.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds2_ring_40320000"
         }
       ],
       "associated_items": [

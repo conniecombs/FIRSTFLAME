@@ -62,19 +62,22 @@
           "speaker": "Soul of Gwyn, Lord of Cinder",
           "game": "Dark Souls",
           "quote": "Lord Gwyn bequeathed most of his power to the Gods, and burned as cinder for the First Flame, but even so, Lord Gwyn's soul is a powerful thing indeed.",
-          "context": "Boss soul caption obtained upon defeating Gwyn in the Kiln of the First Flame"
+          "context": "Boss soul caption obtained upon defeating Gwyn in the Kiln of the First Flame",
+          "record_id": "ds1_goods_702"
         },
         {
           "speaker": "Crown of the Great Lord",
           "game": "Dark Souls",
           "quote": "Lord Gwyn, bearer of the ultimate soul, divided his power among his great clan before linking the flame. But he did keep his crown, perhaps to preserve a symbol of the monarch, for its actual power had fully subsided.",
-          "context": "Armor description sold by Domhnall of Zena in New Game Plus"
+          "context": "Armor description sold by Domhnall of Zena in New Game Plus",
+          "record_id": "ds1_armor_550000"
         },
         {
           "speaker": "Sunlight Spear",
           "game": "Dark Souls III",
           "quote": "Miracle of Gwyn, the First Lord. Hurls a sunlight spear. The tales of Gwyn's Archdragon hunts describe the inception of the Age of Fire.",
-          "context": "Miracle transposed from the Soul of the Lords in Dark Souls III"
+          "context": "Miracle transposed from the Soul of the Lords in Dark Souls III",
+          "record_id": "ds3_magic_3552000"
         }
       ]
     },
@@ -133,22 +136,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Opening Prologue",
+          "speaker": "Opening Narrator",
           "game": "Dark Souls",
           "quote": "and the furtive pygmy, so easily forgotten.",
-          "context": "Narrator recounting the four discoverers of the Lord Souls in the Dark Souls opening cinematic"
+          "context": "Narrator recounting the four discoverers of the Lord Souls in the Dark Souls opening cinematic",
+          "record_id": "ds1_opening_narrator"
         },
         {
           "speaker": "Humanity",
           "game": "Dark Souls",
           "quote": "This black sprite is called humanity, but little is known about its true nature. If the soul is the source of all life, then what distinguishes the humanity we hold within ourselves?",
-          "context": "Item description of the black Humanity sprite inherited from the Dark Soul"
+          "context": "Item description of the black Humanity sprite inherited from the Dark Soul",
+          "record_id": "ds1_goods_500"
         },
         {
           "speaker": "Darksign",
           "game": "Dark Souls III",
           "quote": "Carriers of the Darksign are reborn after death, and eventually lose their minds, turning Hollow. And so it is they are driven from their homelands.",
-          "context": "Key item description of the fiery shackle branded upon descendants of the Pygmy"
+          "context": "Key item description of the fiery shackle branded upon descendants of the Pygmy",
+          "record_id": "ds3_goods_117"
         }
       ]
     },
@@ -207,19 +213,22 @@
           "speaker": "Dark Sun Gwyndolin",
           "game": "Dark Souls",
           "quote": "This is the tomb of the Great Lord Gwyn. Tarnished, it shall not be, by the feet of men.",
-          "context": "Spoken from behind the Darkmoon Tomb fog gate in Anor Londo"
+          "context": "Spoken from behind the Darkmoon Tomb fog gate in Anor Londo",
+          "record_id": "ds1_dark_sun_gwyndolin"
         },
         {
           "speaker": "Dark Sun Gwyndolin",
           "game": "Dark Souls",
           "quote": "If thou shalt swear by the Covenant, to become A shadow of Father Gwyn and Sister Gwynevere, A blade that shall hunt the foes of our Lords; Then I shalt protect thee, safeguarding thy person with the power of the Darkmoon.",
-          "context": "Covenant induction oath upon kneeling at the Darkmoon Tomb"
+          "context": "Covenant induction oath upon kneeling at the Darkmoon Tomb",
+          "record_id": "ds1_dark_sun_gwyndolin"
         },
         {
           "speaker": "Moonlight Robe",
           "game": "Dark Souls",
           "quote": "The power of the moon was strong in Gwyndolin, and thus he was raised as a daughter. His magic garb is silk-thin, and hardly provides any physical defense.",
-          "context": "Armor description sold by Domhnall of Zena after defeating Gwyndolin"
+          "context": "Armor description sold by Domhnall of Zena after defeating Gwyndolin",
+          "record_id": "ds1_armor_541000"
         }
       ]
     },
@@ -280,19 +289,22 @@
           "speaker": "Gwynevere, Princess of Sunlight",
           "game": "Dark Souls",
           "quote": "I bequeath the Lordvessel to thee. And beseech thee. Succeed Lord Gwyn, and inheriteth the Fire of our world.",
-          "context": "Illusory Gwynevere bestowing the Lordvessel in Anor Londo Cathedral"
+          "context": "Illusory Gwynevere bestowing the Lordvessel in Anor Londo Cathedral",
+          "record_id": "ds1_gwynevere_princess_of_sunlight"
         },
         {
           "speaker": "Ring of the Sun Princess",
           "game": "Dark Souls",
           "quote": "The Princess of Sunlight Gwynevere left Anor Londo along with many other deities, and later became wife to Flame God Flann.",
-          "context": "Covenant ring description revealing that Gwynevere had already departed Anor Londo"
+          "context": "Covenant ring description revealing that Gwynevere had already departed Anor Londo",
+          "record_id": "ds1_ring_130"
         },
         {
           "speaker": "Sun Princess Ring",
           "game": "Dark Souls III",
           "quote": "Gwynevere left her home with a great many other deities, and became a wife and mother, raising several heavenly children.",
-          "context": "Ring found in Gwynevere's empty chamber above Anor Londo Cathedral in Dark Souls III"
+          "context": "Ring found in Gwynevere's empty chamber above Anor Londo Cathedral in Dark Souls III",
+          "record_id": "ds3_ring_20410"
         }
       ]
     },
@@ -355,19 +367,22 @@
           "speaker": "Ring of the Sun's Firstborn",
           "game": "Dark Souls",
           "quote": "Lord Gwyn's firstborn was a god of war, but his foolishness led to a loss of the annals, and rescinding of his deific status. Today, even his name is not known.",
-          "context": "Ring found before the Darkmoon Tomb in Anor Londo"
+          "context": "Ring found before the Darkmoon Tomb in Anor Londo",
+          "record_id": "ds1_ring_148"
         },
         {
           "speaker": "Soul of the Nameless King",
           "game": "Dark Souls III",
           "quote": "The Nameless King was once a dragon-slaying god of war, before he sacrificed everything to ally himself with the ancient dragons.",
-          "context": "Boss soul caption obtained after the duel atop Archdragon Peak"
+          "context": "Boss soul caption obtained after the duel atop Archdragon Peak",
+          "record_id": "ds3_goods_722"
         },
         {
           "speaker": "Storm Curved Sword",
           "game": "Dark Souls III",
           "quote": "The Nameless King, ally of the ancient dragons, fought beside the Stormdrake in countless battles. When the great beast fell, the king claimed his soul, as was the custom in the age of the gods.",
-          "context": "Transposed weapon description explaining Phase Two's solemn absorption rite"
+          "context": "Transposed weapon description explaining Phase Two's solemn absorption rite",
+          "record_id": "ds3_weapon_4080000"
         }
       ]
     },
@@ -428,19 +443,22 @@
           "speaker": "Vow of Silence",
           "game": "Dark Souls",
           "quote": "Velka, the Goddess of Sin, is a rogue deity, but she is versed in arts both new and old, and is considered to have a great range of influence even as gods are concerned.",
-          "context": "Miracle description found in the Annex of the Painted World of Ariamis"
+          "context": "Miracle description found in the Annex of the Painted World of Ariamis",
+          "record_id": "ds1_magic_5810"
         },
         {
           "speaker": "Velka's Talisman",
           "game": "Dark Souls",
           "quote": "This black tuft of hair that serves as a talisman belongs to Velka, Goddess of Sin. It casts miracles not by drawing upon faith, but intelligence.",
-          "context": "Talisman sold by Oswald of Carim in the Undead Parish belfry"
+          "context": "Talisman sold by Oswald of Carim in the Undead Parish belfry",
+          "record_id": "ds1_weapon_1367000"
         },
         {
           "speaker": "Book of the Guilty",
           "game": "Dark Souls",
           "quote": "The Goddess of Sin Velka oversees this list of the guilty, who have disrespected the Gods or their covenants, and shall one day face the wrath of the Blades of the Darkmoon.",
-          "context": "Covenant ledger sold by Pardoner Oswald"
+          "context": "Covenant ledger sold by Pardoner Oswald",
+          "record_id": "ds1_goods_108"
         }
       ]
     },
@@ -501,19 +519,22 @@
           "speaker": "Leo Ring",
           "game": "Dark Souls III",
           "quote": "Ornstein was the first knight of the sun's eldest born, and his cross spear is said to have pierced scales made of stone.",
-          "context": "Ring found in a chest in Irithyll of the Boreal Valley"
+          "context": "Ring found in a chest in Irithyll of the Boreal Valley",
+          "record_id": "ds3_ring_20200"
         },
         {
           "speaker": "Dragonslayer Armor",
           "game": "Dark Souls III",
           "quote": "In the dragonless age, this knight, who long guarded the ruined cathedral, left the land in search of the nameless king.",
-          "context": "Golden lion chestpiece found on the Archdragon Peak plaza after defeating the Nameless King"
+          "context": "Golden lion chestpiece found on the Archdragon Peak plaza after defeating the Nameless King",
+          "record_id": "ds3_armor_93001000"
         },
         {
           "speaker": "Ornstein's Helm",
           "game": "Dark Souls",
           "quote": "Ornstein is believed to be the captain of the Four Knights. His golden lion helm is imbued with the power of lightning and should provide good protection against it.",
-          "context": "Helm sold by Domhnall of Zena after defeating Super Ornstein in Anor Londo"
+          "context": "Helm sold by Domhnall of Zena after defeating Super Ornstein in Anor Londo",
+          "record_id": "ds1_armor_270000"
         }
       ]
     },
@@ -575,19 +596,22 @@
           "speaker": "Havel's Ring",
           "game": "Dark Souls",
           "quote": "This ring was named after Havel the Rock, Lord Gwyn's old battlefield compatriot. Havel's men wore the ring to express faith in their leader and to carry a heavier load.",
-          "context": "Ring dropped by the locked stone warrior at the base of the Undead Burg watchtower"
+          "context": "Ring dropped by the locked stone warrior at the base of the Undead Burg watchtower",
+          "record_id": "ds1_ring_100"
         },
         {
           "speaker": "Havel's Greatshield",
           "game": "Dark Souls II",
           "quote": "So heavy, in fact, that he who takes it into battle is not allowed to flee, until he or his opponent has fallen.",
-          "context": "Greatshield description recovered from the sealed vault in The Gutter"
+          "context": "Greatshield description recovered from the sealed vault in The Gutter",
+          "record_id": "ds2_shield_11590000"
         },
         {
           "speaker": "Havel's Ring",
           "game": "Dark Souls III",
           "quote": "The art of war has been a constant since ages past, and those who would follow in Havel's footsteps are no fewer now than in his own day.",
-          "context": "Ring transposed from the Soul of a Stray Demon atop Farron Keep"
+          "context": "Ring transposed from the Soul of a Stray Demon atop Farron Keep",
+          "record_id": "ds3_ring_20020"
         }
       ]
     },
@@ -647,19 +671,22 @@
           "speaker": "Moonlight Greatsword",
           "game": "Dark Souls",
           "quote": "This sword, one of the rare dragon weapons, came from the tail of Seath the Scaleless, the pale white dragon who betrayed his own. Seath is the grandfather of sorcery, and this sword is imbued with his magic, which shall be unleashed as a wave of moonlight.",
-          "context": "Weapon description obtained by severing Seath's central tail in the Crystal Cave"
+          "context": "Weapon description obtained by severing Seath's central tail in the Crystal Cave",
+          "record_id": "ds1_weapon_309000"
         },
         {
           "speaker": "White Dragon Breath",
           "game": "Dark Souls III",
           "quote": "Seath's research seemed to strike a chord with old Big Hat who, in his mad, disrobed state, made divine works such as this, his own. Oceiros was no doubt edified by this.",
-          "context": "Sorcery transposed from the Soul of Consumed Oceiros"
+          "context": "Sorcery transposed from the Soul of Consumed Oceiros",
+          "record_id": "ds3_magic_1370000"
         },
         {
           "speaker": "Crystal Soul Spear",
           "game": "Dark Souls",
           "quote": "These pale magic spears, sharpened through crystallization, are on par with the armaments of the ancient lords.",
-          "context": "Sorcery developed from Seath's Regal Archives research"
+          "context": "Sorcery developed from Seath's Regal Archives research",
+          "record_id": "ds1_magic_3070"
         }
       ]
     },
@@ -720,19 +747,22 @@
           "speaker": "Lord Soul",
           "game": "Dark Souls",
           "quote": "The Witch of Izalith attempted to duplicate the First Flame from a soul, but instead created a distorted being of chaos and fire. Its power formed a bed of life which would become the source of all demons, and is more than enough to satiate the Lordvessel.",
-          "context": "Lord Soul caption obtained upon slaying the Bed of Chaos in Lost Izalith"
+          "context": "Lord Soul caption obtained upon slaying the Bed of Chaos in Lost Izalith",
+          "record_id": "ds1_goods_2501"
         },
         {
           "speaker": "Izalith Catalyst",
           "game": "Dark Souls",
           "quote": "Before the birth of pyromancy, their wands were mediums for sorcery, but knowledge of this flame sorcery has long since vanished.",
-          "context": "Catalyst dropped by the Guardian Chaos Daughter before the Bed of Chaos fog gate"
+          "context": "Catalyst dropped by the Guardian Chaos Daughter before the Bed of Chaos fog gate",
+          "record_id": "ds1_weapon_1308000"
         },
         {
           "speaker": "Chaos Storm",
           "game": "Dark Souls III",
           "quote": "The all-engulfing Chaos Flame eventually formed a tumultuous seedbed, which birthed the twisted things known as Demons.",
-          "context": "Pyromancy learned from the Izalith Pyromancy Tome in Smouldering Lake"
+          "context": "Pyromancy learned from the Izalith Pyromancy Tome in Smouldering Lake",
+          "record_id": "ds3_magic_2451000"
         }
       ]
     },
@@ -793,19 +823,22 @@
           "speaker": "Gravelord Sword Dance",
           "game": "Dark Souls",
           "quote": "Nito sleeps deep within the Tomb of Giants, quietly overseeing all death, and waiting for his servants to usher in the Eye of Death.",
-          "context": "Miracle granted upon joining the Gravelord Servant covenant"
+          "context": "Miracle granted upon joining the Gravelord Servant covenant",
+          "record_id": "ds1_magic_5100"
         },
         {
           "speaker": "Effigy Shield",
           "game": "Dark Souls",
           "quote": "In an ill-fated plot to destroy the very gods, the followers of the occult once attempted to steal the power of Gravelord Nito, the first of the dead.",
-          "context": "Occult shield found in the pitch-black cliffs of the Tomb of the Giants"
+          "context": "Occult shield found in the pitch-black cliffs of the Tomb of the Giants",
+          "record_id": "ds1_weapon_9000000"
         },
         {
           "speaker": "Gravelord Sword",
           "game": "Dark Souls",
           "quote": "Sword wielded only by servants of Gravelord Nito, the first of the dead. Crafted from the bones of the fallen. The miasma of death exudes from the sword, a veritable toxin to any living being.",
-          "context": "Curved greatsword gifted by Gravelord Nito to his covenanters"
+          "context": "Curved greatsword gifted by Gravelord Nito to his covenanters",
+          "record_id": "ds1_weapon_453000"
         }
       ]
     },
@@ -862,19 +895,22 @@
           "speaker": "Soul of Quelaag",
           "game": "Dark Souls",
           "quote": "Soul of Quelaag, once daughter of the Witch of Izalith, but now a chaos demon. Special beings have special souls, and Quelaag's soul contains all aspects of Chaos.",
-          "context": "Boss soul caption obtained upon defeating Chaos Witch Quelaag in Blighttown"
+          "context": "Boss soul caption obtained upon defeating Chaos Witch Quelaag in Blighttown",
+          "record_id": "ds1_goods_700"
         },
         {
-          "speaker": "The Fair Lady",
+          "speaker": "The Fair Lady (Old Witch's Ring Dialogue)",
           "game": "Dark Souls",
           "quote": "I'll be fine, I have you, dear sister. But promise me... That you will take care of yourself.",
-          "context": "Spoken by The Fair Lady while mistaking the Old Witch's Ring bearer for the already-slain Quelaag"
+          "context": "Spoken by The Fair Lady while mistaking the Old Witch's Ring bearer for the already-slain Quelaag",
+          "record_id": "ds1_fair_lady"
         },
         {
           "speaker": "Chaos Blade",
           "game": "Dark Souls III",
           "quote": "The sword is not unlike a thing misshapen, granted life, but never welcome in this world. In other words, chaos itself.",
-          "context": "Katana description preserved into Dark Souls III at the Untended Graves"
+          "context": "Katana description preserved into Dark Souls III at the Untended Graves",
+          "record_id": "ds3_weapon_5020000"
         }
       ]
     },
@@ -932,22 +968,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "The Fair Lady",
+          "speaker": "The Fair Lady (Old Witch's Ring Dialogue)",
           "game": "Dark Souls",
           "quote": "Quelaag, my dear sister... The eggs...it hurts. They've gone still... I am afraid...it may be too late... ...I am so sorry, dear sister...",
-          "context": "Spoken through the Old Witch's Ring in Quelaag's Domain"
+          "context": "Spoken through the Old Witch's Ring in Quelaag's Domain",
+          "record_id": "ds1_fair_lady"
         },
         {
           "speaker": "Servant Roster",
           "game": "Dark Souls",
           "quote": "Egg-bearer Eingyi keeps this roster of those who serve his master, a Daughter of Chaos. Eingyi praises those who offer significant humanity to alleviate his master's suffering.",
-          "context": "Covenant roster sold by Eingyi beside The Fair Lady"
+          "context": "Covenant roster sold by Eingyi beside The Fair Lady",
+          "record_id": "ds1_goods_112"
         },
         {
           "speaker": "Quelana Pyromancy Tome",
           "game": "Dark Souls III",
           "quote": "Quelana, the sole surviving witch of Izalith, once accepted a human pupil, but after the pupil moved on, she never took another.",
-          "context": "Tome recovered from the corpse embracing The Fair Lady's petrified remains in Smouldering Lake"
+          "context": "Tome recovered from the corpse embracing The Fair Lady's petrified remains in Smouldering Lake",
+          "record_id": "ds3_goods_2130"
         }
       ]
     },
@@ -1010,19 +1049,22 @@
           "speaker": "Soul of Artorias",
           "game": "Dark Souls",
           "quote": "The legend that Artorias repelled the Abyss only told half of the story. It seems that he was defeated, and his honor preserved, by some unsung hero, who is the true victor over the Abyss.",
-          "context": "Boss soul caption obtained upon freeing Artorias in the Oolacile Coliseum"
+          "context": "Boss soul caption obtained upon freeing Artorias in the Oolacile Coliseum",
+          "record_id": "ds1_goods_710"
         },
         {
           "speaker": "Cleansing Greatshield",
           "game": "Dark Souls",
           "quote": "Artorias, deeply scarred by the Abyss, used this to form a barrier to protect his compatriot Sif. Although this drained the shield, its magic defense remains high.",
-          "context": "Greatshield recovered upon rescuing young Sif in the Chasm of the Abyss"
+          "context": "Greatshield recovered upon rescuing young Sif in the Chasm of the Abyss",
+          "record_id": "ds1_weapon_9014000"
         },
         {
           "speaker": "Wolf Knight's Greatsword",
           "game": "Dark Souls III",
           "quote": "The wolf knight was the first Abyss Watcher, and his sword is more punishing against creations of the abyss.",
-          "context": "Weapon transposed from the Soul of the Blood of the Wolf in Dark Souls III"
+          "context": "Weapon transposed from the Soul of the Blood of the Wolf in Dark Souls III",
+          "record_id": "ds3_weapon_6300000"
         }
       ]
     },
@@ -1083,19 +1125,22 @@
           "speaker": "Soul of Manus",
           "game": "Dark Souls",
           "quote": "Ancient Manus was clearly once human. But he became the Father of the Abyss after his humanity went wild, eternally seeking his precious broken pendant.",
-          "context": "Boss soul caption obtained upon defeating Manus in the Chasm of the Abyss"
+          "context": "Boss soul caption obtained upon defeating Manus in the Chasm of the Abyss",
+          "record_id": "ds1_goods_711"
         },
         {
           "speaker": "Pursuers",
           "game": "Dark Souls",
           "quote": "The will feels envy, or perhaps love, and despite the inevitably trite and tragic ending, the will sees no alternative, and is driven madly toward its target.",
-          "context": "Abyss sorcery traded with Snuggly the Crow for the Soul of Manus"
+          "context": "Abyss sorcery traded with Snuggly the Crow for the Soul of Manus",
+          "record_id": "ds1_magic_3740"
         },
         {
           "speaker": "Dark Bead",
           "game": "Dark Souls",
           "quote": "In contrast to standard soul sorceries, Abyss sorceries are weighty and inflict physical damage. Perhaps a human soul is closer to matter in its humanity.",
-          "context": "Abyss sorcery discovered in the Chasm of the Abyss"
+          "context": "Abyss sorcery discovered in the Chasm of the Abyss",
+          "record_id": "ds1_magic_3720"
         }
       ]
     },
@@ -1151,19 +1196,22 @@
           "speaker": "Kingseeker Frampt",
           "game": "Dark Souls",
           "quote": "I am the primordial serpent, Kingseeker Frampt, close friend of the Great Lord Gwyn.",
-          "context": "First introduction upon waking in Firelink Shrine after both Bells of Awakening toll"
+          "context": "First introduction upon waking in Firelink Shrine after both Bells of Awakening toll",
+          "record_id": "ds1_kingseeker_frampt"
         },
         {
           "speaker": "Kingseeker Frampt",
           "game": "Dark Souls",
           "quote": "Chosen Undead. Your fate...is to succeed the Great Lord Gwyn. So that you may link the Fire, cast away the Dark, and undo the curse of the Undead.",
-          "context": "Frampt charging the Chosen Undead with Gwyn's succession ritual"
+          "context": "Frampt charging the Chosen Undead with Gwyn's succession ritual",
+          "record_id": "ds1_kingseeker_frampt"
         },
         {
           "speaker": "Lordvessel",
           "game": "Dark Souls",
           "quote": "To open the final door, place this vessel on the Firelink Altar, and fill it with powerful souls.",
-          "context": "Key item description governing Frampt's altar ritual"
+          "context": "Key item description governing Frampt's altar ritual",
+          "record_id": "ds1_goods_2510"
         }
       ]
     },
@@ -1222,19 +1270,22 @@
           "speaker": "Darkstalker Kaathe",
           "game": "Dark Souls",
           "quote": "I am the primordial serpent Darkstalker Kaathe. I can guide thee, and illuminate the truth. Undead Warrior, conqueror of the Four Kings; is this not your wish? To know the truth of men, and the Undead?",
-          "context": "Kaathe emerging in the Abyss after the Four Kings fall prior to placing the Lordvessel"
+          "context": "Kaathe emerging in the Abyss after the Four Kings fall prior to placing the Lordvessel",
+          "record_id": "ds1_darkstalker_kaathe"
         },
         {
           "speaker": "Dark Hand",
           "game": "Dark Souls",
           "quote": "The Darkwraiths, incited by Kaathe, use the power of the dark soul to absorb humanity, an art shared by this weapon, which also acts as a special shield.",
-          "context": "Covenant weapon gifted upon joining the Darkwraiths"
+          "context": "Covenant weapon gifted upon joining the Darkwraiths",
+          "record_id": "ds1_weapon_904000"
         },
         {
           "speaker": "Red Eye Orb",
           "game": "Dark Souls",
           "quote": "The Darkwraiths of Kaathe use this orb to seek humanity and plunge further into dark. Perhaps they are more human than we?",
-          "context": "Rank +1 Darkwraith covenant reward"
+          "context": "Rank +1 Darkwraith covenant reward",
+          "record_id": "ds1_goods_102"
         }
       ]
     },
@@ -1291,22 +1342,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Unbreakable Patches",
+          "speaker": "Trusty Patches",
           "game": "Dark Souls",
           "quote": "What are you doing in the Catacombs? Are you a cleric or something?",
-          "context": "Trusty Patches sizing up his mark in the Catacombs of Lordran"
+          "context": "Trusty Patches sizing up his mark in the Catacombs of Lordran",
+          "record_id": "ds1_trusty_patches"
         },
         {
           "speaker": "Horsehoof Ring",
           "game": "Dark Souls III",
           "quote": "But who is the sorrier? The horse who knows only to kick, or the fool who approaches the old beast without thought?",
-          "context": "Patches's signature ring in Dark Souls III"
+          "context": "Patches's signature ring in Dark Souls III",
+          "record_id": "ds3_ring_20720"
         },
         {
           "speaker": "Lapp's Armor",
           "game": "Dark Souls III",
           "quote": "This plate-armor body, that covers the torso cleanly without even slight gaps, provides heavy defense. Quite fit to conceal a hollowed body, and indeed, one's very identity.",
-          "context": "Armor left behind after Amnesiac Lapp recovers his memories as Unbreakable Patches in The Ringed City"
+          "context": "Armor left behind after Amnesiac Lapp recovers his memories as Unbreakable Patches in The Ringed City",
+          "record_id": "ds3_armor_32001000"
         }
       ]
     },
@@ -1365,19 +1419,22 @@
           "speaker": "Andre of Astora",
           "game": "Dark Souls",
           "quote": "The nice thing about weapons... they never betray you. So, pay them a little respect, eh?",
-          "context": "Andre discussing weapon maintenance at his Undead Parish forge"
+          "context": "Andre discussing weapon maintenance at his Undead Parish forge",
+          "record_id": "ds1_andre_of_astora"
         },
         {
           "speaker": "Very Large Ember",
           "game": "Dark Souls",
           "quote": "Ember required for weapon ascension. Huge ember of highest quality. Handled by the blacksmiths of Astora. Ascension for +10 standard weapon. Allows reinforcement to +15, on par with the greatest weapons of legend.",
-          "context": "Master Astoran ember recovered from the drained ruins of New Londo"
+          "context": "Master Astoran ember recovered from the drained ruins of New Londo",
+          "record_id": "ds1_goods_801"
         },
         {
           "speaker": "Blacksmith Hammer",
           "game": "Dark Souls III",
           "quote": "Metal hammer passed down amongst blacksmiths of the shrine. Serves as a strike weapon, but also excels at reducing poise and breaking the guard of a shield. Of course, a hammer's true potential is realized in the hands of a blacksmith.",
-          "context": "Hammer found on an empty anvil inside the darkened Untended Graves shrine"
+          "context": "Hammer found on an empty anvil inside the darkened Untended Graves shrine",
+          "record_id": "ds3_weapon_8280000"
         }
       ]
     },
@@ -1437,19 +1494,22 @@
           "speaker": "Helm of Thorns",
           "game": "Dark Souls",
           "quote": "Helm of Kirk, Knight of Thorns and notorious member of the Darkwraiths. A dense patch of thorns grows from its surface. It is a fitting item for the murderous Kirk, for by simply wearing it and rolling, one can damage enemies.",
-          "context": "Helm recovered from Kirk's corpse resting beside The Fair Lady in Quelaag's Domain"
+          "context": "Helm recovered from Kirk's corpse resting beside The Fair Lady in Quelaag's Domain",
+          "record_id": "ds1_armor_200000"
         },
         {
           "speaker": "Barbed Straight Sword",
           "game": "Dark Souls III",
           "quote": "Sword of Longfinger Kirk, the infamous Knight of Thorns. This sword's blade is lined with countless deadly thorns. The thorns of this ominous weapon induce heavy bleeding.",
-          "context": "Weapon dropped by Longfinger Kirk in the Cathedral of the Deep"
+          "context": "Weapon dropped by Longfinger Kirk in the Cathedral of the Deep",
+          "record_id": "ds3_weapon_2210000"
         },
         {
           "speaker": "Spiked Shield",
           "game": "Dark Souls",
           "quote": "Shield of the infamous Darkwraith Kirk, Knight of Thorns. Covered with spikes. Can be used as a weapon. Sharp spikes cause heavy bleeding.",
-          "context": "Shield dropped during Kirk's invasions across the Depths, Demon Ruins, and Lost Izalith"
+          "context": "Shield dropped during Kirk's invasions across the Depths, Demon Ruins, and Lost Izalith",
+          "record_id": "ds1_weapon_1470000"
         }
       ]
     },
@@ -1507,19 +1567,22 @@
           "speaker": "Creighton the Wanderer",
           "game": "Dark Souls II",
           "quote": "I joined forces with a man on the way, but he was no more than a back-stabbing knave. He took the first chance he had to try and off me.",
-          "context": "Creighton recounting his fallout with Mild-Mannered Pate in Huntsman's Copse"
+          "context": "Creighton recounting his fallout with Mild-Mannered Pate in Huntsman's Copse",
+          "record_id": "ds2_creighton_the_wanderer"
         },
         {
           "speaker": "Creighton's Steel Mask",
           "game": "Dark Souls III",
           "quote": "Despite the mask's being a symbol of a criminal sentenced to death, Creighton never removed it.",
-          "context": "Helm recovered on the Irithyll bridge after defeating Creighton in Dark Souls III"
+          "context": "Helm recovered on the Irithyll bridge after defeating Creighton in Dark Souls III",
+          "record_id": "ds3_armor_79000000"
         },
         {
           "speaker": "Dragonslayer's Axe",
           "game": "Dark Souls III",
           "quote": "Called Dragonslayer's Axe for the lightning that pulsates within its blade, but Creighton used it to slay men.",
-          "context": "Weapon dropped by Creighton the Wanderer outside the Church of Yorshka"
+          "context": "Weapon dropped by Creighton the Wanderer outside the Church of Yorshka",
+          "record_id": "ds3_weapon_7080000"
         }
       ]
     },
@@ -1580,19 +1643,22 @@
           "speaker": "Alva Armor",
           "game": "Dark Souls II",
           "quote": "Alva was once wracked with guilt and remorse, but rediscovered his purpose in life with the aid of the witch who once plotted against him.",
-          "context": "Armor description sold by Maughlin the Armorer in Majula"
+          "context": "Armor description sold by Maughlin the Armorer in Majula",
+          "record_id": "ds2_armor_21490101"
         },
         {
           "speaker": "Black Witch Hat",
           "game": "Dark Souls II",
           "quote": "When Zullie the Witch learned of Alva's dedication to Saint Serreta, she used all manner of tricks and deceit to ruin him, but in the end she would spend her life with him, supporting his endeavors.",
-          "context": "Zullie's pointed hat description in Dark Souls II"
+          "context": "Zullie's pointed hat description in Dark Souls II",
+          "record_id": "ds2_armor_21501100"
         },
         {
           "speaker": "Black Witch Hat",
           "game": "Dark Souls III",
           "quote": "The pointed hat is a symbol of heretical magical crafts, and Zullie wore hers with an unspoken, but deep sense of pride.",
-          "context": "Zullie's hat recovered beside Alva's final vigil in The Ringed City"
+          "context": "Zullie's hat recovered beside Alva's final vigil in The Ringed City",
+          "record_id": "ds3_armor_82500000"
         }
       ]
     },
@@ -1655,19 +1721,22 @@
           "speaker": "Black Knight Shield",
           "game": "Dark Souls",
           "quote": "Long ago, the black knights faced the chaos demons, and were charred black, but their shields became highly resistant to fire.",
-          "context": "Shield carried by Gwyn's demon-fighting expeditionary knights"
+          "context": "Shield carried by Gwyn's demon-fighting expeditionary knights",
+          "record_id": "ds1_weapon_1474000"
         },
         {
           "speaker": "Black Knight Greatsword",
           "game": "Dark Souls II",
           "quote": "Greatsword wielded by knights who served a lord of light in a long-forgotten age. Even after their flesh was charred by flame, they remained as strong as ever, and stood watch, challenging visitors to their land.",
-          "context": "Preserved ultra greatsword description in Dark Souls II"
+          "context": "Preserved ultra greatsword description in Dark Souls II",
+          "record_id": "ds2_weapon_1930000"
         },
         {
           "speaker": "Black Knight Greataxe",
           "game": "Dark Souls III",
           "quote": "The unique attack of this axe greatly reduces enemy poise, reflecting the tremendous size of the enemies that the knights have fearlessly faced.",
-          "context": "Greataxe dropped by wandering Black Knights in Dark Souls III"
+          "context": "Greataxe dropped by wandering Black Knights in Dark Souls III",
+          "record_id": "ds3_weapon_10050000"
         }
       ]
     },
@@ -1726,22 +1795,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Opening Prologue",
+          "speaker": "Opening Narrator",
           "game": "Dark Souls",
           "quote": "In the Age of Ancients, the world was unformed, shrouded by fog. A land of grey crags, archtrees, and everlasting dragons.",
-          "context": "Opening lines of the Dark Souls trilogy prologue"
+          "context": "Opening lines of the Dark Souls trilogy prologue",
+          "record_id": "ds1_opening_narrator"
         },
         {
           "speaker": "Dragon Eye",
           "game": "Dark Souls",
           "quote": "To be alive is to be vulnerable, and the fiery Gods are no exception. The apostles seek another plane of existence, which transcends life.",
-          "context": "Covenant item granted by the Stone Dragon of Ash Lake"
+          "context": "Covenant item granted by the Stone Dragon of Ash Lake",
+          "record_id": "ds1_goods_114"
         },
         {
           "speaker": "Dragon Torso Stone",
           "game": "Dark Souls III",
           "quote": "From ancient times, the path of dragon worship was walked by warriors. It is said they envision Archdragon Peak in the depths of their meditation, and at times, they even hear the distant sound of the great bell at the peak.",
-          "context": "Transformational dragon stone obtained on the cliffside of Irithyll Dungeon"
+          "context": "Transformational dragon stone obtained on the cliffside of Irithyll Dungeon",
+          "record_id": "ds3_goods_378"
         }
       ]
     },
@@ -1801,19 +1873,22 @@
           "speaker": "Oscar, Knight of Astora",
           "game": "Dark Souls",
           "quote": "...Thou who art Undead, art chosen...",
-          "context": "Oscar's dying words passing his family's prophecy to the prisoner in the Northern Undead Asylum"
+          "context": "Oscar's dying words passing his family's prophecy to the prisoner in the Northern Undead Asylum",
+          "record_id": "ds1_oscar_of_astora"
         },
         {
           "speaker": "Big Pilgrim's Key",
           "game": "Dark Souls",
           "quote": "Big key belonging to a chosen Undead pilgrim. But this Chosen Undead knows not what this pilgrimage has in store.",
-          "context": "Key dropped by the Asylum Demon upon escaping the Northern Undead Asylum"
+          "context": "Key dropped by the Asylum Demon upon escaping the Northern Undead Asylum",
+          "record_id": "ds1_goods_2011"
         },
         {
           "speaker": "Estus Flask",
           "game": "Dark Souls",
           "quote": "An emerald flask, from the Keeper's soul She lives to protect the flame, And dies to protect it further",
-          "context": "Verse from the Dark Tales inscribed on the Estus Flask item description"
+          "context": "Verse from the Dark Tales inscribed on the Estus Flask item description",
+          "record_id": "ds1_goods_200"
         }
       ]
     },
@@ -1873,19 +1948,22 @@
           "speaker": "Solaire of Astora",
           "game": "Dark Souls",
           "quote": "Now that I am Undead, I have come to this great land the birthplace of Lord Gwyn, to seek my very own sun!",
-          "context": "First meeting on the Undead Burg balcony overlooking the sunlit valley"
+          "context": "First meeting on the Undead Burg balcony overlooking the sunlit valley",
+          "record_id": "ds1_solaire_of_astora"
         },
         {
           "speaker": "Solaire of Astora",
           "game": "Dark Souls",
           "quote": "So, what do you say? Why not help one another on this lonely journey?",
-          "context": "Offering cooperative companionship and the White Sign Soapstone"
+          "context": "Offering cooperative companionship and the White Sign Soapstone",
+          "record_id": "ds1_solaire_of_astora"
         },
         {
           "speaker": "Armor of the Sun",
           "game": "Dark Souls",
           "quote": "The large holy symbol of the Sun, while powerless, was painted by Solaire himself. Solaire's incredible prowess must have come from rigorous training alone, for his equipment exhibits no special traits.",
-          "context": "Item description revealing the purely mortal source of Solaire's strength"
+          "context": "Item description revealing the purely mortal source of Solaire's strength",
+          "record_id": "ds1_armor_161000"
         }
       ]
     },
@@ -1945,19 +2023,22 @@
           "speaker": "Siegmeyer of Catarina",
           "game": "Dark Souls",
           "quote": "Quite honestly, I have run flat up against a wall.",
-          "context": "Seated outside the sealed portcullis of Sen's Fortress"
+          "context": "Seated outside the sealed portcullis of Sen's Fortress",
+          "record_id": "ds1_siegmeyer_of_catarina"
         },
         {
           "speaker": "Siegmeyer of Catarina",
           "game": "Dark Souls",
           "quote": "So, here I sit, in quite a pickle.",
-          "context": "Laughing over his predicament while waiting for Sen's Fortress to open"
+          "context": "Laughing over his predicament while waiting for Sen's Fortress to open",
+          "record_id": "ds1_siegmeyer_of_catarina"
         },
         {
           "speaker": "Catarina Helm",
           "game": "Dark Souls",
           "quote": "Outside Catarina, it is often ridiculed for its onion-like shape, infuriating the proud knights, but the masterfully forged curved design makes it very effective for parrying.",
-          "context": "Item description detailing the defensive engineering of Catarina armor"
+          "context": "Item description detailing the defensive engineering of Catarina armor",
+          "record_id": "ds1_armor_10000"
         }
       ]
     },
@@ -2013,19 +2094,22 @@
           "speaker": "Sieglinde of Catarina",
           "game": "Dark Souls",
           "quote": "It wasn't terrible in there, but I could hardly move.",
-          "context": "Reflecting calmly immediately after being freed from the Amber Crystal Golem"
+          "context": "Reflecting calmly immediately after being freed from the Amber Crystal Golem",
+          "record_id": "ds1_sieglinde_of_catarina"
         },
         {
           "speaker": "Sieglinde of Catarina",
           "game": "Dark Souls",
           "quote": "You wouldn't miss him. A suit of armour, just like mine?",
-          "context": "Inquiring after her father Siegmeyer in the Duke's Archives courtyard"
+          "context": "Inquiring after her father Siegmeyer in the Duke's Archives courtyard",
+          "record_id": "ds1_sieglinde_of_catarina"
         },
         {
           "speaker": "Sieglinde of Catarina",
           "game": "Dark Souls",
           "quote": "Now if he'll just stay put, and keep out of trouble.",
-          "context": "Preparing to resume her search across Lordran for her errant father"
+          "context": "Preparing to resume her search across Lordran for her errant father",
+          "record_id": "ds1_sieglinde_of_catarina"
         }
       ]
     },
@@ -2084,19 +2168,22 @@
           "speaker": "Big Hat Logan",
           "game": "Dark Souls",
           "quote": "This place is melting my mind. The inactivity is repressive!",
-          "context": "Locked inside a hanging iron cage within Sen's Fortress"
+          "context": "Locked inside a hanging iron cage within Sen's Fortress",
+          "record_id": "ds1_big_hat_logan"
         },
         {
           "speaker": "Big Hat Logan",
           "game": "Dark Souls",
           "quote": "Oh, do not fret. Life isn't all about sorcery. You will find your own way.",
-          "context": "Reassuring an Undead who lacks the Intelligence framework to study sorcery at Firelink Shrine"
+          "context": "Reassuring an Undead who lacks the Intelligence framework to study sorcery at Firelink Shrine",
+          "record_id": "ds1_big_hat_logan"
         },
         {
           "speaker": "White Dragon Breath",
           "game": "Dark Souls",
           "quote": "Although it no longer causes curses, what madness caused old Big Hat to appropriate this frightful power of the ancient dragons?",
-          "context": "Item description chronicling Logan's final descent into draconic obsession"
+          "context": "Item description chronicling Logan's final descent into draconic obsession",
+          "record_id": "ds1_magic_3700"
         }
       ]
     },
@@ -2153,19 +2240,22 @@
           "speaker": "Griggs of Vinheim",
           "game": "Dark Souls",
           "quote": "I am Griggs of Vinheim. A sorcerer of the school.",
-          "context": "Introducing himself immediately after being freed in the Lower Undead Burg"
+          "context": "Introducing himself immediately after being freed in the Lower Undead Burg",
+          "record_id": "ds1_griggs_of_vinheim"
         },
         {
           "speaker": "Griggs of Vinheim",
           "game": "Dark Souls",
           "quote": "I have my sorcery. And I will be more cautious next time.",
-          "context": "Reassuring his rescuer before departing Lower Undead Burg for Firelink Shrine"
+          "context": "Reassuring his rescuer before departing Lower Undead Burg for Firelink Shrine",
+          "record_id": "ds1_griggs_of_vinheim"
         },
         {
           "speaker": "Hush",
           "game": "Dark Souls",
           "quote": "Effectively, Vinheim is controlled by the Dragon School, and it is no wonder that the town has its share of dark secrets.",
-          "context": "Item description linking acoustic stealth magic to Vinheim's covert sorcerers"
+          "context": "Item description linking acoustic stealth magic to Vinheim's covert sorcerers",
+          "record_id": "ds1_magic_3510"
         }
       ]
     },
@@ -2223,19 +2313,22 @@
           "speaker": "Laurentius of the Great Swamp",
           "game": "Dark Souls",
           "quote": "I would have been her supper without you.",
-          "context": "Expressing relief immediately after being rolled free from the Depths Butcher's barrel"
+          "context": "Expressing relief immediately after being rolled free from the Depths Butcher's barrel",
+          "record_id": "ds1_laurentius_of_the_great_swamp"
         },
         {
           "speaker": "Laurentius of the Great Swamp",
           "game": "Dark Souls",
           "quote": "I am Laurentius, of the Great Swamp. I will not forget my debt to you.",
-          "context": "Pledging lifelong gratitude before departing the Depths for Firelink Shrine"
+          "context": "Pledging lifelong gratitude before departing the Depths for Firelink Shrine",
+          "record_id": "ds1_laurentius_of_the_great_swamp"
         },
         {
           "speaker": "Pyromancy Flame",
           "game": "Dark Souls",
           "quote": "For the pyromancer, a flame is a precious thing indeed, to be nurtured, often for an entire lifetime. When the flame is shared, it creates an eternal bond between the parties.",
-          "context": "Item description explaining the sacred bond Laurentius forms with his pupil"
+          "context": "Item description explaining the sacred bond Laurentius forms with his pupil",
+          "record_id": "ds1_weapon_1332000"
         }
       ]
     },
@@ -2290,19 +2383,22 @@
           "speaker": "Quelana of Izalith",
           "game": "Dark Souls",
           "quote": "I am not often revealed to walkers of flesh. You have a gift.",
-          "context": "Greeting an Undead attuned enough in pyromancy to perceive her in Blighttown Swamp"
+          "context": "Greeting an Undead attuned enough in pyromancy to perceive her in Blighttown Swamp",
+          "record_id": "ds1_quelana_of_izalith"
         },
         {
           "speaker": "Quelana of Izalith",
           "game": "Dark Souls",
           "quote": "But to pursue my pyromancy, you must give something up.",
-          "context": "Testing a prospective pupil's resolve before imparting primal fire arts"
+          "context": "Testing a prospective pupil's resolve before imparting primal fire arts",
+          "record_id": "ds1_quelana_of_izalith"
         },
         {
           "speaker": "Fire Tempest",
           "game": "Dark Souls",
           "quote": "The tempestuous raging flames resemble those summoned by the Daughters of Chaos when they challenged the ancient dragons and scorched the very earth.",
-          "context": "Item description recalling the Daughters of Chaos during the ancient dragon war"
+          "context": "Item description recalling the Daughters of Chaos during the ancient dragon war",
+          "record_id": "ds1_magic_4040"
         }
       ]
     },
@@ -2357,19 +2453,22 @@
           "speaker": "Eingyi",
           "game": "Dark Souls",
           "quote": "...Hmph. But you have no eggs? Bah, no matter. Go along and have audience with Our Fair Lady.",
-          "context": "Reluctantly admitting a newly arrived servant into the Daughter of Chaos chamber"
+          "context": "Reluctantly admitting a newly arrived servant into the Daughter of Chaos chamber",
+          "record_id": "ds1_eingyi"
         },
         {
           "speaker": "Eingyi",
           "game": "Dark Souls",
           "quote": "If you try anything funny with the Fair Lady, there will be hell to pay.",
-          "context": "Warning an Undead wearing the Old Witch's Ring who can understand the Fair Lady's speech"
+          "context": "Warning an Undead wearing the Old Witch's Ring who can understand the Fair Lady's speech",
+          "record_id": "ds1_eingyi"
         },
         {
           "speaker": "Toxic Mist",
           "game": "Dark Souls",
           "quote": "Why was Eingyi driven from the Great Swamp? One only need cast this pyromancy, a perverse diversion from the art of fire, to find out.",
-          "context": "Item description explaining the heresy that forced Eingyi into exile"
+          "context": "Item description explaining the heresy that forced Eingyi into exile",
+          "record_id": "ds1_magic_4210"
         }
       ]
     },
@@ -2424,13 +2523,15 @@
           "speaker": "Orange Charred Ring",
           "game": "Dark Souls",
           "quote": "Since his sores were inflamed by lava from birth, his witch sisters gave him this special ring. But fool that he is, he readily dropped it, and from that spot, a terrible centipede demon was born.",
-          "context": "Item description recounting Ceaseless Discharge's lifelong torment and lost charm"
+          "context": "Item description recounting Ceaseless Discharge's lifelong torment and lost charm",
+          "record_id": "ds1_ring_139"
         },
         {
           "speaker": "Gold-Hemmed Black Skirt",
           "game": "Dark Souls",
           "quote": "Worn by the witch Quelana of Izalith, founder of pyromancy and one of the Daughters of Chaos.",
-          "context": "Item description of the ancient sisterly vestments guarded on the Demon Ruins altar"
+          "context": "Item description of the ancient sisterly vestments guarded on the Demon Ruins altar",
+          "record_id": "ds1_armor_463000"
         }
       ]
     },
@@ -2483,19 +2584,22 @@
           "speaker": "Orange Charred Ring",
           "game": "Dark Souls",
           "quote": "An orange ring enchanted by a witch. Reduces lava damage.",
-          "context": "Item description of the witch-enchanted ring reclaimed from the Centipede Demon"
+          "context": "Item description of the witch-enchanted ring reclaimed from the Centipede Demon",
+          "record_id": "ds1_ring_139"
         },
         {
           "speaker": "Orange Charred Ring",
           "game": "Dark Souls",
           "quote": "But fool that he is, he readily dropped it, and from that spot, a terrible centipede demon was born.",
-          "context": "Item description recording the Centipede Demon's birth from Ceaseless Discharge's lost ring"
+          "context": "Item description recording the Centipede Demon's birth from Ceaseless Discharge's lost ring",
+          "record_id": "ds1_ring_139"
         },
         {
           "speaker": "Chaos Flame Ember",
           "game": "Dark Souls",
           "quote": "Chaos Flame Ember is an art of the lost city of Izalith. Handled only by blacksmiths knowledgeable in ancient methods.",
-          "context": "Item description detailing the ancient Chaos metallurgy of the surrounding Demon Ruins"
+          "context": "Item description detailing the ancient Chaos metallurgy of the surrounding Demon Ruins",
+          "record_id": "ds1_goods_813"
         }
       ]
     },
@@ -2549,19 +2653,22 @@
           "speaker": "Demon's Catalyst",
           "game": "Dark Souls",
           "quote": "The Demon Firesage was the first demon, and the last master of the original fire arts, before the Witch of Izalith was engulfed by Chaos, creating pyromancy.",
-          "context": "Item description identifying the Firesage's primordial station in Izalith's history"
+          "context": "Item description identifying the Firesage's primordial station in Izalith's history",
+          "record_id": "ds1_weapon_1307000"
         },
         {
           "speaker": "Izalith Catalyst",
           "game": "Dark Souls",
           "quote": "Before the birth of pyromancy, their wands were mediums for sorcery, but knowledge of this flame sorcery has long since vanished.",
-          "context": "Item description contrasting lost Izalith flame sorcery with modern pyromancy"
+          "context": "Item description contrasting lost Izalith flame sorcery with modern pyromancy",
+          "record_id": "ds1_weapon_1308000"
         },
         {
           "speaker": "Large Flame Ember",
           "game": "Dark Souls",
           "quote": "Large flame ember used in ancient rites. Handled only by blacksmiths knowledgeable in ancient methods.",
-          "context": "Item description of the liturgical Izalith ember guarded outside the Firesage's hall"
+          "context": "Item description of the liturgical Izalith ember guarded outside the Firesage's hall",
+          "record_id": "ds1_goods_812"
         }
       ]
     },
@@ -2617,19 +2724,22 @@
           "speaker": "Demon's Great Hammer",
           "game": "Dark Souls",
           "quote": "Demon weapon built from the stone archtrees. Used by lesser demons at North Undead Asylum.",
-          "context": "Item description of the archtree stone bludgeons wielded by the Asylum's twin demon wardens"
+          "context": "Item description of the archtree stone bludgeons wielded by the Asylum's twin demon wardens",
+          "record_id": "ds1_weapon_852000"
         },
         {
           "speaker": "Big Pilgrim's Key",
           "game": "Dark Souls",
           "quote": "Big key belonging to a chosen Undead pilgrim. But this Chosen Undead knows not what this pilgrimage has in store.",
-          "context": "Item description of the main hall key yielded by the Asylum Demon"
+          "context": "Item description of the main hall key yielded by the Asylum Demon",
+          "record_id": "ds1_goods_2011"
         },
         {
           "speaker": "Peculiar Doll",
           "game": "Dark Souls",
           "quote": "There once was an abomination who had no place in this world. She clutched this doll tightly, and eventually was drawn into a cold and lonely painted world.",
-          "context": "Item description of the doll guarded inside the Asylum upon the Chosen Undead's return"
+          "context": "Item description of the doll guarded inside the Asylum upon the Chosen Undead's return",
+          "record_id": "ds1_goods_384"
         }
       ]
     },
@@ -2686,19 +2796,22 @@
           "speaker": "Demon's Greataxe",
           "game": "Dark Souls",
           "quote": "Carved from the bones of fellow demons. Wielded by the lesser Taurus demons.",
-          "context": "Item description detailing the cannibalistic bone weaponry of the Taurus Demon caste"
+          "context": "Item description detailing the cannibalistic bone weaponry of the Taurus Demon caste",
+          "record_id": "ds1_weapon_751000"
         },
         {
           "speaker": "Basement Key",
           "game": "Dark Souls",
           "quote": "The lower Undead Burg is a treacherous place. Do not turn your back on the wily thieves, or the wild dogs who serve the Capra Demon.",
-          "context": "Item description warning of the hounds allied with the Lower Burg's Capra Demon"
+          "context": "Item description warning of the hounds allied with the Lower Burg's Capra Demon",
+          "record_id": "ds1_goods_2001"
         },
         {
           "speaker": "Key to Depths",
           "game": "Dark Souls",
           "quote": "Those banished from the Undead Burg eke out their existence in the Depths, a damp lair with no trace of sunlight.",
-          "context": "Item description of the sewer prison key held by the Capra Demon"
+          "context": "Item description of the sewer prison key held by the Capra Demon",
+          "record_id": "ds1_goods_2014"
         }
       ]
     },
@@ -2752,19 +2865,22 @@
           "speaker": "Smough's Hammer",
           "game": "Dark Souls",
           "quote": "Smough loved his work, and ground the bones of his victims into his own feed, ruining his hopes of being ranked with the Four Knights.",
-          "context": "Item description exposing the cannibalism that barred Smough from Gwyn's Four Knights"
+          "context": "Item description exposing the cannibalism that barred Smough from Gwyn's Four Knights",
+          "record_id": "ds1_weapon_856000"
         },
         {
           "speaker": "Soul of Smough",
           "game": "Dark Souls",
           "quote": "Use the soul of this eerily gleeful executioner to acquire a huge amount of souls, or to create a unique weapon.",
-          "context": "Item description characterizing Smough's sadistic delight in his office"
+          "context": "Item description characterizing Smough's sadistic delight in his office",
+          "record_id": "ds1_goods_706"
         },
         {
           "speaker": "Smough's Helm",
           "game": "Dark Souls",
           "quote": "Helm of Smough, the Executioner, protector of the cathedral at the forsaken city of Anor Londo. It offers extremely high defense and can be worn by humans, but not without great difficulty.",
-          "context": "Item description of Smough's massive gilded executioner helm"
+          "context": "Item description of Smough's massive gilded executioner helm",
+          "record_id": "ds1_armor_80000"
         }
       ]
     },
@@ -2819,19 +2935,22 @@
           "speaker": "Crossbreed Priscilla",
           "game": "Dark Souls",
           "quote": "This land is peaceful, its inhabitants kind, but thou dost not belong.",
-          "context": "Urging the trespassing Undead to depart the Painted World of Ariamis peacefully"
+          "context": "Urging the trespassing Undead to depart the Painted World of Ariamis peacefully",
+          "record_id": "ds1_crossbreed_priscilla"
         },
         {
           "speaker": "Crossbreed Priscilla",
           "game": "Dark Souls",
           "quote": "Didst thou not see why Ariamis created this world?",
-          "context": "Reproaching a hostile challenger upon defeating them atop the painted bastion"
+          "context": "Reproaching a hostile challenger upon defeating them atop the painted bastion",
+          "record_id": "ds1_crossbreed_priscilla"
         },
         {
           "speaker": "Lifehunt Scythe",
           "game": "Dark Souls",
           "quote": "Even the Gods feared Priscilla's lifehunt ability, and in the hands of a mortal, its power will turn upon its wielder.",
-          "context": "Item description explaining why Anor Londo's deities sealed Priscilla away"
+          "context": "Item description explaining why Anor Londo's deities sealed Priscilla away",
+          "record_id": "ds1_weapon_1151000"
         }
       ]
     },
@@ -2888,19 +3007,22 @@
           "speaker": "Lord's Blade Ciaran",
           "game": "Dark Souls",
           "quote": "He was a dear friend. I wish to pay proper respect, with that soul.",
-          "context": "Asking the victor in the Oolacile Coliseum to entrust her with the Soul of Artorias"
+          "context": "Asking the victor in the Oolacile Coliseum to entrust her with the Soul of Artorias",
+          "record_id": "ds1_lords_blade_ciaran"
         },
         {
           "speaker": "Lord's Blade Ciaran",
           "game": "Dark Souls",
           "quote": "...I must not be presumptuous. Artorias would not have approved.",
-          "context": "Restraining her grief with quiet dignity if the Chosen Undead declines to part with Artorias's soul"
+          "context": "Restraining her grief with quiet dignity if the Chosen Undead declines to part with Artorias's soul",
+          "record_id": "ds1_lords_blade_ciaran"
         },
         {
           "speaker": "Dark Silver Tracer",
           "game": "Dark Souls",
           "quote": "The victim is first distracted by dazzling streaks of the Gold Tracer, then stung by the vicious poison of this dagger.",
-          "context": "Item description detailing Ciaran's two-handed assassination choreography"
+          "context": "Item description detailing Ciaran's two-handed assassination choreography",
+          "record_id": "ds1_weapon_9011000"
         }
       ]
     },
@@ -2957,19 +3079,22 @@
           "speaker": "Hawkeye Gough",
           "game": "Dark Souls",
           "quote": "An old friend he was, and thanks to thee... He left this world with honour intact.",
-          "context": "Thanking the Chosen Undead for putting the Abyss-corrupted Knight Artorias to merciful rest"
+          "context": "Thanking the Chosen Undead for putting the Abyss-corrupted Knight Artorias to merciful rest",
+          "record_id": "ds1_hawkeye_gough"
         },
         {
           "speaker": "Gough's Helm",
           "game": "Dark Souls",
           "quote": "A helm crafted especially for the honorable Hawkeye Gough, only the eye holes were packed with tree resin by those who dismissed Gough as a brutish giant.",
-          "context": "Item description exposing the prejudice behind Gough's apparent blindness"
+          "context": "Item description exposing the prejudice behind Gough's apparent blindness",
+          "record_id": "ds1_armor_680000"
         },
         {
           "speaker": "Hello Carving",
           "game": "Dark Souls",
           "quote": "Head carved of archtrees by Gough in his imprisonment. Gough imparts an emotion to each and every completed carving, which helps him achieve personal enlightenment.",
-          "context": "Item description of the talking archtree heads whittled by Gough in his watchtower"
+          "context": "Item description of the talking archtree heads whittled by Gough in his watchtower",
+          "record_id": "ds1_goods_510"
         }
       ]
     },
@@ -3023,19 +3148,22 @@
           "speaker": "Hawkeye Gough",
           "game": "Dark Souls",
           "quote": "And I see that the great black dragon Kalameet is dusted by thine hand. Wondrously played. Lord Gwyn's blessing upon thee.",
-          "context": "Saluting the Chosen Undead upon learning that Kalameet has finally been slain"
+          "context": "Saluting the Chosen Undead upon learning that Kalameet has finally been slain",
+          "record_id": "ds1_hawkeye_gough"
         },
         {
           "speaker": "Calamity Ring",
           "game": "Dark Souls",
           "quote": "A ring enchanted by the orange eye of Kalameet, the bringer of calamity. Doubles damage received by its wearer.",
-          "context": "Item description of the cursed ring imbued with Kalameet's baleful orange eye"
+          "context": "Item description of the cursed ring imbued with Kalameet's baleful orange eye",
+          "record_id": "ds1_ring_150"
         },
         {
           "speaker": "Obsidian Greatsword",
           "game": "Dark Souls",
           "quote": "This greatsword, one of the rare dragon weapons, is formed by the tail of the one-eyed black dragon Kalameet, the last of the ancient dragons.",
-          "context": "Item description of the mystical dragon weapon severed from Kalameet's tail"
+          "context": "Item description of the mystical dragon weapon severed from Kalameet's tail",
+          "record_id": "ds1_weapon_9020000"
         }
       ]
     },
@@ -3093,19 +3221,22 @@
           "speaker": "Dusk of Oolacile",
           "game": "Dark Souls",
           "quote": "I cometh from an age long before thine... I can not stay here for long.",
-          "context": "Speaking upon emerging from the Amber Crystal Golem in present-day Darkroot Basin"
+          "context": "Speaking upon emerging from the Amber Crystal Golem in present-day Darkroot Basin",
+          "record_id": "ds1_dusk_of_oolacile"
         },
         {
           "speaker": "Dusk of Oolacile",
           "game": "Dark Souls",
           "quote": "My home, Oolacile, is the home of ancient sorceries. My hope is to pass this profound knowledge to thee, with thine approval.",
-          "context": "Offering to engrave her temporal summon signature along the Darkroot lakeshore"
+          "context": "Offering to engrave her temporal summon signature along the Darkroot lakeshore",
+          "record_id": "ds1_dusk_of_oolacile"
         },
         {
           "speaker": "Cast Light",
           "game": "Dark Souls",
           "quote": "This light-producing sorcery is elementary but nonetheless demonstrates the achievements in mysticism of Oolacile. Such magic has not been developed even in Vinheim.",
-          "context": "Item description contrasting Oolacile's benign mysticism with the Vinheim Dragon School"
+          "context": "Item description contrasting Oolacile's benign mysticism with the Vinheim Dragon School",
+          "record_id": "ds1_magic_3500"
         }
       ]
     },
@@ -3160,19 +3291,22 @@
           "speaker": "Elizabeth of Oolacile",
           "game": "Dark Souls",
           "quote": "From what far-away age hast thou come? Thy scent is very human, indeed.",
-          "context": "Discerning the Chosen Undead's future origin upon arrival at Oolacile Sanctuary"
+          "context": "Discerning the Chosen Undead's future origin upon arrival at Oolacile Sanctuary",
+          "record_id": "ds1_elizabeth_of_oolacile"
         },
         {
           "speaker": "Elizabeth of Oolacile",
           "game": "Dark Souls",
           "quote": "But Princess Dusk is here no longer... ...snatched away by that horrifying primeval human.",
-          "context": "Explaining Manus's abduction of Princess Dusk and pleading for a second rescue"
+          "context": "Explaining Manus's abduction of Princess Dusk and pleading for a second rescue",
+          "record_id": "ds1_elizabeth_of_oolacile"
         },
         {
           "speaker": "Elizabeth's Mushroom",
           "game": "Dark Souls",
           "quote": "Eating this mushroom invigorates the flesh, and greatly restores HP for a limited duration. Its dramatic effect can make the difference between a warrior's life and death.",
-          "context": "Item description of the potent restorative fungi gifted by Elizabeth"
+          "context": "Item description of the potent restorative fungi gifted by Elizabeth",
+          "record_id": "ds1_goods_230"
         }
       ]
     },
@@ -3226,20 +3360,23 @@
         {
           "speaker": "Marvelous Chester",
           "game": "Dark Souls",
-          "quote": "Snatched by a shadowy limb, and dragged off to the past? Yes, of course. Exactly what happened to me.",
-          "context": "Recognizing a fellow time-displaced traveler beside the Royal Wood bridge"
+          "quote": "Snatched by a shadowy limb, and dragged off to the past?",
+          "context": "Recognizing a fellow time-displaced traveler beside the Royal Wood bridge",
+          "record_id": "ds1_marvelous_chester"
         },
         {
           "speaker": "Marvelous Chester",
           "game": "Dark Souls",
           "quote": "Did you happen across Knight Artorias? The legendary Abysswalker, from the old tales.",
-          "context": "Revealing that Knight Artorias belongs to ancient legend in Chester's own native era"
+          "context": "Revealing that Knight Artorias belongs to ancient legend in Chester's own native era",
+          "record_id": "ds1_marvelous_chester"
         },
         {
           "speaker": "Snickering Top Hat",
           "game": "Dark Souls",
           "quote": "The wearer of this top hat cracks a dubious, permanent grin. The Curse of Chester!",
-          "context": "Item description of Chester's signature grinning headgear"
+          "context": "Item description of Chester's signature grinning headgear",
+          "record_id": "ds1_armor_700000"
         }
       ]
     },
@@ -3297,19 +3434,22 @@
           "speaker": "Cleansing Greatshield",
           "game": "Dark Souls",
           "quote": "Artorias, deeply scarred by the Abyss, used this to form a barrier to protect his compatriot Sif. Although this drained the shield, its magic defense remains high.",
-          "context": "Item description recounting Artorias's final act of sacrifice to save young Sif in the Abyss"
+          "context": "Item description recounting Artorias's final act of sacrifice to save young Sif in the Abyss",
+          "record_id": "ds1_weapon_9014000"
         },
         {
           "speaker": "Soul of Sif",
           "game": "Dark Souls",
           "quote": "Use the soul of Sif, who inherited the divine knightsword, to acquire a huge amount of souls, or to create a unique weapon.",
-          "context": "Item description of the Great Grey Wolf's soul and his bond to Artorias's blade"
+          "context": "Item description of the Great Grey Wolf's soul and his bond to Artorias's blade",
+          "record_id": "ds1_goods_701"
         },
         {
           "speaker": "Cat Covenant Ring",
           "game": "Dark Souls",
           "quote": "The white cat Alvina speaks a human tongue and has lived since the early Age of Fire. Alvina was a trusted friend of Knight Artorias and the Great Wolf Sif.",
-          "context": "Item description attesting the ancient bond uniting Artorias, Sif, and Alvina"
+          "context": "Item description attesting the ancient bond uniting Artorias, Sif, and Alvina",
+          "record_id": "ds1_ring_103"
         }
       ]
     },
@@ -3364,19 +3504,22 @@
           "speaker": "Alvina of the Darkroot Wood",
           "game": "Dark Souls",
           "quote": "The legend of Artorias art none but a fabrication.",
-          "context": "Warning a newly arrived Undead away from Artorias's grave in Darkroot Garden"
+          "context": "Warning a newly arrived Undead away from Artorias's grave in Darkroot Garden",
+          "record_id": "ds1_alvina_of_the_darkroot_wood"
         },
         {
           "speaker": "Alvina of the Darkroot Wood",
           "game": "Dark Souls",
           "quote": "I command a clan of hunters who track down defilers of the forest graves. What dost thou say? Wilt thou not join us?",
-          "context": "Inviting an Undead who respects her warning to join the Forest Hunter covenant"
+          "context": "Inviting an Undead who respects her warning to join the Forest Hunter covenant",
+          "record_id": "ds1_alvina_of_the_darkroot_wood"
         },
         {
           "speaker": "Cat Covenant Ring",
           "game": "Dark Souls",
           "quote": "The white cat Alvina speaks a human tongue and has lived since the early Age of Fire. Alvina was a trusted friend of Knight Artorias and the Great Wolf Sif.",
-          "context": "Item description chronicling Alvina's primordial lifespan and companionship"
+          "context": "Item description chronicling Alvina's primordial lifespan and companionship",
+          "record_id": "ds1_ring_103"
         }
       ]
     },
@@ -3435,19 +3578,22 @@
           "speaker": "Shiva of the East",
           "game": "Dark Souls",
           "quote": "Fight and hunt as you like. Whoever's fastest gets the prey. That's the way we do it.",
-          "context": "Instructing a newly sworn recruit in the unwritten code of the Forest Hunters"
+          "context": "Instructing a newly sworn recruit in the unwritten code of the Forest Hunters",
+          "record_id": "ds1_shiva_of_the_east"
         },
         {
           "speaker": "Shiva of the East",
           "game": "Dark Souls",
           "quote": "Only...Don't forget what Alvina said. Traitors aren't given a second chance, for any reason.",
-          "context": "Delivering a cold warning against covenant betrayal outside Alvina's keep"
+          "context": "Delivering a cold warning against covenant betrayal outside Alvina's keep",
+          "record_id": "ds1_shiva_of_the_east"
         },
         {
           "speaker": "Iron Round Shield",
           "game": "Dark Souls",
           "quote": "A famous specimen from Shiva's collection, but none who have faced it have lived to tell the tale.",
-          "context": "Item description hinting at Shiva's lethal history as an obsessive arms collector"
+          "context": "Item description hinting at Shiva's lethal history as an obsessive arms collector",
+          "record_id": "ds1_weapon_1461000"
         }
       ]
     },
@@ -3504,19 +3650,22 @@
           "speaker": "Oswald of Carim",
           "game": "Dark Souls",
           "quote": "Cometh thou to confess? Or to accuse? For indeed all sin is my domain.",
-          "context": "Welcoming an Undead pilgrim at the base of the Undead Parish Bell Tower"
+          "context": "Welcoming an Undead pilgrim at the base of the Undead Parish Bell Tower",
+          "record_id": "ds1_oswald_of_carim"
         },
         {
           "speaker": "Oswald of Carim",
           "game": "Dark Souls",
           "quote": "Hast thou acquaintance with Petrus of Thorolund? I wager you two hath likely found much in common. For is he not too drenched in sin...",
-          "context": "Exposing Petrus of Thorolund's hidden guilt with a knowing laugh"
+          "context": "Exposing Petrus of Thorolund's hidden guilt with a knowing laugh",
+          "record_id": "ds1_oswald_of_carim"
         },
         {
           "speaker": "Velka's Rapier",
           "game": "Dark Souls",
           "quote": "It is no mere symbol to be sure; the Pardoner is an inhuman swordsman, and wields this enchanted blade with special sword technique.",
-          "context": "Item description attesting Oswald's formidable Carim swordsmanship"
+          "context": "Item description attesting Oswald's formidable Carim swordsmanship",
+          "record_id": "ds1_weapon_603000"
         }
       ]
     },
@@ -3571,19 +3720,22 @@
           "speaker": "Knight Lautrec of Carim",
           "game": "Dark Souls",
           "quote": "I am free. Now I can get back to work...",
-          "context": "Spoken upon being released from his cell in the Undead Parish belfry"
+          "context": "Spoken upon being released from his cell in the Undead Parish belfry",
+          "record_id": "ds1_knight_lautrec_of_carim"
         },
         {
           "speaker": "Helm of Favor",
           "game": "Dark Souls",
           "quote": "During his solitude, he forsook everything, for he believed in the goddess's love for him.",
-          "context": "Item description illuminating Lautrec's fanatical devotion to the goddess Fina"
+          "context": "Item description illuminating Lautrec's fanatical devotion to the goddess Fina",
+          "record_id": "ds1_armor_100000"
         },
         {
           "speaker": "Black Eye Orb",
           "game": "Dark Souls",
           "quote": "Invade the world of the murderer of a Fire Keeper, to defeat the perpetrator and reclaim the soul of the Fire Keeper.",
-          "context": "Item description of the orb recovered from Anastacia of Astora's corpse"
+          "context": "Item description of the orb recovered from Anastacia of Astora's corpse",
+          "record_id": "ds1_goods_115"
         }
       ]
     },
@@ -3635,19 +3787,22 @@
           "speaker": "Anastacia of Astora",
           "game": "Dark Souls",
           "quote": "...I am impure, my tongue never intended for restoration.",
-          "context": "Spoken reluctantly when conversing with Anastacia after returning her Fire Keeper Soul"
+          "context": "Spoken reluctantly when conversing with Anastacia after returning her Fire Keeper Soul",
+          "record_id": "ds1_anastacia_of_astora"
         },
         {
           "speaker": "Anastacia of Astora",
           "game": "Dark Souls",
           "quote": "...Finally, the curse of the Undead will be lifted, and I can die human.",
-          "context": "Spoken after the Chosen Undead places the Lordvessel for Kingseeker Frampt"
+          "context": "Spoken after the Chosen Undead places the Lordvessel for Kingseeker Frampt",
+          "record_id": "ds1_anastacia_of_astora"
         },
         {
           "speaker": "Blood-Stained Skirt",
           "game": "Dark Souls",
           "quote": "It is thought to have once been the white skirt of a maiden, but its true origin is lost in patches of blood. Perhaps its former wearer was maimed to prevent escape?",
-          "context": "Item description of the bloodied garment found in Anastacia's cell"
+          "context": "Item description of the bloodied garment found in Anastacia's cell",
+          "record_id": "ds1_armor_403000"
         }
       ]
     },
@@ -3701,19 +3856,22 @@
           "speaker": "Darkmoon Knightess",
           "game": "Dark Souls",
           "quote": "Welcome to the lost city of Anor Londo, chosen Undead.",
-          "context": "First greeting upon arriving at the entrance plaza bonfire of Anor Londo"
+          "context": "First greeting upon arriving at the entrance plaza bonfire of Anor Londo",
+          "record_id": "ds1_darkmoon_knightess"
         },
         {
           "speaker": "Darkmoon Knightess",
           "game": "Dark Souls",
           "quote": "If you are the chosen one, a revelation shall visit thee.",
-          "context": "Spoken while directing the Chosen Undead toward Lord Gwyn's keep"
+          "context": "Spoken while directing the Chosen Undead toward Lord Gwyn's keep",
+          "record_id": "ds1_darkmoon_knightess"
         },
         {
           "speaker": "Brass Armor",
           "game": "Dark Souls",
           "quote": "After becoming Undead, she visited the Dark Sun Gwyndolin at the Mausoleum of the Spiral Depths, became a Blade of the Darkmoon, and assumed the flame-keeping duty.",
-          "context": "Item description chronicling her induction under Gwyndolin"
+          "context": "Item description chronicling her induction under Gwyndolin",
+          "record_id": "ds1_armor_451000"
         }
       ]
     },
@@ -3765,19 +3923,22 @@
           "speaker": "Petrus of Thorolund",
           "game": "Dark Souls",
           "quote": "I am Petrus of Thorolund. Have you business with us?",
-          "context": "Initial guarded greeting inside the ruined abbey of Firelink Shrine"
+          "context": "Initial guarded greeting inside the ruined abbey of Firelink Shrine",
+          "record_id": "ds1_petrus_of_thorolund"
         },
         {
           "speaker": "Petrus of Thorolund",
           "game": "Dark Souls",
           "quote": "Here, take this. As a token of peace.",
-          "context": "Spoken when gifting a Copper Coin of Old Man McLoyf to disarm suspicion"
+          "context": "Spoken when gifting a Copper Coin of Old Man McLoyf to disarm suspicion",
+          "record_id": "ds1_petrus_of_thorolund"
         },
         {
           "speaker": "Thorolund Talisman",
           "game": "Dark Souls",
           "quote": "Medium for casting miracles of the Gods. This talisman is only granted to high-ranking Thorolund clerics.",
-          "context": "Item description exposing how Petrus casts miracles through rank rather than deep personal faith"
+          "context": "Item description exposing how Petrus casts miracles through rank rather than deep personal faith",
+          "record_id": "ds1_weapon_1362000"
         }
       ]
     },
@@ -3834,19 +3995,22 @@
           "speaker": "Reah of Thorolund",
           "game": "Dark Souls",
           "quote": "Then we've no time to fraternize. I have my mission, and you no doubt have yours.",
-          "context": "Brisk aristocratic dismissal when first spoken to at Firelink Shrine"
+          "context": "Brisk aristocratic dismissal when first spoken to at Firelink Shrine",
+          "record_id": "ds1_reah_of_thorolund"
         },
         {
           "speaker": "Reah of Thorolund",
           "game": "Dark Souls",
           "quote": "They were once brave knights...my former escorts.",
-          "context": "Lamenting Vince and Nico after they go Hollow in the Tomb of the Giants pit"
+          "context": "Lamenting Vince and Nico after they go Hollow in the Tomb of the Giants pit",
+          "record_id": "ds1_reah_of_thorolund"
         },
         {
           "speaker": "Reah of Thorolund",
           "game": "Dark Souls",
           "quote": "It pains me to think of the trouble my failings have caused.",
-          "context": "Humbled gratitude after the Chosen Undead puts Hollowed Vince and Nico to rest"
+          "context": "Humbled gratitude after the Chosen Undead puts Hollowed Vince and Nico to rest",
+          "record_id": "ds1_reah_of_thorolund"
         }
       ]
     },
@@ -3900,19 +4064,22 @@
           "speaker": "Vince of Thorolund",
           "game": "Dark Souls",
           "quote": "We accompany M'lady on her righteous mission.",
-          "context": "Explaining his and Nico's duty as bodyguards to Maiden Reah at Firelink Shrine"
+          "context": "Explaining his and Nico's duty as bodyguards to Maiden Reah at Firelink Shrine",
+          "record_id": "ds1_vince_of_thorolund"
         },
         {
           "speaker": "Vince of Thorolund",
           "game": "Dark Souls",
           "quote": "It is quite a chore, but I'm stuck with her, and Nico, too.",
-          "context": "Affectionately grumbling about his lifelong obligation to Reah and Nico"
+          "context": "Affectionately grumbling about his lifelong obligation to Reah and Nico",
+          "record_id": "ds1_vince_of_thorolund"
         },
         {
           "speaker": "Cleric Armor",
           "game": "Dark Souls",
           "quote": "Armor worn by the warrior clerics of the Way of White, who are famous for being unyielding in battle.",
-          "context": "Item description of the bulky plate worn by Vince and Nico"
+          "context": "Item description of the bulky plate worn by Vince and Nico",
+          "record_id": "ds1_armor_181000"
         }
       ]
     },
@@ -3964,19 +4131,22 @@
           "speaker": "Oscar, Knight of Astora",
           "game": "Dark Souls",
           "quote": "...Regrettably, I have failed in my mission... ...But perhaps you can keep the torch lit...",
-          "context": "Entrusting his unfinished pilgrimage to the Chosen Undead in the Northern Undead Asylum"
+          "context": "Entrusting his unfinished pilgrimage to the Chosen Undead in the Northern Undead Asylum",
+          "record_id": "ds1_oscar_of_astora"
         },
         {
           "speaker": "Oscar, Knight of Astora",
           "game": "Dark Souls",
           "quote": "...Thou who art Undead, art chosen...",
-          "context": "Reciting the ancient family saying of his house in Astora before his death"
+          "context": "Reciting the ancient family saying of his house in Astora before his death",
+          "record_id": "ds1_oscar_of_astora"
         },
         {
           "speaker": "Elite Knight Armor",
           "game": "Dark Souls",
           "quote": "Although he was loath to give up on his Undead mission, he perished at the Undead Asylum, and went Hollow.",
-          "context": "Item description memorializing Oscar's failed pilgrimage at the Asylum"
+          "context": "Item description memorializing Oscar's failed pilgrimage at the Asylum",
+          "record_id": "ds1_armor_351000"
         }
       ]
     },
@@ -4025,22 +4195,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Crestfallen Warrior (Firelink Shrine)",
+          "speaker": "Crestfallen Warrior",
           "game": "Dark Souls",
           "quote": "Let me guess. Fate of the Undead, right? Well, you're not the first.",
-          "context": "Mocking the newly arrived Chosen Undead beside the Firelink Shrine bonfire"
+          "context": "Mocking the newly arrived Chosen Undead beside the Firelink Shrine bonfire",
+          "record_id": "ds1_crestfallen_warrior"
         },
         {
-          "speaker": "Crestfallen Warrior (Firelink Shrine)",
+          "speaker": "Crestfallen Warrior",
           "game": "Dark Souls",
           "quote": "One's up above, in the Undead Church. The other is far, far below, in the ruins at the base of Blighttown.",
-          "context": "Revealing the true locations of the two Bells of Awakening"
+          "context": "Revealing the true locations of the two Bells of Awakening",
+          "record_id": "ds1_crestfallen_warrior"
         },
         {
-          "speaker": "Crestfallen Warrior (Firelink Shrine)",
+          "speaker": "Crestfallen Warrior",
           "game": "Dark Souls",
           "quote": "But who knows, going Hollow could solve quite a bit!",
-          "context": "Foreshadowing his own collapse while remarking upon the player's Hollowed appearance"
+          "context": "Foreshadowing his own collapse while remarking upon the player's Hollowed appearance",
+          "record_id": "ds1_crestfallen_warrior"
         }
       ]
     },
@@ -4092,19 +4265,22 @@
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "Ahh, another Undead, eh? I took on Sen's Fortress alone... But I'm no different from those vile creatures... I was driven by conceit...",
-          "context": "Confessing how his solitary assault on Sen's Fortress shattered his knightly pride"
+          "context": "Confessing how his solitary assault on Sen's Fortress shattered his knightly pride",
+          "record_id": "ds1_crestfallen_merchant"
         },
         {
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "I'm finished. We're both on the brink, you see?",
-          "context": "Bitter reflection when choosing the Talk option inside his broken tower"
+          "context": "Bitter reflection when choosing the Talk option inside his broken tower",
+          "record_id": "ds1_crestfallen_merchant"
         },
         {
           "speaker": "Steel Armor",
           "game": "Dark Souls",
           "quote": "Countless Knights of Berenike, once extolled as the mightiest of mighty, became Undead and ventured to Lordran. But their journey was for naught, as they went Hollow, and became a threat to all Undead.",
-          "context": "Item description chronicling the doom of the Crestfallen Merchant's knightly order"
+          "context": "Item description chronicling the doom of the Crestfallen Merchant's knightly order",
+          "record_id": "ds1_armor_491000"
         }
       ]
     },
@@ -4156,19 +4332,22 @@
           "speaker": "Domhnall of Zena",
           "game": "Dark Souls",
           "quote": "Aye, siwmae. And good day to you. I'm Domhnall of Zena.",
-          "context": "Friendly introduction beside the Blighttown sluice gate in the Depths"
+          "context": "Friendly introduction beside the Blighttown sluice gate in the Depths",
+          "record_id": "ds1_domhnall_of_zena"
         },
         {
           "speaker": "Domhnall of Zena",
           "game": "Dark Souls",
           "quote": "I adore trinkets and oddities, so I trade for them.",
-          "context": "Explaining the antiquarian passion that sustains him across Lordran"
+          "context": "Explaining the antiquarian passion that sustains him across Lordran",
+          "record_id": "ds1_domhnall_of_zena"
         },
         {
           "speaker": "Helm of the Wise",
           "game": "Dark Souls",
           "quote": "A strange helm from the ancient land of Zena, birthplace of the curious dealer Domhnall. The two horns are believed to symbolize wisdom.",
-          "context": "Item description detailing the cultural symbolism of Domhnall's Zena regalia"
+          "context": "Item description detailing the cultural symbolism of Domhnall's Zena regalia",
+          "record_id": "ds1_armor_110000"
         }
       ]
     },
@@ -4221,19 +4400,22 @@
           "speaker": "Ingward, Guardian of the Seal",
           "game": "Dark Souls",
           "quote": "The breaking of curses is the territory of deities. You must be prepared to give some of yourself.",
-          "context": "Explaining the Humanity sacrifice required to cleanse a curse atop his New Londo roof"
+          "context": "Explaining the Humanity sacrifice required to cleanse a curse atop his New Londo roof",
+          "record_id": "ds1_ingward_of_new_londo"
         },
         {
           "speaker": "Ingward, Guardian of the Seal",
           "game": "Dark Souls",
           "quote": "They were born in New Londo, and that is where they perished; the entire city was sacrificed to contain them.",
-          "context": "Recounting the tragic drowning of New Londo to seal away the Four Kings and Darkwraiths"
+          "context": "Recounting the tragic drowning of New Londo to seal away the Four Kings and Darkwraiths",
+          "record_id": "ds1_ingward_of_new_londo"
         },
         {
           "speaker": "Mask of the Sealer",
           "game": "Dark Souls",
           "quote": "It symbolizes their resolve to keep the seal shut forever and their atonement for all who were sacrificed, but two of the three forsook New Londo upon tiring of their duty.",
-          "context": "Item description contrasting Ingward's unbroken vigil against his two departed fellow Sealers"
+          "context": "Item description contrasting Ingward's unbroken vigil against his two departed fellow Sealers",
+          "record_id": "ds1_armor_140000"
         }
       ]
     },
@@ -4285,19 +4467,22 @@
           "speaker": "Bequeathed Lord Soul Shard",
           "game": "Dark Souls",
           "quote": "Lord Gwyn recognized the foresight of these four great leaders of New Londo, and granted them their ranks and the fragments of a great soul.",
-          "context": "Item description chronicling Gwyn's original investiture of the Four Kings"
+          "context": "Item description chronicling Gwyn's original investiture of the Four Kings",
+          "record_id": "ds1_goods_2502"
         },
         {
           "speaker": "Ingward, Guardian of the Seal",
           "game": "Dark Souls",
           "quote": "I watch over the Four Kings, the masters of the Darkwraiths.",
-          "context": "Ingward identifying the imprisoned sovereigns sealed beneath New Londo's floodwaters"
+          "context": "Ingward identifying the imprisoned sovereigns sealed beneath New Londo's floodwaters",
+          "record_id": "ds1_ingward_of_new_londo"
         },
         {
           "speaker": "Darksword",
           "game": "Dark Souls",
           "quote": "When the Four Kings were seduced by evil, their knights became Darkwraiths, servants of the Dark who wielded these darkswords.",
-          "context": "Item description recording the corruption of New Londo's royal court"
+          "context": "Item description recording the corruption of New Londo's royal court",
+          "record_id": "ds1_weapon_210000"
         }
       ]
     },
@@ -4350,19 +4535,22 @@
           "speaker": "Dark Hand",
           "game": "Dark Souls",
           "quote": "The Darkwraiths, incited by Kaathe, use the power of the dark soul to absorb humanity, an art shared by this weapon, which also acts as a special shield.",
-          "context": "Item description explaining the dual defensive and Lifedrain nature of the Darkwraiths' signature art"
+          "context": "Item description explaining the dual defensive and Lifedrain nature of the Darkwraiths' signature art",
+          "record_id": "ds1_weapon_904000"
         },
         {
           "speaker": "Dark Mask",
           "game": "Dark Souls",
           "quote": "Some say the skeletal mask of an ancient Darkwraith is partially fused with the flesh of its face.",
-          "context": "Item description detailing the monstrous physical corruption of New Londo's fallen knights"
+          "context": "Item description detailing the monstrous physical corruption of New Londo's fallen knights",
+          "record_id": "ds1_armor_40000"
         },
         {
           "speaker": "Red Eye Orb",
           "game": "Dark Souls",
           "quote": "The Darkwraiths of Kaathe use this orb to seek humanity and plunge further into dark. Perhaps they are more human than we?",
-          "context": "Item description questioning the boundary between Darkwraith predation and true human nature"
+          "context": "Item description questioning the boundary between Darkwraith predation and true human nature",
+          "record_id": "ds1_goods_102"
         }
       ]
     },
@@ -4412,19 +4600,22 @@
           "speaker": "Mask of the Father",
           "game": "Dark Souls",
           "quote": "One of the three masks of the Pinwheel, the necromancer who stole the power of the Gravelord, and reigns over the Catacombs.",
-          "context": "Item description identifying Pinwheel's theft of Gravelord Nito's power"
+          "context": "Item description identifying Pinwheel's theft of Gravelord Nito's power",
+          "record_id": "ds1_armor_590000"
         },
         {
           "speaker": "Rite of Kindling",
           "game": "Dark Souls",
           "quote": "This secret rite allows bonfires to be bolstered further with Kindling, so that even more Estus can be collected.",
-          "context": "Item description of the sacred clerical rite reclaimed from Pinwheel's corpse"
+          "context": "Item description of the sacred clerical rite reclaimed from Pinwheel's corpse",
+          "record_id": "ds1_goods_2607"
         },
         {
           "speaker": "Rite of Kindling",
           "game": "Dark Souls",
           "quote": "How peculiar that humans had found little use for humanity until they turned Undead.",
-          "context": "Closing reflection upon the mysterious utility of Humanity in Kindling and reversing Hollowing"
+          "context": "Closing reflection upon the mysterious utility of Humanity in Kindling and reversing Hollowing",
+          "record_id": "ds1_goods_2607"
         }
       ]
     },
@@ -4475,19 +4666,22 @@
           "speaker": "Paladin Helm",
           "game": "Dark Souls",
           "quote": "Long ago, the Way of White produced its first Undead, a paladin in golden armor. With the legendary treasures Grant and Sanctus, Leeroy set out for Lordran, Land of the Gods, in the first Undead mission of the Way of White.",
-          "context": "Item description chronicling Leeroy's historic consecration and pilgrimage to Lordran"
+          "context": "Item description chronicling Leeroy's historic consecration and pilgrimage to Lordran",
+          "record_id": "ds1_armor_20000"
         },
         {
           "speaker": "Grant",
           "game": "Dark Souls",
           "quote": "This mass of iron can only be lifted by those with inhuman strength, but it is blessed, and very effective against agents of Dark.",
-          "context": "Item description of the massive blessed great hammer wielded by Paladin Leeroy"
+          "context": "Item description of the massive blessed great hammer wielded by Paladin Leeroy",
+          "record_id": "ds1_weapon_851000"
         },
         {
           "speaker": "Sanctus",
           "game": "Dark Souls",
           "quote": "Once blessed with the protection of a white flame, but its power has all but faded, so that it provides only slight HP recovery.",
-          "context": "Item description testifying to the vast passage of centuries since Leeroy's mission began"
+          "context": "Item description testifying to the vast passage of centuries since Leeroy's mission began",
+          "record_id": "ds1_weapon_9001000"
         }
       ]
     },
@@ -4540,19 +4734,22 @@
           "speaker": "Beatrice's Catalyst",
           "game": "Dark Souls",
           "quote": "This ancient catalyst shows signs of being used for age-old sorceries. It has passed the hands of many generations to get here.",
-          "context": "Item description testifying to Beatrice's ancient, non-Vinheim magical heritage"
+          "context": "Item description testifying to Beatrice's ancient, non-Vinheim magical heritage",
+          "record_id": "ds1_weapon_1301000"
         },
         {
           "speaker": "Witch Hat",
           "game": "Dark Souls",
           "quote": "Almost all magic users that employ a wand studied at Dragon School, but Beatrice is one of the few exceptions.",
-          "context": "Item description distinguishing rogue Witch Beatrice from orthodox Vinheim sorcerers"
+          "context": "Item description distinguishing rogue Witch Beatrice from orthodox Vinheim sorcerers",
+          "record_id": "ds1_armor_340000"
         },
         {
           "speaker": "Witch Cloak",
           "game": "Dark Souls",
           "quote": "She braved the Abyss but did not live to tell of her ordeal.",
-          "context": "Epitaph recorded across Beatrice's garments memorializing her fatal expedition against the Abyss"
+          "context": "Epitaph recorded across Beatrice's garments memorializing her fatal expedition against the Abyss",
+          "record_id": "ds1_armor_341000"
         }
       ]
     },
@@ -4603,19 +4800,22 @@
           "speaker": "Black Iron Armor",
           "game": "Dark Souls",
           "quote": "Built of a special black iron and providing strong defense, notably against fire, but so terribly heavy to be unwieldy to all but Tarkus himself.",
-          "context": "Item description celebrating Tarkus's peerless physical strength and fire-resistant black iron plate"
+          "context": "Item description celebrating Tarkus's peerless physical strength and fire-resistant black iron plate",
+          "record_id": "ds1_armor_71000"
         },
         {
           "speaker": "Greatsword",
           "game": "Dark Souls",
           "quote": "Very few have what it takes to wield this incredibly heavy, damage-dealing monster. A favorite of the Knights Berenike, known for their heavy armor, and Black Iron Tarkus.",
-          "context": "Item description linking the colossal straight Greatsword to Tarkus and his Berenike brethren"
+          "context": "Item description linking the colossal straight Greatsword to Tarkus and his Berenike brethren",
+          "record_id": "ds1_weapon_351000"
         },
         {
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "Don't even consider visiting Anor Londo. Not in your state.",
-          "context": "Despairing warning from Tarkus's broken fellow Berenike knight atop Sen's Fortress, contrasting with Tarkus's triumph"
+          "context": "Despairing warning from Tarkus's broken fellow Berenike knight atop Sen's Fortress, contrasting with Tarkus's triumph",
+          "record_id": "ds1_crestfallen_merchant"
         }
       ]
     },
@@ -4665,19 +4865,22 @@
           "speaker": "Butcher Knife",
           "game": "Dark Souls",
           "quote": "More a tool for subduing and preparing live catches than an actual weapon. Those who have faced this deadly blade have a deeper sense of how helpless prey must feel.",
-          "context": "Item description of the massive man-eating cook's cleaver dropped by Maneater Mildred"
+          "context": "Item description of the massive man-eating cook's cleaver dropped by Maneater Mildred",
+          "record_id": "ds1_weapon_703000"
         },
         {
           "speaker": "Sack",
           "game": "Dark Souls",
           "quote": "Bloodstained patchwork sack by the Undead man-eating cook lurking in the Depths. Two eyeholes have been haphazardly cut out.",
-          "context": "Item description of the bloodied hood worn by Mildred and the Depths cannibal butchers"
+          "context": "Item description of the bloodied hood worn by Mildred and the Depths cannibal butchers",
+          "record_id": "ds1_armor_560000"
         },
         {
           "speaker": "Laurentius of the Great Swamp",
           "game": "Dark Souls",
           "quote": "I would have been her supper without you. Being eaten alive! I shudder to think...",
-          "context": "Laurentius recounting his narrow escape from the cannibalistic Undead butcher tradition in the Depths"
+          "context": "Laurentius recounting his narrow escape from the cannibalistic Undead butcher tradition in the Depths",
+          "record_id": "ds1_laurentius_of_the_great_swamp"
         }
       ]
     },
@@ -4729,19 +4932,22 @@
           "speaker": "Xanthous Crown",
           "game": "Dark Souls",
           "quote": "A mysterious item once worn by the Xanthous King Jeremiah, the legendary exile. No one knows where it came from.",
-          "context": "Item description underscoring the forgotten foreign origins of the exiled yellow monarch"
+          "context": "Item description underscoring the forgotten foreign origins of the exiled yellow monarch",
+          "record_id": "ds1_armor_290000"
         },
         {
           "speaker": "Xanthous Crown",
           "game": "Dark Souls",
           "quote": "The crown bears high-quality cloth which is quite soft to the touch, but its bright yellow color stings the eyes, and it is clearly far too big.",
-          "context": "Item description noting the eye-stinging hue and absurd proportions of Jeremiah's signature crown"
+          "context": "Item description noting the eye-stinging hue and absurd proportions of Jeremiah's signature crown",
+          "record_id": "ds1_armor_290000"
         },
         {
           "speaker": "Chaos Fire Whip",
           "game": "Dark Souls",
           "quote": "Art of the Flame of Chaos, which engulfed the Witch of Izalith and her daughters. Sweep foes with chaos fire whip. The fire whip was wielded by the eldest of the Daughters of Chaos.",
-          "context": "Item description linking Jeremiah's signature pyromancy directly to the Witch of Izalith's daughters"
+          "context": "Item description linking Jeremiah's signature pyromancy directly to the Witch of Izalith's daughters",
+          "record_id": "ds1_magic_4520"
         }
       ]
     },
@@ -4789,22 +4995,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Giant Blacksmith of Anor Londo",
+          "speaker": "Giant Blacksmith",
           "game": "Dark Souls",
           "quote": "Talk, 'tis no good. But forge...very good! I help anytime.",
-          "context": "Friendly greeting offering his smithing services in Anor Londo's north wing"
+          "context": "Friendly greeting offering his smithing services in Anor Londo's north wing",
+          "record_id": "ds1_giant_blacksmith"
         },
         {
-          "speaker": "Giant Blacksmith of Anor Londo",
+          "speaker": "Giant Blacksmith",
           "game": "Dark Souls",
           "quote": "No-one home. Everyone gone. But you, friend.",
-          "context": "Mourning the Gods' departure from Anor Londo while welcoming the Chosen Undead's companionship"
+          "context": "Mourning the Gods' departure from Anor Londo while welcoming the Chosen Undead's companionship",
+          "record_id": "ds1_giant_blacksmith"
         },
         {
           "speaker": "Blacksmith Giant Hammer",
           "game": "Dark Souls",
           "quote": "The giant blacksmith forges with this wooden hammer, as it would be hazardous to handle lightning weapons with metals.",
-          "context": "Item description explaining the practical ingenuity of his massive wooden forging mallet"
+          "context": "Item description explaining the practical ingenuity of his massive wooden forging mallet",
+          "record_id": "ds1_weapon_811000"
         }
       ]
     },
@@ -4854,19 +5063,22 @@
           "speaker": "Blacksmith Vamos",
           "game": "Dark Souls",
           "quote": "...Be gone with you! ...You'll spoil my focus.",
-          "context": "Barking at the Chosen Undead upon crashing through the ceiling of his Catacombs smithy"
+          "context": "Barking at the Chosen Undead upon crashing through the ceiling of his Catacombs smithy",
+          "record_id": "ds1_blacksmith_vamos"
         },
         {
           "speaker": "Blacksmith Vamos",
           "game": "Dark Souls",
           "quote": "I'd be of more help with that ember from New Londo, of course... It's a shame the whole place was flooded...",
-          "context": "Rare historical remark revealing Vamos's memory of New Londo prior to its inundation"
+          "context": "Rare historical remark revealing Vamos's memory of New Londo prior to its inundation",
+          "record_id": "ds1_blacksmith_vamos"
         },
         {
           "speaker": "Royal Helm",
           "game": "Dark Souls",
           "quote": "The helm is believed to belong to an ancient royal line, but only Vamos would know for sure, and he shall never speak again.",
-          "context": "Item description pondering the enigmatic royal crown worn atop Vamos's skull"
+          "context": "Item description pondering the enigmatic royal crown worn atop Vamos's skull",
+          "record_id": "ds1_armor_580000"
         }
       ]
     },
@@ -4917,19 +5129,22 @@
           "speaker": "Rickert of Vinheim",
           "game": "Dark Souls",
           "quote": "Have you...Oh, no, don't worry. I've no intention of escape. It's safe here. I can't bear the thought of going Hollow out there.",
-          "context": "Explaining why he prefers the safety of his New Londo cliffside cell over risking Hollowing outside"
+          "context": "Explaining why he prefers the safety of his New Londo cliffside cell over risking Hollowing outside",
+          "record_id": "ds1_rickert_of_vinheim"
         },
         {
           "speaker": "Rickert of Vinheim",
           "game": "Dark Souls",
           "quote": "How about this? I could forge your weapons, albeit with rather minimal tools. I will show you what made me the best in Vinheim!",
-          "context": "Offering his arcane smithing mastery to keep himself occupied inside his cell"
+          "context": "Offering his arcane smithing mastery to keep himself occupied inside his cell",
+          "record_id": "ds1_rickert_of_vinheim"
         },
         {
           "speaker": "Large Magic Ember",
           "game": "Dark Souls",
           "quote": "Large magic ember, a form of sorcery. Handled only by the Vinheim magic blacksmiths.",
-          "context": "Item description affirming Rickert's exclusive training among Vinheim's arcane smiths"
+          "context": "Item description affirming Rickert's exclusive training among Vinheim's arcane smiths",
+          "record_id": "ds1_goods_806"
         }
       ]
     },
@@ -4981,19 +5196,22 @@
           "speaker": "Undead Merchant (Male)",
           "game": "Dark Souls",
           "quote": "You seem to have your wits about you, hmm? Then you are a welcome customer! I trade for souls. Everything's for sale!",
-          "context": "Enthusiastic welcome to a non-Hollow traveler on his Upper Undead Burg terrace"
+          "context": "Enthusiastic welcome to a non-Hollow traveler on his Upper Undead Burg terrace",
+          "record_id": "ds1_undead_merchant_male"
         },
         {
           "speaker": "Undead Merchant (Male)",
           "game": "Dark Souls",
           "quote": "Never hurts to splurge when your days are numbered!",
-          "context": "Gallows-humor sales pitch encouraging doomed Undead to spend their souls freely"
+          "context": "Gallows-humor sales pitch encouraging doomed Undead to spend their souls freely",
+          "record_id": "ds1_undead_merchant_male"
         },
         {
           "speaker": "Orange Guidance Soapstone",
           "game": "Dark Souls",
           "quote": "In Lordran, the flow of time is distorted, and messages allow Undead to assist (or deceive) one another.",
-          "context": "Item description of the messaging soapstone sold at the Undead Merchant's stall"
+          "context": "Item description of the messaging soapstone sold at the Undead Merchant's stall",
+          "record_id": "ds1_goods_106"
         }
       ]
     },
@@ -5045,19 +5263,22 @@
           "speaker": "Undead Merchant (Female)",
           "game": "Dark Souls",
           "quote": "Hmm, you still have your senses about you? Then why won't you buy some of my moss? I need your souls!",
-          "context": "First wheedling pitch through the iron bars of the Firelink aqueduct"
+          "context": "First wheedling pitch through the iron bars of the Firelink aqueduct",
+          "record_id": "ds1_undead_merchant_female"
         },
         {
           "speaker": "Undead Merchant (Female)",
           "game": "Dark Souls",
           "quote": "You left me high and dry for a while, there. I thought maybe you'd forgotten about me.",
-          "context": "Plaintive greeting when the Chosen Undead returns after a prolonged absence"
+          "context": "Plaintive greeting when the Chosen Undead returns after a prolonged absence",
+          "record_id": "ds1_undead_merchant_female"
         },
         {
           "speaker": "Purging Stone",
           "game": "Dark Souls",
           "quote": "The Purging Stone does not dispel curses, but receives them as a surrogate. The stone itself was once a person or some other being.",
-          "context": "Item description of Earl Arstor's curse-absorbing relic sold by the aqueduct merchant"
+          "context": "Item description of Earl Arstor's curse-absorbing relic sold by the aqueduct merchant",
+          "record_id": "ds1_goods_274"
         }
       ]
     },
@@ -5109,19 +5330,22 @@
           "speaker": "Snuggly the Crow",
           "game": "Dark Souls",
           "quote": "Give me, warm. Give me, soft.",
-          "context": "Chirp heard upon first approaching the small cliffside nest at the Northern Undead Asylum"
+          "context": "Chirp heard upon first approaching the small cliffside nest at the Northern Undead Asylum",
+          "record_id": "ds1_snuggly_the_crow"
         },
         {
           "speaker": "Pendant",
           "game": "Dark Souls",
           "quote": "A simple pendant with no effect. Even so, pleasant memories are crucial to survival on arduous journeys.",
-          "context": "Item description of the warm starting keepsake traded to Snuggly for a Souvenir of Reprisal"
+          "context": "Item description of the warm starting keepsake traded to Snuggly for a Souvenir of Reprisal",
+          "record_id": "ds1_goods_376"
         },
         {
           "speaker": "Rubbish",
           "game": "Dark Souls",
           "quote": "Rubbish with no value. Who in their right mind would bother carrying this around? Perhaps you need help.",
-          "context": "Item description of the seemingly worthless junk that Snuggly rewards with a Titanite Chunk"
+          "context": "Item description of the seemingly worthless junk that Snuggly rewards with a Titanite Chunk",
+          "record_id": "ds1_goods_380"
         }
       ]
     },
@@ -5172,19 +5396,22 @@
           "speaker": "Crestfallen Warrior",
           "game": "Dark Souls",
           "quote": "One's up above, in the Undead Church. The other is far, far below, in the ruins at the base of Blighttown.",
-          "context": "Directing newly arrived Undead at Firelink Shrine toward the two Bells of Awakening"
+          "context": "Directing newly arrived Undead at Firelink Shrine toward the two Bells of Awakening",
+          "record_id": "ds1_crestfallen_warrior"
         },
         {
           "speaker": "Gargoyle Helm",
           "game": "Dark Souls",
           "quote": "This bronze helm was for mere appearance's sake, as gargoyle skin is naturally hard. Little in the way of defense can be expected from it.",
-          "context": "Item description explaining the ornamental bronze panoply of the Undead Church sentinels"
+          "context": "Item description explaining the ornamental bronze panoply of the Undead Church sentinels",
+          "record_id": "ds1_armor_630000"
         },
         {
           "speaker": "Gargoyle's Shield",
           "game": "Dark Souls",
           "quote": "The gargoyle's skin is tough by itself, and perhaps its shield may have been a prop, for it is a rare example of a metal shield that does not reduce physical damage 100%.",
-          "context": "Item description noting the theatrical craftsmanship of the gargoyles' bronze shields"
+          "context": "Item description noting the theatrical craftsmanship of the gargoyles' bronze shields",
+          "record_id": "ds1_weapon_1478000"
         }
       ]
     },
@@ -5235,19 +5462,22 @@
           "speaker": "Core of an Iron Golem",
           "game": "Dark Souls",
           "quote": "Soul serving as the core of the Iron Golem, guardian of Sen's Fortress, and slayer of countless heroes seeking Anor Londo.",
-          "context": "Item description identifying the construct's animating soul core"
+          "context": "Item description identifying the construct's animating soul core",
+          "record_id": "ds1_goods_703"
         },
         {
           "speaker": "Dragon Bone Fist",
           "game": "Dark Souls",
           "quote": "The Gods fused the power of the soul with the great bones of the dragons, forming an appropriate core for the giant golem.",
-          "context": "Item description revealing how Anor Londo engineered the sentinel from Everlasting Dragon remains"
+          "context": "Item description revealing how Anor Londo engineered the sentinel from Everlasting Dragon remains",
+          "record_id": "ds1_weapon_903000"
         },
         {
           "speaker": "Golem Armor",
           "game": "Dark Souls",
           "quote": "Without its core, it is a mere hunk of iron, and can be equipped as solid protective gear, but its immense weight hinders stamina recovery.",
-          "context": "Item description contrasting the construct's divine core with its inert iron plating"
+          "context": "Item description contrasting the construct's divine core with its inert iron plating",
+          "record_id": "ds1_armor_471000"
         }
       ]
     },
@@ -5298,19 +5528,22 @@
           "speaker": "Soul of the Moonlight Butterfly",
           "game": "Dark Souls",
           "quote": "Special beings have special souls. The butterfly's soul is a creation of Seath the Scaleless.",
-          "context": "Item description identifying the boss's soul as a synthetic work of the Pale Drake"
+          "context": "Item description identifying the boss's soul as a synthetic work of the Pale Drake",
+          "record_id": "ds1_goods_705"
         },
         {
           "speaker": "Moonlight Butterfly Horn",
           "game": "Dark Souls",
           "quote": "The horns of the butterfly, a being created by Seath, are imbued with a pure magic power.",
-          "context": "Item description detailing the pure arcane charge concentrated in the creature's horns"
+          "context": "Item description detailing the pure arcane charge concentrated in the creature's horns",
+          "record_id": "ds1_weapon_1052000"
         },
         {
           "speaker": "Watchtower Basement Key",
           "game": "Dark Souls",
           "quote": "The basement of the watchtower forms a stone cell. There are rumors of a hero turned Hollow who was locked away by a dear friend. For his own good, of course.",
-          "context": "Description of the key guarded immediately behind the Moonlight Butterfly's bridge"
+          "context": "Description of the key guarded immediately behind the Moonlight Butterfly's bridge",
+          "record_id": "ds1_goods_2019"
         }
       ]
     },
@@ -5359,19 +5592,22 @@
           "speaker": "Dragon King Greataxe",
           "game": "Dark Souls",
           "quote": "This axe, one of the rare dragon weapons, is formed by the tail of the Gaping Dragon, a distant, deformed descendant of the everlasting dragons.",
-          "context": "Item description confirming the boss's true genealogical descent from the Everlasting Dragons"
+          "context": "Item description confirming the boss's true genealogical descent from the Everlasting Dragons",
+          "record_id": "ds1_weapon_752000"
         },
         {
           "speaker": "Blighttown Key",
           "game": "Dark Souls",
           "quote": "Key to Blighttown from the Depths of the Undead Burg. Swallowed by the Gaping Dragon.",
-          "context": "Item description explaining how the quarantine gate key came to rest inside the beast's gullet"
+          "context": "Item description explaining how the quarantine gate key came to rest inside the beast's gullet",
+          "record_id": "ds1_goods_2007"
         },
         {
           "speaker": "Blighttown Key",
           "game": "Dark Souls",
           "quote": "Even the polluted inhabitants of the Depths are aware of its dangers, and built this mighty door in hopes that they could remain safely separated.",
-          "context": "Item description detailing the sealed iron threshold directly behind the Gaping Dragon's lair"
+          "context": "Item description detailing the sealed iron threshold directly behind the Gaping Dragon's lair",
+          "record_id": "ds1_goods_2007"
         }
       ]
     },
@@ -5420,19 +5656,22 @@
           "speaker": "Guardian Soul",
           "game": "Dark Souls",
           "quote": "Soul of the white winged lion sanctuary watchkeeper, who dreaded the spread of the Abyss.",
-          "context": "Item description establishing the chimera's vigilant dread of Manus's encroaching Dark"
+          "context": "Item description establishing the chimera's vigilant dread of Manus's encroaching Dark",
+          "record_id": "ds1_goods_709"
         },
         {
           "speaker": "Guardian Soul",
           "game": "Dark Souls",
           "quote": "The Guardian exhibited traits of several animals other than lions, suggesting that it was no ordinary beast, but rather closer to the beings known as Demons.",
-          "context": "Item description comparing the manticore's hybrid anatomy to demonic beings"
+          "context": "Item description comparing the manticore's hybrid anatomy to demonic beings",
+          "record_id": "ds1_goods_709"
         },
         {
           "speaker": "Guardian Tail",
           "game": "Dark Souls",
           "quote": "This flexible, spiked, and highly poisonous tail would make a rather obnoxious weapon.",
-          "context": "Item description of the venomous scorpion-like whip severed from the boss"
+          "context": "Item description of the venomous scorpion-like whip severed from the boss",
+          "record_id": "ds1_weapon_9019000"
         }
       ]
     },
@@ -5482,19 +5721,22 @@
           "speaker": "Dusk Crown Ring",
           "game": "Dark Souls",
           "quote": "This magic crown-shaped ring was granted to Princess Dusk of Oolacile upon her birth.",
-          "context": "Item description of Oolacile's royal birth-ring recovered directly from the Darkroot Basin Hydra"
+          "context": "Item description of Oolacile's royal birth-ring recovered directly from the Darkroot Basin Hydra",
+          "record_id": "ds1_ring_116"
         },
         {
           "speaker": "Dragon Scale",
           "game": "Dark Souls",
           "quote": "A dragon is inseparable from its scales, and the transcendent apostles, who seek the perpetuity of the ancient dragons, have crossed the very end of the earth to seek this invaluable treasure.",
-          "context": "Item description of the ancient scales shed by both Great Hydras upon defeat"
+          "context": "Item description of the ancient scales shed by both Great Hydras upon defeat",
+          "record_id": "ds1_goods_1110"
         },
         {
           "speaker": "Dragon Eye",
           "game": "Dark Souls",
           "quote": "To be alive is to be vulnerable, and the fiery Gods are no exception. The apostles seek another plane of existence, which transcends life.",
-          "context": "Covenant item lore contextualizing the Ash Lake pilgrimage guarded by the black Great Hydra"
+          "context": "Covenant item lore contextualizing the Ash Lake pilgrimage guarded by the black Great Hydra",
+          "record_id": "ds1_goods_114"
         }
       ]
     },
@@ -5546,19 +5788,22 @@
           "speaker": "Drake Sword",
           "game": "Dark Souls",
           "quote": "Drakes are seen as undeveloped imitators of the dragons, but in they are likely their distant kin.",
-          "context": "Item description affirming the true draconic ancestry of Lordran's drakes and wyverns"
+          "context": "Item description affirming the true draconic ancestry of Lordran's drakes and wyverns",
+          "record_id": "ds1_weapon_211000"
         },
         {
           "speaker": "Ring of Steel Protection",
           "game": "Dark Souls",
           "quote": "Of the many legends surrounding the Knight King Rendal, one of the more well-known speaks of his standing down a giant drake and slashing it to pieces.",
-          "context": "Item description recalling Balder's royal folklore of slaying giant drakes"
+          "context": "Item description recalling Balder's royal folklore of slaying giant drakes",
+          "record_id": "ds1_ring_120"
         },
         {
           "speaker": "Key to New Londo Ruins",
           "game": "Dark Souls",
           "quote": "The ruins of New Londo were blocked off, for the cursed ghosts posed danger to life and spirit, and the legends speak of a terrible Dark which was sealed away.",
-          "context": "Item description of the barred passage separating New Londo from the Valley of Drakes"
+          "context": "Item description of the barred passage separating New Londo from the Valley of Drakes",
+          "record_id": "ds1_goods_2008"
         }
       ]
     },
@@ -5609,19 +5854,22 @@
           "speaker": "Red Titanite Slab",
           "game": "Dark Souls",
           "quote": "Legendary Slabs are the heirlooms of a nameless blacksmith deity, who forged the weapons of other Gods. Weapons forged with this slab become rare legendary weapons.",
-          "context": "Item description of the legendary fire-reinforcing slab guarded inside Lost Izalith's Chaos Eater pit"
+          "context": "Item description of the legendary fire-reinforcing slab guarded inside Lost Izalith's Chaos Eater pit",
+          "record_id": "ds1_goods_1100"
         },
         {
           "speaker": "Acid Surge",
           "game": "Dark Souls",
           "quote": "Emit acid which corrodes weapons and armor.",
-          "context": "Item description mirroring the equipment-melting corrosive spray of Demon Ruins Rockworms and Chaos Eaters"
+          "context": "Item description mirroring the equipment-melting corrosive spray of Demon Ruins Rockworms and Chaos Eaters",
+          "record_id": "ds1_magic_4220"
         },
         {
           "speaker": "Siegmeyer of Catarina",
           "game": "Dark Souls",
           "quote": "So, here I sit, in quite a pickle. Weighing my options, so to speak!",
-          "context": "Siegmeyer's signature dilemma motif foreshadowing his fateful stand above Lost Izalith's Chaos Eater pit"
+          "context": "Siegmeyer's signature dilemma motif foreshadowing his fateful stand above Lost Izalith's Chaos Eater pit",
+          "record_id": "ds1_siegmeyer_of_catarina"
         }
       ]
     },
@@ -5675,19 +5923,22 @@
           "speaker": "Six-Eyed Helm of the Channelers",
           "game": "Dark Souls",
           "quote": "The six eyes arranged in two vertical columns compensate for Seath's lack of sight.",
-          "context": "Item description explaining the symbolic and functional ocular design of the Channelers' helms"
+          "context": "Item description explaining the symbolic and functional ocular design of the Channelers' helms",
+          "record_id": "ds1_armor_90000"
         },
         {
           "speaker": "Robe of the Channelers",
           "game": "Dark Souls",
           "quote": "Even after the onset of Seath's madness, the \"snatchers,\" as they were often called, ventured to far lands to find suitable human specimens.",
-          "context": "Item description documenting the Channelers' abduction campaigns for the Duke's Archives"
+          "context": "Item description documenting the Channelers' abduction campaigns for the Duke's Archives",
+          "record_id": "ds1_armor_91000"
         },
         {
           "speaker": "Channeler's Trident",
           "game": "Dark Souls",
           "quote": "Thrusted in circular motions in a unique martial arts dance that stirs nearby allies into a bloodthirsty frenzy.",
-          "context": "Item description detailing the Channelers' iconic ally-buffing trident dance"
+          "context": "Item description detailing the Channelers' iconic ally-buffing trident dance",
+          "record_id": "ds1_weapon_1004000"
         }
       ]
     },
@@ -5738,19 +5989,22 @@
           "speaker": "Archive Tower Cell Key",
           "game": "Dark Souls",
           "quote": "In the basement of the tower are the writhing \"mistakes\" of the terrifying experiments which were conducted there.",
-          "context": "Item description identifying the basement Pisacas as failed human subjects of Seath's trials"
+          "context": "Item description identifying the basement Pisacas as failed human subjects of Seath's trials",
+          "record_id": "ds1_goods_2004"
         },
         {
           "speaker": "Soothing Sunlight",
           "game": "Dark Souls",
           "quote": "Special miracle granted to the maidens of Gwynevere, Princess of the Sun. Restores high HP for self and vicinity.",
-          "context": "Miracle dropped by one of the two weeping, non-hostile blue Pisacas in the prison basement"
+          "context": "Miracle dropped by one of the two weeping, non-hostile blue Pisacas in the prison basement",
+          "record_id": "ds1_magic_5030"
         },
         {
           "speaker": "Big Hat Logan",
           "game": "Dark Souls",
           "quote": "I am Logan. I'm a bit cooped up, as you can see. I have a bright idea. Suppose you set me free?",
-          "context": "Logan addressing the Chosen Undead from the giant iron cell directly behind the Pisaca pack"
+          "context": "Logan addressing the Chosen Undead from the giant iron cell directly behind the Pisaca pack",
+          "record_id": "ds1_big_hat_logan"
         }
       ]
     },
@@ -5800,19 +6054,22 @@
           "speaker": "Painting Guardian Hood",
           "game": "Dark Souls",
           "quote": "They have guarded the Great Paintings of Ariamis for ages, passing their duty down through the generations, but the reason for doing so passed from all memory long ago.",
-          "context": "Item description chronicling the forgotten origin of the Guardians' generational oath"
+          "context": "Item description chronicling the forgotten origin of the Guardians' generational oath",
+          "record_id": "ds1_armor_250000"
         },
         {
           "speaker": "Painting Guardian Sword",
           "game": "Dark Souls",
           "quote": "The guardians, who strike down those who dare threaten the paintings, attack in a continuous, circular dancing motion, a technique passed down through generations.",
-          "context": "Item description detailing the hereditary circular blade-dance of the cathedral wardens"
+          "context": "Item description detailing the hereditary circular blade-dance of the cathedral wardens",
+          "record_id": "ds1_weapon_405000"
         },
         {
           "speaker": "Priscilla's Dagger",
           "game": "Dark Souls",
           "quote": "Possessing the power of lifehunt, it dances about when wielded, in a fashion reminiscent of the white-robed painting guardians.",
-          "context": "Item description linking Priscilla's blade style to the white-robed keepers outside her canvas"
+          "context": "Item description linking Priscilla's blade style to the white-robed keepers outside her canvas",
+          "record_id": "ds1_weapon_104000"
         }
       ]
     },
@@ -5866,19 +6123,22 @@
           "speaker": "Steel Armor",
           "game": "Dark Souls",
           "quote": "Countless Knights of Berenike, once extolled as the mightiest of mighty, became Undead and ventured to Lordran. But their journey was for naught, as they went Hollow, and became a threat to all Undead.",
-          "context": "Item description recounting the failed Lordran pilgrimage of Berenike's heavy knighthood"
+          "context": "Item description recounting the failed Lordran pilgrimage of Berenike's heavy knighthood",
+          "record_id": "ds1_armor_491000"
         },
         {
           "speaker": "Greatsword",
           "game": "Dark Souls",
           "quote": "Very few have what it takes to wield this incredibly heavy, damage-dealing monster. A favorite of the Knights Berenike, known for their heavy armor, and Black Iron Tarkus.",
-          "context": "Item description linking the order's signature colossal blade to Black Iron Tarkus"
+          "context": "Item description linking the order's signature colossal blade to Black Iron Tarkus",
+          "record_id": "ds1_weapon_351000"
         },
         {
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "Ahh, another Undead, eh? I took on Sen's Fortress alone... But I'm no different from those vile creatures... I was driven by conceit...",
-          "context": "The lone sane Berenike survivor confessing his broken pride atop Sen's Fortress"
+          "context": "The lone sane Berenike survivor confessing his broken pride atop Sen's Fortress",
+          "record_id": "ds1_crestfallen_merchant"
         }
       ]
     },
@@ -5933,19 +6193,22 @@
           "speaker": "Balder Side Sword",
           "game": "Dark Souls",
           "quote": "The knights of the ancient kingdom of Balder wielded these rock-solid, long swords which are excellent for thrust attacks. Balder was the home of Knight King Rendal, but the kingdom was reduced to ruins after a widespread outbreak of Undead.",
-          "context": "Item description detailing Balder's prized thrusting sword and the Undead plague that destroyed the realm"
+          "context": "Item description detailing Balder's prized thrusting sword and the Undead plague that destroyed the realm",
+          "record_id": "ds1_weapon_204000"
         },
         {
           "speaker": "Balder Shield",
           "game": "Dark Souls",
           "quote": "Shield of the knights of the ancient kingdom of Balder. Tweaked for improved stability.",
-          "context": "Item description highlighting the technical refinement of Balder's standard-issue kite shield"
+          "context": "Item description highlighting the technical refinement of Balder's standard-issue kite shield",
+          "record_id": "ds1_weapon_1455000"
         },
         {
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "Let me give you a nibble of advice. Don't even consider visiting Anor Londo. Not in your state.",
-          "context": "Sen's Fortress scavenger-merchant selling salvaged Balder panoply near the order's final fallen outposts"
+          "context": "Sen's Fortress scavenger-merchant selling salvaged Balder panoply near the order's final fallen outposts",
+          "record_id": "ds1_crestfallen_merchant"
         }
       ]
     },
@@ -5996,19 +6259,22 @@
           "speaker": "Cat Covenant Ring",
           "game": "Dark Souls",
           "quote": "The white cat Alvina speaks a human tongue and has lived since the early Age of Fire. Alvina was a trusted friend of Knight Artorias and the Great Wolf Sif.",
-          "context": "Item description establishing Alvina's ancient friendship with Artorias and Sif"
+          "context": "Item description establishing Alvina's ancient friendship with Artorias and Sif",
+          "record_id": "ds1_ring_103"
         },
         {
           "speaker": "Alvina of the Darkroot Wood",
           "game": "Dark Souls",
           "quote": "The legend of Artorias art none but a fabrication. ...Traversing the dark? 'Tis but a fairy tale.",
-          "context": "Alvina attempting to turn pilgrims away from Artorias's grave before offering covenant membership"
+          "context": "Alvina attempting to turn pilgrims away from Artorias's grave before offering covenant membership",
+          "record_id": "ds1_alvina_of_the_darkroot_wood"
         },
         {
           "speaker": "Alvina of the Darkroot Wood",
           "game": "Dark Souls",
           "quote": "I command a clan of hunters who track down defilers of the forest graves. What dost thou say? Wilt thou not join us?",
-          "context": "Alvina inviting a receptive traveler to join the Forest Hunter Covenant"
+          "context": "Alvina inviting a receptive traveler to join the Forest Hunter Covenant",
+          "record_id": "ds1_alvina_of_the_darkroot_wood"
         }
       ]
     },
@@ -6060,19 +6326,22 @@
           "speaker": "Pharis's Hat",
           "game": "Dark Souls",
           "quote": "Pharis was an accomplished archer, and though he was human, he ranked alongside Hawkeye Gough, one of the Four Knights of Lord Gwyn. His hat is universally popular among children.",
-          "context": "Item description celebrating the mortal archer's renown beside Lord Gwyn's giant bowman"
+          "context": "Item description celebrating the mortal archer's renown beside Lord Gwyn's giant bowman",
+          "record_id": "ds1_armor_240000"
         },
         {
           "speaker": "Black Bow of Pharis",
           "game": "Dark Souls",
           "quote": "Has a longer range than standard bows, but is more difficult to use. Without proper abilities, results will be underwhelming.",
-          "context": "Item description noting the extreme sniping range and demanding Dexterity threshold of Pharis's bow"
+          "context": "Item description noting the extreme sniping range and demanding Dexterity threshold of Pharis's bow",
+          "record_id": "ds1_weapon_1202000"
         },
         {
           "speaker": "Twin Humanities",
           "game": "Dark Souls",
           "quote": "This black sprite is called humanity, but little is known about its true nature. If the soul is the source of all life, then what distinction is left for humanity?",
-          "context": "Philosophical reflection on the rare Twin Humanities dropped uniquely by Darkroot's Pharis archer"
+          "context": "Philosophical reflection on the rare Twin Humanities dropped uniquely by Darkroot's Pharis archer",
+          "record_id": "ds1_goods_501"
         }
       ]
     },
@@ -6125,19 +6394,22 @@
           "speaker": "White Seance Ring",
           "game": "Dark Souls",
           "quote": "A divine ring entrusted to the head bishop of the Way of White and apostle to Allfather Lloyd, uncle to Lord Gwyn.",
-          "context": "Item description establishing Lloyd's kinship to Lord Gwyn and authority over Thorolund's head bishop"
+          "context": "Item description establishing Lloyd's kinship to Lord Gwyn and authority over Thorolund's head bishop",
+          "record_id": "ds1_ring_114"
         },
         {
           "speaker": "Lloyd's Talisman",
           "game": "Dark Souls",
           "quote": "In the outside world, the Undead are accursed creatures, and Lloyd's cleric knights are widely praised for their Undead hunts. This blessed talisman blocks Undead recovery, allowing the knights to fight with impunity.",
-          "context": "Item description detailing the Estus-blocking hunts waged by Allfather Lloyd's militant clergy"
+          "context": "Item description detailing the Estus-blocking hunts waged by Allfather Lloyd's militant clergy",
+          "record_id": "ds1_goods_296"
         },
         {
           "speaker": "Gold Coin",
           "game": "Dark Souls",
           "quote": "Coin made of gold, with Allfather Lloyd and his white halo shown on its face. Even coins of great value in the world of men have little value in Lordran, where the accepted currency is souls.",
-          "context": "Item description contrasting Lloyd's supreme prestige among mortals with his irrelevance inside Lordran"
+          "context": "Item description contrasting Lloyd's supreme prestige among mortals with his irrelevance inside Lordran",
+          "record_id": "ds1_goods_383"
         }
       ]
     },
@@ -6187,19 +6459,22 @@
           "speaker": "Ring of the Sun Princess",
           "game": "Dark Souls",
           "quote": "The Princess of Sunlight Gwynevere left Anor Londo along with many other deities, and later became wife to Flame God Flann.",
-          "context": "Item description providing the sole primary-source record of Flame God Flann and his marriage to Gwynevere"
+          "context": "Item description providing the sole primary-source record of Flame God Flann and his marriage to Gwynevere",
+          "record_id": "ds1_ring_130"
         },
         {
           "speaker": "Divine Blessing",
           "game": "Dark Souls",
           "quote": "The Goddess of Sunlight Gwynevere, daughter of the great Lord of Sunlight Gwyn, is cherished by all as the symbol of bounty and fertility.",
-          "context": "Item description characterizing the revered solar bride who departed Anor Londo to wed Flann"
+          "context": "Item description characterizing the revered solar bride who departed Anor Londo to wed Flann",
+          "record_id": "ds1_goods_240"
         },
         {
           "speaker": "Flame Stoneplate Ring",
           "game": "Dark Souls",
           "quote": "Stoneplates, the symbol of a true knight, grant the strength to face various hardships. The red stoneplate symbolizes fire, and boosts defence against flame.",
-          "context": "Item description reflecting chivalric reverence for elemental flame within Anor Londo's broader world"
+          "context": "Item description reflecting chivalric reverence for elemental flame within Anor Londo's broader world",
+          "record_id": "ds1_ring_105"
         }
       ]
     },
@@ -6254,19 +6529,22 @@
           "speaker": "Demon Titanite",
           "game": "Dark Souls",
           "quote": "When the nameless blacksmith deity passed, from several Slabs, great beasts arose. The power of titanite remains within them, and they still roam Lordran today.",
-          "context": "Item description explaining how the death of the Blacksmith Deity birthed Lordran's Titanite Demons"
+          "context": "Item description explaining how the death of the Blacksmith Deity birthed Lordran's Titanite Demons",
+          "record_id": "ds1_goods_1120"
         },
         {
           "speaker": "Copper Coin",
           "game": "Dark Souls",
           "quote": "Coin made of copper. Its face shows Old Man McLoyf, god of medicine and drink.",
-          "context": "Item description preserving the sole canonical record of the lesser healing deity Old Man McLoyf"
+          "context": "Item description preserving the sole canonical record of the lesser healing deity Old Man McLoyf",
+          "record_id": "ds1_goods_381"
         },
         {
           "speaker": "Bloodbite Ring",
           "game": "Dark Souls",
           "quote": "One of the infamous bite rings commissioned by Sir Arstor of Carim. Despite the dreadful rumors surrounding its creation, this ring is an unmistakable asset, in its ability to help prevent bleeding.",
-          "context": "Item description documenting the sinister occult ringcraft sponsored by Sir Arstor of Carim"
+          "context": "Item description documenting the sinister occult ringcraft sponsored by Sir Arstor of Carim",
+          "record_id": "ds1_ring_109"
         }
       ]
     },
@@ -6317,19 +6595,22 @@
           "speaker": "Izalith Catalyst",
           "game": "Dark Souls",
           "quote": "Catalyst of the Witch of Izalith of long ago, when her daughters were still flame witches, before they were engulfed by the Chaos Flame. Before the birth of pyromancy, their wands were mediums for sorcery, but knowledge of this flame sorcery has long since vanished.",
-          "context": "Item description of the unique primeval wand dropped by the Guardian Chaos Daughter before the Bed of Chaos"
+          "context": "Item description of the unique primeval wand dropped by the Guardian Chaos Daughter before the Bed of Chaos",
+          "record_id": "ds1_weapon_1308000"
         },
         {
           "speaker": "Chaos Fire Whip",
           "game": "Dark Souls",
           "quote": "Art of the Flame of Chaos, which engulfed the Witch of Izalith and her daughters. Sweep foes with chaos fire whip. The fire whip was wielded by the eldest of the Daughters of Chaos.",
-          "context": "Pyromancy wielded by the Lost Izalith gate guardian, linking her to the eldest Daughter of Chaos"
+          "context": "Pyromancy wielded by the Lost Izalith gate guardian, linking her to the eldest Daughter of Chaos",
+          "record_id": "ds1_magic_4520"
         },
         {
           "speaker": "Fire Tempest",
           "game": "Dark Souls",
           "quote": "The tempestuous raging flames resemble those summoned by the Daughters of Chaos when they challenged the ancient dragons and scorched the very earth.",
-          "context": "Item description recalling the primeval fire pillars echoed in the guardian's Chaos storm casts"
+          "context": "Item description recalling the primeval fire pillars echoed in the guardian's Chaos storm casts",
+          "record_id": "ds1_magic_4040"
         }
       ]
     },
@@ -6379,19 +6660,22 @@
           "speaker": "Ricard's Rapier",
           "game": "Dark Souls",
           "quote": "Ricard's exploits are told in a monomyth. He was born into royalty, but wandered the lands in a fateful ill-conceived journey. He became Undead, and disappeared up North.",
-          "context": "Item description recounting the royal ballad and tragic northern vanishing of Undead Prince Ricard"
+          "context": "Item description recounting the royal ballad and tragic northern vanishing of Undead Prince Ricard",
+          "record_id": "ds1_weapon_604000"
         },
         {
           "speaker": "Rare Ring of Sacrifice",
           "game": "Dark Souls",
           "quote": "This mystical ring was created in a sacrificial rite of Velka, the Goddess of Sin. The magenta-shaded ring is especially rare.",
-          "context": "Item description of Velka's sacrificial heirloom guarded inside the chest atop Ricard's watchtower"
+          "context": "Item description of Velka's sacrificial heirloom guarded inside the chest atop Ricard's watchtower",
+          "record_id": "ds1_ring_127"
         },
         {
           "speaker": "Crestfallen Merchant",
           "game": "Dark Souls",
           "quote": "I'm finished. We're both on the brink, you see? End of story. You bloody fool.",
-          "context": "Bleak epitaph from Sen's neighboring tower survivor mirroring Ricard's hollowed fate on the fortress roof"
+          "context": "Bleak epitaph from Sen's neighboring tower survivor mirroring Ricard's hollowed fate on the fortress roof",
+          "record_id": "ds1_crestfallen_merchant"
         }
       ]
     },
@@ -6444,19 +6728,22 @@
           "speaker": "Bloated Sorcerer Head",
           "game": "Dark Souls",
           "quote": "The head of an Oolacile resident whose humanity went wild after being devoured by the Dark of Manus, Father of the Abyss. The bloated head is fissured, the cracks lined with innumerable tiny red eyeballs, and accented by protruding brain parts.",
-          "context": "Item description detailing the grotesque anatomical mutation of Oolacile's Abyss-touched sorcerers"
+          "context": "Item description detailing the grotesque anatomical mutation of Oolacile's Abyss-touched sorcerers",
+          "record_id": "ds1_armor_720000"
         },
         {
           "speaker": "Dark Orb",
           "game": "Dark Souls",
           "quote": "In contrast to standard soul sorceries, Abyss sorceries are weighty and inflict physical damage. Perhaps human souls, because of their humanity, produce sorceries with more tangible presence.",
-          "context": "Item description contrasting the physical mass of Oolacile's Abyss magic with conventional soul sorceries"
+          "context": "Item description contrasting the physical mass of Oolacile's Abyss magic with conventional soul sorceries",
+          "record_id": "ds1_magic_3710"
         },
         {
           "speaker": "Silver Pendant",
           "game": "Dark Souls",
           "quote": "One of the ancient treasures of Anor Londo. Presented to Artorias for facing the Abyss. Effectively deflects the Dark of the Abyss, especially in its magic forms.",
-          "context": "Item description of Anor Londo's anti-Abyss ward hidden behind a light-locked wall in Oolacile Township"
+          "context": "Item description of Anor Londo's anti-Abyss ward hidden behind a light-locked wall in Oolacile Township",
+          "record_id": "ds1_goods_220"
         }
       ]
     },
@@ -6507,19 +6794,22 @@
           "speaker": "Man-serpent Greatsword",
           "game": "Dark Souls",
           "quote": "This single-bladed blood-stained greatsword is the choice weapon of the slithering serpent men of Sen's Fortress. An ordinary human will have great difficulty swinging this heavy beast effectively.",
-          "context": "Item description detailing the heavy cleaving blade favored by Sen's Fortress Serpent Soldiers"
+          "context": "Item description detailing the heavy cleaving blade favored by Sen's Fortress Serpent Soldiers",
+          "record_id": "ds1_weapon_302000"
         },
         {
           "speaker": "Covetous Gold Serpent Ring",
           "game": "Dark Souls",
           "quote": "The serpent is an imperfect dragon and symbol of the Undead. Its habit of devouring prey even larger than itself has led to an association with gluttony.",
-          "context": "Item description of the serpent-engraved ring hidden behind a boulder-breakable wall inside Sen's Fortress"
+          "context": "Item description of the serpent-engraved ring hidden behind a boulder-breakable wall inside Sen's Fortress",
+          "record_id": "ds1_ring_121"
         },
         {
           "speaker": "Kingseeker Frampt",
           "game": "Dark Souls",
           "quote": "Chosen Undead. Your fate...is to succeed the Great Lord Gwyn. So that you may link the Fire, cast away the Dark, and undo the curse of the Undead.",
-          "context": "Frampt articulating the divine succession trial enforced by Sen's Fortress upon the ringing of both Bells"
+          "context": "Frampt articulating the divine succession trial enforced by Sen's Fortress upon the ringing of both Bells",
+          "record_id": "ds1_kingseeker_frampt"
         }
       ]
     },
@@ -6572,19 +6862,22 @@
           "speaker": "Mask of the Sealer",
           "game": "Dark Souls",
           "quote": "It symbolizes their resolve to keep the seal shut forever and their atonement for all who were sacrificed, but two of the three forsook New Londo upon tiring of their duty.",
-          "context": "Item description revealing that two of the three sworn Sealers abandoned Ingward in New Londo"
+          "context": "Item description revealing that two of the three sworn Sealers abandoned Ingward in New Londo",
+          "record_id": "ds1_armor_140000"
         },
         {
           "speaker": "Remedy",
           "game": "Dark Souls",
           "quote": "Sorcery of the red-robed Yulva, one of the Sealers of New Londo. Reduce bleeding and poison build-up, and undo various poisonous effects. One of New Londo's unique healing sorceries. Perhaps she abandoned her Sealer duty to take her healing arts back to Blighttown.",
-          "context": "Item description reconstructing Sealer Yulva's humanitarian departure into pestilent Blighttown"
+          "context": "Item description reconstructing Sealer Yulva's humanitarian departure into pestilent Blighttown",
+          "record_id": "ds1_magic_3610"
         },
         {
-          "speaker": "Ingward",
+          "speaker": "Ingward, Guardian of the Seal",
           "game": "Dark Souls",
           "quote": "They were born in New Londo, and that is where they perished; the entire city was sacrificed to contain them.",
-          "context": "The lone remaining Sealer explaining the mass drowning of New Londo to seal away the Darkwraiths"
+          "context": "The lone remaining Sealer explaining the mass drowning of New Londo to seal away the Darkwraiths",
+          "record_id": "ds1_ingward_of_new_londo"
         }
       ]
     },
@@ -6632,22 +6925,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Ingward",
+          "speaker": "Ingward, Guardian of the Seal",
           "game": "Dark Souls",
           "quote": "I am the Guardian of the Seal. I watch over the Four Kings, the masters of the Darkwraiths. The Darkwraiths are the enemies of man, and any living thing that has a soul.",
-          "context": "Ingward's canonical vigil speech framing his cut rooftop trial against New Londo's Darkwraith champion"
+          "context": "Ingward's canonical vigil speech framing his cut rooftop trial against New Londo's Darkwraith champion",
+          "record_id": "ds1_ingward_of_new_londo"
         },
         {
           "speaker": "Bequeathed Lord Soul Shard",
           "game": "Dark Souls",
           "quote": "Lord Gwyn recognized the foresight of these four great leaders of New Londo, and granted them their ranks and the fragments of a great soul.",
-          "context": "Item description of New Londo's collective four-monarch sovereignty that superseded Undead King Jar-Eel"
+          "context": "Item description of New Londo's collective four-monarch sovereignty that superseded Undead King Jar-Eel",
+          "record_id": "ds1_goods_2502"
         },
         {
           "speaker": "Key to the Seal",
           "game": "Dark Souls",
           "quote": "The Sealers flooded New Londo to banish the Darkwraiths and the Four Kings. The agonizing decision was made with the realization that countless lives, and the robust culture of the city, would be lost.",
-          "context": "Item description of the floodgate key originally gated behind Undead King Jar-Eel's cut rooftop duel"
+          "context": "Item description of the floodgate key originally gated behind Undead King Jar-Eel's cut rooftop duel",
+          "record_id": "ds1_goods_2013"
         }
       ]
     },
@@ -6700,19 +6996,22 @@
           "speaker": "Peculiar Doll",
           "game": "Dark Souls",
           "quote": "There once was an abomination who had no place in this world. She clutched this doll tightly, and eventually was drawn into a cold and lonely painted world.",
-          "context": "Item description recounting Priscilla's passage into Ariamis's cold sanctuary via the Peculiar Doll"
+          "context": "Item description recounting Priscilla's passage into Ariamis's cold sanctuary via the Peculiar Doll",
+          "record_id": "ds1_goods_384"
         },
         {
           "speaker": "Chaos Blade",
           "game": "Dark Souls",
           "quote": "This blade inherits only the chaotic nature of Quelaag, and has a unique speckled design. Blade wielder erodes along with opponents.",
-          "context": "Canonical item description of the self-draining katana at the center of Shiva's excised Makoto betrayal arc"
+          "context": "Canonical item description of the self-draining katana at the center of Shiva's excised Makoto betrayal arc",
+          "record_id": "ds1_weapon_503000"
         },
         {
           "speaker": "Shiva of the East",
           "game": "Dark Souls",
           "quote": "Only...Don't forget what Alvina said. Traitors aren't given a second chance, for any reason.",
-          "context": "Shiva's canonical Forest Hunter warning ironically subverted by his own cut Chaos Blade betrayal dialogue"
+          "context": "Shiva's canonical Forest Hunter warning ironically subverted by his own cut Chaos Blade betrayal dialogue",
+          "record_id": "ds1_shiva_of_the_east"
         }
       ]
     },
@@ -6770,13 +7069,15 @@
           "speaker": "Ring of Favor and Protection",
           "game": "Dark Souls",
           "quote": "A ring symbolizing the favor and protection of the goddess Fina, known in legend to possess \"fateful beauty.\" This ring boosts its wearer's HP, stamina, and max equipment load, but breaks if ever removed.",
-          "context": "Ring dropped by Knight Lautrec of Carim in Dark Souls"
+          "context": "Ring dropped by Knight Lautrec of Carim in Dark Souls",
+          "record_id": "ds1_ring_143"
         },
         {
           "speaker": "Embraced Armor of Favor",
           "game": "Dark Souls III",
           "quote": "Armor of the pitiable Embraced knight. Depicts the affection of the goddess Fina. The face is crafted to depict the goddess's embrace, quite ignoring the fact that her love is in fact as fickle as the weather.",
-          "context": "Armor unlocked at the Shrine Handmaid after clearing Irithyll's Water Reserve"
+          "context": "Armor unlocked at the Shrine Handmaid after clearing Irithyll's Water Reserve",
+          "record_id": "ds3_armor_83001000"
         }
       ]
     },
@@ -6837,19 +7138,22 @@
           "speaker": "Caitha's Chime",
           "game": "Dark Souls II",
           "quote": "Caitha, the goddess of tears, is known as a compassionate being that is with us in times of tragedy, but some believe that she is a demoness that guides us toward misfortune.",
-          "context": "Hex-dedicated sacred chime recovered inside Drangleic Castle"
+          "context": "Hex-dedicated sacred chime recovered inside Drangleic Castle",
+          "record_id": "ds2_weapon_4090000"
         },
         {
           "speaker": "Caitha's Chime",
           "game": "Dark Souls III",
           "quote": "Affected by intelligence, a rare thing for miracle catalysts, and also agreeable with miracles that lean towards the Dark. Its existence is concealed in the name of the Archbishop, as it is anathema.",
-          "context": "Concealed Carim chime found on an exterior awning of Lothric Castle"
+          "context": "Concealed Carim chime found on an exterior awning of Lothric Castle",
+          "record_id": "ds3_weapon_13240000"
         },
         {
           "speaker": "Red Tearstone Ring",
           "game": "Dark Souls III",
           "quote": "This stone is said to be a tear of mourning of the goddess Caitha, and of course, tears are always more beautiful near death.",
-          "context": "Ring recovered in Lothric Castle near Caitha's Chime"
+          "context": "Ring recovered in Lothric Castle near Caitha's Chime",
+          "record_id": "ds3_ring_20170"
         }
       ]
     },
@@ -6907,19 +7211,22 @@
           "speaker": "Purging Stone",
           "game": "Dark Souls",
           "quote": "Humans are helpless against curses, and can only redirect their influence. The Purging Stone does not dispel curses, but receives them as a surrogate. The stone itself was once a person or some other being.",
-          "context": "Secret treasure of Earl Arstor of Carim sold by Oswald and the Female Undead Merchant"
+          "context": "Secret treasure of Earl Arstor of Carim sold by Oswald and the Female Undead Merchant",
+          "record_id": "ds1_goods_274"
         },
         {
           "speaker": "Bloodbite Ring",
           "game": "Dark Souls",
           "quote": "One of the infamous bite rings commissioned by Sir Arstor of Carim. Despite the dreadful rumors surrounding its creation, this ring is an unmistakable asset, in its ability to help prevent bleeding.",
-          "context": "Ring commissioned by Sir Arstor of Carim"
+          "context": "Ring commissioned by Sir Arstor of Carim",
+          "record_id": "ds1_ring_109"
         },
         {
           "speaker": "Arstor's Spear",
           "game": "Dark Souls III",
           "quote": "One of the curses that festered within the belly of the Greatwood, and a terrible weapon favored by Earl Arstor the Impaler. The spear is enwreathed in rotten, heavily poisonous meat.",
-          "context": "Spear transposed from the Soul of the Rotted Greatwood in Dark Souls III"
+          "context": "Spear transposed from the Soul of the Rotted Greatwood in Dark Souls III",
+          "record_id": "ds3_weapon_9170000"
         }
       ]
     },
@@ -6978,19 +7285,22 @@
           "speaker": "Great Fireball",
           "game": "Dark Souls",
           "quote": "Salaman the Master Pyromancer, also called the Great Fireball after this spell, believed pyromancy was rooted in an adoration of fire. Those who acquire this spell usually agree.",
-          "context": "Pyromancy sold by Quelana of Izalith in Blighttown"
+          "context": "Pyromancy sold by Quelana of Izalith in Blighttown",
+          "record_id": "ds1_magic_4020"
         },
         {
           "speaker": "Flash Sweat",
           "game": "Dark Souls",
           "quote": "Carmina, the most accomplished pupil of Salaman the Master Pyromancer, pioneered new directions for the art of pyromancy.",
-          "context": "Internal pyromancy sold by Laurentius of the Great Swamp"
+          "context": "Internal pyromancy sold by Laurentius of the Great Swamp",
+          "record_id": "ds1_magic_4310"
         },
         {
           "speaker": "Power Within",
           "game": "Dark Souls",
           "quote": "Pyromancy of Carmina, who harnessed the power of flame to actualize the inner-self. Short strength/endurance boost, but lose HP. Excessive power eats away the life-force of its caster, and like all dangerous spells, Power Within was kept secret for eons.",
-          "context": "Forbidden pyromancy found beneath the parasitic wall hugger in Blighttown"
+          "context": "Forbidden pyromancy found beneath the parasitic wall hugger in Blighttown",
+          "record_id": "ds1_magic_4400"
         }
       ]
     },
@@ -7045,13 +7355,15 @@
           "speaker": "Ring of Steel Protection",
           "game": "Dark Souls",
           "quote": "Of the many legends surrounding the Knight King Rendal, one of the more well-known speaks of his standing down a giant drake and slashing it to pieces.",
-          "context": "Rendal's personal ring recovered in the upper halls of Sen's Fortress"
+          "context": "Rendal's personal ring recovered in the upper halls of Sen's Fortress",
+          "record_id": "ds1_ring_120"
         },
         {
           "speaker": "Balder Side Sword",
           "game": "Dark Souls",
           "quote": "Balder was the home of Knight King Rendal, but the kingdom was reduced to ruins after a widespread outbreak of Undead.",
-          "context": "Sword carried by the hollowed knights of Rendal's fallen kingdom"
+          "context": "Sword carried by the hollowed knights of Rendal's fallen kingdom",
+          "record_id": "ds1_weapon_204000"
         }
       ]
     },
@@ -7110,19 +7422,22 @@
           "speaker": "Guardian Armor",
           "game": "Dark Souls",
           "quote": "Armor of the stone knights, guardians of the forest sanctuary. The stone knights are golems animated by magic, and their enchanted armor is oppressively heavy.",
-          "context": "Pristine Oolacile golem armor recovered in the Royal Wood"
+          "context": "Pristine Oolacile golem armor recovered in the Royal Wood",
+          "record_id": "ds1_armor_691000"
         },
         {
           "speaker": "Four-pronged Plow",
           "game": "Dark Souls",
           "quote": "Four-pronged Plow wielded by the wooden scarecrows, serfs of the forest Sanctuary. The scarecrow serfs would not normally use these four-pronged plows as weapons, but their sharpness makes them very deadly.",
-          "context": "Agricultural tool dropped by the wooden scarecrow serfs of Oolacile's Royal Wood"
+          "context": "Agricultural tool dropped by the wooden scarecrow serfs of Oolacile's Royal Wood",
+          "record_id": "ds1_weapon_9016000"
         },
         {
           "speaker": "Stone Greatsword",
           "game": "Dark Souls",
           "quote": "The stone knights who guard the Darkroot Garden wield this moss-covered greatsword. The same magic which created the stone knights is imbued in the sword.",
-          "context": "Moss-grown greatsword dropped by the surviving Stone Knights of Darkroot Garden"
+          "context": "Moss-grown greatsword dropped by the surviving Stone Knights of Darkroot Garden",
+          "record_id": "ds1_weapon_306000"
         }
       ]
     },
@@ -7180,13 +7495,15 @@
           "speaker": "Giant's Halberd",
           "game": "Dark Souls",
           "quote": "Large halberd made of old brass, used by the giant sentinels of Anor Londo. Brass contains traces of lightning, but as the halberd is designed for the giant sentinels, its weight is unbearable.",
-          "context": "Halberd wielded by the Giant Sentinels guarding Anor Londo"
+          "context": "Halberd wielded by the Giant Sentinels guarding Anor Londo",
+          "record_id": "ds1_weapon_1101000"
         },
         {
           "speaker": "Demon's Spear",
           "game": "Dark Souls",
           "quote": "Carved from the bones of fellow demons. Wielded by the slim lesser Batwing demons. The weapon of these chaos demons wandering Anor Londo are different from those of other chaos demons, and are imbued with lightning.",
-          "context": "Bone lightning spear dropped by Anor Londo's Batwing Demons"
+          "context": "Bone lightning spear dropped by Anor Londo's Batwing Demons",
+          "record_id": "ds1_weapon_1003000"
         }
       ]
     },
@@ -7242,19 +7559,22 @@
           "speaker": "Souvenir of Reprisal",
           "game": "Dark Souls",
           "quote": "The earless corpses of the guilty will be left behind as a warning to others, inspiring both fear and respect for the Gods. Such is the eternal mandate of the Dark Sun.",
-          "context": "Trophy ear dropped offline exclusively by the Velka-devoted Crow Demons of Ariamis"
+          "context": "Trophy ear dropped offline exclusively by the Velka-devoted Crow Demons of Ariamis",
+          "record_id": "ds1_goods_374"
         },
         {
           "speaker": "Annex Key",
           "game": "Dark Souls",
           "quote": "In the wintery painted world, there is a structure resembling an old cathedral; its annex serves as a type of storehouse.",
-          "context": "Key unlocking the Crow Demon-guarded Annex storehouse in the Painted World of Ariamis"
+          "context": "Key unlocking the Crow Demon-guarded Annex storehouse in the Painted World of Ariamis",
+          "record_id": "ds1_goods_2009"
         },
         {
           "speaker": "Peculiar Doll",
           "game": "Dark Souls",
           "quote": "There once was an abomination who had no place in this world. She clutched this doll tightly, and eventually was drawn into a cold and lonely painted world.",
-          "context": "Key artifact drawing exiles and trespassers into Ariamis's canvas"
+          "context": "Key artifact drawing exiles and trespassers into Ariamis's canvas",
+          "record_id": "ds1_goods_384"
         }
       ]
     },
@@ -7310,13 +7630,15 @@
           "speaker": "Twin Humanities",
           "game": "Dark Souls",
           "quote": "This black sprite is called humanity, but little is known about its true nature. If the soul is the source of all life, then what distinction is left for humanity?",
-          "context": "Dropped by Red Vagrants hatched from unrecovered pools of lost Humanity"
+          "context": "Dropped by Red Vagrants hatched from unrecovered pools of lost Humanity",
+          "record_id": "ds1_goods_501"
         },
         {
           "speaker": "Rubbish",
           "game": "Dark Souls",
           "quote": "Rubbish with no value. Who in their right mind would bother carrying this around? Perhaps you need help.",
-          "context": "Classic Drift-Bag catalyst dropped by players to seed Good Vagrants across neighboring worlds"
+          "context": "Classic Drift-Bag catalyst dropped by players to seed Good Vagrants across neighboring worlds",
+          "record_id": "ds1_goods_380"
         }
       ]
     }

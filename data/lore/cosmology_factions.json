@@ -44,13 +44,15 @@
           "type": "dialogue",
           "game": "Dark Souls",
           "source": "Opening Narrator",
-          "quote": "But then there was Fire. And with Fire, came Disparity."
+          "quote": "But then there was Fire. And with Fire, came Disparity.",
+          "record_id": "ds1_opening_narrator"
         },
         {
           "type": "dialogue",
           "game": "Dark Souls III",
           "source": "Fire Keeper",
-          "quote": "The First Flame quickly fades. Darkness will shortly settle. But one day, tiny flames will dance across the darkness."
+          "quote": "The First Flame quickly fades. Darkness will shortly settle. But one day, tiny flames will dance across the darkness.",
+          "record_id": "ds3_fire_keeper"
         }
       ]
     },
@@ -89,13 +91,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Soul of Gwyn, Lord of Cinder",
-          "quote": "Lord Gwyn bequeathed most of his power to the Gods, and burned as cinder for the First Flame, but even so, Lord Gwyn's soul is a powerful thing indeed."
+          "quote": "Lord Gwyn bequeathed most of his power to the Gods, and burned as cinder for the First Flame, but even so, Lord Gwyn's soul is a powerful thing indeed.",
+          "record_id": "ds1_goods_702"
         },
         {
           "type": "item",
           "game": "Dark Souls II",
           "source": "Old King Soul",
-          "quote": "This once-magnificent soul continues to exert influence over the land, even after the eons have reduced it to these remnants."
+          "quote": "This once-magnificent soul continues to exert influence over the land, even after the eons have reduced it to these remnants.",
+          "record_id": "ds2_soul_64310000"
         }
       ]
     },
@@ -132,13 +136,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Humanity",
-          "quote": "If the soul is the source of all life, then what distinguishes the humanity we hold within ourselves?"
+          "quote": "If the soul is the source of all life, then what distinguishes the humanity we hold within ourselves?",
+          "record_id": "ds1_goods_500"
         },
         {
           "type": "item",
           "game": "Dark Souls III",
           "source": "Blood of the Dark Soul",
-          "quote": "When Gael came upon the pygmy lords, he discovered that their blood had long ago dried, and so consumed the dark soul."
+          "quote": "When Gael came upon the pygmy lords, he discovered that their blood had long ago dried, and so consumed the dark soul.",
+          "record_id": "ds3_goods_2158"
         }
       ]
     },
@@ -178,13 +184,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Lord Soul",
-          "quote": "The Witch of Izalith attempted to duplicate the First Flame from a soul, but instead created a distorted being of chaos and fire."
+          "quote": "The Witch of Izalith attempted to duplicate the First Flame from a soul, but instead created a distorted being of chaos and fire.",
+          "record_id": "ds1_goods_2501"
         },
         {
           "type": "item",
           "game": "Dark Souls II",
           "source": "Old Witch Soul",
-          "quote": "Soul of the ineffable. This once-magnificent soul continues to exert influence over the land, even after the eons have reduced it to these remnants."
+          "quote": "Soul of the ineffable. This once-magnificent soul continues to exert influence over the land, even after the eons have reduced it to these remnants.",
+          "record_id": "ds2_soul_64300000"
         }
       ]
     },
@@ -222,13 +230,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Lord Soul",
-          "quote": "Gravelord Nito administers the death of all manner of beings. The power of this soul is so great that it satiates the Lordvessel, despite the fact that much of its energy has already been offered to death."
+          "quote": "Gravelord Nito administers the death of all manner of beings. The power of this soul is so great that it satiates the Lordvessel, despite the fact that much of its energy has already been offered to death.",
+          "record_id": "ds1_goods_2500"
         },
         {
           "type": "dialogue",
           "game": "Dark Souls II",
           "source": "Grave Warden Agdayne",
-          "quote": "Light, and all those who bear it, are unwelcome in this place."
+          "quote": "Light, and all those who bear it, are unwelcome in this place.",
+          "record_id": "ds2_grave_warden_agdayne"
         }
       ]
     },
@@ -268,13 +278,15 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Ringed Knight Armor",
-          "quote": "The armor of early men was forged in the Abyss, and betrays a smidgen of life. For this reason the gods cast a seal of fire upon such armor, and those who possessed them."
+          "quote": "The armor of early men was forged in the Abyss, and betrays a smidgen of life. For this reason the gods cast a seal of fire upon such armor, and those who possessed them.",
+          "record_id": "ds3_armor_63501000"
         },
         {
           "type": "item",
           "game": "Dark Souls",
           "source": "Darksign",
-          "quote": "The Darksign signifies an accursed Undead. Those branded with it are reborn after death, but will one day lose their mind and go Hollow."
+          "quote": "The Darksign signifies an accursed Undead. Those branded with it are reborn after death, but will one day lose their mind and go Hollow.",
+          "record_id": "ds1_goods_117"
         }
       ]
     },
@@ -315,13 +327,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Soul of Manus",
-          "quote": "Ancient Manus was clearly once human. But he became the Father of the Abyss after his humanity went wild, eternally seeking his precious broken pendant."
+          "quote": "Ancient Manus was clearly once human. But he became the Father of the Abyss after his humanity went wild, eternally seeking his precious broken pendant.",
+          "record_id": "ds1_goods_711"
         },
         {
           "type": "dialogue",
           "game": "Dark Souls II",
           "source": "Alsanna, Silent Oracle",
-          "quote": "I was born amidst the Dark. Long ago, in the depths of the Abyss, my Father perished. The Dark shattered into tiny pieces, one of which was me."
+          "quote": "I was born amidst the Dark. Long ago, in the depths of the Abyss, my Father perished. The Dark shattered into tiny pieces, one of which was me.",
+          "record_id": "ds2_alsanna_silent_oracle"
         }
       ]
     },
@@ -359,7 +373,8 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Dragon Eye",
-          "quote": "To be alive is to be vulnerable, and the fiery Gods are no exception. The apostles seek another plane of existence, which transcends life."
+          "quote": "To be alive is to be vulnerable, and the fiery Gods are no exception. The apostles seek another plane of existence, which transcends life.",
+          "record_id": "ds1_goods_114"
         }
       ]
     },
@@ -399,13 +414,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Moonlight Greatsword",
-          "quote": "Seath is the grandfather of sorcery, and this sword is imbued with his magic, which shall be unleashed as a wave of moonlight."
+          "quote": "Seath is the grandfather of sorcery, and this sword is imbued with his magic, which shall be unleashed as a wave of moonlight.",
+          "record_id": "ds1_weapon_309000"
         },
         {
           "type": "item",
           "game": "Dark Souls III",
           "source": "Soul Stream",
-          "quote": "The first of the Scholars doubted the linking of the fire, and was alleged to be a private mentor to the Royal Prince."
+          "quote": "The first of the Scholars doubted the linking of the fire, and was alleged to be a private mentor to the Royal Prince.",
+          "record_id": "ds3_magic_1620000"
         }
       ]
     },
@@ -443,13 +460,15 @@
           "type": "item",
           "game": "Dark Souls",
           "source": "Vow of Silence",
-          "quote": "Velka, the Goddess of Sin, is a rogue deity, but she is versed in arts both new and old, and is considered to have a great range of influence even as gods are concerned."
+          "quote": "Velka, the Goddess of Sin, is a rogue deity, but she is versed in arts both new and old, and is considered to have a great range of influence even as gods are concerned.",
+          "record_id": "ds1_magic_5810"
         },
         {
           "type": "item",
           "game": "Dark Souls",
           "source": "Book of the Guilty",
-          "quote": "The Goddess of Sin Velka oversees this list of the guilty, who have disrespected the Gods or their covenants, and shall one day face the wrath of the Blades of the Darkmoon."
+          "quote": "The Goddess of Sin Velka oversees this list of the guilty, who have disrespected the Gods or their covenants, and shall one day face the wrath of the Blades of the Darkmoon.",
+          "record_id": "ds1_goods_108"
         }
       ]
     },
@@ -485,7 +504,8 @@
           "type": "item",
           "game": "Dark Souls II",
           "source": "Giant's Kinship",
-          "quote": "Each king has his rightful throne. And when he sits upon it, he sees what he chooses to see. Or perhaps, it is the throne, which shows the king only what he wants."
+          "quote": "Each king has his rightful throne. And when he sits upon it, he sees what he chooses to see. Or perhaps, it is the throne, which shows the king only what he wants.",
+          "record_id": "ds2_key_50900000"
         }
       ]
     },
@@ -520,13 +540,15 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Human Dregs",
-          "quote": "Dregs are the heaviest things within the human body, and will sink to the lowest depths imaginable, where they become the shackles that bind this world."
+          "quote": "Dregs are the heaviest things within the human body, and will sink to the lowest depths imaginable, where they become the shackles that bind this world.",
+          "record_id": "ds3_goods_367"
         },
         {
           "type": "item",
           "game": "Dark Souls III",
           "source": "Great Deep Soul",
-          "quote": "Archdeacon McDonnell, a sorcerer himself, delighted in the cathedral's stagnating souls. For him, they represented the glorious bedrock of this world."
+          "quote": "Archdeacon McDonnell, a sorcerer himself, delighted in the cathedral's stagnating souls. For him, they represented the glorious bedrock of this world.",
+          "record_id": "ds3_magic_1309000"
         }
       ]
     },
@@ -561,13 +583,15 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Profaned Flame",
-          "quote": "The Profaned Capital was consumed by fire after Yhorm the Giant became a Lord of Cinder. The fire, born of the sky, is said to have incinerated naught but human flesh."
+          "quote": "The Profaned Capital was consumed by fire after Yhorm the Giant became a Lord of Cinder. The fire, born of the sky, is said to have incinerated naught but human flesh.",
+          "record_id": "ds3_magic_2455000"
         },
         {
           "type": "item",
           "game": "Dark Souls III",
           "source": "Profaned Greatsword",
-          "quote": "Long ago, when Sulyvahn was yet a young sorcerer, he discovered the Profaned Capital and an unfading flame below a distant tundra of Irithyll, and a burning ambition took root within him."
+          "quote": "Long ago, when Sulyvahn was yet a young sorcerer, he discovered the Profaned Capital and an unfading flame below a distant tundra of Irithyll, and a burning ambition took root within him.",
+          "record_id": "ds3_weapon_6180000"
         }
       ]
     },
@@ -601,7 +625,8 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Divine Pillars of Light",
-          "quote": "The Queen's holy maiden Gertrude was visited by an angel, who revealed this tale to her. Despite losing both her sight and her voice, she was determined to record the tale."
+          "quote": "The Queen's holy maiden Gertrude was visited by an angel, who revealed this tale to her. Despite losing both her sight and her voice, she was determined to record the tale.",
+          "record_id": "ds3_magic_3720000"
         }
       ]
     },
@@ -639,13 +664,15 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Soul of the Lords",
-          "quote": "Since Lord Gwyn, the first Lord of Cinder, many exalted lords have linked the First Flame, and it is their very souls that have manifested themselves as defender of the flame."
+          "quote": "Since Lord Gwyn, the first Lord of Cinder, many exalted lords have linked the First Flame, and it is their very souls that have manifested themselves as defender of the flame.",
+          "record_id": "ds3_goods_733"
         },
         {
           "type": "dialogue",
           "game": "Dark Souls III",
           "source": "Opening Narrator",
-          "quote": "Nameless, accursed Undead, unfit even to be cinder. And so it is. That ash seeketh embers."
+          "quote": "Nameless, accursed Undead, unfit even to be cinder. And so it is. That ash seeketh embers.",
+          "record_id": "ds3_opening_narrator"
         }
       ]
     },
@@ -682,13 +709,15 @@
           "type": "item",
           "game": "Dark Souls III",
           "source": "Rose of Ariandel",
-          "quote": "Ariandel, being the restorer of the Painted World, knew that it was painted with blood, and only blood could protect the secret."
+          "quote": "Ariandel, being the restorer of the Painted World, knew that it was painted with blood, and only blood could protect the secret.",
+          "record_id": "ds3_weapon_12070000"
         },
         {
           "type": "dialogue",
           "game": "Dark Souls III",
-          "source": "The Painter",
-          "quote": "Twill be a cold, dark, and very gentle place. And one day, it will make someone a goodly home."
+          "source": "The Painter (Blood of the Dark Soul Epilogue)",
+          "quote": "Twill be a cold, dark, and very gentle place. And one day, it will make someone a goodly home.",
+          "record_id": "ds3_the_painter_ringed_city"
         }
       ]
     }
@@ -3756,13 +3785,15 @@
         "source": "gwyn_lord_of_cinder",
         "target": "furtive_pygmy_and_pygmy_lords",
         "relation": "Branded early men with the Seal of Fire and quarantined the Pygmy Lords",
-        "type": "conflict"
+        "type": "conflict",
+        "disputed": true
       },
       {
         "source": "gwyn_lord_of_cinder",
         "target": "nameless_king",
         "relation": "Father of the exiled Firstborn God of War",
-        "type": "parent"
+        "type": "parent",
+        "disputed": true
       },
       {
         "source": "gwyn_lord_of_cinder",
@@ -3822,7 +3853,8 @@
         "source": "gwyn_lord_of_cinder",
         "target": "old_iron_king",
         "relation": "Ineffable Old King Soul reincarnated beneath Iron Keep",
-        "type": "reincarnation"
+        "type": "reincarnation",
+        "disputed": true
       },
       {
         "source": "gwyn_lord_of_cinder",
@@ -3834,7 +3866,8 @@
         "source": "everlasting_stone_dragon",
         "target": "nameless_king",
         "relation": "Ancient dragon kin with whom the Firstborn allied, costing his deific status",
-        "type": "covenant"
+        "type": "covenant",
+        "disputed": true
       },
       {
         "source": "everlasting_stone_dragon",
@@ -3846,7 +3879,8 @@
         "source": "nameless_king",
         "target": "dragon_slayer_ornstein",
         "relation": "Firstborn Lord whom Ornstein served and later sought at Archdragon Peak",
-        "type": "mentor"
+        "type": "mentor",
+        "disputed": true
       },
       {
         "source": "nameless_king",
@@ -3888,7 +3922,8 @@
         "source": "gravelord_nito",
         "target": "the_rotten",
         "relation": "Old Dead One Soul reincarnated within The Rotten of Black Gulch",
-        "type": "reincarnation"
+        "type": "reincarnation",
+        "disputed": true
       },
       {
         "source": "gravelord_nito",
@@ -4062,7 +4097,8 @@
         "source": "chosen_undead",
         "target": "soul_of_cinder",
         "relation": "Versatile champion combat soul preserved within the Soul of Cinder",
-        "type": "reincarnation"
+        "type": "reincarnation",
+        "disputed": true
       },
       {
         "source": "gwynevere_princess_of_sunlight",
@@ -4074,13 +4110,15 @@
         "source": "gwynevere_princess_of_sunlight",
         "target": "rosaria_mother_of_rebirth",
         "relation": "Bountiful sunlight miracle lineage carried by Rosaria's soul",
-        "type": "parent"
+        "type": "parent",
+        "disputed": true
       },
       {
         "source": "gwynevere_princess_of_sunlight",
         "target": "company_captain_yorshka",
         "relation": "Elder sister revered alongside Father Gwyn by Yorshka",
-        "type": "parent"
+        "type": "parent",
+        "disputed": true
       },
       {
         "source": "dark_sun_gwyndolin",
@@ -4158,7 +4196,8 @@
         "source": "aldia_scholar_of_the_first_sin",
         "target": "prince_lothric",
         "relation": "Legacy of Soul Stream (ソウルの奔流) and anti-linking heresy via the First Scholar",
-        "type": "mentor"
+        "type": "mentor",
+        "disputed": true
       },
       {
         "source": "king_vendrick",
@@ -4194,13 +4233,15 @@
         "source": "queen_of_lothric",
         "target": "lorian_elder_prince",
         "relation": "Mother of Lorian, Elder Prince of Lothric",
-        "type": "parent"
+        "type": "parent",
+        "disputed": true
       },
       {
         "source": "queen_of_lothric",
         "target": "prince_lothric",
         "relation": "Mother of Lothric, bred as destined Lord of Cinder",
-        "type": "parent"
+        "type": "parent",
+        "disputed": true
       },
       {
         "source": "oceiros_consumed_king",

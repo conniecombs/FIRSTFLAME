@@ -22,7 +22,7 @@
     counts_by_game: {},
     totals: {},
     entity_chip_map: {},
-    citation_map: {},
+
     char_to_items: {},
     item_to_chars: {},
     char_to_speakers: {},
@@ -157,7 +157,7 @@
     if (!str) return "";
     return foldText(str)
       .replace(/'/g, "")
-      .replace(/[^a-z0-9\s]/g, " ")
+      .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
       .replace(/\s+/g, " ")
       .trim();
   }
@@ -674,6 +674,7 @@
     document.body.dataset.activeGame = state.gameScope;
     document.body.dataset.activeDlc = state.dlcScope;
     document.querySelectorAll("#global-game-selector .game-pill").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.dataset.gameScope === state.gameScope));
       btn.classList.toggle("is-active", btn.dataset.gameScope === state.gameScope);
     });
     syncDlcDropdownOptions();
@@ -783,7 +784,7 @@
         subtitle: "Classes, Gifts & Loading Lore",
         excerpt: ld.text,
         openLoading: ld.id,
-        href: `#items?cat=__loading__`,
+        href: `#items?loading=${encodeURIComponent(ld.id)}`,
         games: ld.games,
         gamesMask: makeMask(ld.games),
         isMultiGame: false,
@@ -882,7 +883,7 @@
     for (const mys of MYSTERIES) {
       const titleKey = foldKey(mys.title);
       const idKey = foldKey(mys.id.replace(/_/g, " "));
-      const bodyRaw = `${mys.question || ""} ${(mys.synthesis || []).join(" ")}`;
+      const bodyRaw = `${mys.answer_short} ${mys.counterpoint} ${mys.question || ""} ${(mys.synthesis || []).join(" ")}`;
       const bodyFold = foldText(bodyRaw);
       const bodyKey = foldKey(bodyRaw);
       SEARCH_DOCS.push({
@@ -891,7 +892,7 @@
         id: mys.id,
         title: mys.title,
         subtitle: mys.question,
-        excerpt: (mys.synthesis && mys.synthesis[0]) || mys.question || "",
+        excerpt: mys.answer_short,
         href: `#mysteries?id=${encodeURIComponent(mys.id)}`,
         games: mys.games,
         gamesMask: makeMask(mys.games),
@@ -920,7 +921,7 @@
       const bodyKey = foldKey(bodyRaw);
       SEARCH_DOCS.push({
         type: "ending",
-        typeLabel: "Canonical Ending",
+        typeLabel: "Ending or epilogue",
         id: end.id,
         title: end.name,
         subtitle: `${end.age_ushered || "Conclusion"} · ${end.classification || ""}`,
@@ -1014,7 +1015,7 @@
     for (const reg of REGIONS) {
       const titleKey = foldKey(reg.name);
       const idKey = foldKey(reg.id.replace(/_/g, " "));
-      const subNames = (reg.subregions || []).map((s) => s.name).join(" ");
+      const subNames = (reg.subregions || []).map(s => `${s.name} ${s.lore}`).join(" ");
       const bodyRaw = `${reg.era_character || ""} ${(reg.overview || []).join(" ")} ${subNames}`;
       const bodyFold = foldText(bodyRaw);
       const bodyKey = foldKey(bodyRaw);
@@ -1153,14 +1154,14 @@
     setGameScope: (g) => {
       state.gameScope = g;
       updateScopeBarUI();
-      renderCurrentRoute();
+      resetScope();
     },
     setDlcScope: (d) => {
       state.dlcScope = d;
       updateScopeBarUI();
-      renderCurrentRoute();
+      resetScope();
     },
-    openItemDrawer,
+    openItemDrawer: (id, compare) => navigate(urlFor("items", {item:id, compare:compare ? "1" : ""})),
     state
   };
 
@@ -1172,11 +1173,43 @@
   const drawerBadgesEl = document.getElementById("drawer-badges");
   const drawerBodyEl = document.getElementById("drawer-body");
 
-  function closeDrawer() {
-    if (!drawerEl) return;
+  function syncDialogState() {
+    // The spoiler gate can conceal an otherwise open inspector. Never block
+    // the gate, its controls, or the shared reader’s native modal dialog.
+    const visible = !drawerEl.hidden && !drawerEl.classList.contains("ar-hidden");
+    document.body.classList.toggle("inspecting", visible);
+    for (const node of document.querySelectorAll("#site-header,#app-main,.site-footer,.ar-bar,#ar-exit")) {
+      node.inert = visible;
+    }
+    if (visible) document.getElementById("drawer-close-btn").focus({preventScroll:true});
+  }
+
+  new MutationObserver(() => {
+    if (!drawerEl.hidden && document.body.classList.contains("inspecting") === drawerEl.classList.contains("ar-hidden")) syncDialogState();
+  }).observe(drawerEl, {attributes:true, attributeFilter:["class"]});
+
+  function hideDrawer() {
     drawerEl.hidden = true;
     drawerEl.classList.remove("is-wide");
-    if (drawerBackdropEl) drawerBackdropEl.hidden = true;
+    drawerBackdropEl.hidden = true;
+    drawerBodyEl.replaceChildren();
+    syncDialogState();
+  }
+
+  function revealDrawer() {
+    drawerEl.hidden = drawerBackdropEl.hidden = false;
+    drawerBodyEl.scrollTop = 0;
+    syncDialogState();
+  }
+
+  function closeDrawer() {
+    if (history.state?.sourceReturn) return history.back();
+    delete state.params.item;
+    delete state.params.loading;
+    delete state.params.compare;
+    hideDrawer();
+    saveRoute();
+    document.getElementById("app-main").focus({preventScroll:true});
   }
 
   function openItemDrawer(itemId, compareMode = false) {
@@ -1243,7 +1276,7 @@
 
     const paragraphs = String(item.caption || "").split(/\n\s*\n/).filter(Boolean);
     drawerBodyEl.innerHTML = `
-      <h2 class="drawer-title" id="drawer-title">${escMd(item.name)}${item.variant_label ? ` <span style="font-size:0.75em;color:var(--text-secondary)">(${escMd(item.variant_label)})</span>` : ""}</h2>
+      <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(item.id)}">${escMd(item.name)}${item.variant_label ? ` <span style="font-size:0.75em;color:var(--text-secondary)">(${escMd(item.variant_label)})</span>` : ""}</h2>
       <div style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:10px">
         <strong>${escHtml(item.game)}</strong>${item.subcategory ? ` · ${escHtml(item.subcategory)}` : ""}
       </div>
@@ -1263,8 +1296,7 @@
       ` : ""}
     `;
 
-    drawerEl.hidden = false;
-    if (drawerBackdropEl) drawerBackdropEl.hidden = false;
+    revealDrawer();
   }
 
   function openLoadingDrawer(loadId) {
@@ -1280,14 +1312,13 @@
     `;
     const paragraphs = String(ld.text || "").split(/\n\s*\n/).filter(Boolean);
     drawerBodyEl.innerHTML = `
-      <h2 class="drawer-title" id="drawer-title">${escMd(ld.title)}</h2>
+      <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(ld.id)}">${escMd(ld.title)}</h2>
       <div class="section-kicker" style="margin-top:14px">Verbatim Menu &amp; Loading Screen Text</div>
       <div class="verbatim-caption-box">
         ${paragraphs.map((p) => `<p>${formatFmgText(p, ld.game)}</p>`).join("")}
       </div>
     `;
-    drawerEl.hidden = false;
-    if (drawerBackdropEl) drawerBackdropEl.hidden = false;
+    revealDrawer();
   }
 
   // --------------------------------------------------------------------------
@@ -1307,13 +1338,13 @@
     const scopedChapters = ERAS.flatMap((e) => e.chapters || []).filter((c) => matchesScope(c));
     const scopedMysteries = MYSTERIES.filter((m) => matchesScope(m));
     const scopedEndings = ENDINGS.filter((e) => matchesScope(e));
-    const continuityCount = Object.keys(CONTINUITY_GROUPS).length;
+    const continuityCount = new Set(scopedItems.filter(i => i.has_continuity).map(i => i.continuity_group)).size;
 
     // Pick iconic cross-trilogy artifacts & figures to showcase
     const featuredRelics = ["Moonlight Greatsword", "Sunlight Medal", "Elite Knight Armor", "Estus Flask", "Havel's Ring", "Chaos Blade"]
       .map((nm) => {
         const list = IDX.itemsByNameFold.get(foldKey(nm)) || [];
-        return list.find((i) => matchesScope(i)) || list[0];
+        return list.find((i) => matchesScope(i));
       })
       .filter(Boolean);
 
@@ -1351,12 +1382,12 @@
         </a>
         <a href="#items" class="stat-card">
           <span class="stat-value">${(scopedItems.length + scopedLoading.length).toLocaleString()}</span>
-          <span class="stat-label">Verbatim Items &amp; Lore</span>
+          <span class="stat-label">Items &amp; related texts</span>
           <span class="stat-sub">${scopedItems.length.toLocaleString()} items + ${scopedLoading.length} loading/origins</span>
         </a>
         <a href="#dialogue" class="stat-card">
           <span class="stat-value">${scopedLines.toLocaleString()}</span>
-          <span class="stat-label">Verbatim Dialogue Lines</span>
+          <span class="stat-label">Dialogue &amp; other lines</span>
           <span class="stat-sub">${scopedSpeakers.length} speakers &amp; monuments</span>
         </a>
         <a href="#story" class="stat-card">
@@ -1366,8 +1397,8 @@
         </a>
         <a href="#mysteries" class="stat-card">
           <span class="stat-value">${scopedMysteries.length} / ${scopedEndings.length}</span>
-          <span class="stat-label">Mysteries &amp; Endings</span>
-          <span class="stat-sub">${scopedMysteries.length} essays · ${scopedEndings.length} canonical endings</span>
+          <span class="stat-label">Mysteries &amp; conclusions</span>
+          <span class="stat-sub">${scopedMysteries.length} essays · ${scopedEndings.length} endings &amp; epilogues</span>
         </a>
         <a href="#items?cat=__continuity__" class="stat-card">
           <span class="stat-value">${continuityCount.toLocaleString()}</span>
@@ -1387,7 +1418,7 @@
 
           ${ov.canon_note && ov.canon_note.length ? `
             <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--border-subtle)">
-              <div class="section-kicker">Philological &amp; Primary-Source Canon Note (EN / JP FMG)</div>
+              <div class="section-kicker">How to read the evidence</div>
               ${ov.canon_note.map((p) => `<p style="font-size:0.9rem;color:var(--text-secondary)">${escMd(p)}</p>`).join("")}
             </div>
           ` : ""}
@@ -1395,9 +1426,9 @@
 
         <div style="display:flex;flex-direction:column;gap:18px">
           <section class="card">
-            <div class="section-kicker">Disparity &amp; Reincarnation</div>
+            <div class="section-kicker">Interpretation · The great souls</div>
             <h3 style="margin:0 0 8px;font-family:var(--font-display);color:var(--accent-gold-bright)">The Four Great Souls Across the Cycles</h3>
-            <p style="margin:0;font-size:0.86rem;color:var(--text-secondary)">Found within the First Flame at the dawn of Disparity, the four sovereign souls echo across Drangleic's Great Ones and converge in the Kiln at world's end:</p>
+            <p style="margin:0;font-size:0.86rem;color:var(--text-secondary)">One possible reading follows the themes of four souls through later ages. The arrows mark parallels as well as transfers of power.</p>
             <div class="lord-souls-grid">
               <div class="lord-soul-card">
                 <h4>Light Soul — Gwyn</h4>
@@ -1421,7 +1452,7 @@
           <section class="card">
             <div class="section-kicker">Cross-Trilogy Continuity</div>
             <h3 style="margin:0 0 8px;font-family:var(--font-display);color:var(--accent-gold-bright)">Compare Recurring Relics (DS1 ↔ DS2 ↔ DS3)</h3>
-            <p style="margin:0 0 10px;font-size:0.85rem;color:var(--text-secondary)">Click any relic to open the side-by-side Cross-Trilogy Evolution switcher:</p>
+            <p style="margin:0 0 10px;font-size:0.85rem;color:var(--text-secondary)">${featuredRelics.length ? "Select a relic to compare its descriptions across games." : "Choose All releases to see recurring relics."}</p>
             <div class="chip-list">
               ${featuredRelics.map((it) => `<button type="button" class="entity-chip" data-open-item="${escHtml(it.id)}" data-open-compare="1">${escMd(it.name)}</button>`).join("")}
             </div>
@@ -1447,19 +1478,16 @@
     })).filter((era) => era.filteredChapters.length > 0);
 
     if (!filteredEras.length) {
+      delete state.params.chapter;
       container.innerHTML = `<div class="empty-state">No Chronicle chapters match the selected Game / Release filter.</div>`;
       return;
     }
 
     const allVisibleChapters = filteredEras.flatMap((e) => e.filteredChapters);
-    let activeChapter = IDX.chapterById.get(state.params.chapter);
-    if (!activeChapter || !allVisibleChapters.some((c) => c.id === activeChapter.id)) {
-      if (state.params.era) {
-        const matchEra = filteredEras.find((e) => e.id === state.params.era);
-        if (matchEra) activeChapter = matchEra.filteredChapters[0];
-      }
-      if (!activeChapter) activeChapter = allVisibleChapters[0];
-    }
+    const activeChapter = allVisibleChapters.find(ch => ch.id === state.params.chapter)
+      || filteredEras.find(era => era.id === state.params.era)?.filteredChapters[0]
+      || allVisibleChapters[0];
+    state.params.chapter = activeChapter.id;
 
     const activeIdx = allVisibleChapters.findIndex((c) => c.id === activeChapter.id);
     const prevChap = activeIdx > 0 ? allVisibleChapters[activeIdx - 1] : null;
@@ -1467,9 +1495,9 @@
 
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">Chronological Historical Synthesis</div>
+        <div class="section-kicker">Chronicle · Editorial reading</div>
         <h1 class="section-title">The Nine Eras of Fire, Disparity &amp; Ash</h1>
-        <p class="section-subtitle">Showing ${allVisibleChapters.length} primary-source-cited chapters across ${filteredEras.length} eras.</p>
+        <p class="section-subtitle">${allVisibleChapters.length} chapters across ${filteredEras.length} eras. Bracketed numbers lead to source text.</p>
       </div>
       <div class="split-layout">
         <aside class="sidebar-rail" aria-label="Era and Chapter Timeline">
@@ -1484,16 +1512,15 @@
           `).join("")}
         </aside>
 
-        <article class="reader-card">
+        <article class="reader-card" data-archive-chapter="${escHtml(activeChapter.id)}">
           <div class="badge-row">
             ${renderGameBadges(activeChapter)}
             <span class="badge badge-cat">${escHtml(activeChapter.era_title || "")}</span>
           </div>
           <h2 class="reader-title">${escMd(activeChapter.title)}</h2>
           ${activeChapter.summary ? `<div class="reader-summary">${escMd(activeChapter.summary)}</div>` : ""}
-          <div class="prose-block">
-            ${(activeChapter.narrative || []).map((p) => `<p>${escMd(p)}</p>`).join("")}
-          </div>
+          ${evidenceJump(activeChapter.citations)}
+          ${renderEssay(activeChapter.narrative, activeChapter.citations)}
 
           <div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--border-subtle)">
             <div class="section-kicker">Key Historical Figures</div>
@@ -1509,9 +1536,9 @@
 
           ${activeChapter.citations && activeChapter.citations.length ? `
             <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border-subtle)">
-              <div class="section-kicker">Primary-Source FMG Citations (${activeChapter.citations.length})</div>
-              <div class="citations-grid">
-                ${activeChapter.citations.map((ct) => renderCitationCardHtml(ct.source, ct.game, ct.type, ct.quote, "")).join("")}
+              <div class="section-kicker">Sources (${activeChapter.citations.length})</div>
+              <div class="citations-grid" id="sources" tabindex="-1">
+                ${activeChapter.citations.map(renderCitationCardHtml).join("")}
               </div>
             </div>
           ` : ""}
@@ -1525,34 +1552,57 @@
     `;
   }
 
-  function renderCitationCardHtml(sourceName, game, sourceType, quoteText, insightText) {
-    const cacheKey = `${game}::${sourceName}`;
-    const resolved = (XREF.citation_map && XREF.citation_map[cacheKey]) || null;
-    let actionAttr = "";
-    if (resolved && resolved.kind === "item") {
-      actionAttr = `data-open-item="${escHtml(resolved.id)}"`;
-    } else if (resolved && resolved.kind === "dialogue") {
-      actionAttr = `data-nav-hash="#dialogue?speaker=${encodeURIComponent(resolved.id)}"`;
-    } else {
-      const nk = foldKey(sourceName);
-      const itemHit = (IDX.itemsByNameFold.get(nk) || [])[0];
-      if (itemHit) {
-        actionAttr = `data-open-item="${escHtml(itemHit.id)}"`;
+  function evidenceJump(cards) {
+    return cards?.length ? `<button type="button" class="entity-chip evidence-jump" data-evidence>
+      View ${cards.length} sources ↓</button>` : "";
+  }
+
+  function renderEssay(paragraphs, cards = []) {
+    const used = new Set();
+    return `<div class="prose-block">${paragraphs.map(p => {
+      // Keep sentence order and source numbers stable. Add a reference beside
+      // the first explicit mention of a source or a quotation from it.
+      const parts = [];
+      for (const sentence of p.split(/(?<=[.?!])\s+(?=[A-Z“‘])/u)) {
+        const last = parts.length - 1;
+        if (last < 0 || (parts[last].length >= 260 && parts[last].length + sentence.length > 530)) parts.push(sentence);
+        else parts[last] += " " + sentence;
       }
-    }
-    const clickCls = actionAttr ? "is-clickable" : "";
-    const gBadge = GAME_BADGE_CLASS[game] || "badge-ds1";
-    const gShort = GAME_SHORT[game] || game || "DS";
+      return parts.map(text => {
+        const key = " " + foldKey(text) + " ";
+        const refs = cards.map((card, index) => {
+          const label = foldKey(card.source || card.source_name);
+          const passage = foldKey(card.quote).split(" ").slice(0, 7).join(" ");
+          if (used.has(index) || !((label.length > 6 && key.includes(" " + label + " ")) ||
+              (passage.length > 20 && key.includes(" " + passage + " ")))) return "";
+          used.add(index);
+          return ` <button type="button" class="inline-source" data-evidence="${index + 1}"
+            title="${escHtml(card.source || card.source_name)}" aria-label="Read source ${index + 1}, ${escHtml(card.source || card.source_name)}">[${index + 1}]</button>`;
+        }).join("");
+        return `<p>${escMd(text)}${refs}</p>`;
+      }).join("");
+    }).join("")}</div>`;
+  }
+
+  function renderCitationCardHtml(card, index) {
+    const {game, kind, record_id: id, line_start: first, line_end: last} = card;
+    const label = card.source || card.speaker || card.source_name;
+    const code = kind === "dialogue" ? ` · #${first}${last !== first ? "–" + last : ""}` : "";
+    const hash = kind === "item" ? `#items?item=${encodeURIComponent(id)}`
+      : `#dialogue?speaker=${encodeURIComponent(id)}&line=${first}&end=${last}&at=${card.line_index}`;
     return `
-      <div class="citation-card ${clickCls}" ${actionAttr}>
+      <a class="citation-card is-clickable" href="${escHtml(hash)}" data-source-id="${escHtml(id)}"
+         data-line-start="${first ?? ""}" data-line-end="${last ?? ""}">
         <div class="badge-row">
-          <span class="badge ${gBadge}">${escHtml(gShort)}</span>
-          <span class="badge badge-cat">${escHtml(sourceType || "source")}</span>
-          <strong style="font-size:0.84rem;color:var(--accent-gold-bright)">${escMd(sourceName)}</strong>
+          <span class="badge ${GAME_BADGE_CLASS[game]}">${GAME_SHORT[game]}</span>
+          <span class="badge badge-cat">${kind}${code}</span>
+          ${card.is_cut ? '<span class="badge badge-dlc">Cut / unused text</span>' : ""}
         </div>
-        <p class="citation-quote">${renderQuotedHtml(quoteText, game)}</p>
-        ${insightText ? `<p class="citation-insight">${escMd(insightText)}</p>` : ""}
-      </div>
+        <strong>${index + 1}. ${escMd(label)}${card.variant ? " · " + escMd(card.variant) : ""}</strong>
+        <p class="citation-quote">${renderQuotedHtml(card.quote, game)}</p>
+        ${card.insight || card.context ? `<p class="citation-insight">${card.insight ? "<b>Reading</b> · " : ""}${escMd(card.insight || card.context)}</p>` : ""}
+        <span class="source-go">View ${kind === "item" ? "item" : "passage"} →</span>
+      </a>
     `;
   }
 
@@ -1562,6 +1612,7 @@
   function renderMysteries(container) {
     const visible = MYSTERIES.filter((m) => matchesScope(m));
     if (!visible.length) {
+      delete state.params.id;
       container.innerHTML = `<div class="empty-state">No Mystery essays match the active Game / Release filter.</div>`;
       return;
     }
@@ -1569,38 +1620,42 @@
     if (!active || !visible.some((m) => m.id === active.id)) {
       active = visible[0];
     }
-
+    state.params.id = active.id;
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">Cross-Trilogy Comparative Philology</div>
-        <h1 class="section-title">Central Mysteries of the First Flame Resolved</h1>
-        <p class="section-subtitle">Primary-source evidentiary syntheses tracing unanswered threads across Dark Souls I, II, and III.</p>
+        <div class="section-kicker">Essays across the trilogy</div>
+        <h1 class="section-title">Mysteries of the First Flame</h1>
+        <p class="section-subtitle">Read the evidence, the argument and another possible reading.</p>
       </div>
       <div class="split-layout">
         <aside class="sidebar-rail" aria-label="Mysteries Directory">
-          ${visible.map((m, idx) => {
-            const cleanMysteryTitle = String(m.title || "").replace(/^\d+\.\s*/, "");
-            return `
+          ${visible.map(m => `
             <button type="button" class="rail-item-btn ${m.id === active.id ? "is-active" : ""}" data-nav-hash="#mysteries?id=${encodeURIComponent(m.id)}">
               <div class="badge-row">${renderGameBadges(m, false)}</div>
-              <span class="rail-item-title">${idx + 1}. ${escMd(cleanMysteryTitle)}</span>
+              <span class="rail-item-title">${escMd(m.title)}</span>
             </button>
-          `;
-          }).join("")}
+          `).join("")}
         </aside>
 
-        <article class="reader-card">
+        <article class="reader-card" data-archive-mystery="${escHtml(active.id)}">
           <div class="badge-row">${renderGameBadges(active)}</div>
           <h2 class="reader-title">${escMd(active.title)}</h2>
-          <div class="reader-summary"><strong>Central Question:</strong> ${escMd(active.question)}</div>
-          <div class="prose-block">
-            ${(active.synthesis || []).map((p) => `<p>${escMd(p)}</p>`).join("")}
-          </div>
+          <div class="reader-summary"><strong>${escHtml(active.evidence)}</strong> · ${escMd(active.answer_short)}</div>
+          <blockquote class="lead-quote">
+            ${renderQuotedHtml(active.primary_proofs[active.lead_source - 1].quote, active.primary_proofs[active.lead_source - 1].game)}
+            <button type="button" class="entity-chip" data-evidence="${active.lead_source}">${escHtml(active.primary_proofs[active.lead_source - 1].source_name)} [${active.lead_source}]</button>
+          </blockquote>
+          <p><strong>Another reading</strong> · ${escMd(active.counterpoint)}</p>
+          ${evidenceJump(active.primary_proofs)}
+          <h3>${escMd(active.question)}</h3>
+          ${renderEssay(active.synthesis, active.primary_proofs)}
+          <div class="chip-list">${CHARACTERS.filter(c => XREF.char_to_mysteries?.[c.id]?.includes(active.id)).map(c =>
+            `<a class="entity-chip" href="#characters?id=${encodeURIComponent(c.id)}">${escHtml(c.name)}</a>`).join("")}</div>
           ${active.primary_proofs && active.primary_proofs.length ? `
             <div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--border-subtle)">
-              <div class="section-kicker">Primary-Source FMG Proofs (${active.primary_proofs.length})</div>
-              <div class="citations-grid">
-                ${active.primary_proofs.map((pr) => renderCitationCardHtml(pr.source_name, pr.game, pr.source_type, pr.quote, pr.insight)).join("")}
+              <div class="section-kicker">Primary sources (${active.primary_proofs.length})</div>
+              <div class="citations-grid" id="sources" tabindex="-1">
+                ${active.primary_proofs.map(renderCitationCardHtml).join("")}
               </div>
             </div>
           ` : ""}
@@ -1617,6 +1672,7 @@
     const categories = Array.from(new Set(scopeChars.map((c) => c.category))).filter(Boolean);
     if (state.charCategory !== "all" && state.charCategory !== "__multi__" && !categories.includes(state.charCategory)) {
       state.charCategory = "all";
+      delete state.params.cat;
     }
 
     const qFold = foldKey(state.charSearch);
@@ -1631,19 +1687,20 @@
     });
 
     let activeChar = state.params.id ? IDX.charById.get(state.params.id) : null;
-    if (activeChar && !matchesScope(activeChar)) {
+    if (activeChar && !filtered.includes(activeChar)) {
       activeChar = filtered[0] || null;
     }
     if (!activeChar && filtered.length) {
       activeChar = filtered[0];
     }
-
+    if (activeChar) state.params.id = activeChar.id;
+    else delete state.params.id;
     const activeTab = state.params.tab || "bio";
 
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">Biographical &amp; Primary-Source Encyclopedia</div>
-        <h1 class="section-title">Figures, Gods, Lords &amp; Denizens of the Trilogy</h1>
+        <div class="section-kicker">Characters</div>
+        <h1 class="section-title">People &amp; powers of the trilogy</h1>
         <p class="section-subtitle">Showing ${filtered.length} of ${scopeChars.length} dossiers in active scope.</p>
       </div>
 
@@ -1677,12 +1734,13 @@
     const inp = document.getElementById("char-filter-input");
     if (inp) {
       inp.addEventListener("input", (e) => {
-        state.charSearch = e.target.value;
+        if (e.isComposing) return;
+        state.params.q = state.charSearch = e.target.value;
         const pos = e.target.selectionStart;
-        renderCharacters(container);
+        renderViewInPlace();
         const nextInp = document.getElementById("char-filter-input");
         if (nextInp) {
-          nextInp.focus();
+          nextInp.focus({preventScroll:true});
           nextInp.setSelectionRange(pos, pos);
         }
       });
@@ -1772,11 +1830,11 @@
         ${linkedItems.length ? `
           <div class="cards-grid" style="margin-top:10px">
             ${linkedItems.map((it) => `
-              <div class="item-card" data-open-item="${escHtml(it.id)}">
+              <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
                 <div class="badge-row">${renderGameBadges(it)}</div>
                 <h4 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small>(${escMd(it.variant_label)})</small>` : ""}</h4>
                 <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
-              </div>
+              </a>
             `).join("")}
           </div>
         ` : `<div class="empty-state">No linked items in active scope.</div>`}
@@ -1795,7 +1853,7 @@
         <div class="section-kicker">Central Mysteries (${linkedMys.length})</div>
         ${linkedMys.length ? `<div class="chip-list" style="margin-bottom:18px">${linkedMys.map((m) => `<a class="entity-chip" href="#mysteries?id=${encodeURIComponent(m.id)}">${escMd(m.title)}</a>`).join("")}</div>` : `<p class="text-muted">No direct mystery appearances.</p>`}
 
-        <div class="section-kicker">Related Canonical Endings (${linkedEnds.length})</div>
+        <div class="section-kicker">Related Endings &amp; Epilogues (${linkedEnds.length})</div>
         ${linkedEnds.length ? `<div class="chip-list">${linkedEnds.map((e) => `<a class="entity-chip" href="#endings?id=${encodeURIComponent(e.id)}">${escMd(e.name)}</a>`).join("")}</div>` : `<p class="text-muted">No direct ending appearances.</p>`}
       `;
     } else {
@@ -1814,7 +1872,7 @@
           <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--border-subtle)">
             <div class="section-kicker">Verbatim Primary-Source Quotes</div>
             <div class="citations-grid">
-              ${ch.iconic_quotes.map((q) => renderCitationCardHtml(q.speaker, q.game || ch.primary_game, "quote", q.quote, q.context)).join("")}
+              ${ch.iconic_quotes.map(renderCitationCardHtml).join("")}
             </div>
           </div>
         ` : ""}
@@ -1935,11 +1993,11 @@
         </div>
 
         <div id="lineage-inspector" aria-live="polite">
-          <span>Hover any node to inspect cross-trilogy kinship &amp; soul-continuity bonds; click any node to open its Character Dossier.</span>
+          <span>Focus a name to see connections. Dashed lines mark interpretations.</span>
         </div>
 
         <div class="lineage-viewport" id="lineage-viewport">
-          <svg id="lineage-svg" class="lineage-svg" viewBox="0 0 ${totalWidth} ${totalHeight}" role="img" aria-label="Dark Souls Trilogy Interactive Lineage Graph">
+          <svg id="lineage-svg" class="lineage-svg" viewBox="0 0 ${totalWidth} ${totalHeight}" role="group" aria-label="Dark Souls Trilogy Interactive Lineage Graph">
             <g id="lineage-edges-layer">
               ${edges.map((ed, idx) => {
                 const p1 = posById.get(ed.source);
@@ -1949,7 +2007,7 @@
                 const y2 = p2.cy + (p2.cy >= p1.cy ? -nodeH / 2 : nodeH / 2);
                 const midY = (y1 + y2) / 2;
                 const d = `M ${p1.cx} ${y1} C ${p1.cx} ${midY}, ${p2.cx} ${midY}, ${p2.cx} ${y2}`;
-                return `<path class="lineage-edge" data-edge-idx="${idx}" data-source="${escHtml(ed.source)}" data-target="${escHtml(ed.target)}" d="${d}"></path>`;
+                return `<path class="lineage-edge" ${ed.disputed ? 'stroke-dasharray="7 5" data-disputed="true"' : ""} data-edge-idx="${idx}" data-source="${escHtml(ed.source)}" data-target="${escHtml(ed.target)}" d="${d}"></path>`;
               }).join("")}
             </g>
 
@@ -1983,7 +2041,7 @@
                 if (!p1 || !p2) return "";
                 const lx = (p1.cx + p2.cx) / 2;
                 const ly = (p1.cy + p2.cy) / 2;
-                return `<text class="lineage-edge-label" opacity="0" paint-order="stroke" stroke="#0a0a0d" stroke-width="4" stroke-linejoin="round" data-label-edge="${idx}" data-source="${escHtml(ed.source)}" data-target="${escHtml(ed.target)}" x="${lx}" y="${ly}" text-anchor="middle">${escHtml(ed.relation)}</text>`;
+                return `<text class="lineage-edge-label" opacity="0" paint-order="stroke" stroke="#0a0a0d" stroke-width="4" stroke-linejoin="round" data-label-edge="${idx}" data-source="${escHtml(ed.source)}" data-target="${escHtml(ed.target)}" x="${lx}" y="${ly}" text-anchor="middle">${ed.disputed ? "Interpretation · " : ""}${escHtml(ed.relation)}</text>`;
               }).join("")}
             </g>
           </svg>
@@ -2004,6 +2062,13 @@
     let vb = { x: 0, y: 0, w: fullW, h: fullH };
     const applyVb = () => svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
 
+    const focus = Array.from(svg.querySelectorAll(".lineage-node")).find(el => el.dataset.nodeId === state.params.focus);
+    if (focus) {
+      const box = focus.getBBox();
+      const transform = focus.transform.baseVal.consolidate().matrix;
+      vb = { x:transform.e + box.width / 2 - 370, y:transform.f + box.height / 2 - 225, w:740, h:450 };
+      applyVb();
+    }
     const zoomBy = (factor) => {
       const nw = Math.min(fullW * 1.35, Math.max(480, vb.w * factor));
       const nh = Math.min(fullH * 1.35, Math.max(260, vb.h * factor));
@@ -2033,8 +2098,8 @@
     let startVbX = 0;
     let startVbY = 0;
 
-    viewport.addEventListener("mousedown", (e) => {
-      if (e.button !== 0) return;
+    viewport.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0 || !e.isPrimary) return;
       isDown = true;
       dragDist = 0;
       startClientX = e.clientX;
@@ -2043,12 +2108,13 @@
       startVbY = vb.y;
     });
 
-    window.addEventListener("mousemove", (e) => {
+    viewport.addEventListener("pointermove", (e) => {
       if (!isDown) return;
       const dx = e.clientX - startClientX;
       const dy = e.clientY - startClientY;
       dragDist = Math.hypot(dx, dy);
       if (dragDist > 6) {
+        viewport.setPointerCapture(e.pointerId);
         viewport.classList.add("is-panning");
         const rect = viewport.getBoundingClientRect();
         vb.x = startVbX - (dx / Math.max(1, rect.width)) * vb.w;
@@ -2057,10 +2123,13 @@
       }
     });
 
-    window.addEventListener("mouseup", () => {
+    const finishPan = () => {
       isDown = false;
       viewport.classList.remove("is-panning");
-    });
+    };
+    for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) {
+      viewport.addEventListener(type, finishPan);
+    }
 
     // Hover highlight & fixed-height 42px zero-CLS inspector update
     const allEdges = Array.from(svg.querySelectorAll(".lineage-edge"));
@@ -2074,7 +2143,7 @@
         el.setAttribute("opacity", "0");
       });
       if (inspector) {
-        inspector.innerHTML = `<span>Hover any node to inspect cross-trilogy kinship &amp; soul-continuity bonds; click any node to open its Character Dossier.</span>`;
+        inspector.innerHTML = `<span>Focus a name to see connections. Dashed lines mark interpretations.</span>`;
       }
     };
 
@@ -2096,10 +2165,10 @@
         edges.forEach((ed) => {
           if (ed.source === nid) {
             const tgt = nodeMap.get(ed.target);
-            if (tgt) relDescriptions.push(`→ ${tgt.label} (${ed.relation})`);
+            if (tgt) relDescriptions.push(`→ ${tgt.label} (${ed.disputed ? "Interpretation · " : ""}${ed.relation})`);
           } else if (ed.target === nid) {
             const src = nodeMap.get(ed.source);
-            if (src) relDescriptions.push(`← ${src.label} (${ed.relation})`);
+            if (src) relDescriptions.push(`← ${src.label} (${ed.disputed ? "Interpretation · " : ""}${ed.relation})`);
           }
         });
         if (inspector && nd) {
@@ -2107,17 +2176,25 @@
         }
       });
 
+      nodeEl.addEventListener("focus", () => nodeEl.dispatchEvent(new MouseEvent("mouseenter")));
+      nodeEl.addEventListener("blur", clearHover);
+      nodeEl.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          navigate(`#characters?id=${encodeURIComponent(nid)}`,nodeEl);
+        }
+      });
       nodeEl.addEventListener("mouseleave", clearHover);
     });
 
-    // 100% reliable node click-through (works with mouse & Playwright SVG click)
+    // Distinguish taps from drags.
     svg.addEventListener("click", (e) => {
       if (dragDist > 8) return;
       const nodeEl = e.target.closest(".lineage-node");
       if (!nodeEl) return;
       const nid = nodeEl.dataset.nodeId;
       if (nid && IDX.charById.has(nid)) {
-        window.location.hash = `#characters?id=${encodeURIComponent(nid)}`;
+        navigate(`#characters?id=${encodeURIComponent(nid)}`,nodeEl);
       }
     });
   }
@@ -2143,7 +2220,8 @@
   function renderEndings(container) {
     const visible = ENDINGS.filter((e) => matchesScope(e));
     if (!visible.length) {
-      container.innerHTML = `<div class="empty-state">No Canonical Endings match the active Game / Release filter.</div>`;
+      delete state.params.id;
+      container.innerHTML = `<div class="empty-state">No Endings &amp; Epilogues match the active Game / Release filter.</div>`;
       return;
     }
 
@@ -2151,11 +2229,11 @@
     if (!active || !visible.some((e) => e.id === active.id)) {
       active = visible[0];
     }
-
+    state.params.id = active.id;
     container.innerHTML = `
       <div class="section-header">
         <div class="section-kicker">Outcomes of the Cycle</div>
-        <h1 class="section-title">Canonical Endings &amp; Trilogy Conclusions (${visible.length})</h1>
+        <h1 class="section-title">Endings &amp; epilogues (${visible.length})</h1>
         <p class="section-subtitle">Comparative matrix, unlock checklists, verbatim cutscene transcripts, and English vs. Japanese localization philology.</p>
       </div>
 
@@ -2175,7 +2253,7 @@
             ${visible.map((e) => `
               <tr class="is-clickable" style="${e.id === active.id ? "background:rgba(224,107,45,0.15)" : ""}" data-nav-hash="#endings?id=${encodeURIComponent(e.id)}">
                 <td>${renderGameBadges(e, false)}</td>
-                <td><strong style="color:var(--accent-gold-bright)">${escMd(e.name)}</strong></td>
+                <td><a href="#endings?id=${encodeURIComponent(e.id)}" style="color:var(--accent-gold-bright)">${escMd(e.name)}</a></td>
                 <td>${escMd(e.age_ushered)}</td>
                 <td>${escMd(e.patron_or_architect)}</td>
                 <td>${escMd(e.key_catalyst)}</td>
@@ -2186,7 +2264,7 @@
         </table>
       </div>
 
-      <article class="reader-card">
+      <article class="reader-card" data-archive-ending="${escHtml(active.id)}">
         <div class="badge-row">
           ${renderGameBadges(active)}
           <span class="badge badge-cat">${escHtml(active.classification)}</span>
@@ -2257,40 +2335,62 @@
   // --------------------------------------------------------------------------
   // View 7: #dialogue — Full 3-Game Verbatim Dialogue & Quote Search Archive
   // --------------------------------------------------------------------------
+  function inEdition(record) {
+    const cut = !!record.is_cut || /cut|unused|alpha|network test/i.test(record.variant_label || "");
+    return state.params.edition === "cut" ? cut : state.params.edition === "ordinary" ? !cut : true;
+  }
+
+  function editionPicker() {
+    return `<label class="edition-label">Text source
+      <select class="dlc-select" id="edition">
+        ${[["all","All records"],["ordinary","Exclude marked cut text"],["cut","Cut, unused and test text only"]].map(([value, title]) =>
+          `<option value="${value}" ${state.params.edition === value ? "selected" : ""}>${title}</option>`).join("")}
+      </select></label>`;
+  }
+
   function renderDialogue(container) {
-    const scopeSpeakers = SPEAKERS.filter((s) => matchesScope(s));
+    const scopeSpeakers = SPEAKERS.filter(s => matchesScope(s) && inEdition(s));
     const qRaw = state.params.q !== undefined ? state.params.q : state.dialogueSearch;
     const qFold = foldText(qRaw);
 
-    let quoteHits = [];
-    if (qFold && qFold.length >= 2) {
+    const quoteHits = [];
+    if (qFold) {
       for (const sp of scopeSpeakers) {
         for (const sec of sp.sections || []) {
           for (const ln of sec.lines || []) {
             if (foldText(ln.text).includes(qFold) || foldText(sp.speaker_name).includes(qFold)) {
               quoteHits.push({ sp, sec, ln });
-              if (quoteHits.length >= 120) break;
+
             }
           }
-          if (quoteHits.length >= 120) break;
+
         }
-        if (quoteHits.length >= 120) break;
+
       }
     }
 
     let activeSp = state.params.speaker ? IDX.speakerById.get(state.params.speaker) : null;
-    if (!activeSp || !scopeSpeakers.some((s) => s.speaker_id === activeSp.speaker_id)) {
+    if (!activeSp || !scopeSpeakers.includes(activeSp)) {
+      for (const key of ["line", "end", "at", "speaker"]) delete state.params[key];
       activeSp = scopeSpeakers[0] || null;
     }
-
+    if (!qFold && activeSp) state.params.speaker = activeSp.speaker_id;
+    const flat = activeSp?.sections.flatMap(sec => sec.lines) || [];
+    let first = flat.findIndex(line => String(line.fmg_id) === state.params.line);
+    const offset = Number(state.params.at);
+    if (Number.isInteger(offset) && flat[offset] && String(flat[offset].fmg_id) === state.params.line) first = offset;
+    const last = flat.findIndex((line, i) => i >= first && String(line.fmg_id) === state.params.end);
+    const selection = new Set(first >= 0 ? flat.slice(first, Math.max(first, last) + 1) : []);
+    const limit = resultLimit(120);
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">TalkMsg · MovieSubtitle · EventText</div>
-        <h1 class="section-title">Verbatim Dialogue, Cutscenes &amp; Monument Inscriptions</h1>
-        <p class="section-subtitle">${scopeSpeakers.length} speakers and ${scopeSpeakers.reduce((a, s) => a + (s.line_count || 0), 0).toLocaleString()} verbatim lines in active scope.</p>
+        <div class="section-kicker">Source archive</div>
+        <h1 class="section-title">Dialogue, cutscenes &amp; inscriptions</h1>
+        <p class="section-subtitle">${scopeSpeakers.length} speakers and ${scopeSpeakers.reduce((a, s) => a + (s.line_count || 0), 0).toLocaleString()} lines. Totals include notes and any selected unused material.</p>
       </div>
 
       <div class="filter-toolbar">
+        ${editionPicker()}
         <input type="search" id="dialogue-search-input" class="search-input" placeholder="Search verbatim dialogue quotes across active game scope (e.g., 'Praise the Sun', 'First Sin', 'Fear not, the dark')…" value="${escHtml(qRaw)}" aria-label="Search verbatim dialogue quotes">
         ${qRaw ? `<button type="button" class="pill-tab" id="dialogue-clear-q">Clear Quote Search</button>` : ""}
       </div>
@@ -2310,20 +2410,20 @@
           </aside>
 
           <article class="reader-card">
-            ${qFold && qFold.length >= 2 ? `
-              <div class="section-kicker">Full-Corpus Quote Search Results (${quoteHits.length}${quoteHits.length >= 120 ? "+" : ""})</div>
-              <h2 class="reader-title" style="font-size:1.45rem">Matching Lines for \u201c${escHtml(qRaw)}\u201d</h2>
-              ${quoteHits.length ? quoteHits.map(({ sp, sec, ln }) => `
+            ${qFold ? `
+              <div class="section-kicker">Matches (${quoteHits.length})</div>
+              <h2 class="reader-title" style="font-size:1.45rem">Matching lines for “${escHtml(qRaw)}”</h2>
+              ${quoteHits.length ? quoteHits.slice(0, limit).map(({ sp, sec, ln }) => `
                 <div class="card" style="background:var(--bg-card-alt);padding:13px 15px;margin-bottom:10px">
                   <div class="badge-row" style="margin-bottom:6px">
                     ${renderGameBadges(sp)}
-                    <button type="button" class="entity-chip" data-select-speaker="${escHtml(sp.speaker_id)}">${escMd(sp.speaker_name)}</button>
+                    <a class="entity-chip" href="#dialogue?speaker=${encodeURIComponent(sp.speaker_id)}&line=${ln.fmg_id}">${escMd(sp.speaker_name)} →</a>
                     <span class="badge badge-fmg">${escHtml(ln.source_fmg || "TalkMsg")}${ln.fmg_id ? ` #${escHtml(ln.fmg_id)}` : ""}</span>
                   </div>
                   <div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:5px">${escMd(sec.section_title)}</div>
                   <div class="dialogue-line-text">${formatFmgText(ln.text, sp.game)}</div>
                 </div>
-              `).join("") : `<div class="empty-state">No dialogue lines contain \u201c${escHtml(qRaw)}\u201d in the active scope.</div>`}
+              `).join("") + moreResults(quoteHits.length, 120) : `<div class="empty-state">No dialogue lines contain \u201c${escHtml(qRaw)}\u201d in the active scope.</div>`}
             ` : activeSp ? `
               <div class="badge-row">
                 ${renderGameBadges(activeSp)}
@@ -2341,8 +2441,8 @@
                   <h3 style="margin:0 0 4px;font-family:var(--font-display);font-size:1.1rem;color:var(--accent-gold-bright)">${escMd(sec.section_title)}</h3>
                   ${sec.context ? `<div style="font-size:0.82rem;color:var(--text-muted);margin-bottom:10px">${escMd(sec.context)}</div>` : ""}
                   ${(sec.lines || []).map((ln) => `
-                    <div class="dialogue-line-row">
-                      <span class="dialogue-fmg-meta">${escHtml(ln.source_fmg || "TalkMsg")}${ln.fmg_id ? ` #${escHtml(ln.fmg_id)}` : ""}</span>
+                    <div class="dialogue-line-row ${selection.has(ln) ? "cited-line" : ""}" data-archive-line="${ln.fmg_id}" data-archive-speaker="${escHtml(activeSp.speaker_id)}">
+                      <a class="dialogue-fmg-meta" href="#dialogue?speaker=${encodeURIComponent(activeSp.speaker_id)}&line=${ln.fmg_id}">${escHtml(ln.source_fmg || "TalkMsg")} #${ln.fmg_id}</a>
                       <div class="dialogue-line-text">${formatFmgText(ln.text, activeSp.game)}</div>
                     </div>
                   `).join("")}
@@ -2357,13 +2457,14 @@
     const dInp = document.getElementById("dialogue-search-input");
     if (dInp) {
       dInp.addEventListener("input", (e) => {
-        state.dialogueSearch = e.target.value;
-        delete state.params.q;
+        if (e.isComposing) return;
+        state.params.q = state.dialogueSearch = e.target.value;
+        delete state.params.limit;
         const pos = e.target.selectionStart;
-        renderDialogue(container);
+        renderViewInPlace();
         const nextInp = document.getElementById("dialogue-search-input");
         if (nextInp) {
-          nextInp.focus();
+          nextInp.focus({preventScroll:true});
           nextInp.setSelectionRange(pos, pos);
         }
       });
@@ -2371,13 +2472,11 @@
     document.getElementById("dialogue-clear-q")?.addEventListener("click", () => {
       state.dialogueSearch = "";
       delete state.params.q;
-      renderDialogue(container);
+      renderViewInPlace();
     });
     container.querySelectorAll("[data-select-speaker]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.dialogueSearch = "";
-        delete state.params.q;
-        window.location.hash = `#dialogue?speaker=${encodeURIComponent(btn.dataset.selectSpeaker)}`;
+        navigate(`#dialogue?speaker=${encodeURIComponent(btn.dataset.selectSpeaker)}`);
       });
     });
   }
@@ -2401,8 +2500,8 @@
   }
 
   function renderItems(container) {
-    const scopeItems = ITEMS.filter((i) => matchesScope(i));
-    const scopeLoading = LOADING_SCREENS.filter((l) => matchesScope(l));
+    const scopeItems = ITEMS.filter(i => matchesScope(i) && inEdition(i));
+    const scopeLoading = LOADING_SCREENS.filter(l => matchesScope(l) && inEdition(l));
     const activeCat = state.params.cat || state.itemCategory || "all";
     state.itemCategory = activeCat;
 
@@ -2429,12 +2528,13 @@
 
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">Verbatim ItemCaption · ItemInfo · Menu Lore</div>
-        <h1 class="section-title">Complete Trilogy Item, Spell &amp; Origin Compendium</h1>
+        <div class="section-kicker">Source archive</div>
+        <h1 class="section-title">Items, spells &amp; related texts</h1>
         <p class="section-subtitle">${scopeItems.length.toLocaleString()} items &amp; spells + ${scopeLoading.length} Character Creation Classes, Burial Gifts &amp; Loading Screen records in active scope.</p>
       </div>
 
       <div class="filter-toolbar">
+        ${editionPicker()}
         <input type="search" id="items-filter-input" class="search-input" placeholder="Search items, weapons, rings, spells, souls, or verbatim descriptions…" value="${escHtml(state.itemSearch)}" aria-label="Filter items">
         <div class="pill-tabs">
           <button type="button" class="pill-tab ${activeCat === "all" ? "is-active" : ""}" data-item-cat="all">All Items (${scopeItems.length.toLocaleString()})</button>
@@ -2449,16 +2549,16 @@
       ${!visibleSlice.length ? `<div class="empty-state">No records match the current filter in active game scope.</div>` : `
         <div class="cards-grid">
           ${isLoadingMode ? visibleSlice.map((ld) => `
-            <article class="item-card" data-open-loading="${escHtml(ld.id)}">
+            <a class="item-card" href="#items?loading=${encodeURIComponent(ld.id)}">
               <div class="badge-row">
                 ${renderGameBadges(ld)}
                 <span class="badge badge-cat">Loading / Origin Lore</span>
               </div>
               <h3 class="item-card-title">${escMd(ld.title)}</h3>
               <p class="item-card-excerpt">${formatFmgText(ld.text, ld.game)}</p>
-            </article>
+            </a>
           `).join("") : visibleSlice.map((it) => `
-            <article class="item-card" data-open-item="${escHtml(it.id)}">
+            <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
               <div class="badge-row">
                 ${renderGameBadges(it)}
                 ${it.is_cross_trilogy ? `<span class="badge badge-trilogy">${escHtml(getContinuityEvoLabel(it))}</span>` : ""}
@@ -2466,7 +2566,7 @@
               <h3 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small style="color:var(--text-secondary)">(${escMd(it.variant_label)})</small>` : ""}</h3>
               <div style="font-size:0.76rem;color:var(--text-muted)">${escHtml(it.category)}${it.subcategory ? ` · ${escHtml(it.subcategory)}` : ""}</div>
               <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
-            </article>
+            </a>
           `).join("")}
         </div>
 
@@ -2478,29 +2578,33 @@
       `}
     `;
 
-    if (state.params.item && IDX.itemById.has(state.params.item)) {
-      const targetId = state.params.item;
+    if (state.params.item && IDX.loadingById.has(state.params.item)) {
+      state.params.loading = state.params.item;
       delete state.params.item;
-      openItemDrawer(targetId);
     }
+    if (state.params.item) openItemDrawer(state.params.item, state.params.compare === "1");
+    else if (state.params.loading) openLoadingDrawer(state.params.loading);
 
     const inp = document.getElementById("items-filter-input");
     if (inp) {
       inp.addEventListener("input", (e) => {
-        state.itemSearch = e.target.value;
+        if (e.isComposing) return;
+        state.params.q = state.itemSearch = e.target.value;
+        delete state.params.limit;
         state.itemRenderLimit = 120;
         const pos = e.target.selectionStart;
-        renderItems(container);
+        renderViewInPlace();
         const nextInp = document.getElementById("items-filter-input");
         if (nextInp) {
-          nextInp.focus();
+          nextInp.focus({preventScroll:true});
           nextInp.setSelectionRange(pos, pos);
         }
       });
     }
     document.getElementById("items-load-more")?.addEventListener("click", () => {
       state.itemRenderLimit += 180;
-      renderItems(container);
+      state.params.limit = state.itemRenderLimit;
+      renderViewInPlace();
     });
   }
 
@@ -2610,6 +2714,8 @@
               <div class="prose-block">${(frc.lore || []).map((p) => `<p>${escMd(p)}</p>`).join("")}</div>
               ${frc.champions_and_vassals && frc.champions_and_vassals.length ? `<div style="margin-top:14px"><div class="section-kicker">Bearers, Champions &amp; Vessels</div>${renderFigureChips(frc.champions_and_vassals)}</div>` : ""}
               ${frc.sacred_relics && frc.sacred_relics.length ? `<div style="margin-top:12px"><div class="section-kicker">Sacred Relics &amp; Manifestations</div>${renderItemChips(frc.sacred_relics, (frc.games || [])[0])}</div>` : ""}
+              ${frc.citations.length ? `<details><summary>Sources (${frc.citations.length})</summary>
+                <div class="citations-grid">${frc.citations.map(renderCitationCardHtml).join("")}</div></details>` : ""}
             </article>
           `).join("")}
         </div>
@@ -2640,12 +2746,13 @@
     const gazInp = document.getElementById("gaz-filter-input");
     if (gazInp) {
       gazInp.addEventListener("input", (e) => {
-        state.gazetteerSearch = e.target.value;
+        if (e.isComposing) return;
+        state.params.q = state.gazetteerSearch = e.target.value;
         const pos = e.target.selectionStart;
-        renderWorld(container);
+        renderViewInPlace();
         const nextInp = document.getElementById("gaz-filter-input");
         if (nextInp) {
-          nextInp.focus();
+          nextInp.focus({preventScroll:true});
           nextInp.setSelectionRange(pos, pos);
         }
       });
@@ -2664,19 +2771,19 @@
   function renderSearch(container) {
     const query = state.params.q || "";
     const typeFilter = state.params.type || "all";
-    const { results, elapsedMs } = query ? runGlobalSearch(query, state.gameScope, state.dlcScope, typeFilter) : { results: [], elapsedMs: 0 };
+    const { results } = query ? runGlobalSearch(query, state.gameScope, state.dlcScope, typeFilter) : { results: [], elapsedMs: 0 };
 
     container.innerHTML = `
       <div class="section-header">
-        <div class="section-kicker">Instant Primary-Source Search Engine</div>
-        <h1 class="section-title">Search Across All Three Dark Souls Games &amp; Six DLCs</h1>
-        <p class="section-subtitle">Scoped dynamically by the top-bar Game &amp; Release filter (${SEARCH_DOCS.length.toLocaleString()} indexed primary-source records).</p>
+        <div class="section-kicker">Search the archive</div>
+        <h1 class="section-title">Search Dark Souls I–III</h1>
+        <p class="section-subtitle">Search ${SEARCH_DOCS.length.toLocaleString()} entries, including the expansions. Use the game and release filters to narrow results.</p>
       </div>
 
       <div class="filter-toolbar" style="flex-direction:column;align-items:stretch;gap:12px">
         <div style="display:flex;gap:10px;align-items:center">
           <input type="search" id="global-search-input" class="search-input" style="font-size:1.02rem;padding:11px 15px" placeholder="Search any character, boss, item, spell, ring, covenant, mystery, or verbatim quote…" value="${escHtml(query)}" aria-label="Global Trilogy Search">
-          ${query ? `<span class="badge badge-fmg" id="search-latency-badge">${results.length.toLocaleString()} hits · ${elapsedMs.toFixed(1)} ms</span>` : ""}
+          <span class="badge badge-fmg" aria-live="polite" id="search-latency-badge">${query ? results.length.toLocaleString() + " hits" : ""}</span>
         </div>
 
         <div class="pill-tabs">
@@ -2707,20 +2814,30 @@
 
     const sInp = document.getElementById("global-search-input");
     if (sInp) {
-      sInp.focus();
+      if (!query) sInp.focus({preventScroll:true});
       sInp.addEventListener("input", (e) => {
         const val = e.target.value;
         state.params.q = val;
-        const { results: liveRes, elapsedMs: liveMs } = val ? runGlobalSearch(val, state.gameScope, state.dlcScope, state.params.type || "all") : { results: [], elapsedMs: 0 };
+        delete state.params.limit;
+        saveRoute();
+        const { results: liveRes } = val ? runGlobalSearch(val, state.gameScope, state.dlcScope, state.params.type || "all") : { results: [], elapsedMs: 0 };
         const reg = document.getElementById("search-results-region");
         if (reg) reg.innerHTML = renderSearchResultsListHtml(val, liveRes);
         const badge = document.getElementById("search-latency-badge");
-        if (badge) badge.textContent = `${liveRes.length.toLocaleString()} hits · ${liveMs.toFixed(1)} ms`;
+        if (badge) badge.textContent = val ? `${liveRes.length.toLocaleString()} hits` : "";
       });
     }
   }
 
   function extractMatchingSnippet(doc, query) {
+    if (query && ["story","mystery"].includes(doc.type)) {
+      const parts = doc.rec.narrative || doc.rec.synthesis;
+      const hit = parts?.find(text => foldText(text).includes(foldText(query)));
+      if (hit) {
+        const pos = Math.max(0, foldText(hit).indexOf(foldText(query)) - 45);
+        return (pos ? "…" : "") + hit.slice(pos, pos + 186) + (pos + 186 < hit.length ? "…" : "");
+      }
+    }
     if (doc.type === "dialogue" && doc.rawLines && query) {
       const qf = foldText(query);
       const hitLine = doc.rawLines.find((ln) => foldText(ln).includes(qf));
@@ -2738,14 +2855,16 @@
     }
     return `
       <div class="cards-grid">
-        ${results.slice(0, 80).map(({ doc }) => {
+        ${results.slice(0, resultLimit(80)).map(({ doc }) => {
           const snippet = extractMatchingSnippet(doc, query);
           const gameForFmg = (doc.games && doc.games[0]) || "Dark Souls";
-          const actionAttr = doc.openItem
-            ? `data-open-item="${escHtml(doc.openItem)}"`
-            : (doc.openLoading ? `data-open-loading="${escHtml(doc.openLoading)}"` : `data-nav-hash="${escHtml(doc.href)}"`);
+          let hash = doc.href;
+          if (doc.type === "dialogue") {
+            const hit = doc.rec.sections.flatMap(sec => sec.lines).find(line => foldText(line.text).includes(foldText(query)));
+            if (hit) hash += `&line=${hit.fmg_id}`;
+          }
           return `
-            <article class="item-card search-result-card" data-result-type="${escHtml(doc.type)}" data-result-id="${escHtml(doc.id)}" ${actionAttr}>
+            <a class="item-card search-result-card" data-result-type="${escHtml(doc.type)}" data-result-id="${escHtml(doc.id)}" href="${escHtml(hash)}">
               <div class="badge-row">
                 ${renderGameBadges(doc)}
                 <span class="badge badge-cat">${escHtml(doc.typeLabel)}</span>
@@ -2753,10 +2872,10 @@
               <h3 class="item-card-title">${escMd(doc.title)}</h3>
               ${doc.subtitle ? `<div style="font-size:0.77rem;color:var(--text-muted)">${escMd(doc.subtitle)}</div>` : ""}
               <p class="item-card-excerpt">${formatFmgText(snippet, gameForFmg)}</p>
-            </article>
+            </a>
           `;
         }).join("")}
-      </div>
+      </div>${moreResults(results.length, 80)}
     `;
   }
 
@@ -2768,19 +2887,132 @@
     "endings", "dialogue", "items", "world", "search"
   ]);
 
-  function parseHash() {
-    const raw = (window.location.hash || "#overview").replace(/^#/, "");
-    const [routePart, queryPart] = raw.split("?");
-    const route = VALID_ROUTES.has(routePart) ? routePart : "overview";
-    const params = {};
-    if (queryPart) {
-      for (const pair of queryPart.split("&")) {
-        if (!pair) continue;
-        const [k, v] = pair.split("=");
-        if (k) params[decodeURIComponent(k)] = decodeURIComponent(v || "");
-      }
+  function parseHash(hash = location.hash) {
+    const [route, ...rest] = hash.replace(/^#/, "").split("?");
+    const params = Object.fromEntries(new URLSearchParams(rest.join("?")));
+    return { route: VALID_ROUTES.has(route) ? route : "overview", params };
+  }
+
+  function resultLimit(initial) {
+    return Math.min(20000, Math.max(initial, parseInt(state.params.limit, 10) || initial));
+  }
+
+  function moreResults(total, amount) {
+    const shown = resultLimit(amount);
+    return shown < total ? `<button type="button" class="btn" data-more="${shown + amount}">
+      Show more · ${shown} of ${total}</button>` : "";
+  }
+
+  function urlFor(route, params) {
+    const query = new URLSearchParams();
+    for (const [key, value] of Object.entries(params)) {
+      if (value == null || value === "" || (value === "all" && ["game","dlc","type","cat","edition"].includes(key))) continue;
+      query.set(key, value);
     }
-    return { route, params };
+    return "#" + route + (query.size ? "?" + query.toString().replace(/\+/g,"%20") : "");
+  }
+
+  function saveRoute() {
+    const params = state.params;
+    params.game = state.gameScope;
+    params.dlc = state.dlcScope;
+    const url = urlFor(state.route, params);
+    if (url !== location.hash) history.replaceState(history.state, "", url);
+    const name = !drawerEl.hidden ? document.getElementById("drawer-title") :
+      state.route === "world" && params.id ? document.getElementById("world-entity-" + params.id)?.querySelector("h2") :
+      document.querySelector("#app-main .reader-title, #app-main h1");
+    const detail = state.route === "search" && params.q ? `Search “${params.q}”` :
+      name?.textContent.replace(name.querySelector(".ar-source")?.textContent || "", "").trim();
+    document.title = detail && detail !== "The First Flame Codex"
+      ? `${detail} · The First Flame Codex` : "The First Flame Codex · Dark Souls I–III";
+  }
+
+  function returnPoint(opener) {
+    const trigger = opener?.closest("a,button,[role=link]");
+    const controls = document.querySelectorAll("#app-main a,#app-main button,#app-main [role=link]");
+    return { y:window.scrollY, index:Array.from(controls).indexOf(trigger), marker:trigger?.dataset.sourceId,
+      rail:document.querySelector(".sidebar-rail")?.scrollTop || 0 };
+  }
+
+  function navigate(hash, opener = document.activeElement) {
+    const {route, params} = parseHash(hash);
+    // Exact citations can cross a game or release boundary. Never silently
+    // replace their target with the first available entry under that filter.
+    const exact = opener?.closest(".citation-card") || params.line || params.item || params.loading;
+    if (!exact) {
+      params.game ??= state.gameScope;
+      params.dlc ??= state.dlcScope;
+    }
+    if (route === "items" && state.route === "items") {
+      for (const key of ["cat", "limit", "game", "dlc", "q", "edition"]) params[key] ??= state.params[key];
+    }
+    if (route === "dialogue" && state.route === "dialogue") {
+      params.edition ??= state.params.edition;
+    }
+    if (route === "characters" && state.route === "characters" && opener?.closest(".sidebar-rail,.sub-tabs")) {
+      params.q = state.params.q;
+      params.cat = state.params.cat;
+    }
+    const next = urlFor(route,params);
+    if (next === location.hash) {
+      toggleMenu(false);
+      document.querySelector(".reader-card")?.scrollIntoView();
+      return;
+    }
+    const oldURL = location.href;
+    history.replaceState({...history.state, dsPosition:returnPoint(opener)}, "", location.href);
+    history.pushState({sourceReturn:!!(params.item || params.loading)}, "", next);
+    window.dispatchEvent(new HashChangeEvent("hashchange", {oldURL, newURL:location.href}));
+  }
+
+  const menu = document.getElementById("menu-button");
+  const header = document.getElementById("site-header");
+  const compact = matchMedia("(max-width: 1040px)");
+
+  function toggleMenu(open) {
+    header.classList.toggle("menu-open", open);
+    menu.setAttribute("aria-expanded", String(open));
+    if (!open) header.scrollTop = 0;
+  }
+
+  function adaptLayout() {
+    toggleMenu(false);
+    document.querySelectorAll(".contents,.choice-list").forEach(el => el.open = !compact.matches);
+  }
+  compact.addEventListener("change", adaptLayout);
+  menu.addEventListener("click", () => toggleMenu(!header.classList.contains("menu-open")));
+
+  function renderViewInPlace() {
+    renderCurrentRoute();
+    saveRoute();
+  }
+
+  function finishView(main) {
+    for (const list of main.querySelectorAll(".sidebar-rail,.filter-toolbar .pill-tabs")) {
+      const nav = list.classList.contains("sidebar-rail");
+      const details = document.createElement("details");
+      details.className = nav ? "contents" : "choice-list";
+      details.open = !compact.matches;
+      const summary = document.createElement("summary");
+      summary.textContent = nav ? (state.route === "story" ? "Contents" : list.getAttribute("aria-label"))
+        : "Filter · " + (list.querySelector(".is-active")?.textContent || "All");
+      list.before(details);
+      details.append(summary, list);
+    }
+    for (const group of main.querySelectorAll(".matrix-table-wrap")) {
+      group.tabIndex = 0;
+      group.setAttribute("role","region");
+      group.setAttribute("aria-label","Scrollable table");
+      if (group.scrollWidth > group.clientWidth) group.insertAdjacentHTML("beforebegin",
+        '<p class="table-hint">Scroll sideways to see all columns →</p>');
+    }
+    for (const button of main.querySelectorAll(".pill-tab,.sub-tab-btn")) {
+      button.setAttribute("aria-pressed",String(button.classList.contains("is-active")));
+    }
+    for (const el of document.querySelectorAll(".primary-nav .nav-link")) {
+      if (el.classList.contains("is-active")) el.setAttribute("aria-current","page");
+      else el.removeAttribute("aria-current");
+    }
   }
 
   function renderCurrentRoute() {
@@ -2805,73 +3037,120 @@
       case "search": renderSearch(main); break;
       default: renderOverview(main); break;
     }
+    finishView(main);
   }
 
+  history.scrollRestoration = "manual";
   function onHashChange() {
-    const parsed = parseHash();
-    state.route = parsed.route;
-    state.params = parsed.params;
-    renderCurrentRoute();
-    window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+    toggleMenu(false);
+    if (!drawerEl.hidden) hideDrawer();
+    const {route, params} = parseHash();
+    const directEnding = route === "endings" && params.id;
+    state.route = route;
+    state.params = params;
+    state.gameScope = Object.hasOwn(DLC_OPTIONS_BY_GAME, params.game) ? params.game : "all";
+    state.dlcScope = params.dlc || "all";
+    state.charSearch = state.itemSearch = state.dialogueSearch = state.gazetteerSearch = params.q || "";
+    state.charCategory = state.itemCategory = params.cat || "all";
+    state.gazetteerType = params.list || "bonfires";
+    state.itemRenderLimit = resultLimit(120);
+    const position = history.state?.dsPosition;
+    renderViewInPlace();
+    if (!drawerEl.hidden) return;
+    const main = document.getElementById("app-main");
+    const target = main.querySelector(".cited-line") ||
+      (directEnding ? main.querySelector("[data-archive-ending]") : null);
+    if (!position && !target && !(route === "world" && params.id)) window.scrollTo({top:0,behavior:"instant"});
+    const current = location.hash;
+    // The reader decorates headings and transcript rows on the next frame.
+    // Restore position once, after those controls have acquired their height.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (location.hash !== current || !drawerEl.hidden || main.classList.contains("ar-hidden")) return;
+      if (route === "dialogue" || (route === "world" && params.id)) saveRoute();
+      if (position) {
+        const controls = main.querySelectorAll("a, button, [role=link]");
+        let focus = controls[position.index];
+        if (position.marker) focus = Array.from(main.querySelectorAll("[data-source-id]")).find(c => c.dataset.sourceId === position.marker && c === focus) ||
+          Array.from(main.querySelectorAll("[data-source-id]")).find(c => c.dataset.sourceId === position.marker);
+        focus?.closest("details")?.setAttribute("open","");
+        focus?.focus({preventScroll:true});
+        const rail = main.querySelector(".sidebar-rail");
+        if (rail) rail.scrollTop = position.rail;
+        window.scrollTo({top:position.y,behavior:"instant"});
+      } else if (target) {
+        target.tabIndex = -1;
+        target.focus({preventScroll:true});
+        target.scrollIntoView({block:"start",behavior:"instant"});
+      }
+    }));
   }
 
   // Global Event Delegation
   document.addEventListener("click", (e) => {
-    const gameBtn = e.target.closest("[data-game-scope]");
+    const target = e.target;
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const link = target.closest('a[href^="#"]');
+    if (link && !target.closest("dialog") && VALID_ROUTES.has(link.hash.slice(1).split("?")[0])) {
+      e.preventDefault();
+      navigate(link.hash,link);
+      return;
+    }
+    if (target.closest("[data-evidence]")) {
+      const index = Number(target.closest("[data-evidence]").dataset.evidence);
+      const sources = document.getElementById("sources");
+      const card = sources.querySelectorAll(".citation-card")[index - 1] || sources;
+      card.focus({preventScroll:true});
+      card.scrollIntoView({block:"start"});
+      return;
+    }
+    const more = target.closest("[data-more]");
+    if (more) {
+      const prior = more.parentElement.querySelectorAll(".search-result-card,.dialogue-line-text").length;
+      state.params.limit = Number(more.dataset.more);
+      renderViewInPlace();
+      const next = document.querySelectorAll("#app-main .search-result-card,#app-main .reader-card .card .entity-chip")[prior];
+      next?.focus({preventScroll:true});
+      return;
+    }
+    const gameBtn = target.closest("[data-game-scope]");
     if (gameBtn) {
       state.gameScope = gameBtn.dataset.gameScope;
-      state.itemRenderLimit = 120;
-      updateScopeBarUI();
-      renderCurrentRoute();
+      resetScope();
       return;
     }
-
-    const openItemEl = e.target.closest("[data-open-item]");
-    if (openItemEl) {
-      e.preventDefault();
-      openItemDrawer(openItemEl.dataset.openItem, openItemEl.dataset.openCompare === "1");
+    const open = target.closest("[data-open-item]");
+    if (open) {
+      navigate(urlFor("items",{item:open.dataset.openItem,compare:open.dataset.openCompare}),open);
       return;
     }
-
-    const openLoadEl = e.target.closest("[data-open-loading]");
-    if (openLoadEl) {
-      e.preventDefault();
-      openLoadingDrawer(openLoadEl.dataset.openLoading);
+    const variant = target.closest("[data-switch-item],[data-toggle-compare]");
+    if (variant) {
+      state.params.item = variant.dataset.switchItem || variant.dataset.toggleCompare;
+      state.params.compare = (variant.dataset.toggleCompare ? !state.drawerCompareAll : state.drawerCompareAll) ? "1" : "";
+      openItemDrawer(state.params.item, state.params.compare === "1");
+      saveRoute();
+      const selector = variant.dataset.toggleCompare ? "[data-toggle-compare]" : "[data-switch-item].is-active";
+      drawerEl.querySelector(selector)?.focus();
       return;
     }
-
-    const switchItemBtn = e.target.closest("[data-switch-item]");
-    if (switchItemBtn) {
-      openItemDrawer(switchItemBtn.dataset.switchItem, state.drawerCompareAll);
+    if (target.closest("#copy-source")) {
+      copyLink(target.closest("#copy-source"));
       return;
     }
-
-    const toggleCompareBtn = e.target.closest("[data-toggle-compare]");
-    if (toggleCompareBtn) {
-      openItemDrawer(toggleCompareBtn.dataset.toggleCompare, !state.drawerCompareAll);
-      return;
-    }
-
-    if (e.target.closest("[data-close-drawer]") || e.target === drawerBackdropEl || e.target.closest("#drawer-close-btn")) {
+    if (target === drawerBackdropEl || target.closest("#drawer-close-btn")) {
       closeDrawer();
       return;
     }
-
-    const navHashEl = e.target.closest("[data-nav-hash]");
-    if (navHashEl) {
-      const targetHash = navHashEl.dataset.navHash;
-      if (window.location.hash === targetHash) {
-        onHashChange();
-      } else {
-        window.location.hash = targetHash;
-      }
+    const nav = target.closest("[data-nav-hash]");
+    if (nav) {
+      navigate(nav.dataset.navHash,nav);
       return;
     }
 
     const charCatBtn = e.target.closest("[data-char-cat]");
     if (charCatBtn) {
-      state.charCategory = charCatBtn.dataset.charCat;
-      renderCurrentRoute();
+      state.params.cat = state.charCategory = charCatBtn.dataset.charCat;
+      renderViewInPlace();
       return;
     }
 
@@ -2880,51 +3159,101 @@
       state.itemCategory = itemCatBtn.dataset.itemCat;
       state.params.cat = state.itemCategory;
       state.itemRenderLimit = 120;
-      renderCurrentRoute();
+      delete state.params.limit;
+      renderViewInPlace();
       return;
     }
 
     const gazTypeBtn = e.target.closest("[data-gaz-type]");
     if (gazTypeBtn) {
-      state.gazetteerType = gazTypeBtn.dataset.gazType;
-      renderCurrentRoute();
+      state.params.list = state.gazetteerType = gazTypeBtn.dataset.gazType;
+      renderViewInPlace();
       return;
     }
 
     const searchTypeBtn = e.target.closest("[data-search-type]");
     if (searchTypeBtn) {
       state.params.type = searchTypeBtn.dataset.searchType;
-      renderCurrentRoute();
+      delete state.params.limit;
+      renderViewInPlace();
       return;
     }
 
     const tryQueryBtn = e.target.closest("[data-try-query]");
     if (tryQueryBtn) {
       const q = tryQueryBtn.dataset.tryQuery;
-      window.location.hash = `#search?q=${encodeURIComponent(q)}`;
+      navigate(`#search?q=${encodeURIComponent(q)}`, tryQueryBtn);
       return;
     }
 
     if (e.target.closest("#quick-search-trigger")) {
       if (state.route === "search") {
+        toggleMenu(false);
         document.getElementById("global-search-input")?.focus();
       } else {
-        window.location.hash = "#search";
+        navigate("#search");
       }
     }
   });
 
-  document.getElementById("global-dlc-filter")?.addEventListener("change", (e) => {
-    state.dlcScope = e.target.value;
+  document.addEventListener("change", e => {
+    if (e.target.id !== "edition") return;
+    state.params.edition = e.target.value;
+    for (const key of ["line", "end", "at", "limit", "cat"]) delete state.params[key];
     state.itemRenderLimit = 120;
-    updateScopeBarUI();
-    renderCurrentRoute();
+    state.itemCategory = "all";
+    renderViewInPlace();
+    document.getElementById("edition")?.focus({preventScroll:true});
   });
 
+  document.getElementById("global-dlc-filter")?.addEventListener("change", (e) => {
+    state.dlcScope = e.target.value;
+    resetScope();
+  });
+  function resetScope() {
+    state.itemRenderLimit = 120;
+    delete state.params.limit;
+    delete state.params.line;
+    delete state.params.end;
+    delete state.params.at;
+    if (state.route === "items") {
+      delete state.params.cat;
+      state.itemCategory = "all";
+    }
+    syncDlcDropdownOptions();
+    renderViewInPlace();
+    toggleMenu(false);
+    window.scrollTo({top:0, behavior:"instant"});
+  }
+
+  async function copyLink(button) {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      button.textContent = "Link copied";
+      setTimeout(() => { button.textContent = "Copy source link"; }, 1800);
+    } catch {
+      window.prompt("Copy source link",location.href);
+    }
+  }
+
   document.addEventListener("keydown", (e) => {
+    if (document.querySelector("dialog[open]")) return;
     if (e.key === "Escape") {
-      if (drawerEl && !drawerEl.hidden) {
-        closeDrawer();
+      if (document.body.classList.contains("inspecting")) closeDrawer();
+      else if (header.classList.contains("menu-open")) {
+        toggleMenu(false);
+        menu.focus();
+      }
+      return;
+    }
+    if (document.body.classList.contains("inspecting")) {
+      if (e.key === "Tab") {
+        const controls = [...drawerEl.querySelectorAll('button:not([disabled]),a[href],[tabindex="0"],input,select,textarea')]
+          .filter(el => el.getClientRects().length);
+        if (controls.length && document.activeElement === (e.shiftKey ? controls[0] : controls.at(-1))) {
+          e.preventDefault();
+          (e.shiftKey ? controls.at(-1) : controls[0]).focus();
+        }
       }
       return;
     }
@@ -2933,8 +3262,9 @@
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       if (state.route !== "search") {
-        window.location.hash = "#search";
+        navigate("#search");
       } else {
+        toggleMenu(false);
         document.getElementById("global-search-input")?.focus();
       }
       return;
@@ -2942,8 +3272,9 @@
     if (!inInput && e.key === "/") {
       e.preventDefault();
       if (state.route !== "search") {
-        window.location.hash = "#search";
+        navigate("#search");
       } else {
+        toggleMenu(false);
         document.getElementById("global-search-input")?.focus();
       }
     }

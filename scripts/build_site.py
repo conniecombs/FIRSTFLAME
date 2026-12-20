@@ -2,18 +2,18 @@
 """
 The First Flame Codex — Offline & GitHub Pages Static Bundle Compiler
 =====================================================================
-Compiles all 9 primary-source JSON corpora in `R:\\DarkSouls\\data\\**` into
-7 zero-CORS, 100% offline-capable JavaScript bundles in `R:\\DarkSouls\\assets\\data\\ds_*.js`:
+Compiles all 9 primary-source JSON corpora in `data/` into
+7 zero-CORS, 100% offline-capable JavaScript bundles in `assets/data/ds_*.js`:
   1. ds_story.js       (overview, 9 eras, chapters, 12 mysteries_resolved)
-  2. ds_characters.js  (merged ~295+ trilogy + DS1 + DS2 + DS3 character dossiers)
-  3. ds_endings.js     (all 11 canonical endings & DLC conclusions across DS1/DS2/DS3)
+  2. ds_characters.js  (merged 325 trilogy + DS1 + DS2 + DS3 character dossiers)
+  3. ds_endings.js     (8 ending paths and variants plus 3 expansion conclusions across DS1/DS2/DS3)
   4. ds_world.js       (divine forces, covenants/kingdoms, regions, 56-node lineage_graph, gazetteer)
   5. ds_items.js       (complete 3-game item & spell compendium + loading_screens + continuity index)
   6. ds_dialogue.js    (complete 3-game verbatim dialogue, cutscenes & monuments)
   7. ds_xref.js        (zero-hijack entity chip resolution table, item/dialogue/story cross-links, FMG maps)
 
 Usage:
-  python R:\\DarkSouls\\scripts\\build_site.py --strict
+  python scripts/build_site.py --strict
 """
 
 from __future__ import annotations
@@ -491,6 +491,7 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                 cleaned_q = strip_outer_quotes_if_whole(raw_q)
                 q_game = normalize_game(q.get("game") or p_game)
                 quotes_clean.append({
+                    "record_id": str(q.get("record_id") or "").strip(),
                     "speaker": str(q.get("speaker") or cname).strip(),
                     "game": q_game if q_game in GAME_ORDER else p_game,
                     "quote": cleaned_q,
@@ -649,6 +650,7 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                 cites.append({
                     "type": str(ct.get("type") or ct.get("source_type") or "item").strip(),
                     "game": normalize_game(ct.get("game") or games[0]),
+                    "record_id": str(ct.get("record_id") or "").strip(),
                     "source": str(ct.get("source") or ct.get("source_name") or "").strip(),
                     "quote": strip_outer_quotes_if_whole(ct.get("quote") or ""),
                 })
@@ -749,6 +751,7 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
         lg_edges_norm.append({
             "source": src,
             "target": tgt,
+            "disputed": bool(ed.get("disputed")),
             "relation": str(ed.get("relation") or "").strip(),
             "type": str(ed.get("type") or "kinship").strip(),
         })
@@ -909,6 +912,7 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
             proofs.append({
                 "source_type": str(pr.get("source_type") or pr.get("type") or "item").strip(),
                 "game": pg if pg in GAME_ORDER else games[0],
+                "record_id": str(pr.get("record_id") or "").strip(),
                 "source_name": str(pr.get("source_name") or pr.get("source") or "").strip(),
                 "quote": strip_outer_quotes_if_whole(pr.get("quote") or ""),
                 "insight": str(pr.get("insight") or "").strip(),
@@ -920,6 +924,10 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
             "is_multi_game": len(games) > 1,
             "dlc": disp_dlc,
             "dlcs": filter_dlcs,
+            "evidence": m["evidence"],
+            "answer_short": m["answer_short"],
+            "counterpoint": m["counterpoint"],
+            "lead_source": m["lead_source"],
             "question": str(m.get("question") or "").strip(),
             "synthesis": ensure_paragraphs(m.get("synthesis") or ""),
             "primary_proofs": proofs,
@@ -950,6 +958,7 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                 cites.append({
                     "type": str(ct.get("type") or ct.get("source_type") or "item").strip(),
                     "game": cg if cg in GAME_ORDER else cgames[0],
+                    "record_id": str(ct.get("record_id") or "").strip(),
                     "source": str(ct.get("source") or ct.get("source_name") or "").strip(),
                     "quote": strip_outer_quotes_if_whole(ct.get("quote") or ""),
                 })
@@ -1464,40 +1473,56 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
     char_to_chapters: Dict[str, List[str]] = defaultdict(list)
     char_to_mysteries: Dict[str, List[str]] = defaultdict(list)
     char_to_endings: Dict[str, List[str]] = defaultdict(list)
-    citation_map: Dict[str, Dict[str, str]] = {}
+    # Bind each card to one record. Reused names (e.g. Cinders of a Lord)
+    # cannot disambiguate game, variant or speaker. Fail closed on stale IDs.
+    speakers_by_id = {sp["speaker_id"]: sp for sp in speakers_norm}
 
-    def resolve_citation_source(src_name: str, game_hint: str) -> Optional[Dict[str, str]]:
-        if not src_name:
-            return None
-        cache_key = f"{game_hint}::{src_name}"
-        if cache_key in citation_map:
-            return citation_map[cache_key]
-        sk = fold_key(src_name)
-        no_p = fold_key(re.sub(r"\s*\([^)]*\)\s*", " ", src_name))
-        for k_try in (sk, no_p):
-            if not k_try:
-                continue
-            if k_try in items_by_name_fold:
-                cands = items_by_name_fold[k_try]
-                g_match = [i for i in cands if item_by_id[i]["game"] == game_hint]
-                chosen = (g_match or cands)[0]
-                res = {"kind": "item", "id": chosen}
-                citation_map[cache_key] = res
-                return res
-            if k_try in speaker_by_name_fold:
-                cands = speaker_by_name_fold[k_try]
-                res = {"kind": "dialogue", "id": cands[0]}
-                citation_map[cache_key] = res
-                return res
-        res_ent = resolve_entity_chip(src_name)
-        if res_ent and res_ent["kind"] == "character" and char_to_speakers.get(res_ent["id"]):
-            res = {"kind": "dialogue", "id": char_to_speakers[res_ent["id"]][0]}
-            citation_map[cache_key] = res
-            return res
-        if res_ent:
-            citation_map[cache_key] = res_ent
-            return res_ent
-        return None
+    def normalized(text: str) -> str:
+        return "".join(ch for ch in text.casefold() if ch.isalnum())
+
+    def verify_card(card, owner):
+        rid = card["record_id"]
+        item = item_by_id.get(rid)
+        speaker = speakers_by_id.get(rid)
+        record = item or speaker
+        target = f"{owner} / {rid}"
+        if not record or record["game"] != card["game"]:
+            errors.append(f"Unknown citation or wrong game: {target}")
+            return
+        label = card.get("source") or card.get("source_name") or card.get("speaker")
+        if label != (item["name"] if item else speaker["speaker_name"]):
+            errors.append(f"Stale citation label: {target} ({label})")
+        needle = normalized(card["quote"])
+        if not needle:
+            errors.append(f"Empty quote: {target}")
+            return
+        if item:
+            if not any(needle in normalized(item[key]) for key in ("caption", "info")):
+                errors.append(f"Passage absent from item: {target}")
+            card.update(kind="item", variant=item["variant_label"],
+                        is_cut=bool(re.search(r"cut|unused|alpha|network test", item["variant_label"], re.I)))
+            return
+        lines = [line for section in speaker["sections"] for line in section["lines"]]
+        fragments = [normalized(line["text"]) for line in lines]
+        offset = "".join(fragments).find(needle)
+        if offset < 0:
+            errors.append(f"Passage absent from transcript: {target}")
+            return
+        cursor = 0
+        hits = []
+        for index, fragment in enumerate(fragments):
+            if cursor < offset + len(needle) and cursor + len(fragment) > offset:
+                hits.append(index)
+            cursor += len(fragment)
+        # Track order rather than assuming FMG IDs increase, e.g. interleaved voices.
+        first, last = hits[0], hits[-1]
+        card.update(kind="dialogue", line_start=lines[first]["fmg_id"],
+                    line_end=lines[last]["fmg_id"], line_index=first,
+                    is_cut=speaker["is_cut"])
+
+    for person in merged_characters:
+        for quote in person["iconic_quotes"]:
+            verify_card(quote, person["id"])
 
     for era in eras_norm:
         for ch in era["chapters"]:
@@ -1507,16 +1532,20 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                     if ch["id"] not in char_to_chapters[res["id"]]:
                         char_to_chapters[res["id"]].append(ch["id"])
             for ct in ch["citations"]:
-                resolve_citation_source(ct["source"], ct["game"])
+                verify_card(ct, ch["id"])
 
     for mys in mysteries_norm:
+        if mys["evidence"] not in {"Confirmed", "Strongly supported", "Interpretation", "Unresolved"} or not (
+            mys["answer_short"] and mys["counterpoint"] and 1 <= mys["lead_source"] <= len(mys["primary_proofs"])
+        ):
+            errors.append(f"Missing editorial assessment: {mys['id']}")
         hay_mys = fold_key(mys["title"] + " " + mys["question"] + " " + " ".join(mys["synthesis"]))
         for pat, cid, _ in safe_caption_patterns:
             if pat.search(hay_mys):
                 if mys["id"] not in char_to_mysteries[cid]:
                     char_to_mysteries[cid].append(mys["id"])
         for pr in mys["primary_proofs"]:
-            resolve_citation_source(pr["source_name"], pr["game"])
+            verify_card(pr, mys["id"])
 
     for end in endings_norm:
         hay_end = fold_key(
@@ -1536,13 +1565,8 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                     char_to_endings[cid].append(end["id"])
 
     for frc in forces_norm:
-        for rel in frc["sacred_relics"]:
-            resolve_citation_source(rel, frc["games"][0])
         for ct in frc["citations"]:
-            resolve_citation_source(ct["source"], ct["game"])
-    for fac in factions_norm:
-        for ki in fac["key_items"]:
-            resolve_citation_source(ki, fac["games"][0])
+            verify_card(ct, frc["id"])
 
     # 8f. Cross-Trilogy Connected Figures & Lineage Bonds per Character (100% Coverage Guarantee)
     char_to_related_chars: Dict[str, List[Dict[str, str]]] = defaultdict(list)
@@ -1763,7 +1787,6 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
                 },
                 "entity_chip_map": entity_chip_map,
                 "location_chip_map": location_chip_map,
-                "citation_map": citation_map,
                 "char_to_items": dict(char_to_items),
                 "item_to_chars": dict(item_to_chars),
                 "char_to_speakers": dict(char_to_speakers),

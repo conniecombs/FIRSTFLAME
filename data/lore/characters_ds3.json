@@ -54,13 +54,15 @@
           "speaker": "Soul of the Lords",
           "game": "Dark Souls III",
           "quote": "Since Lord Gwyn, the first Lord of Cinder, many exalted lords have linked the First Flame, and it is their very souls that have manifested themselves as defender of the flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_733"
         },
         {
           "speaker": "Firelink Armor",
           "game": "Dark Souls III",
           "quote": "It exists as a symbol of the great Lords and the noble act of linking the fire, though it is no more than an empty husk.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_21001000"
         }
       ]
     },
@@ -112,22 +114,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Lothric, Younger Prince",
+          "speaker": "Prince Lothric",
           "game": "Dark Souls III",
           "quote": "Mind you, the mantle of lord interests me none. The fire-linking curse, the legacy of lords, let it all fade into nothing.",
-          "context": "Entering the Twin Princes' chamber atop Lothric Castle"
+          "context": "Entering the Twin Princes' chamber atop Lothric Castle",
+          "record_id": "ds3_prince_lothric"
         },
         {
-          "speaker": "Lothric, Younger Prince",
+          "speaker": "Prince Lothric",
           "game": "Dark Souls III",
           "quote": "My brother, unyielding sword of Lothric's Prince. Rise, if you would. ...For that is our curse.",
-          "context": "Phase Two cutscene reviving Elder Prince Lorian"
+          "context": "Phase Two cutscene reviving Elder Prince Lorian",
+          "record_id": "ds3_prince_lothric"
         },
         {
-          "speaker": "Lothric, Younger Prince",
+          "speaker": "Prince Lothric",
           "game": "Dark Souls III",
           "quote": "Mark my words, Ashen one... You remain among the accursed...",
-          "context": "Final words upon defeat"
+          "context": "Final words upon defeat",
+          "record_id": "ds3_prince_lothric"
         }
       ]
     },
@@ -181,13 +186,15 @@
           "speaker": "Lorian's Helm",
           "game": "Dark Souls III",
           "quote": "Lorian, raised as a knight, is said to have been left mute and crippled by his younger brother's curse. It is also said that Lorian, in fact, wished it so.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_61000000"
         },
         {
-          "speaker": "Lothric, Younger Prince",
+          "speaker": "Prince Lothric",
           "game": "Dark Souls III",
           "quote": "My brother, unyielding sword of Lothric's Prince. Rise, if you would. ...For that is our curse.",
-          "context": "Spoken over Lorian's fallen form during the Phase Two transition"
+          "context": "Spoken over Lorian's fallen form during the Phase Two transition",
+          "record_id": "ds3_prince_lothric"
         }
       ]
     },
@@ -240,19 +247,22 @@
           "speaker": "Oceiros, the Consumed King",
           "game": "Dark Souls III",
           "quote": "Ahh, you ignorant slaves. Finally taken notice, have you? Of the power of my beloved Ocelotte, child of dragons.",
-          "context": "Boss encounter opening monologue in the Consumed King's Garden"
+          "context": "Boss encounter opening monologue in the Consumed King's Garden",
+          "record_id": "ds3_oceiros_consumed_king"
         },
         {
           "speaker": "Oceiros, the Consumed King",
           "game": "Dark Souls III",
           "quote": "Ahh, dear little Ocelotte. Where have you gone? Are you hiding from me? Come out, come out, don't be afraid.",
-          "context": "Mid-battle lament before entering his feral second phase"
+          "context": "Mid-battle lament before entering his feral second phase",
+          "record_id": "ds3_oceiros_consumed_king"
         },
         {
           "speaker": "Moonlight Greatsword",
           "game": "Dark Souls III",
           "quote": "Oceiros, the Consumed King, was infatuated with the search for moonlight, but in the end, it never revealed itself to him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6320000"
         }
       ]
     },
@@ -303,13 +313,15 @@
           "speaker": "Oceiros, the Consumed King",
           "game": "Dark Souls III",
           "quote": "You were born a child of dragons, what could you possibly fear? Now, now, show yourself, Ocelotte.",
-          "context": "Oceiros pleading with the unseen infant during battle"
+          "context": "Oceiros pleading with the unseen infant during battle",
+          "record_id": "ds3_oceiros_consumed_king"
         },
         {
           "speaker": "Divine Blessing",
           "game": "Dark Souls III",
           "quote": "The Queen of Lothric, married to the former King Oceiros, was initially revered as a goddess of fertility and bounty. After giving birth to Ocelotte, her youngest, she quietly disappeared.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_240"
         }
       ]
     },
@@ -363,13 +375,15 @@
           "speaker": "Hidden Blessing",
           "game": "Dark Souls III",
           "quote": "There is a grave in Lothric that sees no visitors, a dark place where rootless warriors rest. The Queen of Lothric alone cared to wish the poor souls good fortune.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_241"
         },
         {
           "speaker": "Ashen Estus Ring",
           "game": "Dark Souls III",
           "quote": "Once a treasure brought before Lothric's Queen, she had it enshrined in the Cemetery of Untended Graves, so that one day an Unkindled might profit from its use.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20710"
         }
       ]
     },
@@ -423,13 +437,15 @@
           "speaker": "Divine Pillars of Light",
           "game": "Dark Souls III",
           "quote": "The Queen's holy maiden Gertrude was visited by an angel, who revealed this tale to her. Despite losing both her sight and her voice, she was determined to record the tale.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3720000"
         },
         {
           "speaker": "Winged Knight Armor",
           "game": "Dark Souls III",
           "quote": "Worship of the divine messengers was viewed as heresy in Lothric and unrecognized by any of the Three Pillars of rule. This is believed to be why Gertrude, the Heavenly Daughter, was imprisoned in the lofty cell of the Grand Archives.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_49001000"
         }
       ]
     },
@@ -482,19 +498,22 @@
           "speaker": "High Priestess Emma",
           "game": "Dark Souls III",
           "quote": "You will not find the Lords of Cinder here. They have left, gone. To their churning homes, converging at the base of this castle.",
-          "context": "First meeting in the High Wall of Lothric cathedral"
+          "context": "First meeting in the High Wall of Lothric cathedral",
+          "record_id": "ds3_high_priestess_emma"
         },
         {
           "speaker": "Priestess Ring",
           "game": "Dark Souls III",
           "quote": "In Lothric, the High Priestess has long been considered one of the Three Pillars of the king's rule. The High Priestess also served as the prince's wet nurse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20160"
         },
         {
           "speaker": "High Priestess Emma",
           "game": "Dark Souls III",
           "quote": "Prince Lothric is in your hands...",
-          "context": "Dying plea after teleporting the Ashen One following three Lords of Cinder"
+          "context": "Dying plea after teleporting the Ashen One following three Lords of Cinder",
+          "record_id": "ds3_high_priestess_emma"
         }
       ]
     },
@@ -547,13 +566,15 @@
           "speaker": "Soul Stream",
           "game": "Dark Souls III",
           "quote": "The first of the Scholars doubted the linking of the fire, and was alleged to be a private mentor to the Royal Prince.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1620000"
         },
         {
           "speaker": "Scholar Ring",
           "game": "Dark Souls III",
           "quote": "In Lothric, the Scholar has long been considered one of the Three Pillars of the king's rule, and is therefore master of the Grand Archives.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20150"
         }
       ]
     },
@@ -608,13 +629,15 @@
           "speaker": "Soul of the Blood of the Wolf",
           "game": "Dark Souls III",
           "quote": "The blood was spread amongst the Abyss Watchers, and their souls are one with the soul of the wolf blood master.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_717"
         },
         {
           "speaker": "Undead Legion Armor",
           "game": "Dark Souls III",
           "quote": "These undead warriors vowed to partake of wolf blood. They acted in the dark, seeking out any sign of the Abyss, fighting a constant war with its abominations.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_58001000"
         }
       ]
     },
@@ -672,19 +695,22 @@
           "speaker": "Soul of Aldrich",
           "game": "Dark Souls III",
           "quote": "When Aldrich ruminated on the fading of the fire, it inspired visions of a coming age of the deep sea. He knew the path would be arduous, but he had no fear. He would devour the gods himself.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_725"
         },
         {
           "speaker": "Hawkwood the Deserter",
           "game": "Dark Souls III",
           "quote": "He ate so many that he bloated like a drowned pig, then softened into sludge, so they stuck him in the Cathedral of the Deep. And they made him a Lord of Cinder. Not for virtue, but for might.",
-          "context": "Hawkwood recounting Aldrich's origin in Firelink Shrine"
+          "context": "Hawkwood recounting Aldrich's origin in Firelink Shrine",
+          "record_id": "ds3_hawkwood_the_deserter"
         },
         {
           "speaker": "Lifehunt Scythe",
           "game": "Dark Souls III",
           "quote": "Aldrich dreamt as he slowly devoured the God of the Darkmoon. In this dream, he perceived the form of a young, pale girl in hiding.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3730000"
         }
       ]
     },
@@ -738,13 +764,15 @@
           "speaker": "Storm Ruler",
           "game": "Dark Souls III",
           "quote": "Yhorm the Giant once held two of these, but gave one to the humans who doubted him, and left the other to a dear friend before facing his fate as a Lord of Cinder.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6370000"
         },
         {
           "speaker": "Siegward of Catarina",
           "game": "Dark Souls III",
           "quote": "Yhorm, old friend. I, Siegward of the Knights of Catarina, have come to uphold my promise! Let the sun shine upon this Lord of Cinder.",
-          "context": "Cutscene entering Yhorm's throne room in the Profaned Capital"
+          "context": "Cutscene entering Yhorm's throne room in the Profaned Capital",
+          "record_id": "ds3_siegward_of_catarina"
         }
       ]
     },
@@ -796,13 +824,15 @@
           "speaker": "Ludleth of Courland",
           "game": "Dark Souls III",
           "quote": "Five thrones will take five Lords, as kindling for the linking of the fire. The fast-fading flame must be linked, to preserve this world. A re-enactment of the first linking of the fire. So it is I became a Lord of Cinder. I may be but small, but I will die a colossus.",
-          "context": "Explaining the purpose of the five thrones in Firelink Shrine"
+          "context": "Explaining the purpose of the five thrones in Firelink Shrine",
+          "record_id": "ds3_ludleth_of_courland"
         },
         {
           "speaker": "Ludleth of Courland",
           "game": "Dark Souls III",
           "quote": "Before I was a Lord of Cinder, I was a student of transposition. The process of extracting, and coalescing, the essence of a soul. A forbidden art, that once left a foul stain upon Courland's honour.",
-          "context": "Discussing Courland's forbidden alchemy"
+          "context": "Discussing Courland's forbidden alchemy",
+          "record_id": "ds3_ludleth_of_courland"
         }
       ]
     },
@@ -858,19 +888,22 @@
           "speaker": "Soul of Pontiff Sulyvahn",
           "game": "Dark Souls III",
           "quote": "Pontiff Sulyvahn of Irithyll imprisoned a god of the old royalty in the abandoned cathedral, to be fed to the devourer.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_724"
         },
         {
           "speaker": "Profaned Greatsword",
           "game": "Dark Souls III",
           "quote": "Long ago, when Sulyvahn was yet a young sorcerer, he discovered the Profaned Capital and an unfading flame below a distant tundra of Irithyll, and a burning ambition took root within him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6180000"
         },
         {
           "speaker": "Snap Freeze",
           "game": "Dark Souls III",
           "quote": "Sulyvahn was born and raised inside the painting, yet had little use for his frigid homeland, since he had not yet experienced loss.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1741000"
         }
       ]
     },
@@ -922,13 +955,15 @@
           "speaker": "Soul of Boreal Valley Vordt",
           "game": "Dark Souls III",
           "quote": "Vordt served as an outrider knight, never far from the fleeting dancer.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_719"
         },
         {
           "speaker": "High Priestess Emma",
           "game": "Dark Souls III",
           "quote": "But beware. The dog keeps a close eye on things. The vile watchdog of the Boreal Valley.",
-          "context": "Emma warning the Ashen One before descending to the High Wall gate"
+          "context": "Emma warning the Ashen One before descending to the High Wall gate",
+          "record_id": "ds3_high_priestess_emma"
         }
       ]
     },
@@ -982,13 +1017,15 @@
           "speaker": "Soul of the Dancer",
           "game": "Dark Souls III",
           "quote": "The Pontiff Sulyvahn bestowed a double-slashing sword upon a distant daughter of the formal royal family, ordering her to serve first as a dancer, and then as an outrider knight, the equivalent to exile.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_714"
         },
         {
           "speaker": "Dancer's Crown",
           "game": "Dark Souls III",
           "quote": "The mirage-like aurora veil is said to be an article of the old gods, permitted only for direct descendants of the old royal family.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_63000000"
         }
       ]
     },
@@ -1041,13 +1078,15 @@
           "speaker": "Soul of Dragonslayer Armour",
           "game": "Dark Souls III",
           "quote": "The Dragonslayer Armour, controlled by the Pilgrim Butterfly, lost its master long ago, but still remembers their sporting hunts.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_721"
         },
         {
           "speaker": "Iron Dragonslayer Armor",
           "game": "Dark Souls III",
           "quote": "The Armour, defeated by the Champion of Ash in Lothric, was left ages to rust, until it slipped into an abyssal swamp, where it was possessed once again by the memory of the hunt.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_67501000"
         }
       ]
     },
@@ -1102,13 +1141,15 @@
           "speaker": "Black Hand Armor",
           "game": "Dark Souls III",
           "quote": "Black Hand was a title established to honor hunters who served successive generations of kings. To date, no more than three such individuals have borne this distinction.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_23001000"
         },
         {
           "speaker": "Hunter's Ring",
           "game": "Dark Souls III",
           "quote": "For generations, rulers of Lothric have relied especially upon the Black Hand hunters to punish enemies in ways that the king's Three Pillars cannot.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20470"
         }
       ]
     },
@@ -1161,13 +1202,15 @@
           "speaker": "Onikiri and Ubadachi",
           "game": "Dark Souls III",
           "quote": "Kamui brought Onikiri with him to the Undead Settlement, where he forged Ubadachi, and was finally prepared to join the ranks of the royal hunters.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_16090000"
         },
         {
           "speaker": "Black Hand Hat",
           "game": "Dark Souls III",
           "quote": "Black Hand was a title established to honor hunters who served successive kings. To date, no more than three such individuals have borne this distinction.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_23000000"
         }
       ]
     },
@@ -1221,13 +1264,15 @@
           "speaker": "Faraam Armor",
           "game": "Dark Souls III",
           "quote": "The armor of the Forossa Lion Knights was preserved even after the destruction of their homeland, and is mentioned in numerous legends, alongside the names of those who are said to have gone beyond death.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_73001000"
         },
         {
           "speaker": "Golden Wing Crest Shield",
           "game": "Dark Souls III",
           "quote": "This shield is exceptional amongst the enchanted blue shields; not only does it boast high magic absorption, but also enables its wielder to parry spells.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_21220000"
         }
       ]
     },
@@ -1281,13 +1326,15 @@
           "speaker": "Sage's Crystal Staff",
           "game": "Dark Souls III",
           "quote": "Crystal catalyst presented as a gift by the Crystal Sages to their favorite pupil, Kriemhild. Crystal spheres devour the will of the user, and this staff increases the potency of sorceries at the cost of increased FP consumption for Skills.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13160000"
         },
         {
           "speaker": "Fire Keeper Robe",
           "game": "Dark Souls III",
           "quote": "The Fire Keepers were robbed of light, to better serve as vessels for souls. Only those who cherish the writhing, searing darkness were given the keepers' black attire.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_68001000"
         }
       ]
     },
@@ -1343,22 +1390,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Prologue Narrator",
+          "speaker": "Opening Narrator",
           "game": "Dark Souls III",
           "quote": "The Lords will abandon their thrones, and the Unkindled will rise. Nameless, accursed Undead, unfit even to be cinder. And so it is. That ash seeketh embers.",
-          "context": "Opening Prologue of Dark Souls III"
+          "context": "Opening Prologue of Dark Souls III",
+          "record_id": "ds3_opening_narrator"
         },
         {
           "speaker": "Fire Keeper",
           "game": "Dark Souls III",
           "quote": "Ashen one, to be unkindled is to be a vessel for souls. Sovereignless souls will become thy strength.",
-          "context": "Fire Keeper explaining the nature of Unkindled Ash in Firelink Shrine"
+          "context": "Fire Keeper explaining the nature of Unkindled Ash in Firelink Shrine",
+          "record_id": "ds3_fire_keeper"
         },
         {
           "speaker": "Ember",
           "game": "Dark Souls III",
           "quote": "No Unkindled can ever truly claim the embers that burn within a champion's bosom, which is precisely what makes their yearning for warmth so keen.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_500"
         }
       ]
     },
@@ -1411,13 +1461,15 @@
           "speaker": "Fire Keeper",
           "game": "Dark Souls III",
           "quote": "Let these souls, withdrawn from their vessels, manifestations of disparity, elucidated by fire... ...burrow deep within me, retreating to a darkness beyond the reach of flame.",
-          "context": "Soul-channeling invocation while leveling up in Firelink Shrine"
+          "context": "Soul-channeling invocation while leveling up in Firelink Shrine",
+          "record_id": "ds3_fire_keeper"
         },
         {
           "speaker": "Fire Keeper",
           "game": "Dark Souls III",
           "quote": "But Fire Keepers are not meant to have eyes. It is forbidden. These will reveal, through a sliver of light, frightful images of betrayal. A world without fire.",
-          "context": "After receiving the Eyes of a Fire Keeper"
+          "context": "After receiving the Eyes of a Fire Keeper",
+          "record_id": "ds3_fire_keeper"
         }
       ]
     },
@@ -1468,13 +1520,15 @@
           "speaker": "Eyes of a Fire Keeper",
           "game": "Dark Souls III",
           "quote": "Said to be the eyes of the first Fire Keeper, and the light that was lost by all Fire Keepers to come. It reveals to the sightless Fire Keepers things that they should never see.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2138"
         },
         {
           "speaker": "Ludleth of Courland",
           "game": "Dark Souls III",
           "quote": "The eyes shew a world destitute of fire, a barren plane of endless darkness. A place born of betrayal. So I will'd myself Lord, to link the fire, to paint a new vision.",
-          "context": "Ludleth recalling the First Fire Keeper's dark vision upon seeing her Eyes"
+          "context": "Ludleth recalling the First Fire Keeper's dark vision upon seeing her Eyes",
+          "record_id": "ds3_ludleth_of_courland"
         }
       ]
     },
@@ -1528,13 +1582,15 @@
           "speaker": "Shrine Handmaid",
           "game": "Dark Souls III",
           "quote": "With ash, I'll fashion new wares. Is it not our sorry fate, to sup on death?",
-          "context": "Explaining the purpose of Umbral Ashes in Firelink Shrine"
+          "context": "Explaining the purpose of Umbral Ashes in Firelink Shrine",
+          "record_id": "ds3_shrine_handmaid"
         },
         {
           "speaker": "Shrine Handmaid",
           "game": "Dark Souls III",
-          "quote": "Oh thou'rt... Oh, no, 'tisn't anything, Ashen One. I am but a humble handmaid of the shrine.",
-          "context": "Secret recognition dialogue if met in Dark Firelink Shrine before sunlit Firelink Shrine"
+          "quote": "Oh, no, 'tisn't anything, Ashen One.",
+          "context": "Secret recognition dialogue if met in Dark Firelink Shrine before sunlit Firelink Shrine",
+          "record_id": "ds3_shrine_handmaid"
         }
       ]
     },
@@ -1590,19 +1646,22 @@
           "speaker": "Hawkwood the Deserter",
           "game": "Dark Souls III",
           "quote": "Well, you're not alone. We Unkindled are worthless. Can't even die right. Gives me conniptions.",
-          "context": "First greeting inside Firelink Shrine"
+          "context": "First greeting inside Firelink Shrine",
+          "record_id": "ds3_hawkwood_the_deserter"
         },
         {
           "speaker": "Hawkwood's Shield",
           "game": "Dark Souls III",
           "quote": "The unique swordsmanship of the Watchers would not allow such a shield, and Hawkwood's very possession of it was telltale of his defeat.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_20070000"
         },
         {
           "speaker": "Hawkwood's Swordgrass",
           "game": "Dark Souls III",
           "quote": "Come to the mausoleum in Farron. Only one can take the path of ancient dragons.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2142"
         }
       ]
     },
@@ -1659,19 +1718,22 @@
           "speaker": "Siegward of Catarina",
           "game": "Dark Souls III",
           "quote": "To be honest, I'm in a bit of a pickle. Have you ever walked near a white birch, only to be struck by a great arrow?",
-          "context": "First meeting beside the double-platform lift in the Undead Settlement"
+          "context": "First meeting beside the double-platform lift in the Undead Settlement",
+          "record_id": "ds3_siegward_of_catarina"
         },
         {
           "speaker": "Siegward of Catarina",
           "game": "Dark Souls III",
           "quote": "Yhorm, old friend. I, Siegward of the Knights of Catarina, have come to uphold my promise! Let the sun shine upon this Lord of Cinder.",
-          "context": "Entering Yhorm the Giant's throne room in the Profaned Capital"
+          "context": "Entering Yhorm the Giant's throne room in the Profaned Capital",
+          "record_id": "ds3_siegward_of_catarina"
         },
         {
           "speaker": "Siegward of Catarina",
           "game": "Dark Souls III",
           "quote": "To your valour, and my old friend Yhorm. Long may the sun shine!",
-          "context": "Final Siegbräu toast after putting Yhorm to rest"
+          "context": "Final Siegbräu toast after putting Yhorm to rest",
+          "record_id": "ds3_siegward_of_catarina"
         }
       ]
     },
@@ -1728,20 +1790,23 @@
         {
           "speaker": "Anri of Astora",
           "game": "Dark Souls III",
-          "quote": "But don't think ill of him. He's an upstanding, kind-hearted knight, a fine partner for this gruelling journey. Without his help, I would have cursed this onerous duty long ago.",
-          "context": "Anri speaking of Horace the Hushed at the Halfway Fortress"
+          "quote": "But don't think ill of him. He's an upstanding, kind-hearted knight, a fine partner for this gruelling journey.",
+          "context": "Anri speaking of Horace the Hushed at the Halfway Fortress",
+          "record_id": "ds3_anri_of_astora"
         },
         {
           "speaker": "Anri of Astora",
           "game": "Dark Souls III",
           "quote": "Please. Lend me your strength. Help me vanquish Aldrich, the man-eating fiend.",
-          "context": "Summoning the Ashen One in Anor Londo to avenge Aldrich's child victims"
+          "context": "Summoning the Ashen One in Anor Londo to avenge Aldrich's child victims",
+          "record_id": "ds3_anri_of_astora"
         },
         {
           "speaker": "Elite Knight Armor",
           "game": "Dark Souls III",
           "quote": "The mere mention of Astora invokes wistful pangs, and perhaps it was such a dream that drew Anri to this faraway home known only by name.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_72001000"
         }
       ]
     },
@@ -1797,13 +1862,15 @@
           "speaker": "Executioner Armor",
           "game": "Dark Souls III",
           "quote": "Steel armor of Horace the Hushed, who took a liking to its cold, bulky insides. The original owner was said to be a corrupt executioner, who was killed and stripped of his armor. Horace is one of only two children to escape Aldrich's clutches.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_27001000"
         },
         {
           "speaker": "Anri of Astora",
           "game": "Dark Souls III",
           "quote": "What a relief. I knew that Horace was alive, and wouldn't stray far.",
-          "context": "Anri reacting with relief if told of Horace in the Smouldering Lake"
+          "context": "Anri reacting with relief if told of Horace in the Smouldering Lake",
+          "record_id": "ds3_anri_of_astora"
         }
       ]
     },
@@ -1859,19 +1926,22 @@
           "speaker": "Greirat of the Undead Settlement",
           "game": "Dark Souls III",
           "quote": "I-I may be a petty thief, but I've more wits than most royalty. What do you say, then?",
-          "context": "Asking the Ashen One in his High Wall cell to deliver the Blue Tearstone Ring to Loretta"
+          "context": "Asking the Ashen One in his High Wall cell to deliver the Blue Tearstone Ring to Loretta",
+          "record_id": "ds3_greirat_of_the_undead_settlement"
         },
         {
           "speaker": "Greirat's Ashes",
           "game": "Dark Souls III",
           "quote": "Greirat was a thief who fancied himself a martyr for the poor, which is what drove him to climb the wall.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2111"
         },
         {
           "speaker": "Cell Key",
           "game": "Dark Souls III",
           "quote": "But they are only willing to practice their thievery on the High Wall, for their fear of Lothric castle, rumored to devour men, keeps them clear of its grounds.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2010"
         }
       ]
     },
@@ -1929,19 +1999,22 @@
           "speaker": "Yoel of Londor",
           "game": "Dark Souls III",
           "quote": "Please, grant me death. Undo my shackles.",
-          "context": "Muttered prayer when first approaching him among the dead pilgrims at the Foot of the High Wall"
+          "context": "Muttered prayer when first approaching him among the dead pilgrims at the Foot of the High Wall",
+          "record_id": "ds3_yoel_of_londor"
         },
         {
           "speaker": "Yoel of Londor",
           "game": "Dark Souls III",
           "quote": "I am Yoel of Londor, a pilgrim, as you can see, only... Somehow, I've failed to die as was ordained.",
-          "context": "First conversation upon recognizing the Unkindled as a Champion of Ash"
+          "context": "First conversation upon recognizing the Unkindled as a Champion of Ash",
+          "record_id": "ds3_yoel_of_londor"
         },
         {
           "speaker": "Dark Sigil",
           "game": "Dark Souls III",
           "quote": "The darkness of humanity seeps from this bottomless pitch-black hole, the gap filled by the accumulation of the curse.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_490"
         }
       ]
     },
@@ -2001,19 +2074,22 @@
           "speaker": "Yuria of Londor",
           "game": "Dark Souls III",
           "quote": "Bearer of the dark sigil, and our Lord of Hollows. For the time thou remain'st our Lord, we of Londor shall serve thee.",
-          "context": "First meeting in Firelink Shrine beside Yoel's redeemed corpse"
+          "context": "First meeting in Firelink Shrine beside Yoel's redeemed corpse",
+          "record_id": "ds3_yuria_of_londor"
         },
         {
           "speaker": "Yuria of Londor",
           "game": "Dark Souls III",
           "quote": "A fellow of mine guides her at this moment. When the time is ripe, thou mayst make thy salutations.",
-          "context": "Revealing the Sable Church's arrangement for Anri of Astora to become the Lord's spouse"
+          "context": "Revealing the Sable Church's arrangement for Anri of Astora to become the Lord's spouse",
+          "record_id": "ds3_yuria_of_londor"
         },
         {
           "speaker": "Yuria's Ashes",
           "game": "Dark Souls III",
           "quote": "Her two sisters could carry the torch, making certain their lord claims the flame, for the sake of all Hollows.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2116"
         }
       ]
     },
@@ -2070,19 +2146,22 @@
           "speaker": "Londor Braille Divine Tome",
           "game": "Dark Souls III",
           "quote": "This is a forbidden tome, as it offers salvation to all Hollows, and conversely curses all things living.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2145"
         },
         {
           "speaker": "Dark Blade",
           "game": "Dark Souls III",
           "quote": "The third daughter Liliane, one of the founders of the Sable Church, is said to recount tales that portray the suffering and conflict of Hollows.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3640000"
         },
         {
           "speaker": "Vow of Silence",
           "game": "Dark Souls III",
           "quote": "Members of the Sable Church are all trained swordsmen, each sworn only to their weapons as they bear the leaden silence of Londor.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3581000"
         }
       ]
     },
@@ -2141,13 +2220,15 @@
           "speaker": "Pale Shade Robe",
           "game": "Dark Souls III",
           "quote": "The Pale Shades of the Sable Church are all undying Hollows, giving rise to much fear and contempt. Their fight is one of neither honor nor exaltation, yielding nothing but withered moans.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_25501000"
         },
         {
           "speaker": "Sneering Mask",
           "game": "Dark Souls III",
           "quote": "A faint, kindly smile is bound to its surface, giving them the moniker Harlots of Death. What lies beneath that expression, however, is nothing more than the face of a darkly shriveled Hollow.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_25500000"
         }
       ]
     },
@@ -2208,19 +2289,22 @@
           "speaker": "Sirris of the Sunless Realms",
           "game": "Dark Souls III",
           "quote": "I am Sirris, of the Sunless Realms, former servant of the Divinity. Duties we each bear, but one's duty is a solitary affair.",
-          "context": "Initial aloof introduction at Firelink Shrine"
+          "context": "Initial aloof introduction at Firelink Shrine",
+          "record_id": "ds3_sirris_of_the_sunless_realms"
         },
         {
           "speaker": "Sirris of the Sunless Realms",
           "game": "Dark Souls III",
           "quote": "That Dark Spirit was one of Rosaria's Fingers. Vile bastard offspring who lurk in the darkness. My sworn enemies.",
-          "context": "Thanking the Unkindled in Firelink Shrine after defeating Creighton the Wanderer on the Irithyll bridge"
+          "context": "Thanking the Unkindled in Firelink Shrine after defeating Creighton the Wanderer on the Irithyll bridge",
+          "record_id": "ds3_sirris_of_the_sunless_realms"
         },
         {
           "speaker": "Sunless Talisman",
           "game": "Dark Souls III",
           "quote": "Scales with intelligence, which is rare for a miracle catalyst, but makes it compatible with Dark. In the Sunless Realms, this fact is related first as an initial warning.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13280000"
         }
       ]
     },
@@ -2280,19 +2364,22 @@
           "speaker": "Holy Knight Hodrick",
           "game": "Dark Souls III",
           "quote": "Beware, the shackles of the Gods are fragile. You might need this. Etch it on your heart if you feel your sanity slipping.",
-          "context": "Bestowing the Mound-makers covenant vertebra inside the Pit of Hollows"
+          "context": "Bestowing the Mound-makers covenant vertebra inside the Pit of Hollows",
+          "record_id": "ds3_holy_knight_hodrick"
         },
         {
           "speaker": "Holy Knight Hodrick",
           "game": "Dark Souls III",
           "quote": "Come here to pile up your victims, for that will form your anchor. You'll see when you go mad. They'll be your family.",
-          "context": "Explaining the Mound-makers' obsession with piling victims in the Pit of Hollows"
+          "context": "Explaining the Mound-makers' obsession with piling victims in the Pit of Hollows",
+          "record_id": "ds3_holy_knight_hodrick"
         },
         {
           "speaker": "Warmth",
           "game": "Dark Souls III",
           "quote": "They feared separation from the gods and sought a familial bond, perhaps leading to the creation of this flame of harmony.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2470000"
         }
       ]
     },
@@ -2351,19 +2438,22 @@
           "speaker": "Company Captain Yorshka",
           "game": "Dark Souls III",
           "quote": "This tower is a prison. Thy presence shall invoke the ire of the tyrant, Sulyvahn.",
-          "context": "Warning a stranger who stumbles onto the Prison Tower without performing Darkmoon Loyalty"
+          "context": "Warning a stranger who stumbles onto the Prison Tower without performing Darkmoon Loyalty",
+          "record_id": "ds3_company_captain_yorshka"
         },
         {
           "speaker": "Company Captain Yorshka",
           "game": "Dark Souls III",
           "quote": "Very well. Captain to this knightless company, I remain. I will grant thee purpose.",
-          "context": "Accepting the Unkindled's Darkmoon Loyalty gesture to induct the sole new Blade of the Darkmoon"
+          "context": "Accepting the Unkindled's Darkmoon Loyalty gesture to induct the sole new Blade of the Darkmoon",
+          "record_id": "ds3_company_captain_yorshka"
         },
         {
           "speaker": "Darkmoon Blade",
           "game": "Dark Souls III",
           "quote": "Miracles of the Darkmoon are tales of revenge, but Captain Yorshka recites only for the sake of remembering her brother, without knowledge of its meaning.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3591000"
         }
       ]
     },
@@ -2423,19 +2513,22 @@
           "speaker": "Ringfinger Leonhard",
           "game": "Dark Souls III",
           "quote": "Use them to pillage embers, and briefly heighten your strength, for your duty. What else are unkindled ashes good for?",
-          "context": "Handing five Cracked Red Eye Orbs to the Unkindled upon their first meeting at Firelink Shrine"
+          "context": "Handing five Cracked Red Eye Orbs to the Unkindled upon their first meeting at Firelink Shrine",
+          "record_id": "ds3_ringfinger_leonhard"
         },
         {
           "speaker": "Ringfinger Leonhard",
           "game": "Dark Souls III",
           "quote": "I can see it in your eyes. If you didn't invade, didn't pillage, whatever would you do?",
-          "context": "Giving the Lift Chamber Key after sensing the Unkindled's hunger for an uncracked Red Eye Orb"
+          "context": "Giving the Lift Chamber Key after sensing the Unkindled's hunger for an uncracked Red Eye Orb",
+          "record_id": "ds3_ringfinger_leonhard"
         },
         {
           "speaker": "Silver Mask",
           "game": "Dark Souls III",
           "quote": "In his youth, Leonhard suffered grave burns to his entire body. His face in particular, which he hid beneath his mask, was terribly scalded.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_25000000"
         }
       ]
     },
@@ -2493,19 +2586,22 @@
           "speaker": "Rosaria's Fingers",
           "game": "Dark Souls III",
           "quote": "Rosaria's Fingers collect tongues in her name. Some do it to be reborn; others do it to help comfort their voiceless goddess.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_covenant_10080"
         },
         {
           "speaker": "Obscuring Ring",
           "game": "Dark Souls III",
           "quote": "It is said that Rosaria, the mother of rebirth, was robbed of her tongue by her firstborn, and has been waiting for their return ever since.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20580"
         },
         {
           "speaker": "Soul of Rosaria",
           "game": "Dark Souls III",
           "quote": "Return this to her extant corpse, and mother Rosaria will spring back to life. As if nothing had ever happened.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_728"
         }
       ]
     },
@@ -2564,19 +2660,22 @@
           "speaker": "Heysel Pick",
           "game": "Dark Souls III",
           "quote": "Choice weapon of Yellowfinger Heysel, a Finger of Rosaria and xanthous scholar. This is both a weapon and a sorcery staff. The gold specks are remnants of lost sorceries.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_8220000"
         },
         {
           "speaker": "Xanthous Crown",
           "game": "Dark Souls III",
           "quote": "Xanthous clothing is the mark of a researcher of lost sorceries, and the oversized crown is emblematic of their work. Such a curious pursuit is surely nothing to be ashamed of.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_23500000"
         },
         {
           "speaker": "Great Farron Dart",
           "game": "Dark Souls III",
           "quote": "Entrusted to the leader of the Legion's acolytes, and apparently a sorcery of his daughter, Heysel, that was refined by a Crystal Sage.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1210000"
         }
       ]
     },
@@ -2636,19 +2735,22 @@
           "speaker": "Orbeck of Vinheim",
           "game": "Dark Souls III",
           "quote": "You'd better not. Sorcery is not for everyone. And should never be forced.",
-          "context": "Refusing an Unkindled with fewer than ten points of Intelligence in his Road of Sacrifices study"
+          "context": "Refusing an Unkindled with fewer than ten points of Intelligence in his Road of Sacrifices study",
+          "record_id": "ds3_orbeck_of_vinheim"
         },
         {
           "speaker": "Orbeck's Ashes",
           "game": "Dark Souls III",
           "quote": "Orbeck was fascinated with sorcery but without means, so offered to serve as an assassin in exchange for acceptance into the Dragon Academy, believing that one day he could reinvent himself as a sorcerer.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2112"
         },
         {
           "speaker": "Pestilent Mist",
           "game": "Dark Souls III",
           "quote": "A body caught in the silent mist cloud lies still, while the face twists in a tortured scream. The names of these learned sorcerers became feared for this gruesome spectacle.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1740000"
         }
       ]
     },
@@ -2707,19 +2809,22 @@
           "speaker": "Irina of Carim",
           "game": "Dark Souls III",
           "quote": "The dark surrounds me, nibbles at my flesh. Little creatures, they never stop biting. So please, hold out your hand, and touch me...",
-          "context": "Pleading from inside her darkened Undead Settlement cell before feeling the Unkindled's hand"
+          "context": "Pleading from inside her darkened Undead Settlement cell before feeling the Unkindled's hand",
+          "record_id": "ds3_irina_of_carim"
         },
         {
           "speaker": "Irina of Carim",
           "game": "Dark Souls III",
           "quote": "I am weak, and unfit to tend the flames, But if it would not trouble you, might I enter into your service, instead?",
-          "context": "Asking to serve the Champion of Ash after being freed from her inner darkness"
+          "context": "Asking to serve the Champion of Ash after being freed from her inner darkness",
+          "record_id": "ds3_irina_of_carim"
         },
         {
           "speaker": "Irina's Ashes",
           "game": "Dark Souls III",
           "quote": "Irina was a frail woman. This frailty led to her becoming a saint of Carim, and to her grand treachery.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2115"
         }
       ]
     },
@@ -2778,19 +2883,22 @@
           "speaker": "Eygon of Carim",
           "game": "Dark Souls III",
           "quote": "Hopeless, the whole lot of you. Like little moths, flittering toward a flame.",
-          "context": "Mocking Unkindled champions outside the abandoned church in the Undead Settlement"
+          "context": "Mocking Unkindled champions outside the abandoned church in the Undead Settlement",
+          "record_id": "ds3_eygon_of_carim"
         },
         {
           "speaker": "Moaning Shield",
           "game": "Dark Souls III",
           "quote": "A deformed greatshield given to Eygon of Carim upon being conferred knighthood. The giant woman's face that protects Eygon is that of his sister, some years his senior.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_22050000"
         },
         {
           "speaker": "Morne's Helm",
           "game": "Dark Souls III",
           "quote": "A Carim knight will dedicate an entire career to attending a single maiden, just as Morne once served one goddess alone.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_24500000"
         }
       ]
     },
@@ -2848,19 +2956,22 @@
           "speaker": "Cornyx of the Great Swamp",
           "game": "Dark Souls III",
           "quote": "I am Cornyx, an old pyromancer. A crow in his cage, as you see, now. But here we are, an encounter for the ages!",
-          "context": "Greeting the Unkindled from inside his suspended iron cage above the Undead Settlement"
+          "context": "Greeting the Unkindled from inside his suspended iron cage above the Undead Settlement",
+          "record_id": "ds3_cornyx_of_the_great_swamp"
         },
         {
           "speaker": "Great Swamp Pyromancy Tome",
           "game": "Dark Souls III",
           "quote": "Spells of the Great Swamp are passed down from master to pupil. Without a master, there is no pupil, but without a pupil, there is also no master.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2127"
         },
         {
           "speaker": "Cornyx's Ashes",
           "game": "Dark Souls III",
           "quote": "Cornyx was tired and defeated until he discovered one final pupil, like so many pyromancers before him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2113"
         }
       ]
     },
@@ -2916,13 +3027,15 @@
           "speaker": "Spotted Whip",
           "game": "Dark Souls III",
           "quote": "Strike from the left to evade shields and deal a stinging blow that temporarily slows stamina recovery. The shackles of bondage lie deep in the hearts of all humankind.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_12060000"
         },
         {
           "speaker": "Poison Mist",
           "game": "Dark Souls III",
           "quote": "Eingyi was driven from the Great Swamp, however his pyromancy continues to succeed him. Perhaps dwellers of the Great Swamp were reminded that their very existence is one rooted in heresy.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2420000"
         }
       ]
     },
@@ -2981,19 +3094,22 @@
           "speaker": "Karla",
           "game": "Dark Souls III",
           "quote": "You're here to save me...? But I am guilty. A wretched child of the Abyss. Is that something you can forgive?",
-          "context": "Questioning the Unkindled's offer of rescue inside her locked cell in Irithyll Dungeon"
+          "context": "Questioning the Unkindled's offer of rescue inside her locked cell in Irithyll Dungeon",
+          "record_id": "ds3_karla"
         },
         {
           "speaker": "Karla's Ashes",
           "game": "Dark Souls III",
           "quote": "The spurned child of the Abyss never dies, but phases in and out of its fringes. Only, there is no one to search for her any longer.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2114"
         },
         {
           "speaker": "Dark Edge",
           "game": "Dark Souls III",
           "quote": "Passed from mother to daughter, this blade was intended for both protection and as a means of taking one's own life. The young girl never swung it more than once.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1613000"
         }
       ]
     },
@@ -3050,19 +3166,22 @@
           "speaker": "Watchdogs of Farron",
           "game": "Dark Souls III",
           "quote": "The Watchdogs ensure that the warriors sleep in serenity, by taking the form of loyal spirits and hunting down those who would trespass the woods of Farron.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_covenant_10020"
         },
         {
           "speaker": "Exile Mask",
           "game": "Dark Souls III",
           "quote": "After the Legion's Watchers became Lords of Cinder, the wolf blood dried up, and Farron was consumed by a festering wood. Within the wood, an emaciated old wolf commands watchdogs to defend the sanctity of sleeping warriors.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_55000000"
         },
         {
           "speaker": "Old Wolf Curved Sword",
           "game": "Dark Souls III",
           "quote": "Curved sword bearing the soul of the old wolf that stays with the Watchdogs of Farron. This sword, like a wolf on the prowl, boosts attack and restores HP with each consecutive hit.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6360000"
         }
       ]
     },
@@ -3118,19 +3237,22 @@
           "speaker": "Giant Archer of the Undead Settlement",
           "game": "Dark Souls III",
           "quote": "I help anytime.",
-          "context": "Pledging his greatbow in friendship atop the Undead Settlement tower after making peace"
+          "context": "Pledging his greatbow in friendship atop the Undead Settlement tower after making peace",
+          "record_id": "ds3_giant_of_the_undead_settlement"
         },
         {
           "speaker": "Young White Branch",
           "game": "Dark Souls III",
           "quote": "Little Dusk's first sorcerer's staff eventually became a seedling, and then three white birch saplings. The young branch is said to still contain echoes of little Dusk's capriciousness.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_454"
         },
         {
           "speaker": "Hawk Ring",
           "game": "Dark Souls III",
           "quote": "In his later years, the giant Gough was blinded, but this did not prevent him from striking down a calamitous dragon with his Greatbow.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20370"
         }
       ]
     },
@@ -3185,19 +3307,22 @@
           "speaker": "Pickle Pee, Pump-a-Rum Crow",
           "game": "Dark Souls III",
           "quote": "Me, me, pickle-pee.",
-          "context": "Approaching the Firelink Shrine nest for the first time"
+          "context": "Approaching the Firelink Shrine nest for the first time",
+          "record_id": "ds3_pickle_pee_crow"
         },
         {
           "speaker": "Pickle Pee, Pump-a-Rum Crow",
           "game": "Dark Souls III",
           "quote": "That no pickle pee.",
-          "context": "Dropping a non-exchangeable item into the nest"
+          "context": "Dropping a non-exchangeable item into the nest",
+          "record_id": "ds3_pickle_pee_crow"
         },
         {
           "speaker": "Hello Carving",
           "game": "Dark Souls III",
           "quote": "A strange head of unknown origin carved from archtree. It speaks when thrown on the ground.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_520"
         }
       ]
     },
@@ -3251,13 +3376,15 @@
           "speaker": "Master's Attire",
           "game": "Dark Souls III",
           "quote": "Men are fond of weaving tales to explain the raggedness of their garb.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_76501000"
         },
         {
           "speaker": "Chaos Blade",
           "game": "Dark Souls III",
           "quote": "The sword is not unlike a thing misshapen, granted life, but never welcome in this world. In other words, chaos itself.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_5020000"
         }
       ]
     },
@@ -3309,13 +3436,15 @@
           "speaker": "Knight Slayer's Ring",
           "game": "Dark Souls III",
           "quote": "Long ago, Tsorig engaged the guardians of an ancient city in a bloody confrontation, and returned with their rings as his prize, still frozen on their dismembered fingers.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20480"
         },
         {
           "speaker": "Fume Ultra Greatsword",
           "game": "Dark Souls III",
           "quote": "This weapon, said to belong to a traitor from long ago, was so heavy that it found no owner, and became a forgotten relic of history.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6350000"
         }
       ]
     },
@@ -3374,19 +3503,22 @@
           "speaker": "Sister Friede",
           "game": "Dark Souls III",
           "quote": "Return from whence thou cam'st.",
-          "context": "Speaking to Sister Friede in Ariandel Chapel"
+          "context": "Speaking to Sister Friede in Ariandel Chapel",
+          "record_id": "ds3_sister_friede"
         },
         {
           "speaker": "Sister Friede",
           "game": "Dark Souls III",
           "quote": "Thou'st a place in that world, and that alone is cause to rejoice.",
-          "context": "Receiving the Chillbite Ring from Sister Friede"
+          "context": "Receiving the Chillbite Ring from Sister Friede",
+          "record_id": "ds3_sister_friede"
         },
         {
           "speaker": "Soul of Sister Friede",
           "game": "Dark Souls III",
           "quote": "Friede was the first Ash to enter the painting, but together with the good Father, they chose rot over fire.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_744"
         }
       ]
     },
@@ -3439,19 +3571,22 @@
           "speaker": "Father Ariandel",
           "game": "Dark Souls III",
           "quote": "I see flame. Flame, flickering, once again.",
-          "context": "Entering the passageway toward Father Ariandel's chamber"
+          "context": "Entering the passageway toward Father Ariandel's chamber",
+          "record_id": "ds3_father_ariandel"
         },
         {
           "speaker": "Father Ariandel",
           "game": "Dark Souls III",
           "quote": "When the Ashes are two, a flame alighteth.",
-          "context": "Completing the second phase of the Sister Friede and Father Ariandel boss fight"
+          "context": "Completing the second phase of the Sister Friede and Father Ariandel boss fight",
+          "record_id": "ds3_father_ariandel"
         },
         {
           "speaker": "Rose of Ariandel",
           "game": "Dark Souls III",
           "quote": "Ariandel, being the restorer of the Painted World, knew that it was painted with blood, and only blood could protect the secret.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_12070000"
         }
       ]
     },
@@ -3510,22 +3645,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Slave Knight Gael",
+          "speaker": "Slave Knight Gael (Ashes of Ariandel)",
           "game": "Dark Souls III",
           "quote": "Ahh, merciful goddess, mother of the Forlorn, who have no place to call their own...",
-          "context": "Praying at the Cleansing Chapel altar"
+          "context": "Praying at the Cleansing Chapel altar",
+          "record_id": "ds3_slave_knight_gael_ariandel"
         },
         {
           "speaker": "Soul of Slave Knight Gael",
           "game": "Dark Souls III",
           "quote": "But Gael knew he was no Champion, that the dark soul would likely ruin him, and that he had little hope of a safe return.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_745"
         },
         {
           "speaker": "Blood of the Dark Soul",
           "game": "Dark Souls III",
           "quote": "When Gael came upon the pygmy lords, he discovered that their blood had long ago dried, and so consumed the dark soul.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2158"
         }
       ]
     },
@@ -3579,22 +3717,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "The Painter",
+          "speaker": "The Painter (Ashes of Ariandel)",
           "game": "Dark Souls III",
           "quote": "It's to be a cold, dark, and very gentle place.",
-          "context": "Speaking before her blank canvas in the Ariandel Chapel attic"
+          "context": "Speaking before her blank canvas in the Ariandel Chapel attic",
+          "record_id": "ds3_the_painter_ariandel"
         },
         {
-          "speaker": "The Painter",
+          "speaker": "The Painter (Ashes of Ariandel)",
           "game": "Dark Souls III",
           "quote": "Those who aren't ken to fire cannot paint a world.",
-          "context": "Overheard muttering in the Ariandel Chapel attic"
+          "context": "Overheard muttering in the Ariandel Chapel attic",
+          "record_id": "ds3_the_painter_ariandel"
         },
         {
           "speaker": "Blood of the Dark Soul",
           "game": "Dark Souls III",
           "quote": "Blood of the dark soul that seeped from the hole within Slave Knight Gael. Used as pigment by his lady in Ariandel to depict a painted world.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2158"
         }
       ]
     },
@@ -3648,19 +3789,22 @@
           "speaker": "Sir Vilhelm",
           "game": "Dark Souls III",
           "quote": "Stray from the withering flame, and the snow will swallow you whole.",
-          "context": "Speaking to Sir Vilhelm outside Ariandel Chapel after meeting Sister Friede"
+          "context": "Speaking to Sir Vilhelm outside Ariandel Chapel after meeting Sister Friede",
+          "record_id": "ds3_sir_vilhelm"
         },
         {
           "speaker": "Onyx Blade",
           "game": "Dark Souls III",
           "quote": "Only, the sword was a farewell gift, and acceptance signified the knight's resignation from Elfriede's service.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_2240000"
         },
         {
           "speaker": "Contraption Key",
           "game": "Dark Souls III",
           "quote": "After Sir Vilhelm led a white-haired woman to the attic of the library, he kept this key as if it were his life.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2155"
         }
       ]
     },
@@ -3712,19 +3856,22 @@
           "speaker": "Corvian Settler",
           "game": "Dark Souls III",
           "quote": "But that witch fooled the good Father, and buried the flame.",
-          "context": "Speaking to the Corvian Settler after confirming you are Ash"
+          "context": "Speaking to the Corvian Settler after confirming you are Ash",
+          "record_id": "ds3_corvian_settler"
         },
         {
           "speaker": "Corvian Settler",
           "game": "Dark Souls III",
           "quote": "I'm so terribly frightened, of timidly rotting away...",
-          "context": "Exhausting the Corvian Settler's dialogue in the Corvian Settlement"
+          "context": "Exhausting the Corvian Settler's dialogue in the Corvian Settlement",
+          "record_id": "ds3_corvian_settler"
         },
         {
           "speaker": "Corvian Settler",
           "game": "Dark Souls III",
           "quote": "The tales tell of two Ashes, who'll burn Ariandel away.",
-          "context": "Answering 'I am not Ash' to the Corvian Settler's initial query"
+          "context": "Answering 'I am not Ash' to the Corvian Settler's initial query",
+          "record_id": "ds3_corvian_settler"
         }
       ]
     },
@@ -3777,13 +3924,15 @@
           "speaker": "Valorheart",
           "game": "Dark Souls III",
           "quote": "The Champion fought on, without rest, until he lost his mind. In the end, only his page and a lone wolf stayed at his side.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_16140000"
         },
         {
           "speaker": "Champion's Bones",
           "game": "Dark Souls III",
           "quote": "The merit of an Undead is measured in deaths. Could there be a greater gift for such a creature, than a fight that has no end?",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2153"
         }
       ]
     },
@@ -3844,13 +3993,15 @@
           "speaker": "Captain's Ashes",
           "game": "Dark Souls III",
           "quote": "Long ago, when the Millwood Knights lost the forest they called home, they began a journey so long that even thoughts of their sworn enemy washed away, replaced by a vision of a cold and brittle wood.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2154"
         },
         {
           "speaker": "Earth Seeker",
           "game": "Dark Souls III",
           "quote": "Millwood is a land of primitive earth worship where chieftain knights served as high priests.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_7180000"
         }
       ]
     },
@@ -3902,13 +4053,15 @@
           "speaker": "Pyromancer's Parting Flame",
           "game": "Dark Souls III",
           "quote": "When Dunnel lost his hideous spouse, he gave his own pyromancy flame as an offering, which transformed into a parting flame. Not long after, Dunnel became a mad spirit, damned to wander the lands.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13410000"
         },
         {
           "speaker": "Floating Chaos",
           "game": "Dark Souls III",
           "quote": "Chaos burns away in the blink of an eye, but was the primordial life born in the Bed of Chaos, and a grievous symbol of Izalith's sin.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2457000"
         }
       ]
     },
@@ -3961,22 +4114,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Forlorn Corvian",
+          "speaker": "Drowsy Forlorn Corvian",
           "game": "Dark Souls III",
           "quote": "Rejoice, my new friend! For this is a true haven of the Forlorn.",
-          "context": "Speaking to the friendly Corvian in the opening cave of Ariandel"
+          "context": "Speaking to the friendly Corvian in the opening cave of Ariandel",
+          "record_id": "ds3_drowsy_forlorn_corvian"
         },
         {
           "speaker": "Crow Talons",
           "game": "Dark Souls III",
           "quote": "In their infatuation with Sister Friede, the Corvian Knights swore to protect the painting from fire, and to this end, took to the execution of their own brethren.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_11050000"
         },
         {
           "speaker": "Storyteller's Staff",
           "game": "Dark Souls III",
           "quote": "The storytellers, too, are wretched beings with no place to go. Their bodies, souls, and even their staves are all tainted through and through.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13070000"
         }
       ]
     },
@@ -4031,13 +4187,15 @@
           "speaker": "Follower Armor",
           "game": "Dark Souls III",
           "quote": "When a warrior of Farron fell to the Abyss, the tall, lean Followers, with their hollowed eyes, quietly appeared in groups to hunt them down.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_58501000"
         },
         {
           "speaker": "Follower Javelin",
           "game": "Dark Souls III",
           "quote": "On a final command, they hurl their spears at their fallen foe, to give the retired warrior an honorable send-off.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9230000"
         }
       ]
     },
@@ -4090,13 +4248,15 @@
           "speaker": "Soul of the Demon Prince",
           "game": "Dark Souls III",
           "quote": "The demons, birthed from a common Chaos, share almost everything between them, even the pride of their prince, and his near-faded flame. So that the last demon standing may rekindle it.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_746"
         },
         {
           "speaker": "Seething Chaos",
           "game": "Dark Souls III",
           "quote": "The last flame lit by the demon prince. This pyromancy hurls a clump of chaos.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2660000"
         }
       ]
     },
@@ -4154,19 +4314,22 @@
           "speaker": "Soul of Darkeater Midir",
           "game": "Dark Souls III",
           "quote": "Midir, descendant of Archdragons, was raised by the gods, and owing to his immortality, was given a duty to eternally battle the dark, a duty that he would never forget, even after the gods perished.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_747"
         },
         {
           "speaker": "Old Moonlight",
           "game": "Dark Souls III",
           "quote": "The sword is named after moonlight, but it is slightly different than the one fashioned of the paledrake Seath. Perhaps it is rooted in an older memory, from not long after the Beginning.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1376000"
         },
         {
           "speaker": "Shira, Knight of Filianore",
           "game": "Dark Souls III",
           "quote": "Tis thanks to thee the dragon erred not from his vows.",
-          "context": "Speaking to Shira after defeating Darkeater Midir"
+          "context": "Speaking to Shira after defeating Darkeater Midir",
+          "record_id": "ds3_shira_knight_of_filianore"
         }
       ]
     },
@@ -4224,19 +4387,22 @@
           "speaker": "Small Envoy Banner",
           "game": "Dark Souls III",
           "quote": "For the pygmies, who took the dark soul, the Great Lord gifted the Ringed City, an isolated place at world's end, and his beloved youngest daughter, promising her that he would come for her when the day came.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2156"
         },
         {
           "speaker": "Sacred Chime of Filianore",
           "game": "Dark Souls III",
           "quote": "Filianore's favor knows no boundaries, and thissacred chime expands the range of vicinity-affecting miracles that heal, cure, or provide other enhancements.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13430000"
         },
         {
           "speaker": "Judicator Argo",
           "game": "Dark Souls III",
           "quote": "Spear of the church, by the sacred decree, protect our Princess.",
-          "context": "Upon Judicator Argo's fall in the Church of Filianore"
+          "context": "Upon Judicator Argo's fall in the Church of Filianore",
+          "record_id": "ds3_judicator_argo"
         }
       ]
     },
@@ -4296,19 +4462,22 @@
           "speaker": "Shira, Knight of Filianore",
           "game": "Dark Souls III",
           "quote": "They who are ken to God's name are surely ken to the terrors of the dark.",
-          "context": "Answering 'Gwyn' to Shira behind her locked door in the Ringed City"
+          "context": "Answering 'Gwyn' to Shira behind her locked door in the Ringed City",
+          "record_id": "ds3_shira_knight_of_filianore"
         },
         {
           "speaker": "Shira, Knight of Filianore",
           "game": "Dark Souls III",
           "quote": "As the fire waneth, does she lie by the dark, all for the sake of Man.",
-          "context": "Speaking to Shira about Princess Filianore's slumber"
+          "context": "Speaking to Shira about Princess Filianore's slumber",
+          "record_id": "ds3_shira_knight_of_filianore"
         },
         {
           "speaker": "Crucifix of the Mad King",
           "game": "Dark Souls III",
           "quote": "Once, a mad king was born to the pygmy royalty, and Shira, knight of Filianore, put him to rest. But Shira's cross spear, unable to kill the undying king, only pinned itself to him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9260000"
         }
       ]
     },
@@ -4365,19 +4534,22 @@
           "speaker": "Judicator Argo",
           "game": "Dark Souls III",
           "quote": "Unknowing visitor, return from whence thou camest. The Abyss runneth deep. By the King's decree, None may disturb our mistress's slumber.",
-          "context": "Warning intruders outside the doors of the Church of Filianore"
+          "context": "Warning intruders outside the doors of the Church of Filianore",
+          "record_id": "ds3_judicator_argo"
         },
         {
           "speaker": "Judicator Argo",
           "game": "Dark Souls III",
           "quote": "Foolishness. The King's decree is no trifling matter. I, Judicator Argo, shall deliver thee justice. ...Spear of the Church, sworn defender of our Princess Filianore! Harken to the call that summons thee!",
-          "context": "Summoning a Spear of the Church upon traversing the boss fog"
+          "context": "Summoning a Spear of the Church upon traversing the boss fog",
+          "record_id": "ds3_judicator_argo"
         },
         {
           "speaker": "Ruin Armor",
           "game": "Dark Souls III",
           "quote": "The knights sought the dark soul, but were so soundly crushed, they had little choice but to swear themselves to the Judicator Giant.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_80501000"
         }
       ]
     },
@@ -4431,19 +4603,22 @@
           "speaker": "Antiquated Plain Garb",
           "game": "Dark Souls III",
           "quote": "When a mission visited the Ringed City long ago, one of its younger missionaries elected to stay behind. It was he who became the last recorded Spear of the Church.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_28501000"
         },
         {
           "speaker": "Violet Wrappings",
           "game": "Dark Souls III",
           "quote": "Yet they served well enough in many a battle, enwreathing the arms of one who would go on to embrace the sword.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_28502000"
         },
         {
           "speaker": "White Birch Bow",
           "game": "Dark Souls III",
           "quote": "The bow is a relic from an ancient land of sorceries that was swallowed by the Abyss, most known for its folktale of the heroic Abysswalker.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_14120000"
         }
       ]
     },
@@ -4500,19 +4675,22 @@
           "speaker": "Ringed Knight Armor",
           "game": "Dark Souls III",
           "quote": "Malformed black armor of the Ringed Knights. The armor of early men was forged in the Abyss, and betrays a smidgen of life. For this reason the gods cast a seal of fire upon such armor, and those who possessed them.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_63501000"
         },
         {
           "speaker": "Dragonhead Shield",
           "game": "Dark Souls III",
           "quote": "The Ringed Knights, by command of the gods, stood amongst the ranks who set out to slay the dragons, but their contributions were never lauded.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_20310000"
         },
         {
           "speaker": "Ringed Knight Hood",
           "game": "Dark Souls III",
           "quote": "This was nothing less than an attempt to reveal that which the seal of fire has occluded, a subtle defiance of the gods' wishes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_63500000"
         }
       ]
     },
@@ -4563,22 +4741,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Locust Preacher",
+          "speaker": "Locust Preachers",
           "game": "Dark Souls III",
           "quote": "Many of us are by the fire forsaken. I speak of thine kind, and mine. Behold this city! We are kindred, belike two eyes which gaze upon the other. Fear not, the dark, my friend. And let the feast begin.",
-          "context": "Delivering his opening sermon along the Ringed City Streets"
+          "context": "Delivering his opening sermon along the Ringed City Streets",
+          "record_id": "ds3_locust_preachers"
         },
         {
-          "speaker": "Locust Preacher",
+          "speaker": "Locust Preachers",
           "game": "Dark Souls III",
           "quote": "One met the dark with learning. But in the end, learned his knowledge was wanting. The world began without knowledge, and without knowledge will it end.",
-          "context": "Parable of the scholar and the limits of knowledge"
+          "context": "Parable of the scholar and the limits of knowledge",
+          "record_id": "ds3_locust_preachers"
         },
         {
           "speaker": "White Preacher Head",
           "game": "Dark Souls III",
           "quote": "The white-faced locusts were meant to beckon men to the dark with sermons, but most of them are unable to think past their own stomachs.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_68500000"
         }
       ]
     },
@@ -4627,22 +4808,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Stone-humped Hag",
+          "speaker": "Stone-Humped Hag",
           "game": "Dark Souls III",
           "quote": "At the close of the Age of Fire, all lands meet at the end of the earth. Great kingdoms and anaemic townships will be one and the same. The great tide of human enterprise, all for naught.",
-          "context": "Surveying the converging ruins of the Dreg Heap"
+          "context": "Surveying the converging ruins of the Dreg Heap",
+          "record_id": "ds3_stone_humped_hag"
         },
         {
-          "speaker": "Stone-humped Hag",
+          "speaker": "Stone-Humped Hag",
           "game": "Dark Souls III",
           "quote": "Far below, there's a deep, dark hole carved out of a tree. ...From time to time, voices brim from the depths of the cavity even now. Mutterings of the very demon that Prince Lorian spoke of, I'm sure.",
-          "context": "Foreshadowing the Demon in Pain and Demon from Below"
+          "context": "Foreshadowing the Demon in Pain and Demon from Below",
+          "record_id": "ds3_stone_humped_hag"
         },
         {
           "speaker": "Old Woman's Ashes",
           "game": "Dark Souls III",
           "quote": "Things that have dreadfully run their course accrue at the great dreg-heap. This old woman was once the wet nurse of royalty.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2157"
         }
       ]
     },
@@ -4696,19 +4880,22 @@
           "speaker": "Ledo's Great Hammer",
           "game": "Dark Souls III",
           "quote": "Great Hammer wielded by the Silver Knight Ledo. Ledo's hammer is far the heaviest weapon amongst those wielded by the knights of Anor Londo. Ledo, an eccentric who traveled across the outskirts, became a close friend to the giants and even Havel, the Rock.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_8320000"
         },
         {
           "speaker": "Silver Knight Armor",
           "game": "Dark Souls III",
           "quote": "Armor of the Silver Knights allegiant to the royals of old. It is said that even after the family's passing, the knights continued to watch over their manor, and the ruined cathedral.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_85001000"
         },
         {
           "speaker": "Havel's Ring",
           "game": "Dark Souls III",
           "quote": "The art of war has been a constant since ages past, and those who would follow in Havel's footsteps are no fewer now than in his own day.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20020"
         }
       ]
     },
@@ -4763,19 +4950,22 @@
           "speaker": "Harald Curved Greatsword",
           "game": "Dark Souls III",
           "quote": "Giant gold-decorated curved sword wielded by warriors of the Harald Legion, who sought the dark soul. The swords sank into the dark with the legion, where their blades were severely corroded.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6380000"
         },
         {
           "speaker": "Harald Legion Armor",
           "game": "Dark Souls III",
           "quote": "The armor sank into the dark with the legion, where their cavities bloated in grotesque displays, never again to fit any ordinarily-shaped body.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_64501000"
         },
         {
           "speaker": "Dark Gem",
           "game": "Dark Souls III",
           "quote": "A gem of infused titanite. Born of disembodied humanity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_1190"
         }
       ]
     },
@@ -4828,19 +5018,22 @@
           "speaker": "Flame Fan",
           "game": "Dark Souls III",
           "quote": "Zoey possessed true beauty, as did all the desert pyromancers, but hers did not poison, and so she became the unassuming queen of the feeble ones.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2458000"
         },
         {
           "speaker": "Desert Pyromancer Garb",
           "game": "Dark Souls III",
           "quote": "Desert pyromancers, most of them female, were known for their great fans of flame, and enchanting looks. But what is enchanting can also be deadly, especially when clothed in such alluring garb.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_81501000"
         },
         {
           "speaker": "Desert Pyromancer Hood",
           "game": "Dark Souls III",
           "quote": "Hood of the desert pyromancers, who once walked the halls of the Earthen Peak. It is said that the thin burgundy cloth breathes with magic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_81500000"
         }
       ]
     },
@@ -4893,19 +5086,22 @@
           "speaker": "Blindfold Mask",
           "game": "Dark Souls III",
           "quote": "This purple steel creation has a certain resemblance to the Fire Keeper's crown, but the similarity is purely cosmetic.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_84500000"
         },
         {
           "speaker": "Moaning Shield",
           "game": "Dark Souls III",
           "quote": "A deformed greatshield given to Eygon of Carim upon being conferred knighthood. The giant woman's face that protects Eygon is that of his sister, some years his senior.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_22050000"
         },
         {
           "speaker": "Dark Clutch Ring",
           "game": "Dark Souls III",
           "quote": "An old fable in Londor claims that the lure of the clutch ring reaches out to the crestfallen, who might otherwise be overcome by despair.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20520"
         }
       ]
     },
@@ -4958,19 +5154,22 @@
           "speaker": "Crucifix of the Mad King",
           "game": "Dark Souls III",
           "quote": "Once, a mad king was born to the pygmy royalty, and Shira, knight of Filianore, put him to rest. But Shira's cross spear, unable to kill the undying king, only pinned itself to him. Shira delivered them together to a darkroom, where she stayed and held them close.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9260000"
         },
         {
           "speaker": "Crucifix of the Mad King",
           "game": "Dark Souls III",
           "quote": "Slam malformed corpse into the ground to briefly awaken it, then fillet with strong attack to trigger a roar, a blessing, or vexation.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9260000"
         },
         {
           "speaker": "Shira's Crown",
           "game": "Dark Souls III",
           "quote": "Shira delivered the crucified mad king to a darkroom, where she stayed, in her formal wear, even though none would see her.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_29500000"
         }
       ]
     },
@@ -5023,19 +5222,22 @@
           "speaker": "Divine Pillars of Light",
           "game": "Dark Souls III",
           "quote": "Despite losing both her sight and her voice, she was determined to record the tale. Ordinary men cannot decipher her fragmentary scrawl, nor comprehend how it became the foundation of the Angelic faith of Lothric.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3720000"
         },
         {
           "speaker": "Projected Heal",
           "game": "Dark Souls III",
           "quote": "Even those who had forgotten the caress and bounty of the Princess of Sunlight did their best to recall her image. The stories spun about her were most certainly childish, and yet gravely sincere.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3557000"
         },
         {
-          "speaker": "Stone-humped Hag",
+          "speaker": "Stone-Humped Hag",
           "game": "Dark Souls III",
           "quote": "Well, maybe I'll get to see an angel.",
-          "context": "Dying words in the Dreg Heap"
+          "context": "Dying words in the Dreg Heap",
+          "record_id": "ds3_stone_humped_hag"
         }
       ]
     },
@@ -5087,19 +5289,22 @@
           "speaker": "Great Soul Dregs",
           "game": "Dark Souls III",
           "quote": "A sorcery that fires great dark soul dregs that have stewed for ages, far within the deep. This sorcery is the highest form of Deep Soul. Some of the murkmen who rise from the depths are possessed by soul dregs, which have a grave likeness to the human form.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1604000"
         },
         {
           "speaker": "Human Dregs",
           "game": "Dark Souls III",
           "quote": "Dregs are the heaviest things within the human body, and will sink to the lowest depths imaginable, where they become the shackles that bind this world.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_367"
         },
         {
           "speaker": "Murky Longstaff",
           "game": "Dark Souls III",
           "quote": "The long-handled staff wielded by the murkmen who rise from the depths. Slathered with a black murkiness, and fit for dark sorceries.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13420000"
         }
       ]
     },
@@ -5150,22 +5355,25 @@
       ],
       "iconic_quotes": [
         {
-          "speaker": "Exiled Pygmy Cleric",
+          "speaker": "Lone Pygmy Cleric of the Ringed Wall",
           "game": "Dark Souls III",
           "quote": "Then seek Filianore's church, at the base of the cliff. There wilt thou the sleeping Princess waken. ...Her slumber is a deceit... A lid covering an overgrown privy; a prop to keep thee from the dark soul of thine desire.",
-          "context": "Urging the Unkindled to wake Princess Filianore from behind the Mausoleum Lookout grate"
+          "context": "Urging the Unkindled to wake Princess Filianore from behind the Mausoleum Lookout grate",
+          "record_id": "ds3_pygmy_envoy_ringed_wall"
         },
         {
           "speaker": "Small Envoy Banner",
           "game": "Dark Souls III",
           "quote": "For the pygmies, who took the dark soul, the Great Lord gifted the Ringed City, an isolated place at world's end, and his beloved youngest daughter, promising her that he would come for her when the day came.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2156"
         },
         {
           "speaker": "Blood of the Dark Soul",
           "game": "Dark Souls III",
           "quote": "When Gael came upon the pygmy lords, he discovered that their blood had long ago dried, and so consumed the dark soul.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2158"
         }
       ]
     },
@@ -5220,19 +5428,22 @@
           "speaker": "Soul of Champion Gundyr",
           "game": "Dark Souls III",
           "quote": "Once, a champion came late to the festivities, and was greeted by a shrine without fire, and a bell that would not toll.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_712"
         },
         {
           "speaker": "Gundyr's Armor",
           "game": "Dark Souls III",
           "quote": "Gundyr, or the Belated Champion, was bested by an unknown warrior. He then became sheath to a coiled sword in the hopes that someday, the first flame would be linked once more.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_64001000"
         },
         {
           "speaker": "Prisoner's Chain",
           "game": "Dark Souls III",
           "quote": "A prisoner is one who has staked everything on a belief, a proclivity most apparent in the greatest of champions.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20550"
         }
       ]
     },
@@ -5285,19 +5496,22 @@
           "speaker": "Soul of the Rotted Greatwood",
           "game": "Dark Souls III",
           "quote": "Ever since its establishment, all manner of curses have managed to seep into the Undead Settlement. The worst of them were sealed away inside a spirit tree, but eventually the curses took their toll.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_727"
         },
         {
           "speaker": "Arstor's Spear",
           "game": "Dark Souls III",
           "quote": "One of the curses that festered within the belly of the Greatwood, and a terrible weapon favored by Earl Arstor the Impaler.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9170000"
         },
         {
-          "speaker": "Caged Hollow",
+          "speaker": "Caged Hollow of the Undead Settlement",
           "game": "Dark Souls III",
           "quote": "So come into the cage, and become nana's shade",
-          "context": "Reciting a nursery rhyme above the Undead Settlement cliffs"
+          "context": "Reciting a nursery rhyme above the Undead Settlement cliffs",
+          "record_id": "ds3_caged_hollow_mound_maker"
         }
       ]
     },
@@ -5353,19 +5567,22 @@
           "speaker": "Soul of a Crystal Sage",
           "game": "Dark Souls III",
           "quote": "The twin Crystal Sages once served as spiritual guides to the scholars of the Grand Archives, and one went on to ally with the Undead Legion.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_715"
         },
         {
           "speaker": "Crystal Scroll",
           "game": "Dark Souls III",
           "quote": "These sorceries are the work of the paledrake, Seath the Scaleless, whom Logan is said to have met, a branch of sorcery that has been carried on by the Crystal Sages.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2134"
         },
         {
           "speaker": "Orbeck of Vinheim",
           "game": "Dark Souls III",
           "quote": "Oh, my... This is stupendous. Then the Undead Legion of Farron possesses sorceries quite unknown.",
-          "context": "Deciphering the Sage's Scroll at Firelink Shrine"
+          "context": "Deciphering the Sage's Scroll at Firelink Shrine",
+          "record_id": "ds3_orbeck_of_vinheim"
         }
       ]
     },
@@ -5421,19 +5638,22 @@
           "speaker": "Soul of the Deacons of the Deep",
           "game": "Dark Souls III",
           "quote": "After Aldrich left for the Boreal valley, Archdeacon Royce remained in the cathedral with the high priests, to keep eternal watch over their master's coffin.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_729"
         },
         {
           "speaker": "Cleric's Candlestick",
           "game": "Dark Souls III",
           "quote": "The deacons, under the guidance of Archdeacon McDonnell, became both clergymen and sorcerers.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_2160000"
         },
         {
           "speaker": "Anri of Astora",
           "game": "Dark Souls III",
           "quote": "We reached the Cathedral of the Deep, but Aldrich's coffin was empty.",
-          "context": "Reporting the empty sarcophagus at Firelink Shrine"
+          "context": "Reporting the empty sarcophagus at Firelink Shrine",
+          "record_id": "ds3_anri_of_astora"
         }
       ]
     },
@@ -5488,19 +5708,22 @@
           "speaker": "Great Deep Soul",
           "game": "Dark Souls III",
           "quote": "Archdeacon McDonnell, a sorcerer himself, delighted in the cathedral's stagnating souls. For him, they represented the glorious bedrock of this world.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_1309000"
         },
         {
           "speaker": "Archdeacon's Great Staff",
           "game": "Dark Souls III",
           "quote": "The Archdeacon McDonnell's trespass, the sin of channeling faith for sorcery, transformed what was once merely a symbol of ecclesiastic authority into a catalyst of sorceries.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13110000"
         },
         {
           "speaker": "Deep Ring",
           "game": "Dark Souls III",
           "quote": "In the Cathedral slumber things most terrible, and as such, the deacons require a grand narrative, to ensure they do not falter in their duty. A philosophy, to ward away the madness beckoned by the grotesqueries at hand.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20320"
         }
       ]
     },
@@ -5554,19 +5777,22 @@
           "speaker": "Saint Bident",
           "game": "Dark Souls III",
           "quote": "He discarded this weapon, that draws upon one's faith, on the day that he put his own faith behind him.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_9180000"
         },
         {
           "speaker": "Rosaria's Fingers",
           "game": "Dark Souls III",
           "quote": "Rosaria's Fingers collect tongues in her name. Some do it to be reborn; others do it to help comfort their voiceless goddess.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_covenant_10080"
         },
         {
           "speaker": "Archdeacon Skirt",
           "game": "Dark Souls III",
           "quote": "Of the Archdeacons of the Deep, one attended to Rosaria, Mother of Rebirth, whom he deemed a goddess.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_66003000"
         }
       ]
     },
@@ -5619,19 +5845,22 @@
           "speaker": "Wolnir's Holy Sword",
           "game": "Dark Souls III",
           "quote": "When Wolnir fell to the Abyss, he was gripped by a fear of true darkness, and pleaded to the gods for the first time.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_6290000"
         },
         {
           "speaker": "Wolnir's Crown",
           "game": "Dark Souls III",
           "quote": "Then the crowns became one, and Wolnir, the one High Lord.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_57500000"
         },
         {
           "speaker": "Black Serpent",
           "game": "Dark Souls III",
           "quote": "Be it sorcery or pyromancy, all techniques that infringe on humanity lead to the same place. That is to say, they all seek a will of their own.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2407000"
         }
       ]
     },
@@ -5683,19 +5912,22 @@
           "speaker": "Soul of the Old Demon King",
           "game": "Dark Souls III",
           "quote": "The shriveled Old Demon King is now like a clump of burnt ash, but he is the last living witness of the Chaos of Izalith.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_720"
         },
         {
           "speaker": "Chaos Bed Vestiges",
           "game": "Dark Souls III",
           "quote": "Demons born from fire bore its smoldering essence and perished soon after. Man shares this rapport with the flames to this day.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2456000"
         },
         {
           "speaker": "Cornyx of the Great Swamp",
           "game": "Dark Souls III",
           "quote": "The home of pyromancy, Izalith, was scorched by the very fire it created.",
-          "context": "Talk after giving him the Izalith Pyromancy Tome"
+          "context": "Talk after giving him the Izalith Pyromancy Tome",
+          "record_id": "ds3_cornyx_of_the_great_swamp"
         }
       ]
     },
@@ -5747,19 +5979,22 @@
           "speaker": "Dragon Head Stone",
           "game": "Dark Souls III",
           "quote": "Those who choose the path of the dragon strive for perfect imitation, and the dragon head rite is the first step in this grand process.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_377"
         },
         {
           "speaker": "Ancient Dragon Greatshield",
           "game": "Dark Souls III",
           "quote": "Lingering, undying traces of the ancient dragons can still be seen in their descendants, the man-serpents, though they have fallen far from grace.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_20290000"
         },
         {
           "speaker": "Calamity Ring",
           "game": "Dark Souls III",
           "quote": "This ring has no useful powers, and is merely a symbol of dragon worship, a thing quietly passed down amongst its most fervent adherents, some of whom become convinced the task has been bestowed upon them as a sacred duty.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20600"
         }
       ]
     },
@@ -5812,13 +6047,15 @@
           "speaker": "Storm Curved Sword",
           "game": "Dark Souls III",
           "quote": "The Nameless King, ally of the ancient dragons, fought beside the Stormdrake in countless battles. When the great beast fell, the king claimed his soul, as was the custom in the age of the gods.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_4080000"
         },
         {
           "speaker": "Lightning Storm",
           "game": "Dark Souls III",
           "quote": "Once a slayer of dragons, the former king and war god tamed a Stormdrake, on which he led a lifetime of battle. This miracle is likely a tale of their bond.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3553000"
         }
       ]
     },
@@ -5874,19 +6111,22 @@
           "speaker": "Outrider Knight Armor",
           "game": "Dark Souls III",
           "quote": "The knights were given the eyes of the Pontiff, but the eyes transformed them into savage, raving warriors who only knew how to serve as mindless guards.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_53001000"
         },
         {
           "speaker": "Irithyll Straight Sword",
           "game": "Dark Souls III",
           "quote": "Every Outrider Knight one day devolves into a beast, constantly hounded by Pontiff Sulyvahn's black eyes.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_2140000"
         },
         {
           "speaker": "Pontiff's Right Eye",
           "game": "Dark Souls III",
           "quote": "Knights who peer into the black orb are lured into battles of death, transformed into frenzied beasts. No wonder the Pontiff only provides these rings to those dispatched to foreign lands.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20750"
         }
       ]
     },
@@ -5939,19 +6179,22 @@
           "speaker": "Pontiff Knight Crown",
           "game": "Dark Souls III",
           "quote": "The golden crown signifies those who report directly to Sulyvahn. The knights were his watchful eyes, and when needed, his punitive blades.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_56000000"
         },
         {
           "speaker": "Fire Witch Armor",
           "game": "Dark Souls III",
           "quote": "The witches who lead the Pontiff's Knights were originally ordained as holy knights. It was not long however, before their hearts were swallowed by the Profaned Flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_60001000"
         },
         {
           "speaker": "Immolation Tinder",
           "game": "Dark Souls III",
           "quote": "This torch, both a weapon and a staff, is enshrouded in an everlasting flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_10160000"
         }
       ]
     },
@@ -6006,19 +6249,22 @@
           "speaker": "Winged Knight Armor",
           "game": "Dark Souls III",
           "quote": "Worship of the divine messengers was viewed as heresy in Lothric and unrecognized by any of the Three Pillars of rule.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_49001000"
         },
         {
           "speaker": "Divine Pillars of Light",
           "game": "Dark Souls III",
           "quote": "Despite losing both her sight and her voice, she was determined to record the tale. Ordinary men cannot decipher her fragmentary scrawl, nor comprehend how it became the foundation of the Angelic faith of Lothric.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3720000"
         },
         {
           "speaker": "Winged Knight Twinaxes",
           "game": "Dark Souls III",
           "quote": "These axes, more befitting of an executioner than a knight, are indented to fit the human body.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_16030000"
         }
       ]
     },
@@ -6074,19 +6320,22 @@
           "speaker": "Lothric Knight Sword",
           "game": "Dark Souls III",
           "quote": "The Knights of Lothric, with their drakes, once crushed anything that threatened their shores. Of course, that was a long, long time ago.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_2060000"
         },
         {
           "speaker": "Lothric Knight Armor",
           "game": "Dark Souls III",
           "quote": "The Knight has served as one of the Three Pillars since ancient times, and shares place alongside the wyverns as a symbol of Lothric.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_52001000"
         },
         {
           "speaker": "Scholar's Robe",
           "game": "Dark Souls III",
           "quote": "The scholars of the Grand Archives, sorcerers by craft, tend to their candles with a reverence that exceeds the simple burden of labor. They know dangers of the Archives' store of knowledge all too well.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_48501000"
         }
       ]
     },
@@ -6145,19 +6394,22 @@
           "speaker": "Cathedral Knight Armor",
           "game": "Dark Souls III",
           "quote": "Repulsive creatures of the deep are sure to attract the foolish, but the cathedral knights are prepared to meet such intruders head on with their more than ample might.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_50501000"
         },
         {
           "speaker": "Evangelist Hat",
           "game": "Dark Souls III",
           "quote": "These teachers, all women, came to enlighten inhabitants of the Undead Settlement and sent carriers on the path of sacrifice.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_48000000"
         },
         {
           "speaker": "Dorhys' Gnawing",
           "game": "Dark Souls III",
           "quote": "Those who linger too long on the brink of the Deep will often slip. Dorhys is sure to have wallowed in this darkness, intoxicated by its peril.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_3555000"
         }
       ]
     },
@@ -6213,19 +6465,22 @@
           "speaker": "Jailer Robe",
           "game": "Dark Souls III",
           "quote": "The jailers were among the few survivors inhabiting the Profaned Capital, later serving under Pontiff Sulyvahn. Perhaps the screams emanating from the cells help them forget their old home.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_44001000"
         },
         {
           "speaker": "Handmaid's Dagger",
           "game": "Dark Souls III",
           "quote": "It is said that these women took pleasure in wounding others.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_1120000"
         },
         {
           "speaker": "Court Sorcerer's Staff",
           "game": "Dark Souls III",
           "quote": "The court sorcerers laid claim to the legacy of the renowned Big Hat Logan, going so far as to emulate him with copies of the staff he used.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13180000"
         }
       ]
     },
@@ -6277,19 +6532,22 @@
           "speaker": "Eleonora",
           "game": "Dark Souls III",
           "quote": "The Profaned Flame was triggered by the curse of these women, relatives of a certain oracle, but despite their culpability, they went on living, without any cares.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_7130000"
         },
         {
           "speaker": "Profaned Flame",
           "game": "Dark Souls III",
           "quote": "The Profaned Capital was consumed by fire after Yhorm the Giant became a Lord of Cinder. The fire, born of the sky, is said to have incinerated naught but human flesh.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2455000"
         },
         {
-          "speaker": "Andre of Astora",
+          "speaker": "Blacksmith Andre",
           "game": "Dark Souls III",
           "quote": "This is much too dark. I see the Abyss in it...",
-          "context": "Give Profaned Coal"
+          "context": "Give Profaned Coal",
+          "record_id": "ds3_blacksmith_andre"
         }
       ]
     },
@@ -6344,13 +6602,15 @@
           "speaker": "Pontiff's Left Eye",
           "game": "Dark Souls III",
           "quote": "Knights who peer into the black orb are lured into battles of death, transformed into frenzied beasts. No wonder the Pontiff only provides these rings to those dispatched to foreign lands.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20790"
         },
         {
           "speaker": "Aldrich's Ruby",
           "game": "Dark Souls III",
           "quote": "Aldrich, infamous for his appetite for flesh, apparently had the desire to share with others his joy of imbibing the final shudders of life while luxuriating in his victim's screams.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20620"
         }
       ]
     },
@@ -6406,19 +6666,22 @@
           "speaker": "Soul of Dragonslayer Armour",
           "game": "Dark Souls III",
           "quote": "The Dragonslayer Armour, controlled by the Pilgrim Butterfly, lost its master long ago, but still remembers their sporting hunts.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_721"
         },
         {
           "speaker": "Dark Gem",
           "game": "Dark Souls III",
           "quote": "A gem of infused titanite. Born of disembodied humanity.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_1190"
         },
         {
           "speaker": "Firebomb",
           "game": "Dark Souls III",
           "quote": "Fire damage, which differs from physical damage, is highly effective against creatures of flesh, beasts, and other foes that might naturally have cause to fear the flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_292"
         }
       ]
     },
@@ -6473,19 +6736,22 @@
           "speaker": "Rotten Ghru Dagger",
           "game": "Dark Souls III",
           "quote": "Choice weapon of the blunt-horned Ghrus, descendants of the acolytes of Farron Keep.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_1040000"
         },
         {
           "speaker": "Ghru Rotshield",
           "game": "Dark Souls III",
           "quote": "Barely effective as a shield. However, its rotten state has made it poisonous, and resistant to other poisons as a result.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_20130000"
         },
         {
           "speaker": "Sage's Scroll",
           "game": "Dark Souls III",
           "quote": "As any sorcerer knows, sorcery is a talent, and these sorceries were refined to nurture a very special talent.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2132"
         }
       ]
     },
@@ -6542,19 +6808,22 @@
           "speaker": "Cleric Blue Robe",
           "game": "Dark Souls III",
           "quote": "They bore large covers on their backs to ensure that they would not become seedbeds for spreading darkness.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_31001000"
         },
         {
-          "speaker": "Old Woman of Londor",
+          "speaker": "Pilgrim of Londor (Assassin of the Rite of Avowal)",
           "game": "Dark Souls III",
           "quote": "For a pilgrim such as I, all tucked in and awaiting death, to have this honour.",
-          "context": "First conversation"
+          "context": "First conversation",
+          "record_id": "ds3_pilgrim_of_londor"
         },
         {
-          "speaker": "Old Woman of Londor",
+          "speaker": "Pilgrim of Londor (Assassin of the Rite of Avowal)",
           "game": "Dark Souls III",
           "quote": "May you be the truest Lord of Londor yet.",
-          "context": "Outside the Darkmoon Tomb in Anor Londo"
+          "context": "Outside the Darkmoon Tomb in Anor Londo",
+          "record_id": "ds3_pilgrim_of_londor"
         }
       ]
     },
@@ -6610,19 +6879,22 @@
           "speaker": "Carthus Milkring",
           "game": "Dark Souls III",
           "quote": "Masters of the technique are said to dazzle their opponents by moving as weightlessly as a grain of sand. They live for their High Lord Wolnir, conqueror of most kingdoms known to their people.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20450"
         },
         {
           "speaker": "Yellow Bug Pellet",
           "game": "Dark Souls III",
           "quote": "The grave wardens of Carthus used these to repel a great sand worm. The worm tumbled into the catacombs, and proceeded to dominate its new home in the Smoldering Lake.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_460"
         },
         {
           "speaker": "Cornyx of the Great Swamp",
           "game": "Dark Souls III",
           "quote": "It may even serve as a link to Izalith, home of pyromancies...",
-          "context": "Talk after giving him the Carthus Pyromancy Tome"
+          "context": "Talk after giving him the Carthus Pyromancy Tome",
+          "record_id": "ds3_cornyx_of_the_great_swamp"
         }
       ]
     },
@@ -6678,19 +6950,22 @@
           "speaker": "Mendicant's Staff",
           "game": "Dark Souls III",
           "quote": "The staff's history is unclear. It may be a relic of an ancient serpent's greed, or a ritual artifact used to summon souls.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13080000"
         },
         {
           "speaker": "Drakeblood Armor",
           "game": "Dark Souls III",
           "quote": "Dragon worship has captured the hearts and minds of warriors across the lands for many ages. Perhaps such warriors are attracted to doctrines of few words.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_88001000"
         },
         {
           "speaker": "Dragon Tooth",
           "game": "Dark Souls III",
           "quote": "Created from an everlasting dragon tooth that will never break. Left by Havel himself, along with his boulder-like great shield.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_8260000"
         }
       ]
     },
@@ -6745,13 +7020,15 @@
           "speaker": "Morne's Helm",
           "game": "Dark Souls III",
           "quote": "Modeled on Morne, the Archbishop's apostle, the helm is of perfect likeness to the stone heads lining the cathedral. A Carim knight will dedicate an entire career to attending a single maiden, just as Morne once served one goddess alone.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_24500000"
         },
         {
           "speaker": "Morne's Great Hammer",
           "game": "Dark Souls III",
           "quote": "Decorated by a warding charm of Carim Temple, and imbued with the twisted rage of Apostle Morne.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_8290000"
         }
       ]
     },
@@ -6805,13 +7082,15 @@
           "speaker": "Skull Ring",
           "game": "Dark Souls III",
           "quote": "The Soulfeeder was a beast that insatiably absorbed souls to feed its own power. Even after its accursed corpse was burned, it is said that the pungent stench of souls left the air permanently stained.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20430"
         },
         {
           "speaker": "Ludleth of Courland",
           "game": "Dark Souls III",
           "quote": "Most transposing kilns were lost with Courland, but this place is a crossing for all manner of cursed objects.",
-          "context": "Ludleth recounting the loss of Courland's forbidden kilns"
+          "context": "Ludleth recounting the loss of Courland's forbidden kilns",
+          "record_id": "ds3_ludleth_of_courland"
         }
       ]
     },
@@ -6867,19 +7146,22 @@
           "speaker": "Sunless Talisman",
           "game": "Dark Souls III",
           "quote": "Talisman given to the knights of the Sunless Realms, who serve the nameless moon. Scales with intelligence, which is rare for a miracle catalyst, but makes it compatible with Dark. In the Sunless Realms, this fact is related first as an initial warning.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13280000"
         },
         {
           "speaker": "Sunset Shield",
           "game": "Dark Souls III",
           "quote": "Engraved with a brilliant flame crest that burns brightly within the order's customary sunset colors. This design symbolizes those who both harbor and oppose the power of flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_21210000"
         },
         {
           "speaker": "Budding Green Blossom",
           "game": "Dark Souls III",
           "quote": "Good-bye, dear Grandmother. I will visit Grandfather, in the Pit of Hollows.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_262"
         }
       ]
     },
@@ -6932,13 +7214,15 @@
           "speaker": "Eleonora",
           "game": "Dark Souls III",
           "quote": "The Profaned Flame was triggered by the curse of these women, relatives of a certain oracle, but despite their culpability, they went on living, without any cares.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_7130000"
         },
         {
           "speaker": "Profaned Flame",
           "game": "Dark Souls III",
           "quote": "The Profaned Capital was consumed by fire after Yhorm the Giant became a Lord of Cinder. The fire, born of the sky, is said to have incinerated naught but human flesh.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_magic_2455000"
         }
       ]
     },
@@ -6992,13 +7276,15 @@
           "speaker": "Crystal Scroll",
           "game": "Dark Souls III",
           "quote": "These sorceries are the work of the paledrake, Seath the Scaleless, whom Logan is said to have met, a branch of sorcery that has been carried on by the Crystal Sages.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2134"
         },
         {
           "speaker": "Scholar's Candlestick",
           "game": "Dark Souls III",
           "quote": "A candlestick covered in ivory scales once used by the Scholars of the Great Archives. This served as their guiding light, as well as a tool of self-restraint.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_1070000"
         }
       ]
     },
@@ -7052,13 +7338,15 @@
           "speaker": "Black Hand Armor",
           "game": "Dark Souls III",
           "quote": "Black Hand was a title established to honor hunters who served successive generations of kings. To date, no more than three such individuals have borne this distinction.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_armor_23001000"
         },
         {
           "speaker": "Hunter's Ring",
           "game": "Dark Souls III",
           "quote": "The hunters serve Lothric on the fringes and in the shadows. For generations, rulers of Lothric have relied especially upon the Black Hand hunters to punish enemies in ways that the king's Three Pillars cannot.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_ring_20470"
         }
       ]
     },
@@ -7112,13 +7400,15 @@
           "speaker": "Warden Twinblades",
           "game": "Dark Souls III",
           "quote": "The grave wardens of the cathedral, who put down reincarnating corpses, wield weapons that cause profuse bleeding, for the loss of blood and bodily fluids is said to slow reanimation.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_16020000"
         },
         {
           "speaker": "Grave Warden Pyromancy Tome",
           "game": "Dark Souls III",
           "quote": "High Lord Wolnir of Carthus succumbed to the Abyss, but the pyromancer later became a grave warden, and discovered the black flame.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_2131"
         }
       ]
     },
@@ -7171,13 +7461,15 @@
           "speaker": "Silver Knight Shield",
           "game": "Dark Souls III",
           "quote": "The Silver Knights stayed behind to protect the humble manor and ruined cathedral. Though their goddess has long since left, her blessing upon her knights' shields remains.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_21120000"
         },
         {
           "speaker": "Proof of a Concord Kept",
           "game": "Dark Souls III",
           "quote": "The earless corpses of the guilty will be left behind as a warning to others, inspiring both fear and respect for the Gods. Such is the eternal mandate of the Dark Sun.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_372"
         }
       ]
     },
@@ -7229,13 +7521,15 @@
           "speaker": "Cleric's Sacred Chime",
           "game": "Dark Souls III",
           "quote": "Sacred chime for casting miracles of the Gods. Chimes such as these are often given to clerics who become Undead.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_weapon_13210000"
         },
         {
           "speaker": "Filianore's Spear Ornament",
           "game": "Dark Souls III",
           "quote": "The Spears of the Church watch over the Princess' slumber, and this serves as proof of their fulfillment of their duty. The embellished gold cloth is woven with a crest of young grass.",
-          "context": "Item Description"
+          "context": "Item Description",
+          "record_id": "ds3_goods_379"
         }
       ]
     }

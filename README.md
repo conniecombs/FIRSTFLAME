@@ -1,64 +1,41 @@
-# The First Flame Codex — Complete Unified History of the Dark Souls Trilogy
+# The First Flame Codex
 
-**The First Flame Codex** is a museum-grade, **100% offline-capable** and **GitHub Pages (`github.io`)-ready** static primary-source history, lore encyclopedia, and verbatim FMG archive uniting the entire *Dark Souls* trilogy and all six expansions into one cohesive experience:
+Explore the Dark Souls trilogy and its six expansions. The Chronicle connects Lordran, Drangleic and Lothric. Each source card opens the matching item or highlights a passage in the speaker’s transcript. The essays give a reading of the evidence and discuss other possible explanations.
 
-- **Dark Souls** (*Prepare to Die* / *Remastered*) + **Artorias of the Abyss**
-- **Dark Souls II: Scholar of the First Sin** + **Crown of the Sunken King** + **Crown of the Old Iron King** + **Crown of the Ivory King**
-- **Dark Souls III** + **Ashes of Ariandel** + **The Ringed City**
+## Open the archive
 
----
+Open [index.html](index.html) in a modern browser. Search, reading, comparisons, gallery images and the underlying text work locally. External videos and source pages need an internet connection. To serve a single codex over HTTP on Windows, use `.\start-server.ps1 -OpenBrowser` or `start-server.bat`. For a shared reading library, use the portal’s preview server with all four repositories side by side.
 
-## Verified Trilogy Primary-Source Corpus Metrics
+On a small screen, open **Menu** for the game and expansion filters. **Contents** opens the chapter list. **Tools** gives access to reading mode, spoiler settings, comparisons and the timeline. Bookmarks, notes and reading history are stored in the browser. Export a copy from **My library** before clearing browser storage.
 
-| Archive Section | Verified Count & Breakdown |
-|---|---|
-| **Character & Entity Dossiers** | **325** standalone scholarly dossiers (**29** Cross-Trilogy multi-game + **80** DS1/AotA + **105** DS2 SotFS/Lost Crowns + **111** DS3/AoA/TRC; **100% [`325/325`]** linked with 1-click *Connected Figures & Cross-Trilogy Lineage Bonds*) |
-| **Verbatim Item, Spell & Cut/Alpha Compendium** | **3,115** verbatim items & spells (`DS1`: 702 · `DS2`: 1,265 · `DS3`: 1,148, covering 100% of retail items + distinct lore-bearing `[Cut / Unused / Alpha / Network Test]` FMG records) + **88** Character Creation Classes, Burial Gifts & Loading Lore records (**3,203** total primary-source entries) |
-| **Cross-Trilogy Continuity & Variant Lineages** | **505** `continuity_group` lineages (**478** multi-game relics across Lordran ↔ Drangleic ↔ Lothric + **59** distinct-caption variant sets) |
-| **Verbatim Dialogue, Cutscenes & Monuments** | **8,982** verbatim FMG lines across **153** speakers (`DS1`: 3,333 · `DS2`: 2,732 · `DS3`: 2,917) + **284** `NpcName.fmg`, **114** `PlaceName.fmg`, and **181** Bonfires |
-| **Unified Historical Chronicle & Mysteries** | **9 Chronological Eras / 47 Cited Chapters** + **12 Cross-Trilogy Mystery Synthesis Essays** with English vs. Japanese (`jpnJP`) FMG philology (`はじまりの罪`, `火の封`, `淀み/深み/人の澱み/吹き溜まり`, `ソウルの奔流`) |
-| **Canonical Endings & World Atlas** | **11 Canonical Endings & DLC Conclusions** (`DS1`: 2 · `DS2`: 3 · `DS3`: 6), **16 Cosmic Principles & Lord Souls**, **37 Covenants & Kingdoms**, **40 Regions (160 Subregions)**, and a **56-Node / 104-Edge** interactive cross-trilogy SVG Lineage Graph |
+Use **Ctrl+K** or **/** to search, including Japanese text such as ソウルの奔流. When you follow a source, press **Back** to return to the passage. **Escape** closes the current inspector or reader dialog. Addresses include the selected entry, query, filter and page extent.
 
----
+## Contents
 
-## Key Architectural Features
+| Section | Scope |
+| --- | --- |
+| Chronicle | 47 chapters in 9 eras |
+| Mysteries | 12 essays with evidence assessments and alternative readings |
+| Characters | 325 dossiers, including 29 cross-game figures |
+| Items and related texts | 3,115 item and spell records plus 88 origins, gifts and loading texts |
+| Dialogue | 8,982 lines from 153 speakers and text collections, including notes and unused material |
+| Endings and epilogues | 8 ending paths and variants plus 3 expansion conclusions |
+| Lineage | 56 figures and 104 relationships. Dashed lines indicate interpretations. |
+| World | 16 cosmic principles, 37 groups and 40 regions |
 
-1. **Zero-Server / 100% Offline & GitHub Pages Compatible**:
-   - Uses relative `assets/...` paths, precompiled `window.DS_DATA` JavaScript bundles (`assets/data/ds_*.js`), inline vector SVG iconography (*Darksign Eclipse Ring*, *Coiled Bonfire Sword*, *Lordvessel*), and offline classical/system font stacks.
-   - Zero `fetch()` / `XMLHttpRequest` calls (opens directly via `file:///R:/DarkSouls/index.html` with zero CORS errors), zero external CDNs or web fonts, and ships with `.nojekyll` for zero-config deployment to `https://<user>.github.io/<repo>/`.
+Compare the [Moonlight Greatsword](index.html#items?item=ds1_weapon_309000&compare=1) across all three games or follow the [Yhorm chapter](index.html#story?chapter=era6_ch02_yhorm_the_giant_and_the_profaned_flame) to its [Cinders of a Lord](index.html#items?item=ds3_goods_2125). The item and dialogue filters can isolate records marked as cut, unused or test content. Those labels reflect this archive’s classification.
 
-2. **Persistent Top-Bar Game & Expansion Scope Filtering**:
-   - Switch between **`All Trilogy`**, **`Dark Souls I`**, **`Dark Souls II`**, and **`Dark Souls III`** (plus a dynamic **Release / DLC** selector covering `Base Game` and all 6 DLCs) from any view.
-   - Every route (`#overview`, `#story`, `#mysteries`, `#characters`, `#lineage`, `#endings`, `#dialogue`, `#items`, `#world`, and `#search`) updates dynamically while surfacing multi-game cross-trilogy figures, mysteries, covenants, and eras across every game they span.
+## Edit and verify
 
-3. **Cross-Trilogy Artifact Continuity Switcher**:
-   - Recurring relics across Lordran, Drangleic, and Lothric (such as *Moonlight Greatsword*, *Sunlight Medal*, *Elite Knight Armor*, *Estus Flask*, *Havel's Ring*, *Chaos Blade*, and *Greatsword of Artorias* / *Majestic Greatsword* / *Wolf Knight's Greatsword*) feature dynamic `DS1↔DS2` / `DS1↔DS3` / `DS2↔DS3` / `DS1↔DS2↔DS3 EVO` badges plus an interactive switcher and side-by-side verbatim comparison inside the Primary-Source Item Drawer.
+Edit the JSON under `data/`. Use the exact `record_id` from the item or speaker record for every quotation. Match its source name and game, and choose a continuous passage from that record. For a mystery essay, also provide `evidence`, `answer_short`, `counterpoint` and the one-based `lead_source` card number. Mark uncertain lineage edges with `"disputed": true`.
 
-4. **Zero-Bleed Cross-Referencing & `<10 ms` Global Search (`Ctrl+K` / `/`)**:
-   - Strict stopword/kingdom moniker guards, 1-to-1 shared-name variant disambiguation (*Cinders of a Lord*, *Lord Soul*, *Bequeathed Lord Soul Shard*, retail vs. cut variants), `100%` O(1) figure-chip & region-first location-chip resolution, formatted `<kbd class="fmg-keycap">` badges for FMG tags, and `<10 ms` primary-title-weighted Global Search across 4,500+ indexed records.
-
----
-
-## Running Locally or Deploying
-
-### Option 1 — Direct Offline File Access (Zero Server Required)
-Open [`index.html`](index.html) directly in any modern browser (`file:///R:/DarkSouls/index.html`).
-
-### Option 2 — Local HTTP Server (`start-server.ps1` / `start-server.bat`)
-```powershell
-.\start-server.ps1 -OpenBrowser
-```
-Or double-click `start-server.bat`.
-
-### Option 3 — GitHub Pages (`github.io`)
-Push the repository root (including `.nojekyll`, `index.html`, and `assets/`) to a GitHub repository and enable **Settings -> Pages -> Deploy from branch**. Because all paths are strictly relative (`assets/...`), both custom root domains and project subpaths (`https://<user>.github.io/<repo>/`) work out of the box.
-
----
-
-## Rebuilding Static Data Bundles
-
-Whenever the primary-source JSON files under `data/` are updated, recompile and strictly validate all 7 static JS bundles (`assets/data/ds_*.js`):
+Run both checks from the repository root with Python 3.10 or later.
 
 ```powershell
-python scripts\build_site.py --strict
+python scripts/build_site.py --strict
+python scripts/check_sources.py
 ```
+
+The compiler writes seven local JavaScript bundles under `assets/data/`. It verifies record IDs, labels, games and quotations, and locates dialogue by transcript order even when game text IDs are nonconsecutive. The second check reads the compiled bundles and verifies the passage in each card’s actual destination. It covers 1,322 cards across chapters, mysteries, biographies and the World section. The checks compare against the included archive and allow variations in spacing, punctuation and case. They do not independently verify game files, translations or interpretations.
+
+To publish with GitHub Pages, keep `.nojekyll`, `index.html` and `assets/` together at the site root. Keep the shared reader files synchronized with the other editions.
