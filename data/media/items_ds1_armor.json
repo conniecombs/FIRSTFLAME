@@ -1,0 +1,3848 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls I Armor & Attire Icons",
+    "policy": "Authentic Dark Souls I in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds1_armor_10000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_10000.webp",
+          "alt": "In-game item icon for Catarina Helm (Dark Souls)",
+          "caption": "Catarina Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Catarina_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Catarina_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094530",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_11000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_11000.webp",
+          "alt": "In-game item icon for Catarina Armor (Dark Souls)",
+          "caption": "Catarina Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Catarina_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/37/Catarina_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094434",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_12000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_12000.webp",
+          "alt": "In-game item icon for Catarina Gauntlets (Dark Souls)",
+          "caption": "Catarina Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Catarina_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Catarina_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094530",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_13000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_13000.webp",
+          "alt": "In-game item icon for Catarina Leggings (Dark Souls)",
+          "caption": "Catarina Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Catarina_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Catarina_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094529",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_20000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_20000.webp",
+          "alt": "In-game item icon for Paladin Helm (Dark Souls)",
+          "caption": "Paladin Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Paladin_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Paladin_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225451",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_21000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_21000.webp",
+          "alt": "In-game item icon for Paladin Armor (Dark Souls)",
+          "caption": "Paladin Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Paladin_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Paladin_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224910",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_22000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_22000.webp",
+          "alt": "In-game item icon for Paladin Gauntlets (Dark Souls)",
+          "caption": "Paladin Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Paladin_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Paladin_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224910",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_23000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_23000.webp",
+          "alt": "In-game item icon for Paladin Leggings (Dark Souls)",
+          "caption": "Paladin Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Paladin_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Paladin_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_40000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_40000.webp",
+          "alt": "In-game item icon for Dark Mask (Dark Souls)",
+          "caption": "Dark Mask — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Mask",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Dark_Mask_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_41000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_41000.webp",
+          "alt": "In-game item icon for Dark Armor (Dark Souls)",
+          "caption": "Dark Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Dark_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_42000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_42000.webp",
+          "alt": "In-game item icon for Dark Gauntlets (Dark Souls)",
+          "caption": "Dark Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Dark_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_43000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_43000.webp",
+          "alt": "In-game item icon for Dark Leggings (Dark Souls)",
+          "caption": "Dark Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Dark_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_50000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_50000.webp",
+          "alt": "In-game item icon for Brigand Hood (Dark Souls)",
+          "caption": "Brigand Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8e/Brigand_Hood%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094434",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_51000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_51000.webp",
+          "alt": "In-game item icon for Brigand Armor (Dark Souls)",
+          "caption": "Brigand Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Brigand_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094434",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_52000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_52000.webp",
+          "alt": "In-game item icon for Brigand Gauntlets (Dark Souls)",
+          "caption": "Brigand Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Brigand_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094434",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_53000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_53000.webp",
+          "alt": "In-game item icon for Brigand Trousers (Dark Souls)",
+          "caption": "Brigand Trousers — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Trousers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e6/Brigand_Trousers%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094434",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_60000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_60000.webp",
+          "alt": "In-game item icon for Shadow Mask (Dark Souls)",
+          "caption": "Shadow Mask — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shadow_Mask",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Shadow_Mask%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_61000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_61000.webp",
+          "alt": "In-game item icon for Shadow Garb (Dark Souls)",
+          "caption": "Shadow Garb — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shadow_Garb",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Shadow_Garb%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224835",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_62000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_62000.webp",
+          "alt": "In-game item icon for Shadow Gauntlets (Dark Souls)",
+          "caption": "Shadow Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shadow_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Shadow_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224835",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_63000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_63000.webp",
+          "alt": "In-game item icon for Shadow Leggings (Dark Souls)",
+          "caption": "Shadow Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shadow_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Shadow_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224835",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_70000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_70000.webp",
+          "alt": "In-game item icon for Black Iron Helm (Dark Souls)",
+          "caption": "Black Iron Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dd/Black_Iron_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094217",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_71000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_71000.webp",
+          "alt": "In-game item icon for Black Iron Armor (Dark Souls)",
+          "caption": "Black Iron Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/95/Black_Iron_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094217",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_72000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_72000.webp",
+          "alt": "In-game item icon for Black Iron Gauntlets (Dark Souls)",
+          "caption": "Black Iron Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/ba/Black_Iron_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094217",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_73000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_73000.webp",
+          "alt": "In-game item icon for Black Iron Leggings (Dark Souls)",
+          "caption": "Black Iron Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Black_Iron_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094217",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_80000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_80000.webp",
+          "alt": "In-game item icon for Smough's Helm (Dark Souls)",
+          "caption": "Smough's Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smough%27s_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/83/Smough%27s_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_81000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_81000.webp",
+          "alt": "In-game item icon for Smough's Armor (Dark Souls)",
+          "caption": "Smough's Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smough%27s_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/Smough%27s_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_82000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_82000.webp",
+          "alt": "In-game item icon for Smough's Gauntlets (Dark Souls)",
+          "caption": "Smough's Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smough%27s_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Smough%27s_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_83000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_83000.webp",
+          "alt": "In-game item icon for Smough's Leggings (Dark Souls)",
+          "caption": "Smough's Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smough%27s_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Smough%27s_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223741",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_90000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_90000.webp",
+          "alt": "In-game item icon for Six-Eyed Helm of the Channelers (Dark Souls)",
+          "caption": "Six-Eyed Helm of the Channelers — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Six-Eyed_Helm_of_the_Channelers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/64/Six-Eyed_Helm_of_the_Channelers_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_91000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_91000.webp",
+          "alt": "In-game item icon for Robe of the Channelers (Dark Souls)",
+          "caption": "Robe of the Channelers — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Robe_of_the_Channelers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Robe_of_the_Channelers_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_92000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_92000.webp",
+          "alt": "In-game item icon for Gauntlets of the Channelers (Dark Souls)",
+          "caption": "Gauntlets of the Channelers — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gauntlets_of_the_Channelers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Gauntlets_of_the_Channelers_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_93000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_93000.webp",
+          "alt": "In-game item icon for Waistcloth of the Channelers (Dark Souls)",
+          "caption": "Waistcloth of the Channelers — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Waistcloth_of_the_Channelers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Waistcloth_of_the_Channelers_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223739",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_100000.webp",
+          "alt": "In-game item icon for Helm of Favor (Dark Souls)",
+          "caption": "Helm of Favor — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Helm_of_Favor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Helm_of_Favor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_101000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_101000.webp",
+          "alt": "In-game item icon for Embraced Armor of Favor (Dark Souls)",
+          "caption": "Embraced Armor of Favor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Embraced_Armor_of_Favor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Embraced_Armor_of_Favor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_102000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_102000.webp",
+          "alt": "In-game item icon for Gauntlets of Favor (Dark Souls)",
+          "caption": "Gauntlets of Favor — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gauntlets_of_Favor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Gauntlets_of_Favor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_103000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_103000.webp",
+          "alt": "In-game item icon for Leggings of Favor (Dark Souls)",
+          "caption": "Leggings of Favor — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leggings_of_Favor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/Leggings_of_Favor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_110000.webp",
+          "alt": "In-game item icon for Helm of the Wise (Dark Souls)",
+          "caption": "Helm of the Wise — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Helm_of_the_Wise",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/34/Helm_of_the_Wise_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_111000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_111000.webp",
+          "alt": "In-game item icon for Armor of the Glorious (Dark Souls)",
+          "caption": "Armor of the Glorious — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Armor_of_the_Glorious",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Armor_of_the_Glorious_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094136",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_112000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_112000.webp",
+          "alt": "In-game item icon for Gauntlets of the Vanquisher (Dark Souls)",
+          "caption": "Gauntlets of the Vanquisher — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gauntlets_of_the_Vanquisher",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Gauntlets_of_the_Vanquisher_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_113000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_113000.webp",
+          "alt": "In-game item icon for Boots of the Explorer (Dark Souls)",
+          "caption": "Boots of the Explorer — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Boots_of_the_Explorer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Boots_of_the_Explorer_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094412",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_120000.webp",
+          "alt": "In-game item icon for Stone Helm (Dark Souls)",
+          "caption": "Stone Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Stone_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223741",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_121000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_121000.webp",
+          "alt": "In-game item icon for Stone Armor (Dark Souls)",
+          "caption": "Stone Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/32/Stone_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_122000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_122000.webp",
+          "alt": "In-game item icon for Stone Gauntlets (Dark Souls)",
+          "caption": "Stone Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a4/Stone_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_123000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_123000.webp",
+          "alt": "In-game item icon for Stone Leggings (Dark Souls)",
+          "caption": "Stone Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Stone_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223741",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_130000.webp",
+          "alt": "In-game item icon for Crystalline Helm (Dark Souls)",
+          "caption": "Crystalline Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystalline_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/10/Crystalline_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_131000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_131000.webp",
+          "alt": "In-game item icon for Crystalline Armor (Dark Souls)",
+          "caption": "Crystalline Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystalline_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Crystalline_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_132000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_132000.webp",
+          "alt": "In-game item icon for Crystalline Gauntlets (Dark Souls)",
+          "caption": "Crystalline Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystalline_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Crystalline_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_133000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_133000.webp",
+          "alt": "In-game item icon for Crystalline Leggings (Dark Souls)",
+          "caption": "Crystalline Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystalline_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Crystalline_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094613",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_140000.webp",
+          "alt": "In-game item icon for Mask of the Sealer (Dark Souls)",
+          "caption": "Mask of the Sealer — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mask_of_the_Sealer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Mask_of_the_Sealer_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_141000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_141000.webp",
+          "alt": "In-game item icon for Crimson Robe (Dark Souls)",
+          "caption": "Crimson Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crimson_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Crimson_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094530",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_142000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_142000.webp",
+          "alt": "In-game item icon for Crimson Gloves (Dark Souls)",
+          "caption": "Crimson Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crimson_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bb/Crimson_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094529",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_143000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_143000.webp",
+          "alt": "In-game item icon for Crimson Waistcloth (Dark Souls)",
+          "caption": "Crimson Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crimson_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Crimson_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094530",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_150000.webp",
+          "alt": "In-game item icon for Mask of Velka (Dark Souls)",
+          "caption": "Mask of Velka — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mask_of_Velka",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/24/Mask_of_Velka_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_151000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_151000.webp",
+          "alt": "In-game item icon for Black Cleric Robe (Dark Souls)",
+          "caption": "Black Cleric Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Cleric_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Black_Cleric_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094216",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_152000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_152000.webp",
+          "alt": "In-game item icon for Black Manchette (Dark Souls)",
+          "caption": "Black Manchette — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Manchette",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/27/Black_Manchette_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094235",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_153000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_153000.webp",
+          "alt": "In-game item icon for Black Tights (Dark Souls)",
+          "caption": "Black Tights — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Tights",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Black_Tights_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094411",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_160000.webp",
+          "alt": "In-game item icon for Iron Helm (Dark Souls)",
+          "caption": "Iron Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Iron_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_161000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_161000.webp",
+          "alt": "In-game item icon for Armor of the Sun (Dark Souls)",
+          "caption": "Armor of the Sun — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Armor_of_the_Sun",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/05/Armor_of_the_Sun_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094136",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_162000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_162000.webp",
+          "alt": "In-game item icon for Iron Bracelet (Dark Souls)",
+          "caption": "Iron Bracelet — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Bracelet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Iron_Bracelet_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_163000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_163000.webp",
+          "alt": "In-game item icon for Iron Leggings (Dark Souls)",
+          "caption": "Iron Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Iron_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_170000.webp",
+          "alt": "In-game item icon for Chain Helm (Dark Souls)",
+          "caption": "Chain Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chain_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Chain_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094505",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_171000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_171000.webp",
+          "alt": "In-game item icon for Chain Armor (Dark Souls)",
+          "caption": "Chain Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chain_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Chain_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094505",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_172000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_172000.webp",
+          "alt": "In-game item icon for Leather Gauntlets (Dark Souls)",
+          "caption": "Leather Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leather_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/23/Leather_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_173000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_173000.webp",
+          "alt": "In-game item icon for Chain Leggings (Dark Souls)",
+          "caption": "Chain Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chain_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Chain_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094505",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_180000.webp",
+          "alt": "In-game item icon for Cleric Helm (Dark Souls)",
+          "caption": "Cleric Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Cleric_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094557",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_181000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_181000.webp",
+          "alt": "In-game item icon for Cleric Armor (Dark Souls)",
+          "caption": "Cleric Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Cleric_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094557",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_182000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_182000.webp",
+          "alt": "In-game item icon for Cleric Gauntlets (Dark Souls)",
+          "caption": "Cleric Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Cleric_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094557",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_183000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_183000.webp",
+          "alt": "In-game item icon for Cleric Leggings (Dark Souls)",
+          "caption": "Cleric Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Cleric_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094557",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_190000.webp",
+          "alt": "In-game item icon for Sunlight Maggot (Dark Souls)",
+          "caption": "Sunlight Maggot — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Maggot",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Sunlight_Maggot_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223741",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_200000.webp",
+          "alt": "In-game item icon for Helm of Thorns (Dark Souls)",
+          "caption": "Helm of Thorns — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Helm_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Helm_of_Thorns_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314104209",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_201000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_201000.webp",
+          "alt": "In-game item icon for Armor of Thorns (Dark Souls)",
+          "caption": "Armor of Thorns — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Armor_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Armor_of_Thorns_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094136",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_202000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_202000.webp",
+          "alt": "In-game item icon for Gauntlets of Thorns (Dark Souls)",
+          "caption": "Gauntlets of Thorns — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gauntlets_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7c/Gauntlets_of_Thorns_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_203000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_203000.webp",
+          "alt": "In-game item icon for Leggings of Thorns (Dark Souls)",
+          "caption": "Leggings of Thorns — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leggings_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Leggings_of_Thorns_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225454",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_210000.webp",
+          "alt": "In-game item icon for Standard Helm (Dark Souls)",
+          "caption": "Standard Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Standard_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Standard_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_211000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_211000.webp",
+          "alt": "In-game item icon for Hard Leather Armor (Dark Souls)",
+          "caption": "Hard Leather Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hard_Leather_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Hard_Leather_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_212000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_212000.webp",
+          "alt": "In-game item icon for Hard Leather Gauntlets (Dark Souls)",
+          "caption": "Hard Leather Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hard_Leather_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Hard_Leather_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_213000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_213000.webp",
+          "alt": "In-game item icon for Hard Leather Boots (Dark Souls)",
+          "caption": "Hard Leather Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hard_Leather_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Hard_Leather_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_220000.webp",
+          "alt": "In-game item icon for Sorcerer Hat (Dark Souls)",
+          "caption": "Sorcerer Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Sorcerer_Hat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_221000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_221000.webp",
+          "alt": "In-game item icon for Sorcerer Cloak (Dark Souls)",
+          "caption": "Sorcerer Cloak — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer_Cloak",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Sorcerer_Cloak%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_222000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_222000.webp",
+          "alt": "In-game item icon for Sorcerer Gauntlets (Dark Souls)",
+          "caption": "Sorcerer Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Sorcerer_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_223000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_223000.webp",
+          "alt": "In-game item icon for Sorcerer Boots (Dark Souls)",
+          "caption": "Sorcerer Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Sorcerer_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_230000.webp",
+          "alt": "In-game item icon for Tattered Cloth Hood (Dark Souls)",
+          "caption": "Tattered Cloth Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tattered_Cloth_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0d/Tattered_Cloth_Hood%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223737",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_231000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_231000.webp",
+          "alt": "In-game item icon for Tattered Cloth Robe (Dark Souls)",
+          "caption": "Tattered Cloth Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tattered_Cloth_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/71/Tattered_Cloth_Robe%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223738",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_232000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_232000.webp",
+          "alt": "In-game item icon for Tattered Cloth Manchette (Dark Souls)",
+          "caption": "Tattered Cloth Manchette — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tattered_Cloth_Manchette",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Tattered_Cloth_Manchette%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223738",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_233000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_233000.webp",
+          "alt": "In-game item icon for Heavy Boots (Dark Souls)",
+          "caption": "Heavy Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heavy_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/45/Heavy_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_240000.webp",
+          "alt": "In-game item icon for Pharis's Hat (Dark Souls)",
+          "caption": "Pharis's Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pharis%27s_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7c/Pharis%27s_Hat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_241000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_241000.webp",
+          "alt": "In-game item icon for Leather Armor (Dark Souls)",
+          "caption": "Leather Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leather_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6e/Leather_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_242000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_242000.webp",
+          "alt": "In-game item icon for Leather Gloves (Dark Souls)",
+          "caption": "Leather Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leather_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Leather_Gloves%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_243000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_243000.webp",
+          "alt": "In-game item icon for Leather Boots (Dark Souls)",
+          "caption": "Leather Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leather_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/92/Leather_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_250000.webp",
+          "alt": "In-game item icon for Painting Guardian Hood (Dark Souls)",
+          "caption": "Painting Guardian Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painting_Guardian_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Painting_Guardian_Hood_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224909",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_251000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_251000.webp",
+          "alt": "In-game item icon for Painting Guardian Robe (Dark Souls)",
+          "caption": "Painting Guardian Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painting_Guardian_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Painting_Guardian_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224910",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_252000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_252000.webp",
+          "alt": "In-game item icon for Painting Guardian Gloves (Dark Souls)",
+          "caption": "Painting Guardian Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painting_Guardian_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Painting_Guardian_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_253000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_253000.webp",
+          "alt": "In-game item icon for Painting Guardian Waistcloth (Dark Souls)",
+          "caption": "Painting Guardian Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painting_Guardian_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/68/Painting_Guardian_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224910",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_270000.webp",
+          "alt": "In-game item icon for Ornstein's Helm (Dark Souls)",
+          "caption": "Ornstein's Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ornstein%27s_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Ornstein%27s_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_271000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_271000.webp",
+          "alt": "In-game item icon for Ornstein's Armor (Dark Souls)",
+          "caption": "Ornstein's Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ornstein%27s_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Ornstein%27s_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_272000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_272000.webp",
+          "alt": "In-game item icon for Ornstein's Gauntlets (Dark Souls)",
+          "caption": "Ornstein's Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ornstein%27s_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Ornstein%27s_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_273000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_273000.webp",
+          "alt": "In-game item icon for Ornstein's Leggings (Dark Souls)",
+          "caption": "Ornstein's Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ornstein%27s_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Ornstein%27s_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_280000.webp",
+          "alt": "In-game item icon for Eastern Helm (Dark Souls)",
+          "caption": "Eastern Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eastern_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Eastern_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_281000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_281000.webp",
+          "alt": "In-game item icon for Eastern Armor (Dark Souls)",
+          "caption": "Eastern Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eastern_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Eastern_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_282000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_282000.webp",
+          "alt": "In-game item icon for Eastern Gauntlets (Dark Souls)",
+          "caption": "Eastern Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eastern_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Eastern_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_283000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_283000.webp",
+          "alt": "In-game item icon for Eastern Leggings (Dark Souls)",
+          "caption": "Eastern Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eastern_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Eastern_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_290000.webp",
+          "alt": "In-game item icon for Xanthous Crown (Dark Souls)",
+          "caption": "Xanthous Crown — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Xanthous_Crown",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ac/Xanthous_Crown_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223735",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_291000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_291000.webp",
+          "alt": "In-game item icon for Xanthous Overcoat (Dark Souls)",
+          "caption": "Xanthous Overcoat — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Xanthous_Overcoat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Xanthous_Overcoat_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223735",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_292000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_292000.webp",
+          "alt": "In-game item icon for Xanthous Gloves (Dark Souls)",
+          "caption": "Xanthous Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Xanthous_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Xanthous_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223735",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_293000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_293000.webp",
+          "alt": "In-game item icon for Xanthous Waistcloth (Dark Souls)",
+          "caption": "Xanthous Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Xanthous_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Xanthous_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223735",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_300000.webp",
+          "alt": "In-game item icon for Thief Mask (Dark Souls)",
+          "caption": "Thief Mask — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Thief_Mask",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Thief_Mask%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223738",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_301000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_301000.webp",
+          "alt": "In-game item icon for Black Leather Armor (Dark Souls)",
+          "caption": "Black Leather Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Leather_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Black_Leather_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094320",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_302000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_302000.webp",
+          "alt": "In-game item icon for Black Leather Gloves (Dark Souls)",
+          "caption": "Black Leather Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Leather_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Black_Leather_Gloves%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094321",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_303000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_303000.webp",
+          "alt": "In-game item icon for Black Leather Boots (Dark Souls)",
+          "caption": "Black Leather Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Leather_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Black_Leather_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094321",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_310000.webp",
+          "alt": "In-game item icon for Priest's Hat (Dark Souls)",
+          "caption": "Priest's Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Priest%27s_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Priest%27s_Hat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_311000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_311000.webp",
+          "alt": "In-game item icon for Holy Robe (Dark Souls)",
+          "caption": "Holy Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Holy_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Holy_Robe%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_312000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_312000.webp",
+          "alt": "In-game item icon for Traveling Gloves (Holy Set) (Dark Souls)",
+          "caption": "Traveling Gloves (Holy Set) — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Traveling_Gloves_(Holy_Set)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/90/Traveling_Gloves%2C_Holy_Set%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_313000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_313000.webp",
+          "alt": "In-game item icon for Holy Trousers (Dark Souls)",
+          "caption": "Holy Trousers — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Holy_Trousers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a3/Holy_Trousers%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_320000.webp",
+          "alt": "In-game item icon for Black Knight Helm (Dark Souls)",
+          "caption": "Black Knight Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Black_Knight_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094158",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_321000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_321000.webp",
+          "alt": "In-game item icon for Black Knight Armor (Dark Souls)",
+          "caption": "Black Knight Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Black_Knight_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094157",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_322000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_322000.webp",
+          "alt": "In-game item icon for Black Knight Gauntlets (Dark Souls)",
+          "caption": "Black Knight Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/91/Black_Knight_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094158",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_323000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_323000.webp",
+          "alt": "In-game item icon for Black Knight Leggings (Dark Souls)",
+          "caption": "Black Knight Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Black_Knight_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094158",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_330000.webp",
+          "alt": "In-game item icon for Crown of Dusk (Dark Souls)",
+          "caption": "Crown of Dusk — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crown_of_Dusk",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Crown_of_Dusk_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_331000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_331000.webp",
+          "alt": "In-game item icon for Antiquated Dress (Dark Souls)",
+          "caption": "Antiquated Dress — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Antiquated_Dress_(Dark_Souls)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Antiquated_Dress_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094101",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_332000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_332000.webp",
+          "alt": "In-game item icon for Antiquated Gloves (Dark Souls)",
+          "caption": "Antiquated Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Antiquated_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Antiquated_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094102",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_333000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_333000.webp",
+          "alt": "In-game item icon for Antiquated Skirt (Dark Souls)",
+          "caption": "Antiquated Skirt — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Antiquated_Skirt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Antiquated_Skirt_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094102",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_340000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_340000.webp",
+          "alt": "In-game item icon for Witch Hat (Dark Souls)",
+          "caption": "Witch Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Witch_Hat_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223734",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_341000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_341000.webp",
+          "alt": "In-game item icon for Witch Cloak (Dark Souls)",
+          "caption": "Witch Cloak — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_Cloak",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Witch_Cloak_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223737",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_342000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_342000.webp",
+          "alt": "In-game item icon for Witch Gloves (Dark Souls)",
+          "caption": "Witch Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/70/Witch_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223733",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_343000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_343000.webp",
+          "alt": "In-game item icon for Witch Skirt (Dark Souls)",
+          "caption": "Witch Skirt — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_Skirt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Witch_Skirt_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223734",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_350000.webp",
+          "alt": "In-game item icon for Elite Knight Helm (Dark Souls)",
+          "caption": "Elite Knight Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Knight_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Elite_Knight_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094653",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_351000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_351000.webp",
+          "alt": "In-game item icon for Elite Knight Armor (Dark Souls)",
+          "caption": "Elite Knight Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Knight_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/Elite_Knight_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094653",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_352000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_352000.webp",
+          "alt": "In-game item icon for Elite Knight Gauntlets (Dark Souls)",
+          "caption": "Elite Knight Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Knight_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Elite_Knight_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094654",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_353000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_353000.webp",
+          "alt": "In-game item icon for Elite Knight Leggings (Dark Souls)",
+          "caption": "Elite Knight Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Knight_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Elite_Knight_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094654",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_360000.webp",
+          "alt": "In-game item icon for Wanderer Hood (Dark Souls)",
+          "caption": "Wanderer Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wanderer_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Wanderer_Hood%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223736",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_361000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_361000.webp",
+          "alt": "In-game item icon for Wanderer Coat (Dark Souls)",
+          "caption": "Wanderer Coat — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wanderer_Coat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Wanderer_Coat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223737",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_362000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_362000.webp",
+          "alt": "In-game item icon for Wanderer Manchette (Dark Souls)",
+          "caption": "Wanderer Manchette — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wanderer_Manchette",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Wanderer_Manchette%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223737",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_363000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_363000.webp",
+          "alt": "In-game item icon for Wanderer Boots (Dark Souls)",
+          "caption": "Wanderer Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wanderer_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/59/Wanderer_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223736",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_370000.webp",
+          "alt": "In-game item icon for Mage Smith Hat ([Cut / Unused]) (Dark Souls)",
+          "caption": "Mage Smith Hat ([Cut / Unused]) — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mage_Smith_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Mage_Smith_Hat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_371000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_371000.webp",
+          "alt": "In-game item icon for Mage Smith Coat ([Cut / Unused]) (Dark Souls)",
+          "caption": "Mage Smith Coat ([Cut / Unused]) — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mage_Smith_Coat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Mage_Smith_Coat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_372000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_372000.webp",
+          "alt": "In-game item icon for Mage Smith Gauntlets ([Cut / Unused]) (Dark Souls)",
+          "caption": "Mage Smith Gauntlets ([Cut / Unused]) — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mage_Smith_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fd/Mage_Smith_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_373000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_373000.webp",
+          "alt": "In-game item icon for Mage Smith Boots ([Cut / Unused]) (Dark Souls)",
+          "caption": "Mage Smith Boots ([Cut / Unused]) — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mage_Smith_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/98/Mage_Smith_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314103938",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_380000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_380000.webp",
+          "alt": "In-game item icon for Big Hat (Dark Souls)",
+          "caption": "Big Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Big_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Big_Hat_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094118",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_381000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_381000.webp",
+          "alt": "In-game item icon for Sage Robe (Dark Souls)",
+          "caption": "Sage Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sage_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Sage_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_382000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_382000.webp",
+          "alt": "In-game item icon for Traveling Gloves (Big Hat Logan's Set) (Dark Souls)",
+          "caption": "Traveling Gloves (Big Hat Logan's Set) — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Traveling_Gloves_(Big_Hat%27s_Set)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cf/Traveling_Gloves%2C_Big_Hat%27s_Set_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223739",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_383000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_383000.webp",
+          "alt": "In-game item icon for Traveling Boots (Dark Souls)",
+          "caption": "Traveling Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Traveling_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Traveling_Boots_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223739",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_390000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_390000.webp",
+          "alt": "In-game item icon for Knight Helm (Dark Souls)",
+          "caption": "Knight Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e3/Knight_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_391000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_391000.webp",
+          "alt": "In-game item icon for Knight Armor (Dark Souls)",
+          "caption": "Knight Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Knight_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_392000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_392000.webp",
+          "alt": "In-game item icon for Knight Gauntlets (Dark Souls)",
+          "caption": "Knight Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/60/Knight_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_393000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_393000.webp",
+          "alt": "In-game item icon for Knight Leggings (Dark Souls)",
+          "caption": "Knight Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Knight_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_400000.webp",
+          "alt": "In-game item icon for Dingy Hood (Dark Souls)",
+          "caption": "Dingy Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dingy_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Dingy_Hood_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094653",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_401000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_401000.webp",
+          "alt": "In-game item icon for Dingy Robe (Dark Souls)",
+          "caption": "Dingy Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dingy_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Dingy_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094654",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_402000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_402000.webp",
+          "alt": "In-game item icon for Dingy Gloves (Dark Souls)",
+          "caption": "Dingy Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dingy_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Dingy_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094654",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_403000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_403000.webp",
+          "alt": "In-game item icon for Blood-Stained Skirt (Dark Souls)",
+          "caption": "Blood-Stained Skirt — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blood-Stained_Skirt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Blood-Stained_Skirt_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094412",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_410000.webp",
+          "alt": "In-game item icon for Maiden Hood (Dark Souls)",
+          "caption": "Maiden Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maiden_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Maiden_Hood_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_411000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_411000.webp",
+          "alt": "In-game item icon for Maiden Robe (Dark Souls)",
+          "caption": "Maiden Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maiden_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c1/Maiden_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_412000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_412000.webp",
+          "alt": "In-game item icon for Maiden Gloves (Dark Souls)",
+          "caption": "Maiden Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maiden_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Maiden_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225453",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_413000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_413000.webp",
+          "alt": "In-game item icon for Maiden Skirt (Dark Souls)",
+          "caption": "Maiden Skirt — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maiden_Skirt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Maiden_Skirt_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_420000.webp",
+          "alt": "In-game item icon for Silver Knight Helm (Dark Souls)",
+          "caption": "Silver Knight Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Silver_Knight_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_421000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_421000.webp",
+          "alt": "In-game item icon for Silver Knight Armor (Dark Souls)",
+          "caption": "Silver Knight Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Silver_Knight_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_422000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_422000.webp",
+          "alt": "In-game item icon for Silver Knight Gauntlets (Dark Souls)",
+          "caption": "Silver Knight Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ed/Silver_Knight_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_423000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_423000.webp",
+          "alt": "In-game item icon for Silver Knight Leggings (Dark Souls)",
+          "caption": "Silver Knight Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Silver_Knight_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_440000.webp",
+          "alt": "In-game item icon for Havel's Helm (Dark Souls)",
+          "caption": "Havel's Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel%27s_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/91/Havel%27s_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_441000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_441000.webp",
+          "alt": "In-game item icon for Havel's Armor (Dark Souls)",
+          "caption": "Havel's Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel%27s_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Havel%27s_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_442000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_442000.webp",
+          "alt": "In-game item icon for Havel's Gauntlets (Dark Souls)",
+          "caption": "Havel's Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel%27s_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Havel%27s_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_443000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_443000.webp",
+          "alt": "In-game item icon for Havel's Leggings (Dark Souls)",
+          "caption": "Havel's Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel%27s_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Havel%27s_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_450000.webp",
+          "alt": "In-game item icon for Brass Helm (Dark Souls)",
+          "caption": "Brass Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brass_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Brass_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094345",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_451000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_451000.webp",
+          "alt": "In-game item icon for Brass Armor (Dark Souls)",
+          "caption": "Brass Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brass_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Brass_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094346",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_452000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_452000.webp",
+          "alt": "In-game item icon for Brass Gauntlets (Dark Souls)",
+          "caption": "Brass Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brass_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Brass_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094346",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_453000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_453000.webp",
+          "alt": "In-game item icon for Brass Leggings (Dark Souls)",
+          "caption": "Brass Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brass_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/Brass_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094433",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_460000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_460000.webp",
+          "alt": "In-game item icon for Gold-Hemmed Black Hood (Dark Souls)",
+          "caption": "Gold-Hemmed Black Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gold-Hemmed_Black_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Gold-Hemmed_Black_Hood_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_461000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_461000.webp",
+          "alt": "In-game item icon for Gold-Hemmed Black Cloak (Dark Souls)",
+          "caption": "Gold-Hemmed Black Cloak — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gold-Hemmed_Black_Cloak",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Gold-Hemmed_Black_Cloak_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_462000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_462000.webp",
+          "alt": "In-game item icon for Gold-Hemmed Black Gloves (Dark Souls)",
+          "caption": "Gold-Hemmed Black Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gold-Hemmed_Black_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3b/Gold-Hemmed_Black_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_463000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_463000.webp",
+          "alt": "In-game item icon for Gold-Hemmed Black Skirt (Dark Souls)",
+          "caption": "Gold-Hemmed Black Skirt — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gold-Hemmed_Black_Skirt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/60/Gold-Hemmed_Black_Skirt_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_470000.webp",
+          "alt": "In-game item icon for Golem Helm (Dark Souls)",
+          "caption": "Golem Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golem_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Golem_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_471000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_471000.webp",
+          "alt": "In-game item icon for Golem Armor (Dark Souls)",
+          "caption": "Golem Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golem_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c5/Golem_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_472000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_472000.webp",
+          "alt": "In-game item icon for Golem Gauntlets (Dark Souls)",
+          "caption": "Golem Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golem_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Golem_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_473000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_473000.webp",
+          "alt": "In-game item icon for Golem Leggings (Dark Souls)",
+          "caption": "Golem Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golem_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/88/Golem_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_480000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_480000.webp",
+          "alt": "In-game item icon for Hollow Soldier Helm (Dark Souls)",
+          "caption": "Hollow Soldier Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Soldier_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Hollow_Soldier_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314095717",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_481000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_481000.webp",
+          "alt": "In-game item icon for Hollow Soldier Armor (Dark Souls)",
+          "caption": "Hollow Soldier Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Soldier_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Hollow_Soldier_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_483000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_483000.webp",
+          "alt": "In-game item icon for Hollow Soldier Waistcloth (Dark Souls)",
+          "caption": "Hollow Soldier Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Soldier_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Hollow_Soldier_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314095717",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_490000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_490000.webp",
+          "alt": "In-game item icon for Steel Helm (Dark Souls)",
+          "caption": "Steel Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Steel_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2d/Steel_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_491000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_491000.webp",
+          "alt": "In-game item icon for Steel Armor (Dark Souls)",
+          "caption": "Steel Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Steel_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Steel_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_492000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_492000.webp",
+          "alt": "In-game item icon for Steel Gauntlets (Dark Souls)",
+          "caption": "Steel Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Steel_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Steel_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_493000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_493000.webp",
+          "alt": "In-game item icon for Steel Leggings (Dark Souls)",
+          "caption": "Steel Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Steel_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/44/Steel_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223740",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_500000.webp",
+          "alt": "In-game item icon for Hollow Thief's Hood (Dark Souls)",
+          "caption": "Hollow Thief's Hood — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Thief%27s_Hood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Hollow_Thief%27s_Hood_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_501000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_501000.webp",
+          "alt": "In-game item icon for Hollow Thief's Leather Armor (Dark Souls)",
+          "caption": "Hollow Thief's Leather Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Thief%27s_Leather_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8c/Hollow_Thief%27s_Leather_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_503000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_503000.webp",
+          "alt": "In-game item icon for Hollow Thief's Tights (Dark Souls)",
+          "caption": "Hollow Thief's Tights — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Thief%27s_Tights",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/Hollow_Thief%27s_Tights_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_510000.webp",
+          "alt": "In-game item icon for Balder Helm (Dark Souls)",
+          "caption": "Balder Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Balder_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Balder_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223833",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_511000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_511000.webp",
+          "alt": "In-game item icon for Balder Armor (Dark Souls)",
+          "caption": "Balder Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Balder_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Balder_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094117",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_512000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_512000.webp",
+          "alt": "In-game item icon for Balder Gauntlets (Dark Souls)",
+          "caption": "Balder Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Balder_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Balder_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094118",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_513000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_513000.webp",
+          "alt": "In-game item icon for Balder Leggings (Dark Souls)",
+          "caption": "Balder Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Balder_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Balder_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094118",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_520000.webp",
+          "alt": "In-game item icon for Hollow Warrior Helm (Dark Souls)",
+          "caption": "Hollow Warrior Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Warrior_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/Hollow_Warrior_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_521000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_521000.webp",
+          "alt": "In-game item icon for Hollow Warrior Armor (Dark Souls)",
+          "caption": "Hollow Warrior Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Warrior_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Hollow_Warrior_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_523000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_523000.webp",
+          "alt": "In-game item icon for Hollow Warrior Waistcloth (Dark Souls)",
+          "caption": "Hollow Warrior Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollow_Warrior_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/23/Hollow_Warrior_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_530000.webp",
+          "alt": "In-game item icon for Giant Helm (Dark Souls)",
+          "caption": "Giant Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Giant_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_531000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_531000.webp",
+          "alt": "In-game item icon for Giant Armor (Dark Souls)",
+          "caption": "Giant Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/51/Giant_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_532000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_532000.webp",
+          "alt": "In-game item icon for Giant Gauntlets (Dark Souls)",
+          "caption": "Giant Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Giant_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_533000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_533000.webp",
+          "alt": "In-game item icon for Giant Leggings (Dark Souls)",
+          "caption": "Giant Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fb/Giant_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_540000.webp",
+          "alt": "In-game item icon for Crown of the Dark Sun (Dark Souls)",
+          "caption": "Crown of the Dark Sun — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crown_of_the_Dark_Sun",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Crown_of_the_Dark_Sun_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094635",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_541000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_541000.webp",
+          "alt": "In-game item icon for Moonlight Robe (Dark Souls)",
+          "caption": "Moonlight Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moonlight_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Moonlight_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_542000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_542000.webp",
+          "alt": "In-game item icon for Moonlight Gloves (Dark Souls)",
+          "caption": "Moonlight Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moonlight_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Moonlight_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_543000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_543000.webp",
+          "alt": "In-game item icon for Moonlight Waistcloth (Dark Souls)",
+          "caption": "Moonlight Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moonlight_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/31/Moonlight_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_550000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_550000.webp",
+          "alt": "In-game item icon for Crown of the Great Lord (Dark Souls)",
+          "caption": "Crown of the Great Lord — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crown_of_the_Great_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Crown_of_the_Great_Lord_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094636",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_551000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_551000.webp",
+          "alt": "In-game item icon for Robe of the Great Lord (Dark Souls)",
+          "caption": "Robe of the Great Lord — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Robe_of_the_Great_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9a/Robe_of_the_Great_Lord_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_552000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_552000.webp",
+          "alt": "In-game item icon for Bracelet of the Great Lord (Dark Souls)",
+          "caption": "Bracelet of the Great Lord — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bracelet_of_the_Great_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Bracelet_of_the_Great_Lord_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094411",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_553000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_553000.webp",
+          "alt": "In-game item icon for Anklet of the Great Lord (Dark Souls)",
+          "caption": "Anklet of the Great Lord — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anklet_of_the_Great_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Anklet_of_the_Great_Lord_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_560000.webp",
+          "alt": "In-game item icon for Sack (Dark Souls)",
+          "caption": "Sack — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sack",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/Sack_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_570000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_570000.webp",
+          "alt": "In-game item icon for Symbol of Avarice (Dark Souls)",
+          "caption": "Symbol of Avarice — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Symbol_of_Avarice",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Symbol_of_Avarice_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223741",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_580000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_580000.webp",
+          "alt": "In-game item icon for Royal Helm (Dark Souls)",
+          "caption": "Royal Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/24/Royal_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313224834",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_590000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_590000.webp",
+          "alt": "In-game item icon for Mask of the Father (Dark Souls)",
+          "caption": "Mask of the Father — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mask_of_the_Father",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Mask_of_the_Father_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_600000.webp",
+          "alt": "In-game item icon for Mask of the Mother (Dark Souls)",
+          "caption": "Mask of the Mother — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mask_of_the_Mother",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/Mask_of_the_Mother_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_610000.webp",
+          "alt": "In-game item icon for Mask of the Child (Dark Souls)",
+          "caption": "Mask of the Child — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mask_of_the_Child",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a4/Mask_of_the_Child_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_620000.webp",
+          "alt": "In-game item icon for Fang Boar Helm (Dark Souls)",
+          "caption": "Fang Boar Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fang_Boar_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/89/Fang_Boar_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_630000.webp",
+          "alt": "In-game item icon for Gargoyle Helm (Dark Souls)",
+          "caption": "Gargoyle Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gargoyle_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Gargoyle_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_640000.webp",
+          "alt": "In-game item icon for Black Sorcerer Hat (Dark Souls)",
+          "caption": "Black Sorcerer Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Sorcerer_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Black_Sorcerer_Hat%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094236",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_641000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_641000.webp",
+          "alt": "In-game item icon for Black Sorcerer Cloak (Dark Souls)",
+          "caption": "Black Sorcerer Cloak — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Sorcerer_Cloak",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Black_Sorcerer_Cloak%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094236",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_642000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_642000.webp",
+          "alt": "In-game item icon for Black Sorcerer Gauntlets (Dark Souls)",
+          "caption": "Black Sorcerer Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Sorcerer_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Black_Sorcerer_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094236",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_643000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_643000.webp",
+          "alt": "In-game item icon for Black Sorcerer Boots (Dark Souls)",
+          "caption": "Black Sorcerer Boots — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Sorcerer_Boots",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Black_Sorcerer_Boots%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094236",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_650000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_650000.webp",
+          "alt": "In-game item icon for Elite Cleric Helm ([Cut / Unused]) (Dark Souls)",
+          "caption": "Elite Cleric Helm ([Cut / Unused]) — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Cleric_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/Elite_Cleric_Helm%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094710",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_651000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_651000.webp",
+          "alt": "In-game item icon for Elite Cleric Armor ([Cut / Unused]) (Dark Souls)",
+          "caption": "Elite Cleric Armor ([Cut / Unused]) — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Cleric_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/92/Elite_Cleric_Armor%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_652000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_652000.webp",
+          "alt": "In-game item icon for Elite Cleric Gauntlets ([Cut / Unused]) (Dark Souls)",
+          "caption": "Elite Cleric Gauntlets ([Cut / Unused]) — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Cleric_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Elite_Cleric_Gauntlets%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_cut_653000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_cut_653000.webp",
+          "alt": "In-game item icon for Elite Cleric Leggings ([Cut / Unused]) (Dark Souls)",
+          "caption": "Elite Cleric Leggings ([Cut / Unused]) — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elite_Cleric_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Elite_Cleric_Leggings%2C_male_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094710",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_660000.webp",
+          "alt": "In-game item icon for Helm of Artorias (Dark Souls)",
+          "caption": "Helm of Artorias — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Helm_of_Artorias",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/aa/Helm_of_Artorias_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_661000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_661000.webp",
+          "alt": "In-game item icon for Armor of Artorias (Dark Souls)",
+          "caption": "Armor of Artorias — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Armor_of_Artorias",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/16/Armor_of_Artorias_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223835",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_662000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_662000.webp",
+          "alt": "In-game item icon for Gauntlets of Artorias (Dark Souls)",
+          "caption": "Gauntlets of Artorias — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gauntlets_of_Artorias",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Gauntlets_of_Artorias_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_663000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_663000.webp",
+          "alt": "In-game item icon for Leggings of Artorias (Dark Souls)",
+          "caption": "Leggings of Artorias — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leggings_of_Artorias",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Leggings_of_Artorias_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225454",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_670000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_670000.webp",
+          "alt": "In-game item icon for Porcelain Mask (Dark Souls)",
+          "caption": "Porcelain Mask — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Porcelain_Mask",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4c/Porcelain_Mask_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313225452",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_671000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_671000.webp",
+          "alt": "In-game item icon for Lord's Blade Robe (Dark Souls)",
+          "caption": "Lord's Blade Robe — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lord%27s_Blade_Robe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Lord%27s_Blade_Robe_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230552",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_672000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_672000.webp",
+          "alt": "In-game item icon for Lord's Blade Gloves (Dark Souls)",
+          "caption": "Lord's Blade Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lord%27s_Blade_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/88/Lord%27s_Blade_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230552",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_673000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_673000.webp",
+          "alt": "In-game item icon for Lord's Blade Waistcloth (Dark Souls)",
+          "caption": "Lord's Blade Waistcloth — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lord%27s_Blade_Waistcloth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/91/Lord%27s_Blade_Waistcloth_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230552",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_680000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_680000.webp",
+          "alt": "In-game item icon for Gough's Helm (Dark Souls)",
+          "caption": "Gough's Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gough%27s_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Gough%27s_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_681000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_681000.webp",
+          "alt": "In-game item icon for Gough's Armor (Dark Souls)",
+          "caption": "Gough's Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gough%27s_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Gough%27s_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_682000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_682000.webp",
+          "alt": "In-game item icon for Gough's Gauntlets (Dark Souls)",
+          "caption": "Gough's Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gough%27s_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/93/Gough%27s_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092949",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_683000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_683000.webp",
+          "alt": "In-game item icon for Gough's Leggings (Dark Souls)",
+          "caption": "Gough's Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gough%27s_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Gough%27s_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314092948",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_690000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_690000.webp",
+          "alt": "In-game item icon for Guardian Helm (Dark Souls)",
+          "caption": "Guardian Helm — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian_Helm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/Guardian_Helm_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314104731",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_691000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_691000.webp",
+          "alt": "In-game item icon for Guardian Armor (Dark Souls)",
+          "caption": "Guardian Armor — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian_Armor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Guardian_Armor_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_692000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_692000.webp",
+          "alt": "In-game item icon for Guardian Gauntlets (Dark Souls)",
+          "caption": "Guardian Gauntlets — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian_Gauntlets",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Guardian_Gauntlets_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313230553",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_693000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_693000.webp",
+          "alt": "In-game item icon for Guardian Leggings (Dark Souls)",
+          "caption": "Guardian Leggings — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian_Leggings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Guardian_Leggings_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314104730",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_700000.webp",
+          "alt": "In-game item icon for Snickering Top Hat (Dark Souls)",
+          "caption": "Snickering Top Hat — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Snickering_Top_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Snickering_Top_Hat_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250313223742",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_701000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_701000.webp",
+          "alt": "In-game item icon for Chester's Long Coat (Dark Souls)",
+          "caption": "Chester's Long Coat — Chest Armor & Robes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chester%27s_Long_Coat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Chester%27s_Long_Coat_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094505",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_702000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_702000.webp",
+          "alt": "In-game item icon for Chester's Gloves (Dark Souls)",
+          "caption": "Chester's Gloves — Gauntlets & Gloves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chester%27s_Gloves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/26/Chester%27s_Gloves_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094505",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_703000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_703000.webp",
+          "alt": "In-game item icon for Chester's Trousers (Dark Souls)",
+          "caption": "Chester's Trousers — Leggings & Boots (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chester%27s_Trousers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/90/Chester%27s_Trousers_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094556",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_710000.webp",
+          "alt": "In-game item icon for Bloated Head (Dark Souls)",
+          "caption": "Bloated Head — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bloated_Head",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Bloated_Head_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094412",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    },
+    "ds1_armor_720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_armor_720000.webp",
+          "alt": "In-game item icon for Bloated Sorcerer Head (Dark Souls)",
+          "caption": "Bloated Sorcerer Head — Helms, Crowns & Masks (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bloated_Sorcerer_Head",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Bloated_Sorcerer_Head_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250314094411",
+          "kind": "icon",
+          "width": 164,
+          "height": 184
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3416 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III — Weapons",
+    "policy": "Authentic Dark Souls III in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds3_weapon_1000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1000000.webp",
+          "alt": "In-game menu icon of Dagger in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dagger.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dagger_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Dagger_%28DSIII%29.png/revision/latest?cb=20160613015636",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1010000.webp",
+          "alt": "In-game menu icon of Bandit's Knife in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bandit's Knife.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bandit%27s_Knife_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Bandit%27s_Knife_%28DSIII%29.png/revision/latest?cb=20160613020544",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1020000.webp",
+          "alt": "In-game menu icon of Parrying Dagger in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Parrying Dagger.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Parrying_Dagger_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/Parrying_Dagger_%28DSIII%29.png/revision/latest?cb=20160613015638",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1040000.webp",
+          "alt": "In-game menu icon of Rotten Ghru Dagger in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rotten Ghru Dagger.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rotten_Ghru_Dagger",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6e/Rotten_Ghru_Dagger.png/revision/latest?cb=20160613015638",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_1050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_1050000.webp",
+          "alt": "Unused in-game menu icon of Blood-stained Short Sword in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Blood-stained Short Sword (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "https://darksouls3.wdfiles.com/local--files/unused-content/MENU_Knowledge_01006.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1060000.webp",
+          "alt": "In-game menu icon of Harpe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Harpe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Harpe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Harpe.png/revision/latest?cb=20160613015637",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1070000.webp",
+          "alt": "In-game menu icon of Scholar's Candlestick in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Scholar's Candlestick.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scholar%27s_Candlestick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/71/Scholar%27s_Candlestick.png/revision/latest?cb=20160613015638",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1080000.webp",
+          "alt": "In-game menu icon of Tailbone Short Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Tailbone Short Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tailbone_Short_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Tailbone_Short_Sword.png/revision/latest?cb=20160613015639",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1090000.webp",
+          "alt": "In-game menu icon of Corvian Greatknife in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Corvian Greatknife.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Corvian_Greatknife",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Corvian_Greatknife.png/revision/latest?cb=20160613020955",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1120000.webp",
+          "alt": "In-game menu icon of Handmaid's Dagger in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Handmaid's Dagger.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Handmaid%27s_Dagger",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Handmaid%27s_Dagger.png/revision/latest?cb=20160613015637",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1140000.webp",
+          "alt": "In-game menu icon of Aquamarine Dagger in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Aquamarine Dagger.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aquamarine_Dagger",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/df/Aquamarine_Dagger.png/revision/latest?cb=20171103064449",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_1150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_1150000.webp",
+          "alt": "In-game menu icon of Murky Hand Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Murky Hand Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Murky_Hand_Scythe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Murky_Hand_Scythe.png/revision/latest?cb=20171103064537",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2000000.webp",
+          "alt": "In-game menu icon of Shortsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Shortsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shortsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4e/Shortsword_%28DSIII%29.png/revision/latest?cb=20160612043504",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2010000.webp",
+          "alt": "In-game menu icon of Long Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Long Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Long_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fd/Long_Sword.png/revision/latest?cb=20160612042702",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2020000.webp",
+          "alt": "In-game menu icon of Broadsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Broadsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Broadsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Broadsword_%28DSIII%29.png/revision/latest?cb=20160612042659",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2030000.webp",
+          "alt": "In-game menu icon of Broken Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Broken Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Broken_Straight_Sword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d4/Broken_Straight_Sword_%28DSIII%29.png/revision/latest?cb=20160612043503",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2060000.webp",
+          "alt": "In-game menu icon of Lothric Knight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric Knight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Lothric_Knight_Sword.png/revision/latest?cb=20160612042702",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2110000.webp",
+          "alt": "In-game menu icon of Sunlight Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunlight Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Straight_Sword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Sunlight_Straight_Sword_%28DSIII%29.png/revision/latest?cb=20160612042703",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2120000.webp",
+          "alt": "In-game menu icon of Rotten Ghru Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rotten Ghru Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rotten_Ghru_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Rotten_Ghru_Curved_Sword.png/revision/latest?cb=20160612051907",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2140000.webp",
+          "alt": "In-game menu icon of Irithyll Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Irithyll Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Irithyll_Straight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Irithyll_Straight_Sword.png/revision/latest?cb=20160612042701",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2160000.webp",
+          "alt": "In-game menu icon of Cleric's Candlestick in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cleric's Candlestick.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric%27s_Candlestick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Cleric%27s_Candlestick.png/revision/latest?cb=20160612042700",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2180000.webp",
+          "alt": "In-game menu icon of Morion Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Morion Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Morion_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Morion_Blade.png/revision/latest?cb=20160612042703",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2200000.webp",
+          "alt": "In-game menu icon of Astora Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Astora Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Astora_Straight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/Astora_Straight_Sword.png/revision/latest?cb=20160720122825",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2210000.webp",
+          "alt": "In-game menu icon of Barbed Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Barbed Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Barbed_Straight_Sword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Barbed_Straight_Sword_%28DSIII%29.png/revision/latest?cb=20160612043502",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2220000.webp",
+          "alt": "In-game menu icon of Executioner's Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Executioner's Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Executioner%27s_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Executioner%27s_Greatsword.png/revision/latest?cb=20160612044934",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2230000.webp",
+          "alt": "In-game menu icon of Anri's Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Anri's Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anri%27s_Straight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Anri%27s_Straight_Sword.png/revision/latest?cb=20171022025144",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2240000.webp",
+          "alt": "In-game menu icon of Onyx Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Onyx Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Onyx_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Onyx_Blade.png/revision/latest?cb=20171026030720",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2250000.webp",
+          "alt": "In-game menu icon of Ringed Knight Straight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ringed Knight Straight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ringed_Knight_Straight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Ringed_Knight_Straight_Sword.png/revision/latest?cb=20171103065624",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_2260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_2260000.webp",
+          "alt": "In-game menu icon of Gael's Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gael's Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gael%27s_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Gael%27s_Greatsword.png/revision/latest?cb=20171030061248",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3000000.webp",
+          "alt": "In-game menu icon of Estoc in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Estoc.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Estoc_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/16/Estoc_%28DSIII%29.png/revision/latest?cb=20160612054020",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3010000.webp",
+          "alt": "In-game menu icon of Mail Breaker in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Mail Breaker.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mail_Breaker_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Mail_Breaker_%28DSIII%29.png/revision/latest?cb=20160613015637",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3020000.webp",
+          "alt": "In-game menu icon of Rapier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rapier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rapier_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Rapier_%28DSIII%29.png/revision/latest?cb=20160612054024",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3030000.webp",
+          "alt": "In-game menu icon of Ricard's Rapier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ricard's Rapier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ricard%27s_Rapier_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Ricard%27s_Rapier_%28DSIII%29.png/revision/latest?cb=20160612054025",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3040000.webp",
+          "alt": "In-game menu icon of Crystal Sage's Rapier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Sage's Rapier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Sage%27s_Rapier",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Crystal_Sage%27s_Rapier.png/revision/latest?cb=20160517124145",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_3050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_3050000.webp",
+          "alt": "In-game menu icon of Irithyll Rapier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Irithyll Rapier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Irithyll_Rapier",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Irithyll_Rapier.png/revision/latest?cb=20160612054024",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4010000.webp",
+          "alt": "In-game menu icon of Shotel in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Shotel.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shotel_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Shotel_%28DSIII%29.png/revision/latest?cb=20160612052514",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4030000.webp",
+          "alt": "In-game menu icon of Scimitar in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Scimitar.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scimitar_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dd/Scimitar_%28DSIII%29.png/revision/latest?cb=20160612051908",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4040000.webp",
+          "alt": "In-game menu icon of Falchion in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Falchion.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Falchion_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c0/Falchion_%28DSIII%29.png/revision/latest?cb=20160612051906",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4050000.webp",
+          "alt": "In-game menu icon of Carthus Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Carthus_Curved_Sword.png/revision/latest?cb=20160612051903",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4060000.webp",
+          "alt": "In-game menu icon of Carthus Curved Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Curved Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Curved_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Carthus_Curved_Greatsword.png/revision/latest?cb=20160612053258",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4070000.webp",
+          "alt": "In-game menu icon of Pontiff Knight Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pontiff Knight Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pontiff_Knight_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Pontiff_Knight_Curved_Sword.png/revision/latest?cb=20160612051907",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4080000.webp",
+          "alt": "In-game menu icon of Storm Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Storm Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Storm_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Storm_Curved_Sword.png/revision/latest?cb=20160612052515",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4090000.webp",
+          "alt": "In-game menu icon of Painting Guardian's Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Painting Guardian's Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painting_Guardian%27s_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Painting_Guardian%27s_Curved_Sword.png/revision/latest?cb=20160612051906",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4100000.webp",
+          "alt": "In-game menu icon of Crescent Moon Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crescent Moon Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crescent_Moon_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/41/Crescent_Moon_Sword.png/revision/latest?cb=20160612051905",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4110000.webp",
+          "alt": "In-game menu icon of Carthus Shotel in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Shotel.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Shotel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/Carthus_Shotel.png/revision/latest?cb=20160612051905",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4120000.webp",
+          "alt": "In-game menu icon of Follower Sabre in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Follower Sabre.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Follower_Sabre",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Follower_Sabre.png/revision/latest?cb=20171026025113",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_4130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_4130000.webp",
+          "alt": "In-game menu icon of Demon's Scar in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Demon's Scar.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon%27s_Scar",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Demon%27s_Scar.png/revision/latest?cb=20171025032824",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5000000.webp",
+          "alt": "In-game menu icon of Uchigatana in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Uchigatana.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Uchigatana_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Uchigatana_%28DSIII%29.png/revision/latest?cb=20160612055045",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5010000.webp",
+          "alt": "In-game menu icon of Washing Pole in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Washing Pole.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Washing_Pole_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Washing_Pole_%28DSIII%29.png/revision/latest?cb=20160612055046",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5020000.webp",
+          "alt": "In-game menu icon of Chaos Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Chaos Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chaos_Blade_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Chaos_Blade_%28DSIII%29.png/revision/latest?cb=20160612055044",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5030000.webp",
+          "alt": "In-game menu icon of Black Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Black_Blade.png/revision/latest?cb=20160612055043",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5040000.webp",
+          "alt": "In-game menu icon of Bloodlust in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bloodlust.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bloodlust",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Bloodlust.png/revision/latest?cb=20160612055043",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5050000.webp",
+          "alt": "In-game menu icon of Darkdrift in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Darkdrift.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkdrift_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Darkdrift_%28DSIII%29.png/revision/latest?cb=20160612055044",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_5060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_5060000.webp",
+          "alt": "In-game menu icon of Frayed Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Frayed Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Frayed_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6f/Frayed_Blade.png/revision/latest?cb=20171025035615",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6000000.webp",
+          "alt": "In-game menu icon of Bastard Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bastard Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bastard_Sword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Bastard_Sword_%28DSIII%29.png/revision/latest?cb=20160611171702",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6020000.webp",
+          "alt": "In-game menu icon of Claymore in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Claymore.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Claymore_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Claymore_%28DSIII%29.png/revision/latest?cb=20160612044933",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6040000.webp",
+          "alt": "In-game menu icon of Zweihander in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Zweihander.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Zweihander_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/34/Zweihander_%28DSIII%29.png/revision/latest?cb=20160612050211",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6050000.webp",
+          "alt": "In-game menu icon of Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3d/Greatsword_%28DSIII%29.png/revision/latest?cb=20160611174551",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6070000.webp",
+          "alt": "In-game menu icon of Astora Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Astora Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Astora_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c5/Astora_Greatsword.png/revision/latest?cb=20160611171952",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6080000.webp",
+          "alt": "In-game menu icon of Murakumo in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Murakumo.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Murakumo_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Murakumo_%28DSIII%29.png/revision/latest?cb=20160612053259",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6100000.webp",
+          "alt": "In-game menu icon of Lothric Knight Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric Knight Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Lothric_Knight_Greatsword.png/revision/latest?cb=20160612050209",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6130000.webp",
+          "alt": "In-game menu icon of Black Knight Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Knight Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/Black_Knight_Greatsword_%28DSIII%29.png/revision/latest?cb=20160611172405",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6140000.webp",
+          "alt": "In-game menu icon of Flamberge in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Flamberge.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Flamberge_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Flamberge_%28DSIII%29.png/revision/latest?cb=20160612044935",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6150000.webp",
+          "alt": "In-game menu icon of Exile Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Exile Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Exile_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8a/Exile_Greatsword.png/revision/latest?cb=20160612053258",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6170000.webp",
+          "alt": "In-game menu icon of Greatsword of Judgment in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Greatsword of Judgment.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greatsword_of_Judgment",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/Greatsword_of_Judgment.png/revision/latest?cb=20160612044935",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6180000.webp",
+          "alt": "In-game menu icon of Profaned Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Profaned Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Profaned_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Profaned_Greatsword.png/revision/latest?cb=20160612050210",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6190000.webp",
+          "alt": "In-game menu icon of Cathedral Knight Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cathedral Knight Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cathedral_Knight_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f6/Cathedral_Knight_Greatsword.png/revision/latest?cb=20160611173136",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6200000.webp",
+          "alt": "In-game menu icon of Farron Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Farron Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Farron_Greatsword.png/revision/latest?cb=20160611173737",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6230000.webp",
+          "alt": "In-game menu icon of Yhorm's Great Machete in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Yhorm's Great Machete.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yhorm%27s_Great_Machete",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Yhorm%27s_Great_Machete.png/revision/latest?cb=20160612041145",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6240000.webp",
+          "alt": "In-game menu icon of Dark Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dark Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Dark_Sword.png/revision/latest?cb=20160612042700",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6250000.webp",
+          "alt": "In-game menu icon of Black Knight Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Knight Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Sword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Black_Knight_Sword_%28DSIII%29.png/revision/latest?cb=20160612044933",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6260000.webp",
+          "alt": "In-game menu icon of Lorian's Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lorian's Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lorian%27s_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/Lorian%27s_Greatsword.png/revision/latest?cb=20160611165857",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6270000.webp",
+          "alt": "In-game menu icon of Twin Princes' Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Twin Princes' Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twin_Princes%27_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Twin_Princes%27_Greatsword.png/revision/latest?cb=20160612045123",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6280000.webp",
+          "alt": "In-game menu icon of Lothric's Holy Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric's Holy Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric%27s_Holy_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Lothric%27s_Holy_Sword.png/revision/latest?cb=20160612043503",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6290000.webp",
+          "alt": "In-game menu icon of Wolnir's Holy Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wolnir's Holy Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wolnir%27s_Holy_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/42/Wolnir%27s_Holy_Sword.png/revision/latest?cb=20160612045125",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6300000.webp",
+          "alt": "In-game menu icon of Wolf Knight's Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wolf Knight's Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wolf_Knight%27s_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Wolf_Knight%27s_Greatsword.png/revision/latest?cb=20160612045124",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6310000.webp",
+          "alt": "In-game menu icon of Hollowslayer Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hollowslayer Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hollowslayer_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/34/Hollowslayer_Greatsword.png/revision/latest?cb=20160612044935",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6320000.webp",
+          "alt": "In-game menu icon of Moonlight Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Moonlight Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moonlight_Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/67/Moonlight_Greatsword_%28DSIII%29.png/revision/latest?cb=20160612044936",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6330000.webp",
+          "alt": "In-game menu icon of Drakeblood Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Drakeblood Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drakeblood_Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Drakeblood_Greatsword_%28DSIII%29.png/revision/latest?cb=20160612044933",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6340000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6340000.webp",
+          "alt": "In-game menu icon of Firelink Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Firelink Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Firelink_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/Firelink_Greatsword.png/revision/latest?cb=20160612044934",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6350000.webp",
+          "alt": "In-game menu icon of Fume Ultra Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fume Ultra Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fume_Ultra_Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Fume_Ultra_Greatsword_%28DSIII%29.png/revision/latest?cb=20160611174007",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6360000.webp",
+          "alt": "In-game menu icon of Old Wolf Curved Sword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Old Wolf Curved Sword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Wolf_Curved_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Old_Wolf_Curved_Sword.png/revision/latest?cb=20160612053259",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6370000.webp",
+          "alt": "In-game menu icon of Storm Ruler in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Storm Ruler.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Storm_Ruler",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/15/Storm_Ruler.png/revision/latest?cb=20160612045122",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_6380000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_6380000.webp",
+          "alt": "In-game menu icon of Harald Curved Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Harald Curved Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Harald_Curved_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/05/Harald_Curved_Greatsword.png/revision/latest?cb=20171103064732",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7000000.webp",
+          "alt": "In-game menu icon of Hand Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hand Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hand_Axe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fe/Hand_Axe_%28DSIII%29.png/revision/latest?cb=20160612035459",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7010000.webp",
+          "alt": "In-game menu icon of Battle Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Battle Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Battle_Axe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/97/Battle_Axe_%28DSIII%29.png/revision/latest?cb=20160612040437",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7020000.webp",
+          "alt": "In-game menu icon of Brigand Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Brigand Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Brigand_Axe.png/revision/latest?cb=20160612035500",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7040000.webp",
+          "alt": "In-game menu icon of Crescent Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crescent Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crescent_Axe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Crescent_Axe_%28DSIII%29.png/revision/latest?cb=20160613010754",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7050000.webp",
+          "alt": "In-game menu icon of Greataxe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Greataxe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greataxe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Greataxe_%28DSIII%29.png/revision/latest?cb=20160612043142",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7070000.webp",
+          "alt": "In-game menu icon of Butcher Knife in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Butcher Knife.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Butcher_Knife_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Butcher_Knife_%28DSIII%29.png/revision/latest?cb=20160612035457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7080000.webp",
+          "alt": "In-game menu icon of Dragonslayer's Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer's Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer%27s_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Dragonslayer%27s_Axe.png/revision/latest?cb=20160612035458",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_7090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_7090000.webp",
+          "alt": "Unused in-game menu icon of Missionary's Axe in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Missionary's Axe (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Missionary%20Axe.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7100000.webp",
+          "alt": "In-game menu icon of Thrall Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Thrall Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Thrall_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Thrall_Axe.png/revision/latest?cb=20160612035501",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7110000.webp",
+          "alt": "In-game menu icon of Dragonslayer Greataxe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer Greataxe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Greataxe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Dragonslayer_Greataxe.png/revision/latest?cb=20160612035459",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7120000.webp",
+          "alt": "In-game menu icon of Demon's Greataxe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Demon's Greataxe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon%27s_Greataxe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Demon%27s_Greataxe_%28DSIII%29.png/revision/latest?cb=20160612035458",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7130000.webp",
+          "alt": "In-game menu icon of Eleonora in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Eleonora.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eleonora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Eleonora.png/revision/latest?cb=20160612040436",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7150000.webp",
+          "alt": "In-game menu icon of Man Serpent Hatchet in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Man Serpent Hatchet.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Man_Serpent_Hatchet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/70/Man_Serpent_Hatchet.png/revision/latest?cb=20160628092028",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7170000.webp",
+          "alt": "In-game menu icon of Millwood Battle Axe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Millwood Battle Axe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Millwood_Battle_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8b/Millwood_Battle_Axe.png/revision/latest?cb=20171026030004",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_7180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_7180000.webp",
+          "alt": "In-game menu icon of Earth Seeker in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Earth Seeker.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Earth_Seeker",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Earth_Seeker.png/revision/latest?cb=20171026024442",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8000000.webp",
+          "alt": "In-game menu icon of Club in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Club.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Club_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Club_%28DSIII%29.png/revision/latest?cb=20160629140829",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8010000.webp",
+          "alt": "In-game menu icon of Mace in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Mace.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mace_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Mace_%28DSIII%29.png/revision/latest?cb=20160629134521",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8020000.webp",
+          "alt": "In-game menu icon of Morning Star in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Morning Star.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Morning_Star_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Morning_Star_%28DSIII%29.png/revision/latest?cb=20160629134508",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8030000.webp",
+          "alt": "In-game menu icon of Reinforced Club in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Reinforced Club.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Reinforced_Club_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Reinforced_Club_%28DSIII%29.png/revision/latest?cb=20160629134457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8060000.webp",
+          "alt": "In-game menu icon of Large Club in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Large Club.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Large_Club_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8a/Large_Club_%28DSIII%29.png/revision/latest?cb=20160613020546",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8080000.webp",
+          "alt": "In-game menu icon of Great Club in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Club.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Club_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Great_Club_%28DSIII%29.png/revision/latest?cb=20160613020545",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8110000.webp",
+          "alt": "In-game menu icon of Great Mace in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Mace.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Mace",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Great_Mace.png/revision/latest?cb=20160613020545",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8160000.webp",
+          "alt": "In-game menu icon of Great Wooden Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Wooden Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Wooden_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Great_Wooden_Hammer.png/revision/latest?cb=20160613020546",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8170000.webp",
+          "alt": "In-game menu icon of Gargoyle Flame Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gargoyle Flame Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gargoyle_Flame_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Gargoyle_Flame_Hammer.png/revision/latest?cb=20160613020545",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8180000.webp",
+          "alt": "In-game menu icon of Vordt's Great Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Vordt's Great Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vordt%27s_Great_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/Vordt%27s_Great_Hammer.png/revision/latest?cb=20160613005146",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8190000.webp",
+          "alt": "In-game menu icon of Old King's Great Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Old King's Great Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_King%27s_Great_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Old_King%27s_Great_Hammer.png/revision/latest?cb=20160613010702",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_8210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_8210000.webp",
+          "alt": "Unused in-game menu icon of Four Knights Hammer in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Four Knights Hammer (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Four%20Knights%20Hammer.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8220000.webp",
+          "alt": "In-game menu icon of Heysel Pick in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heysel Pick.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heysel_Pick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Heysel_Pick.png/revision/latest?cb=20160614034535",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_8230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_8230000.webp",
+          "alt": "Unused in-game menu icon of Hammer of the Great Tree in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Hammer of the Great Tree (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Hammer%20of%20the%20Giant%20Tree.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8240000.webp",
+          "alt": "In-game menu icon of Warpick in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Warpick.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Warpick_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/45/Warpick_%28DSIII%29.png/revision/latest?cb=20160629135307",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8250000.webp",
+          "alt": "In-game menu icon of Pickaxe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pickaxe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pickaxe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/88/Pickaxe_%28DSIII%29.png/revision/latest?cb=20160613005035",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8260000.webp",
+          "alt": "In-game menu icon of Dragon Tooth in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragon Tooth.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon_Tooth_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Dragon_Tooth_%28DSIII%29.png/revision/latest?cb=20160613020544",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8270000.webp",
+          "alt": "In-game menu icon of Smough's Great Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Smough's Great Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smough%27s_Great_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Smough%27s_Great_Hammer.png/revision/latest?cb=20160613020547",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8280000.webp",
+          "alt": "In-game menu icon of Blacksmith Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Blacksmith Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blacksmith_Hammer_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Blacksmith_Hammer_%28DSIII%29.png/revision/latest?cb=20160629135150",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8290000.webp",
+          "alt": "In-game menu icon of Morne's Great Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Morne's Great Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Morne%27s_Great_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Morne%27s_Great_Hammer.png/revision/latest?cb=20160613020546",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8300000.webp",
+          "alt": "In-game menu icon of Spiked Mace in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spiked Mace.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spiked_Mace",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/64/Spiked_Mace.png/revision/latest?cb=20160613020547",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310100": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Heavy Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heavy Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310200": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Sharp Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sharp Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310300": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Refined Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Refined Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310400": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Simple Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Simple Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310500": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Crystal Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310600": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Fire Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fire Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310700": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Chaos Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Chaos Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310800": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Lightning Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8310900": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Deep Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Deep Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Dark Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dark Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311100": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Poison Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Poison Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311200": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Blood Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Blood Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311300": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Raw Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Raw Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311400": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Blessed Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Blessed Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8311500": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8310000.webp",
+          "alt": "In-game menu icon of Hollow Quakestone Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hollow Quakestone Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quakestone_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Quakestone_Hammer.png/revision/latest?cb=20171026032401",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_8320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_8320000.webp",
+          "alt": "In-game menu icon of Ledo's Great Hammer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ledo's Great Hammer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ledo%27s_Great_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Ledo%27s_Great_Hammer.png/revision/latest?cb=20171103064952",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9000000.webp",
+          "alt": "In-game menu icon of Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0b/Spear_%28DSIII%29.png/revision/latest?cb=20160612061036",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9010000.webp",
+          "alt": "In-game menu icon of Winged Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Winged Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Winged_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Winged_Spear_%28DSIII%29.png/revision/latest?cb=20160612061036",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9030000.webp",
+          "alt": "In-game menu icon of Partizan in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Partizan.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Partizan_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Partizan_%28DSIII%29.png/revision/latest?cb=20160612060916",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9080000.webp",
+          "alt": "In-game menu icon of Greatlance in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Greatlance.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greatlance",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Greatlance.png/revision/latest?cb=20160613012122",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9090000.webp",
+          "alt": "In-game menu icon of Lothric Knight Long Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric Knight Long Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight_Long_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7b/Lothric_Knight_Long_Spear.png/revision/latest?cb=20160613012122",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9100000.webp",
+          "alt": "In-game menu icon of Four-Pronged Plow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Four-Pronged Plow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Four-Pronged_Plow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Four-Pronged_Plow_%28DSIII%29.png/revision/latest?cb=20160612060915",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9110000.webp",
+          "alt": "In-game menu icon of Gargoyle Flame Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gargoyle Flame Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gargoyle_Flame_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Gargoyle_Flame_Spear.png/revision/latest?cb=20160612060915",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9120000.webp",
+          "alt": "In-game menu icon of Rotten Ghru Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rotten Ghru Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rotten_Ghru_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Rotten_Ghru_Spear.png/revision/latest?cb=20160725065514",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9130000.webp",
+          "alt": "In-game menu icon of Tailbone Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Tailbone Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tailbone_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Tailbone_Spear.png/revision/latest?cb=20160612061036",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9140000.webp",
+          "alt": "In-game menu icon of Soldering Iron in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soldering Iron.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soldering_Iron",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Soldering_Iron.png/revision/latest?cb=20160612061035",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9160000.webp",
+          "alt": "In-game menu icon of Dragonslayer Swordspear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer Swordspear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Swordspear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Dragonslayer_Swordspear.png/revision/latest?cb=20160612060914",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9170000.webp",
+          "alt": "In-game menu icon of Arstor's Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Arstor's Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Arstor%27s_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Arstor%27s_Spear.png/revision/latest?cb=20160612060913",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9180000.webp",
+          "alt": "In-game menu icon of Saint Bident in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Saint Bident.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Saint_Bident",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Saint_Bident.png/revision/latest?cb=20160612060917",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9190000.webp",
+          "alt": "In-game menu icon of Yorshka's Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Yorshka's Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yorshka%27s_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Yorshka%27s_Spear.png/revision/latest?cb=20160612061037",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9200000.webp",
+          "alt": "In-game menu icon of Pike in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pike.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pike_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Pike_%28DaSIII%29.png/revision/latest?cb=20170801142301",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9220000.webp",
+          "alt": "In-game menu icon of Dragonslayer Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/Dragonslayer_Spear_%28DSIII%29.png/revision/latest?cb=20160612060913",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9230000.webp",
+          "alt": "In-game menu icon of Follower Javelin in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Follower Javelin.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Follower_Javelin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/44/Follower_Javelin.png/revision/latest?cb=20171026024856",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9240000.webp",
+          "alt": "In-game menu icon of Ringed Knight Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ringed Knight Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ringed_Knight_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/Ringed_Knight_Spear.png/revision/latest?cb=20171103065435",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9250000.webp",
+          "alt": "In-game menu icon of Lothric War Banner in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric War Banner.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_War_Banner",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Lothric_War_Banner.png/revision/latest?cb=20171030071054",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_9260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_9260000.webp",
+          "alt": "In-game menu icon of Crucifix of the Mad King in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crucifix of the Mad King.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crucifix_of_the_Mad_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Crucifix_of_the_Mad_King.png/revision/latest?cb=20171030071013",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10000000.webp",
+          "alt": "In-game menu icon of Great Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Scythe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Great_Scythe_%28DSIII%29.png/revision/latest?cb=20160627051615",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10010000.webp",
+          "alt": "In-game menu icon of Lucerne in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lucerne.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lucerne_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/29/Lucerne_%28DSIII%29.png/revision/latest?cb=20160613013829",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10020000.webp",
+          "alt": "In-game menu icon of Glaive in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Glaive.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Glaive",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Glaive.png/revision/latest?cb=20160613012751",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10030000.webp",
+          "alt": "In-game menu icon of Halberd in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Halberd.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Halberd_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Halberd_%28DSIII%29.png/revision/latest?cb=20160613012752",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10050000.webp",
+          "alt": "In-game menu icon of Black Knight Greataxe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Knight Greataxe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Greataxe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Black_Knight_Greataxe_%28DSIII%29.png/revision/latest?cb=20160612041142",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10070000.webp",
+          "alt": "In-game menu icon of Pontiff Knight Great Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pontiff Knight Great Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pontiff_Knight_Great_Scythe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/Pontiff_Knight_Great_Scythe.png/revision/latest?cb=20160627051553",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10080000.webp",
+          "alt": "In-game menu icon of Great Corvian Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Corvian Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Corvian_Scythe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Great_Corvian_Scythe.png/revision/latest?cb=20160627050801",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10090000.webp",
+          "alt": "In-game menu icon of Winged Knight Halberd in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Winged Knight Halberd.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Winged_Knight_Halberd",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7c/Winged_Knight_Halberd.png/revision/latest?cb=20160613013830",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10100000.webp",
+          "alt": "In-game menu icon of Gundyr's Halberd in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gundyr's Halberd.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gundyr%27s_Halberd",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Gundyr%27s_Halberd.png/revision/latest?cb=20160613012751",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_10110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_10110000.webp",
+          "alt": "Unused in-game menu icon of Lothric's Scythe in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Lothric's Scythe (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Lothric's%20Scythe.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_10120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_10120000.webp",
+          "alt": "Unused in-game menu icon of Ancient Dragon Halberd in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Ancient Dragon Halberd (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Ancient%20Dragon%20Halberd.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10140000.webp",
+          "alt": "In-game menu icon of Red Hilted Halberd in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Red Hilted Halberd.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Red_Hilted_Halberd",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Red_Hilted_Halberd.png/revision/latest?cb=20160613013829",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10150000.webp",
+          "alt": "In-game menu icon of Black Knight Glaive in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Knight Glaive.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Glaive",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Black_Knight_Glaive.png/revision/latest?cb=20160613012750",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10160000.webp",
+          "alt": "In-game menu icon of Immolation Tinder in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Immolation Tinder.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Immolation_Tinder",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Immolation_Tinder.png/revision/latest?cb=20160613013828",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10170000.webp",
+          "alt": "In-game menu icon of Splitleaf Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Splitleaf Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Splitleaf_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/Splitleaf_Greatsword.png/revision/latest?cb=20171103065907",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_10180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_10180000.webp",
+          "alt": "In-game menu icon of Friede's Great Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Friede's Great Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Friede%27s_Great_Scythe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Friede%27s_Great_Scythe.png/revision/latest?cb=20171026025744",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11000000.webp",
+          "alt": "In-game menu icon of Claw in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Claw.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Claw_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Claw_%28DSIII%29.png/revision/latest?cb=20160613014634",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11010000.webp",
+          "alt": "In-game menu icon of Caestus in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Caestus.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Caestus_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Caestus_%28DSIII%29.png/revision/latest?cb=20160613014633",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11020000.webp",
+          "alt": "In-game menu icon of Manikin Claws in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Manikin Claws.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Manikin_Claws_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Manikin_Claws_%28DSIII%29.png/revision/latest?cb=20160613014635",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11030000.webp",
+          "alt": "In-game menu icon of Demon's Fist in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Demon's Fist.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon%27s_Fist",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Demon%27s_Fist.png/revision/latest?cb=20160613014634",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11040000.webp",
+          "alt": "In-game menu icon of Dark Hand in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dark Hand.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Hand_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Dark_Hand_%28DSIII%29.png/revision/latest?cb=20160613014634",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_11050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_11050000.webp",
+          "alt": "In-game menu icon of Crow Talons in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crow Talons.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crow_Talons",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Crow_Talons.png/revision/latest?cb=20171025082248",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_12000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_12000000.webp",
+          "alt": "In-game menu icon of Whip in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Whip.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Whip_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/90/Whip_%28DSIII%29.png/revision/latest?cb=20160613014037",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_12040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_12040000.webp",
+          "alt": "In-game menu icon of Witch's Locks in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Witch's Locks.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch%27s_Locks",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6e/Witch%27s_Locks.png/revision/latest?cb=20160613014037",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_12050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_12050000.webp",
+          "alt": "In-game menu icon of Notched Whip in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Notched Whip.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Notched_Whip_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Notched_Whip_%28DSIII%29.png/revision/latest?cb=20160613011023",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_12060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_12060000.webp",
+          "alt": "In-game menu icon of Spotted Whip in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spotted Whip.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spotted_Whip_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Spotted_Whip_%28DSIII%29.png/revision/latest?cb=20160613011024",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14010000.webp",
+          "alt": "In-game menu icon of Short Bow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Short Bow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Short_Bow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Short_Bow_%28DSIII%29.png/revision/latest?cb=20160613021801",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14020000.webp",
+          "alt": "In-game menu icon of Composite Bow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Composite Bow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Composite_Bow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Composite_Bow_%28DSIII%29.png/revision/latest?cb=20160613021759",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14040000.webp",
+          "alt": "In-game menu icon of Light Crossbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Light Crossbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Light_Crossbow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Light_Crossbow_%28DSIII%29.png/revision/latest?cb=20160613022948",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14050000.webp",
+          "alt": "In-game menu icon of Arbalest in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Arbalest.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Arbalest",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Arbalest.png/revision/latest?cb=20160613022947",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14060000.webp",
+          "alt": "In-game menu icon of Longbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Longbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Longbow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Longbow_%28DSIII%29.png/revision/latest?cb=20160613021801",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14070000.webp",
+          "alt": "In-game menu icon of Dragonrider Bow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonrider Bow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonrider_Bow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Dragonrider_Bow_%28DSIII%29.png/revision/latest?cb=20160613021800",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14090000.webp",
+          "alt": "In-game menu icon of Avelyn in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Avelyn.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Avelyn_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Avelyn_%28DSIII%29.png/revision/latest?cb=20160613022947",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14100000.webp",
+          "alt": "In-game menu icon of Knight's Crossbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Knight's Crossbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight%27s_Crossbow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Knight%27s_Crossbow.png/revision/latest?cb=20160613022948",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14110000.webp",
+          "alt": "In-game menu icon of Heavy Crossbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heavy Crossbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heavy_Crossbow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Heavy_Crossbow_%28DSIII%29.png/revision/latest?cb=20160613022948",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14120000.webp",
+          "alt": "In-game menu icon of White Birch Bow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for White Birch Bow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/White_Birch_Bow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/White_Birch_Bow.png/revision/latest?cb=20171030061639",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14130000.webp",
+          "alt": "In-game menu icon of Darkmoon Longbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Darkmoon Longbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkmoon_Longbow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Darkmoon_Longbow.png/revision/latest?cb=20160613021800",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14140000.webp",
+          "alt": "In-game menu icon of Onislayer Greatbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Onislayer Greatbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Onislayer_Greatbow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Onislayer_Greatbow.png/revision/latest?cb=20160613022348",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14150000.webp",
+          "alt": "In-game menu icon of Black Bow of Pharis in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Bow of Pharis.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Bow_of_Pharis_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/df/Black_Bow_of_Pharis_%28DSIII%29.png/revision/latest?cb=20160613021759",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14170000.webp",
+          "alt": "In-game menu icon of Sniper Crossbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sniper Crossbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sniper_Crossbow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/42/Sniper_Crossbow_%28DSIII%29.png/revision/latest?cb=20160613022949",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14180000.webp",
+          "alt": "In-game menu icon of Millwood Greatbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Millwood Greatbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Millwood_Greatbow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Millwood_Greatbow.png/revision/latest?cb=20171026030529",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_14190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_14190000.webp",
+          "alt": "In-game menu icon of Repeating Crossbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Repeating Crossbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Repeating_Crossbow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Repeating_Crossbow.png/revision/latest?cb=20171030061303",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16000000.webp",
+          "alt": "In-game menu icon of Sellsword Twinblades in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sellsword Twinblades.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sellsword_Twinblades",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/Sellsword_Twinblades.png/revision/latest?cb=20160612051908",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16020000.webp",
+          "alt": "In-game menu icon of Warden Twinblades in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Warden Twinblades.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Warden_Twinblades",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Warden_Twinblades.png/revision/latest?cb=20160612052516",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16030000.webp",
+          "alt": "In-game menu icon of Winged Knight Twinaxes in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Winged Knight Twinaxes.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Winged_Knight_Twinaxes",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6f/Winged_Knight_Twinaxes.png/revision/latest?cb=20160612040436",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16040000.webp",
+          "alt": "In-game menu icon of Dancer's Enchanted Swords in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dancer's Enchanted Swords.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dancer%27s_Enchanted_Swords",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Dancer%27s_Enchanted_Swords.png/revision/latest?cb=20160612051906",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16050000.webp",
+          "alt": "In-game menu icon of Great Machete in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Machete.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Machete_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Great_Machete_%28DSIII%29.png/revision/latest?cb=20160612042913",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16060000.webp",
+          "alt": "In-game menu icon of Brigand Twindaggers in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Brigand Twindaggers.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brigand_Twindaggers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Brigand_Twindaggers.png/revision/latest?cb=20160613015635",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16070000.webp",
+          "alt": "In-game menu icon of Gotthard Twinswords in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gotthard Twinswords.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gotthard_Twinswords",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Gotthard_Twinswords.png/revision/latest?cb=20160612042701",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_16080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_16080000.webp",
+          "alt": "Unused in-game menu icon of Golden Dual Swords in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Golden Dual Swords (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Removed_Content_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Paired_Tracers.png/revision/latest?cb=20210903011259",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16090000.webp",
+          "alt": "In-game menu icon of Onikiri and Ubadachi in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Onikiri and Ubadachi.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Onikiri_and_Ubadachi",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Onikiri_and_Ubadachi.png/revision/latest?cb=20160612055045",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16100000.webp",
+          "alt": "In-game menu icon of Drang Twinspears in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Drang Twinspears.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drang_Twinspears",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Drang_Twinspears.png/revision/latest?cb=20160612060914",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16130000.webp",
+          "alt": "In-game menu icon of Drang Hammers in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Drang Hammers.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drang_Hammers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/15/Drang_Hammers.png/revision/latest?cb=20160629135004",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16140000.webp",
+          "alt": "In-game menu icon of Valorheart in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Valorheart.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Valorheart",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/67/Valorheart.png/revision/latest?cb=20171026032602",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16150000.webp",
+          "alt": "In-game menu icon of Crow Quills in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crow Quills.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crow_Quills",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/Crow_Quills.png/revision/latest?cb=20171026024055",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16160000.webp",
+          "alt": "In-game menu icon of Ringed Knight Paired Greatswords in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ringed Knight Paired Greatswords.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ringed_Knight_Paired_Greatswords",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0b/Ringed_Knight_Paired_Greatswords.png/revision/latest?cb=20171030071129",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    }
+  }
+}

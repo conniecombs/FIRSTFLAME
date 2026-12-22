@@ -1,0 +1,533 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — DS1 Knights, Covenants & Companions",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "chosen_undead": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/chosen_undead.webp",
+          "alt": "Official FromSoftware artwork of the Chosen Undead clad in Elite Knight armor",
+          "caption": "The Chosen Undead — Official Dark Souls Artwork",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chosen_Undead",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Chosen_undead_hd.png/revision/latest?cb=20131111214435",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 632,
+          "height": 820
+        }
+      ]
+    },
+    "solaire_of_astora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/solaire_of_astora.webp",
+          "alt": "Solaire of Astora in sun-emblem surcoat overlooking the Undead Burg",
+          "caption": "Solaire of Astora — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Solaire_of_Astora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/DS1R_Solaire_of_Astora_in_Undead_Burg_%28half_body%2C_front%29.webp/revision/latest?cb=20231127191535",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "siegmeyer_of_catarina": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/siegmeyer_of_catarina.webp",
+          "alt": "Siegmeyer of Catarina in signature onion-shaped Catarina plate at Firelink Shrine",
+          "caption": "Siegmeyer of Catarina — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Siegmeyer_of_Catarina",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fe/Siegmeyer_of_Catarina_in_Firelink_Shrine%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20231113191746",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "sieglinde_of_catarina": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/sieglinde_of_catarina.webp",
+          "alt": "Sieglinde of Catarina in gleaming Catarina armor searching for her father",
+          "caption": "Sieglinde of Catarina — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sieglinde_of_Catarina",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/89/Sieglinde_of_Catarina%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250425082328",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "lords_blade_ciaran": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/lords_blade_ciaran.webp",
+          "alt": "Lord's Blade Ciaran wearing the Porcelain Mask in Oolacile",
+          "caption": "Lord's Blade Ciaran — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lord%27s_Blade_Ciaran",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/DS1R_Lord%27s_Blade_Ciaran_%28half_body%29.webp/revision/latest?cb=20231121213745",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "hawkeye_gough": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/hawkeye_gough.webp",
+          "alt": "Hawkeye Gough seated in his Oolacile Township watchtower carving wood",
+          "caption": "Hawkeye Gough — Oolacile Township",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hawkeye_Gough",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Hawkeye_Gough_-_Front.png/revision/latest?cb=20260528173658",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 676
+        }
+      ]
+    },
+    "marvelous_chester": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/marvelous_chester.webp",
+          "alt": "Marvelous Chester in long trenchcoat and grinning snickering top hat outside Oolacile",
+          "caption": "Marvelous Chester — Royal Wood",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Marvelous_Chester",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Marvelous_Chester_Cropped.jpg/revision/latest?cb=20130409092840",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 436,
+          "height": 720
+        }
+      ]
+    },
+    "alvina_of_the_darkroot_wood": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/alvina_of_the_darkroot_wood.webp",
+          "alt": "Alvina of the Darkroot Wood perched in the ruined stone window of Darkroot Garden",
+          "caption": "Alvina of the Darkroot Wood — Darkroot Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Alvina_of_the_Darkroot_Wood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/DS1_Alvina_in_Darkroot_Garden.png/revision/latest?cb=20121226050716",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 510,
+          "height": 367
+        }
+      ]
+    },
+    "shiva_of_the_east": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/shiva_of_the_east.webp",
+          "alt": "Shiva of the East wearing Eastern Armor and Murakumo in Darkroot Garden",
+          "caption": "Shiva of the East — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shiva_of_the_East",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fd/DS1_R_Shiva_of_the_East_in_Darkroot_Garden.webp/revision/latest?cb=20231110225307",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "knight_lautrec_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/knight_lautrec_of_carim.webp",
+          "alt": "Knight Lautrec of Carim clad in the golden Embraced Armor of Favor",
+          "caption": "Knight Lautrec of Carim — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Lautrec_of_Carim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/DS1R_Knight_Lautrec_of_Carim_in_Firelink_Shrine_%28standing%2C_half_body%29.webp/revision/latest?cb=20231130212015",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "darkmoon_knightess": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/darkmoon_knightess.webp",
+          "alt": "The Darkmoon Knightess in Brass Armor tending the first Anor Londo bonfire",
+          "caption": "Darkmoon Knightess — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkmoon_Knightess",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/DS1R_Darkmoon_Knightess_%28half_body%29.webp/revision/latest?cb=20231111235411",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "oscar_of_astora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/oscar_of_astora.webp",
+          "alt": "Oscar, Knight of Astora resting gravely wounded in the Northern Undead Asylum",
+          "caption": "Oscar, Knight of Astora — Northern Undead Asylum",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Oscar,_Knight_of_Astora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Oscar.jpg/revision/latest?cb=20120424033024",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "crestfallen_warrior_ds1": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/crestfallen_warrior_ds1.webp",
+          "alt": "The Crestfallen Warrior clad in chainmail in Dark Souls Remastered",
+          "caption": "Crestfallen Warrior — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crestfallen_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/DS1R_Crestfallen_Warrior_in_New_Londo_Ruins_%28half_body%29.webp/revision/latest?cb=20231125101959",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "crestfallen_merchant": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/crestfallen_merchant.webp",
+          "alt": "The Crestfallen Merchant in Steel Armor atop the tower of Sen's Fortress",
+          "caption": "Crestfallen Merchant — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crestfallen_Merchant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/DS1R_Crestfallen_Merchant_%28half_body%29.webp/revision/latest?cb=20231125213103",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "domhnall_of_zena": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/domhnall_of_zena.webp",
+          "alt": "Domhnall of Zena wearing the Helm of the Wise beneath Firelink Shrine's aqueduct",
+          "caption": "Domhnall of Zena — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Domhnall_of_Zena",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/DS1R_Domhnall_of_Zena_in_Firelink_Shrine_%28half_body%29.webp/revision/latest?cb=20231124224151",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "paladin_leeroy": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/paladin_leeroy.webp",
+          "alt": "Paladin Leeroy in gilded Paladin Armor wielding Grant and Sanctus",
+          "caption": "Paladin Leeroy — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Paladin_Leeroy",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f4/DS1R_Paladin_Leeroy_as_a_white_phantom_%28half_body%29.webp/revision/latest?cb=20231114200632",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "black_iron_tarkus": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/black_iron_tarkus.webp",
+          "alt": "Black Iron Tarkus clad in heavy Black Iron Armor wielding his Greatsword",
+          "caption": "Black Iron Tarkus — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Tarkus",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/64/DS1R_Black_Iron_Tarkus_%28half_body%29.webp/revision/latest?cb=20231113194321",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 715,
+          "height": 820
+        }
+      ]
+    },
+    "maneater_mildred": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/maneater_mildred.webp",
+          "alt": "Maneater Mildred wearing the Sack and wielding the Butcher Knife in Blighttown",
+          "caption": "Maneater Mildred — Blighttown",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maneater_Mildred",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8c/Maneater_mildred.jpg/revision/latest?cb=20130204112004",
+          "kind": "screenshot",
+          "position": "58% 20%",
+          "width": 404,
+          "height": 639
+        }
+      ]
+    },
+    "giant_blacksmith": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/giant_blacksmith.webp",
+          "alt": "The Giant Blacksmith hammering at his stone workshop in Anor Londo",
+          "caption": "Giant Blacksmith — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Blacksmith",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Giant_Blacksmith.jpg/revision/latest?cb=20231204001811",
+          "kind": "screenshot",
+          "position": "28% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "blacksmith_vamos": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/blacksmith_vamos.webp",
+          "alt": "Blacksmith Vamos, skeletal flame-smith wearing the Royal Helm in the Catacombs",
+          "caption": "Blacksmith Vamos — The Catacombs",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vamos",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Vamos.jpg/revision/latest?cb=20130207160308",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 805,
+          "height": 820
+        }
+      ]
+    },
+    "undead_merchant_male": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/undead_merchant_male.webp",
+          "alt": "Undead Male Merchant crouched beside his wares in the Undead Burg",
+          "caption": "Undead Merchant (Male) — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Male_Merchant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/DS1R_Male_Undead_Merchant_%28standing%2C_half_body%29.webp/revision/latest?cb=20231203163211",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "undead_merchant_female": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/undead_merchant_female.webp",
+          "alt": "Undead Female Merchant behind the iron grate of the Undead Burg aqueduct",
+          "caption": "Undead Merchant (Female) — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Female_Merchant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Undead_Female_Merchant%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250421185809",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "painting_guardians": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/painting_guardians.webp",
+          "alt": "Painting Guardian in white hooded vestments guarding the Great Painting of Anor Londo",
+          "caption": "Painting Guardian — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wikidot",
+          "source_url": "http://darksouls.wikidot.com/painting-guardian",
+          "original_url": "http://darksouls.wikidot.com/local--files/enemies/painting-guardian-large.jpg",
+          "kind": "screenshot",
+          "position": "36% 20%",
+          "width": 600,
+          "height": 338
+        }
+      ]
+    },
+    "berenike_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/berenike_knights.webp",
+          "alt": "Tower Knight of Berenike in black steel armor wielding a greatsword and tower shield",
+          "caption": "Tower Knight of Berenike — Undead Parish",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Berenike_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Heavy_knight.jpg/revision/latest?cb=20130130035311",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 807,
+          "height": 820
+        }
+      ]
+    },
+    "balder_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/balder_knights.webp",
+          "alt": "Hollowed Balder Knight in tattered red cape wielding the Balder Side Sword in Undead Parish",
+          "caption": "Knight of Balder — Undead Parish",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wikidot",
+          "source_url": "http://darksouls.wikidot.com/balder-knight",
+          "original_url": "http://darksouls.wikidot.com/local--files/enemies/balder-knight-balder-side-sword-large.jpg",
+          "kind": "screenshot",
+          "position": "60% 20%",
+          "width": 600,
+          "height": 338
+        }
+      ]
+    },
+    "forest_hunters_clan": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/forest_hunters_promo.webp",
+          "alt": "Official Dark Souls promotional screenshot of Forest Hunters patrolling Darkroot Garden",
+          "caption": "Forest Hunters — Darkroot Garden (Official Screenshot)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Forest_Hunter",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/DS1_promotional_screenshot_%28Forest_Hunters%29.jpg/revision/latest?cb=20231210130409",
+          "kind": "official_art",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Forest Hunters"
+        },
+        {
+          "file": "assets/img/characters/ds1/shivas_bodyguard.webp",
+          "alt": "Shiva's Shadow-clad Bodyguard standing invisible watch in Darkroot Garden",
+          "caption": "Shiva's Bodyguard — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shiva%27s_Bodyguard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4e/DS1_R_Shiva%27s_Bodyguard_in_Darkroot_Garden.webp/revision/latest?cb=20231110224505",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Shiva's Bodyguard"
+        }
+      ]
+    },
+    "clan_of_forest_protectors_pharis": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/pharis_hunter.webp",
+          "alt": "Darkroot Forest Hunter archer wearing Pharis's feathered hat and wielding the Black Bow of Pharis",
+          "caption": "Forest Protector bearing Pharis's Hat & Black Bow — Darkroot Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pharis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Forest_hunter_hunter.jpg/revision/latest?cb=20130207112849",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 383,
+          "height": 689
+        }
+      ]
+    },
+    "ricard_undead_prince": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/ricard_undead_prince.webp",
+          "alt": "Undead Prince Ricard in Elite Knight armor awaiting challengers atop Sen's Fortress",
+          "caption": "Undead Prince Ricard — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Prince_Ricard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/87/DS1R_Undead_Prince_Ricard_%28half_body%29.webp/revision/latest?cb=20231112000732",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "cut_shiva_and_priscilla_arcs": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/ariamis_painting.webp",
+          "alt": "The colossal Great Painting of Ariamis hanging inside the Anor Londo cathedral hall",
+          "caption": "Represented by the Great Painting of Ariamis in Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painted_World_of_Ariamis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Portraitentrancetopaintedworld.png/revision/latest?cb=20130104183145",
+          "kind": "emblem",
+          "position": "50% 35%",
+          "width": 740,
+          "height": 820
+        }
+      ]
+    },
+    "king_rendal_and_balder_royalty": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/king_rendal_ring.webp",
+          "alt": "In-game icon of the Ring of Steel Protection associated with Knight King Rendal of Balder",
+          "caption": "Represented by the Ring of Steel Protection",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_King_Rendal",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Ring_of_Steel_Protection_%28DSIII%29.png/revision/latest?cb=20160612045722",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II The Lost Crowns Trilogy Media",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "elana_squalid_queen": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/elana_squalid_queen.webp",
+          "alt": "Elana, the Squalid Queen (Dark Souls II)",
+          "caption": "Elana, the Squalid Queen in the Dragon's Sanctum",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elana,_the_Squalid_Queen",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3b/SotFS_Elena.jpg/revision/latest?cb=20150501011549",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 516
+        }
+      ]
+    },
+    "sunken_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sunken_king.webp",
+          "alt": "Statue of the Sunken King in Shulva, Sanctum City (Dark Souls II)",
+          "caption": "Represented by the Sunken King Statue in Shulva",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunken_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Shulva_Humanoid_Statue.png/revision/latest?cb=20260520140939",
+          "kind": "emblem",
+          "position": "50% 20%",
+          "width": 747,
+          "height": 820
+        }
+      ]
+    },
+    "sinh_slumbering_dragon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sinh_slumbering_dragon.webp",
+          "alt": "Sinh, the Slumbering Dragon (Dark Souls II)",
+          "caption": "Sinh, the Slumbering Dragon awakened in Dragon's Rest",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sinh,_the_Slumbering_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/SotFS_Sinh.jpg/revision/latest?cb=20150501013518",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 507
+        }
+      ]
+    },
+    "sir_yorgh_and_drakeblood_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sir_yorgh_and_drakeblood_knights_knight.webp",
+          "alt": "Drakeblood Knight (Dark Souls II)",
+          "caption": "A Drakeblood Knight patrolling the Dragon's Sanctum",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drakeblood_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a3/Drakeblood_Knight.png/revision/latest?cb=20141005231813",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 262,
+          "height": 490,
+          "label": "Drakeblood Knight"
+        },
+        {
+          "file": "assets/img/characters/ds2/sir_yorgh_and_drakeblood_knights_yorgh.webp",
+          "alt": "Yorgh's Ring representing Sir Yorgh",
+          "caption": "Represented by Yorgh's Ring",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sir_Yorgh",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b7/Yorgh%27s_Ring_%28DSIII%29.png/revision/latest?cb=20160612055827",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Sir Yorgh"
+        }
+      ]
+    },
+    "sanctum_knights_and_priestesses_shulva": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sanctum_knights_and_priestesses_knight.webp",
+          "alt": "Sanctum Knight (Dark Souls II)",
+          "caption": "A Sanctum Knight guarding Shulva, Sanctum City",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sanctum_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/15884858879_92e7ab0da7_o.jpg/revision/latest?cb=20141223070021",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 446,
+          "height": 532,
+          "label": "Sanctum Knight"
+        },
+        {
+          "file": "assets/img/characters/ds2/sanctum_knights_and_priestesses_priestess.webp",
+          "alt": "Sanctum Priestess (Dark Souls II)",
+          "caption": "A Sanctum Priestess of Shulva",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sanctum_Priestess",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/Priestesssmall.png/revision/latest?cb=20140905004526",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 250,
+          "height": 411,
+          "label": "Sanctum Priestess"
+        }
+      ]
+    },
+    "afflicted_graverobber_varg_cerah": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/afflicted_graverobber_varg_cerah_varg.webp",
+          "alt": "Ancient Soldier Varg in the Cave of the Dead (Dark Souls II)",
+          "caption": "Ancient Soldier Varg in Havel's armor inside the Cave of the Dead",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Afflicted_Graverobber,_Ancient_Soldier_Varg,_and_Cerah_the_Old_Explorer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Ancient_Soldier_Varg.png/revision/latest?cb=20140911120744",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 389,
+          "height": 521,
+          "label": "Ancient Soldier Varg"
+        },
+        {
+          "file": "assets/img/characters/ds2/afflicted_graverobber_varg_cerah_trio.webp",
+          "alt": "Afflicted Graverobber, Ancient Soldier Varg, and Cerah the Old Explorer (Dark Souls II)",
+          "caption": "The Cave of the Dead mercenary trio",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Afflicted_Graverobber,_Ancient_Soldier_Varg,_and_Cerah_the_Old_Explorer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Images_%2812%29.jpg/revision/latest?cb=20170208153312",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 300,
+          "height": 168,
+          "label": "The Trio"
+        }
+      ]
+    },
+    "nadalia_bride_of_ash": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/nadalia_bride_of_ash_idol.webp",
+          "alt": "Ashen Idol of Nadalia, Bride of Ash in Brume Tower (Dark Souls II)",
+          "caption": "An Ashen Idol vessel of Nadalia, Bride of Ash in Brume Tower",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ashen_Idol",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/25/SotFS_Nadalia.jpg/revision/latest?cb=20150502091035",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 646,
+          "height": 820,
+          "label": "Ashen Idol"
+        },
+        {
+          "file": "assets/img/characters/ds2/nadalia_bride_of_ash_throne.webp",
+          "alt": "Nadalia, Bride of Ash upon the empty throne of Brume Tower (Dark Souls II)",
+          "caption": "Nadalia's silhouette in Brume Tower",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Nadalia,_Bride_of_Ash",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/15883331420_2be1a66286_o.jpg/revision/latest?cb=20141223063839",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 743,
+          "height": 766,
+          "label": "Bride of Ash"
+        }
+      ]
+    },
+    "fume_knight_raime": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/fume_knight_raime.webp",
+          "alt": "Fume Knight Raime (Dark Souls II)",
+          "caption": "Fume Knight Raime at the base of Brume Tower",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fume_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/SotFS_Raime.jpg/revision/latest?cb=20150429031603",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 471
+        }
+      ]
+    },
+    "sir_alonne": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sir_alonne.webp",
+          "alt": "Sir Alonne (Dark Souls II)",
+          "caption": "Sir Alonne within the Memory of the Old Iron King",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sir_Alonne",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/SotFS_Alonne.jpg/revision/latest?cb=20150502155238",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 480
+        }
+      ]
+    },
+    "smelter_demon_iron_and_aged": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/smelter_demon_iron.webp",
+          "alt": "Smelter Demon (Iron Keep) (Dark Souls II)",
+          "caption": "The blazing Smelter Demon of Iron Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smelter_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Smelter_Demon_-_01.jpg/revision/latest?cb=20170419225438",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 627,
+          "height": 820,
+          "label": "Iron Keep"
+        },
+        {
+          "file": "assets/img/characters/ds2/smelter_demon_aged.webp",
+          "alt": "Aged Smelter Demon (Iron Passage) (Dark Souls II)",
+          "caption": "The blue-flamed Aged Smelter Demon of the Iron Passage",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smelter_Demon_(Iron_Passage)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Smelter_Demon_%28Iron_Passage%29_-_01.jpg/revision/latest?cb=20170419212259",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 562,
+          "height": 820,
+          "label": "Aged (Iron Passage)"
+        }
+      ]
+    },
+    "alsanna_silent_oracle": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/alsanna_silent_oracle.webp",
+          "alt": "Alsanna, Silent Oracle (Dark Souls II)",
+          "caption": "Alsanna, Silent Oracle within the Grand Cathedral of Eleum Loyce",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Alsanna,_Silent_Oracle",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/CotIK_npc_Alsanna.png/revision/latest?cb=20141001165248",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "burnt_ivory_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/burnt_ivory_king.webp",
+          "alt": "Burnt Ivory King (Dark Souls II)",
+          "caption": "The Burnt Ivory King striding forth from the Old Chaos",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Burnt_Ivory_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/SotFS_IvoryKing.jpg/revision/latest?cb=20150501011658",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 500
+        }
+      ]
+    },
+    "aava_kings_pet": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/aava_kings_pet.webp",
+          "alt": "Aava, the King's Pet (Dark Souls II)",
+          "caption": "Aava, the King's Pet prowling Frozen Eleum Loyce",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aava,_the_King's_Pet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/SotFS_Aava.jpg/revision/latest?cb=20150509064644",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 480
+        }
+      ]
+    },
+    "lud_and_zallen_kings_pets": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/lud_and_zallen_lud.webp",
+          "alt": "Lud, the King's Pet in the Frigid Outskirts (Dark Souls II)",
+          "caption": "Lud, the King's Pet in the Frigid Outskirts",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lud,_the_King's_Pet_%26_Zallen,_the_King's_Pet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/CotIK_boss_Lud.png/revision/latest?cb=20141003165248",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 566,
+          "label": "Lud"
+        },
+        {
+          "file": "assets/img/characters/ds2/lud_and_zallen_zallen.webp",
+          "alt": "Zallen, the King's Pet in the Frigid Outskirts (Dark Souls II)",
+          "caption": "Zallen, the King's Pet in the Frigid Outskirts",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lud,_the_King's_Pet_%26_Zallen,_the_King's_Pet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/CotIK_boss_Zallen.png/revision/latest?cb=20141003165305",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 539,
+          "label": "Zallen"
+        }
+      ]
+    },
+    "loyce_knights_of_eleum_loyce": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/loyce_knights_of_eleum_loyce.webp",
+          "alt": "Loyce Knights of Eleum Loyce (Dark Souls II)",
+          "caption": "A Loyce Knight sworn to seal the Old Chaos beneath Eleum Loyce",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_of_Eleum_Loyce",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/CotIK_npc_Loyce_Knight.png/revision/latest?cb=20141002140049",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "ivory_king_retainers_and_charred_loyce": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/ivory_king_charred_loyce.webp",
+          "alt": "Charred Loyce Knight (Dark Souls II)",
+          "caption": "A Charred Loyce Knight consumed by the Old Chaos",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Charred_Loyce_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e4/CotIK_enemy_Charred_Loyce_Knight.png/revision/latest?cb=20141002165817",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Charred Loyce Knight"
+        },
+        {
+          "file": "assets/img/characters/ds2/ivory_king_retainer.webp",
+          "alt": "Retainer of Eleum Loyce (Dark Souls II)",
+          "caption": "A pale-robed Retainer wandering Frozen Eleum Loyce",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Retainer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f6/CotIK_enemy_Retainer.png/revision/latest?cb=20141003163920",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820,
+          "label": "Retainer"
+        }
+      ]
+    },
+    "eygil_idol_smith_of_the_iron_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/eygil_idol_smith_of_the_iron_king.webp",
+          "alt": "Eygil's Idol flame-breathing bull statue in Iron Keep (Dark Souls II)",
+          "caption": "Represented by Eygil's Idol in Iron Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eygil",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/Eygil%27s_Idol.png/revision/latest?cb=20260521220651",
+          "kind": "emblem",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 555
+        }
+      ]
+    }
+  }
+}

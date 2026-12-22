@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — DS1 Gods, Lords & Cross-Trilogy Legends",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "gwyn_lord_of_cinder": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/gwyn_lord_of_cinder.webp",
+          "alt": "Gwyn, Lord of Cinder in the Kiln of the First Flame",
+          "caption": "Gwyn, Lord of Cinder — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gwyn,_Lord_of_Cinder",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/DS1R_Gwyn%2C_Lord_of_Cinder_%28half_body%29.webp/revision/latest?cb=20231126230624",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "furtive_pygmy_and_pygmy_lords": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/furtive_pygmy.webp",
+          "alt": "The Furtive Pygmy clutching the Dark Soul in the Dark Souls opening cinematic",
+          "caption": "The Furtive Pygmy — Dark Souls opening cinematic",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Furtive_Pygmy",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Furtive_Pygmy.jpg/revision/latest?cb=20130801000932",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 330,
+          "height": 394,
+          "label": "Furtive Pygmy"
+        },
+        {
+          "file": "assets/img/characters/ds1/pygmy_lords.webp",
+          "alt": "A Pygmy Lord crawling across the ash wastes of the Ringed City",
+          "caption": "Pygmy Lord — Dark Souls III: The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pygmy_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Pygmy_King_screenshot.jpg/revision/latest?cb=20170412185550",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Pygmy Lords"
+        }
+      ]
+    },
+    "dark_sun_gwyndolin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/dark_sun_gwyndolin.webp",
+          "alt": "Dark Sun Gwyndolin wearing the Crown of the Dark Sun in Anor Londo",
+          "caption": "Dark Sun Gwyndolin — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Sun_Gwyndolin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/DS1R_Dark_Sun_Gwyndolin_%28half_body%29.webp/revision/latest?cb=20231115220227",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "gwynevere_princess_of_sunlight": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/gwynevere_princess_of_sunlight.webp",
+          "alt": "Gwynevere, Princess of Sunlight reclining in her chamber atop Anor Londo",
+          "caption": "Gwynevere, Princess of Sunlight — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gwynevere,_Princess_of_Sunlight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/aa/Gwynevere.jpg/revision/latest?cb=20120424195224",
+          "kind": "screenshot",
+          "position": "68% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "nameless_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/nameless_king.webp",
+          "alt": "Official FromSoftware concept art of the Nameless King in storm-swept crown and armor",
+          "caption": "The Nameless King — Official Concept Art (Dark Souls III)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Nameless_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Nameless_king_concept.png/revision/latest?cb=20250331171431",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 659,
+          "height": 820,
+          "label": "Nameless King"
+        },
+        {
+          "file": "assets/img/characters/ds1/nameless_king_altar.webp",
+          "alt": "Ruined statue of Gwyn's Firstborn at the Altar of Sunlight in Undead Parish",
+          "caption": "Ruined statue of Gwyn's Firstborn — Altar of Sunlight (DS1)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Warrior_of_Sunlight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/Gwyn_Firstborn_Statue_Undead_Burg.png/revision/latest?cb=20240429080139",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 452,
+          "label": "Altar of Sunlight"
+        }
+      ]
+    },
+    "velka_goddess_of_sin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/velka_goddess_of_sin.webp",
+          "alt": "Weathered in-game statue of Velka, Goddess of Sin",
+          "caption": "Represented by the Statue of Velka",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Velka,_the_Goddess_of_Sin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Velka.jpg/revision/latest?cb=20160821030749",
+          "kind": "emblem",
+          "position": "50% 22%",
+          "width": 652,
+          "height": 820
+        }
+      ]
+    },
+    "dragon_slayer_ornstein": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/dragon_slayer_ornstein.webp",
+          "alt": "Dragon Slayer Ornstein in golden lion-crested armor inside Anor Londo cathedral",
+          "caption": "Dragon Slayer Ornstein — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon_Slayer_Ornstein",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Knight_Ornstein.png/revision/latest?cb=20130813220847",
+          "kind": "screenshot",
+          "position": "62% 22%",
+          "width": 820,
+          "height": 463
+        }
+      ]
+    },
+    "havel_the_rock": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/havel_the_rock.webp",
+          "alt": "Havel the Rock clad in stone armor wielding the Dragon Tooth and Greatshield",
+          "caption": "Havel the Rock — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel_the_Rock",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/DS1R_Havel_the_Rock_%28half_body%29.webp/revision/latest?cb=20231113214941",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "seath_the_scaleless": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/seath_the_scaleless.webp",
+          "alt": "Seath the Scaleless, pale crystal-winged dragon of the Duke's Archives",
+          "caption": "Seath the Scaleless — Duke's Archives",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Seath_the_Scaleless",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Seath_the_scaleless_Model.png/revision/latest?cb=20210810060742",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 399
+        }
+      ]
+    },
+    "witch_of_izalith": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/witch_of_izalith.webp",
+          "alt": "The Witch of Izalith and her daughters weaving firestorms in the opening cinematic",
+          "caption": "The Witch of Izalith — Dark Souls opening cinematic",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_of_Izalith",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/The_Witch_of_Izalith.jpg/revision/latest?cb=20120729105432",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 585,
+          "label": "Witch of Izalith"
+        },
+        {
+          "file": "assets/img/characters/ds1/bed_of_chaos.webp",
+          "alt": "The Bed of Chaos, warped root-demon form of the Witch of Izalith in Lost Izalith",
+          "caption": "The Bed of Chaos — Lost Izalith",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bed_of_Chaos",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Bed_of_Chaos.jpg/revision/latest?cb=20120802183510",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Bed of Chaos"
+        }
+      ]
+    },
+    "gravelord_nito": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/gravelord_nito.webp",
+          "alt": "Gravelord Nito, First of the Dead, cloaked in miasma and fused skeletons",
+          "caption": "Gravelord Nito — Tomb of the Giants",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gravelord_Nito",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Gravelord_Nito.png/revision/latest?cb=20210816221448",
+          "kind": "official_art",
+          "position": "50% 25%",
+          "width": 756,
+          "height": 820
+        }
+      ]
+    },
+    "chaos_witch_quelaag": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/chaos_witch_quelaag.webp",
+          "alt": "Chaos Witch Quelaag emerging in her lava-spitting arachnid lair below Blighttown",
+          "caption": "Chaos Witch Quelaag — Quelaag's Domain",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chaos_Witch_Quelaag",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Chaos_Witch_Quelaag.png/revision/latest?cb=20210810055225",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 601
+        }
+      ]
+    },
+    "fair_lady_quelaags_sister": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/fair_lady_quelaags_sister.webp",
+          "alt": "The Fair Lady, blind Chaos Fire Keeper tended by Eingyi in the Daughter of Chaos chamber",
+          "caption": "The Fair Lady (Quelaag's Sister) — Quelaag's Domain",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quelaag%27s_Sister",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dd/DS1_Quelaag%27s_Sister_closeup.jpg/revision/latest?cb=20130214010426",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 388,
+          "height": 525
+        }
+      ]
+    },
+    "knight_artorias": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/knight_artorias.webp",
+          "alt": "Knight Artorias the Abysswalker bearing his greatsword and tarnished wolf-crest armor",
+          "caption": "Knight Artorias the Abysswalker — Oolacile",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Artorias",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/ba/Knight_Artorias_Model.png/revision/latest?cb=20210810060149",
+          "kind": "official_art",
+          "position": "50% 8%",
+          "width": 443,
+          "height": 820
+        }
+      ]
+    },
+    "manus_father_of_the_abyss": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/manus_father_of_the_abyss.webp",
+          "alt": "Manus, Father of the Abyss towering in the Chasm of the Abyss with his catalyst staff",
+          "caption": "Manus, Father of the Abyss — Chasm of the Abyss",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Manus,_Father_of_the_Abyss",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Manus%2C_Father_of_the_Abyss_Ingame.jpg/revision/latest?cb=20160702022012",
+          "kind": "screenshot",
+          "position": "50% 28%",
+          "width": 820,
+          "height": 489
+        }
+      ]
+    },
+    "kingseeker_frampt": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/kingseeker_frampt.webp",
+          "alt": "Kingseeker Frampt, the Primordial Serpent rising from the flooded ruin of Firelink Shrine",
+          "caption": "Kingseeker Frampt — Firelink Shrine",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kingseeker_Frampt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/DS1_Kingseeker_Frampt.png/revision/latest?cb=20121231151526",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 437,
+          "height": 820
+        }
+      ]
+    },
+    "darkstalker_kaathe": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/darkstalker_kaathe.webp",
+          "alt": "Darkstalker Kaathe emerging from the blackness of the Abyss beneath New Londo",
+          "caption": "Darkstalker Kaathe — The Abyss",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wikidot",
+          "source_url": "http://darksouls.wikidot.com/darkstalker-kaathe",
+          "original_url": "http://darksouls.wikidot.com/local--files/npcs/darkstalker-kaathe-large.jpg",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 600,
+          "height": 338
+        }
+      ]
+    },
+    "unbreakable_patches": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/patches_ds1.webp",
+          "alt": "Trusty Patches clad in leather armor in the Tomb of the Giants",
+          "caption": "Trusty Patches — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Patches",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/DS1R_Patches_in_Tomb_of_the_Giants_%28half_body%29.webp/revision/latest?cb=20231114201947",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Dark Souls"
+        },
+        {
+          "file": "assets/img/characters/ds1/patches_ds3.webp",
+          "alt": "Unbreakable Patches leaning in Firelink Shrine in Dark Souls III",
+          "caption": "Unbreakable Patches — Dark Souls III",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Unbreakable_Patches",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Unbreakable_Patches_-_01.jpg/revision/latest?cb=20170327064511",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 563,
+          "height": 820,
+          "label": "Dark Souls III"
+        }
+      ]
+    },
+    "andre_of_astora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/andre_ds1.webp",
+          "alt": "Blacksmith Andre of Astora by his anvil in the Undead Parish",
+          "caption": "Andre of Astora — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Andre_of_Astora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/DS1R_Andre_of_Astora_%28half_body%2C_talking%29.webp/revision/latest?cb=20231127212644",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Dark Souls"
+        },
+        {
+          "file": "assets/img/characters/ds1/andre_ds3.webp",
+          "alt": "Blacksmith Andre still forging at Firelink Shrine in Dark Souls III",
+          "caption": "Blacksmith Andre — Dark Souls III",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blacksmith_Andre",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5c/Andre_%282%29.jpg/revision/latest?cb=20160416135906",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 584,
+          "height": 820,
+          "label": "Dark Souls III"
+        }
+      ]
+    },
+    "kirk_knight_of_thorns": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/kirk_ds1.webp",
+          "alt": "Kirk, Knight of Thorns in barbed armor invading in Lost Izalith",
+          "caption": "Kirk, Knight of Thorns — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kirk,_Knight_of_Thorns",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/DS1R_Kirk%2C_Knight_of_Thorns_in_Lost_Izalith_%28half_body%29.webp/revision/latest?cb=20231113195814",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Dark Souls"
+        },
+        {
+          "file": "assets/img/characters/ds1/kirk_ds3.webp",
+          "alt": "Longfinger Kirk invading in the Cathedral of the Deep in Dark Souls III",
+          "caption": "Longfinger Kirk — Dark Souls III",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Longfinger_Kirk",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Old_friend_%282%29.jpg/revision/latest?cb=20160516182413",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 319,
+          "height": 459,
+          "label": "Dark Souls III"
+        }
+      ]
+    },
+    "black_knights_and_silver_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/black_knight_ds1.webp",
+          "alt": "Official FromSoftware artwork of a charred Black Knight of Gwyn",
+          "caption": "Black Knight of Gwyn — Official Dark Souls Artwork",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Dark_Souls_Black_Knight_Official_Art_HD.jpg/revision/latest?cb=20200802005337",
+          "kind": "official_art",
+          "position": "50% 18%",
+          "width": 579,
+          "height": 820,
+          "label": "Black Knight"
+        },
+        {
+          "file": "assets/img/characters/ds1/silver_knight_ds1.webp",
+          "alt": "Silver Knight of Anor Londo standing sentinel in burnished silver plate",
+          "caption": "Silver Knight — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Silver_knight_dragonslayer.jpg/revision/latest?cb=20130210215028",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 653,
+          "height": 820,
+          "label": "Silver Knight"
+        }
+      ]
+    },
+    "everlasting_stone_dragon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/stone_dragon_ds1.webp",
+          "alt": "The Stone Dragon covenant leader resting at the end of Ash Lake",
+          "caption": "Stone Dragon — Ash Lake (Dark Souls Remastered)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/DS1R_Stone_Dragon_%28half_body%29.webp/revision/latest?cb=20231124235152",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 656,
+          "height": 820,
+          "label": "Stone Dragon"
+        },
+        {
+          "file": "assets/img/characters/ds1/everlasting_dragons_intro.webp",
+          "alt": "Ancient Everlasting Dragons perched amid the grey crags in the opening cinematic",
+          "caption": "Everlasting Dragons — Dark Souls opening cinematic",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Everlasting_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Everlasting_Dragons.jpg/revision/latest?cb=20130321085941",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 611,
+          "label": "Everlasting Dragons"
+        }
+      ]
+    },
+    "lloyd_allfather": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/lloyd_allfather.webp",
+          "alt": "In-game icon of Lloyd's Sword Ring, sacred relic of Allfather Lloyd",
+          "caption": "Represented by Lloyd's Sword Ring",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lloyd%27s_Sword_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Lloyd%27s_Sword_Ring.png/revision/latest?cb=20160612045525",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "flann_god_of_flame": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/flann_god_of_flame.webp",
+          "alt": "In-game icon of the Sun Princess Ring commemorating Gwynevere and Flame God Flann",
+          "caption": "Represented by the Ring of the Sun Princess",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sun_Princess_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Sun_Princess_Ring.png/revision/latest?cb=20160612053724",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "mccoy_and_astora_royalty": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/mccoy_and_astora_royalty.webp",
+          "alt": "Titanite Demon, faceless construct spawned from the Nameless Blacksmith Deity's slabs",
+          "caption": "Represented by a Titanite Demon (born of the Blacksmith Deity's slabs)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Titanite_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Titanite_Demon_Render.png/revision/latest?cb=20130703230130",
+          "kind": "emblem",
+          "position": "50% 30%",
+          "width": 550,
+          "height": 626
+        }
+      ]
+    },
+    "fina_goddess_of_love": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/fina_goddess_of_love.webp",
+          "alt": "In-game icon of the Ring of Favor symbolizing the fickle blessing of Goddess Fina",
+          "caption": "Represented by the Ring of Favor",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ring_of_Favor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/Ring_of_Favor.png/revision/latest?cb=20160612045721",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "caitha_goddess_of_tears": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/caitha_goddess_of_tears.webp",
+          "alt": "In-game statue of Caitha, Goddess of Tears, weeping in solemn vigil",
+          "caption": "Represented by the Statue of Caitha, Goddess of Tears",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Caitha,_Goddess_of_Tears",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/Cathedral_Caitha_Statue.png/revision/latest?cb=20231029180042",
+          "kind": "emblem",
+          "position": "50% 25%",
+          "width": 560,
+          "height": 560
+        }
+      ]
+    },
+    "earl_arstor_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/earl_arstor_of_carim.webp",
+          "alt": "In-game icon of Arstor's Spear, poisoned heirloom of Earl Arstor of Carim",
+          "caption": "Represented by Arstor's Spear",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Arstor%27s_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Arstor%27s_Spear.png/revision/latest?cb=20160612060913",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "salaman_and_carmina_pyromancy_masters": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/salaman_carmina_power_within.webp",
+          "alt": "In-game icon of Power Within, pyromancy developed by Carmina, pupil of Master Salaman",
+          "caption": "Represented by Power Within (Carmina & Master Salaman's pyromancy)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Power_Within_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6e/Power_Within_%28DSIII%29.png/revision/latest?cb=20160614102407",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Carmina"
+        },
+        {
+          "file": "assets/img/characters/ds1/salaman_carmina_flash_sweat.webp",
+          "alt": "In-game icon of Flash Sweat, ancient pyromancy of Salaman's Great Swamp lineage",
+          "caption": "Represented by Flash Sweat (Great Swamp pyromancy)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carmina",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Flash_Sweat_%28DSIII%29.png/revision/latest?cb=20160614100732",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Salaman"
+        }
+      ]
+    },
+    "silver_knight_archers_and_giant_sentinels": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/giant_sentinel_ds1.webp",
+          "alt": "Giant Sentinel of Anor Londo in towering brass-gilded plate wielding a halberd",
+          "caption": "Giant Sentinel — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sentinel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/90/Sentinel.jpg/revision/latest?cb=20130210184016",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 723,
+          "height": 820,
+          "label": "Giant Sentinel"
+        },
+        {
+          "file": "assets/img/characters/ds1/batwing_demon_ds1.webp",
+          "alt": "Batwing Demon perched along the buttresses of Anor Londo wielding a lightning spear",
+          "caption": "Batwing Demon — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Batwing_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Batwing_demon01.jpg/revision/latest?cb=20130210183139",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 686,
+          "label": "Batwing Demon"
+        }
+      ]
+    }
+  }
+}

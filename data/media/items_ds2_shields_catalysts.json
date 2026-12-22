@@ -1,0 +1,1832 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Shields, Torches, Catalysts, Chimes & Flames",
+    "policy": "Authentic Dark Souls II in-game menu icons only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_weapon_3800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3800000.webp",
+          "alt": "Sorcerer's Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sorcerer's Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sorcerer's_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Sorcerer%27s_Staff.png/revision/latest?cb=20200805122746",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3810000.webp",
+          "alt": "Staff of Amana — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Staff of Amana (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Staff_of_Amana.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Staff_of_Amana.png/revision/latest?cb=20200805122747",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3820000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3820000.webp",
+          "alt": "Witchtree Branch — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Witchtree Branch (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Witchtree_Branch.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Witchtree_Branch.png/revision/latest?cb=20200805122752",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3830000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3830000.webp",
+          "alt": "Lizard Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lizard Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lizard_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Lizard_Staff.png/revision/latest?cb=20200805122601",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3850000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3850000.webp",
+          "alt": "Olenford's Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Olenford's Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Olenford's_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Olenford%27s_Staff.png/revision/latest?cb=20200805122745",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3860000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3860000.webp",
+          "alt": "Archdrake Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Archdrake Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/Archdrake_Staff.png/revision/latest?cb=20200805122555",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3870000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3870000.webp",
+          "alt": "Bat Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bat Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bat_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Bat_Staff.png/revision/latest?cb=20200805122557",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3880000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3880000.webp",
+          "alt": "Bone Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bone Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bone_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Bone_Staff.png/revision/latest?cb=20200805122559",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3890000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3890000.webp",
+          "alt": "Staff of Wisdom — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Staff of Wisdom (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Staff_of_Wisdom.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Staff_of_Wisdom.png/revision/latest?cb=20200805122748",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3900000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3900000.webp",
+          "alt": "Sunset Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sunset Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sunset_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Sunset_Staff.png/revision/latest?cb=20200805122749",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3910000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3910000.webp",
+          "alt": "Pilgrim's Spontoon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pilgrim's Spontoon (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pilgrim's_Spontoon.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Pilgrim%27s_Spontoon.png/revision/latest?cb=20200805093808",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3930000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3930000.webp",
+          "alt": "Azal's Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Azal's Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Azal's_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Azal%27s_Staff.png/revision/latest?cb=20200805122556",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3940000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3940000.webp",
+          "alt": "Retainer Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Retainer Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Retainer_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/51/Retainer_Staff.png/revision/latest?cb=20200805122901",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4010000.webp",
+          "alt": "Cleric's Sacred Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Cleric's Sacred Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Cleric's_Sacred_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Cleric%27s_Sacred_Chime.png/revision/latest?cb=20200805123850",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4020000.webp",
+          "alt": "Witchtree Bellvine — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Witchtree Bellvine (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Witchtree_Bellvine.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Witchtree_Bellvine.png/revision/latest?cb=20200805123859",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4030000.webp",
+          "alt": "Priest's Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Priest's Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Priest's_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Priest%27s_Chime.png/revision/latest?cb=20200805123856",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4040000.webp",
+          "alt": "Dragon Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragon Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragon_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Dragon_Chime.png/revision/latest?cb=20200805123853",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4050000.webp",
+          "alt": "Chime of Want — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chime of Want (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chime_of_Want.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/04/Chime_of_Want.png/revision/latest?cb=20200805123849",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4060000.webp",
+          "alt": "Archdrake Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Archdrake Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Archdrake_Chime.png/revision/latest?cb=20200805123846",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4080000.webp",
+          "alt": "Idol's Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Idol's Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Idol's_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Idol%27s_Chime.png/revision/latest?cb=20200805123854",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4090000.webp",
+          "alt": "Caitha's Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Caitha's Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Caitha's_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Caitha%27s_Chime.png/revision/latest?cb=20200805123848",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4100000.webp",
+          "alt": "Protective Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Protective Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Protective_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Protective_Chime.png/revision/latest?cb=20200805123857",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4110000.webp",
+          "alt": "Disc Chime — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Disc Chime (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Disc_Chime",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/15/Disc_Chime.png/revision/latest?cb=20200805123852",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4120000.webp",
+          "alt": "Chime of Screams — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chime of Screams (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chime_of_Screams.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/93/Chime_of_Screams.png/revision/latest?cb=20200805123858",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4150000.webp",
+          "alt": "Black Witch's Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Witch's Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Witch's_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Black_Witch%27s_Staff.png/revision/latest?cb=20200805122558",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5400000.webp",
+          "alt": "Pyromancy Flame — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pyromancy Flame (Pyromancy Flames, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pyromancy_Flame_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Pyromancy_Flame_II.png/revision/latest?cb=20200805124015",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5410000.webp",
+          "alt": "Dark Pyromancy Flame — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Pyromancy Flame (Pyromancy Flames, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Pyromancy_Flame.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fd/Dark_Pyromancy_Flame.png/revision/latest?cb=20200805124021",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5540000.webp",
+          "alt": "Transgressor's Staff — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Transgressor's Staff (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Transgressor's_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Transgressor%27s_Staff.png/revision/latest?cb=20200805122750",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11000000.webp",
+          "alt": "Buckler — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Buckler (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Buckler_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Buckler_II.png/revision/latest?cb=20200804185931",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11005000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11005000.webp",
+          "alt": "Benhart's Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Benhart's Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Benhart's_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/Benhart%27s_Parma.png/revision/latest?cb=20200804185929",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11010000.webp",
+          "alt": "Small Leather Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Leather Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Leather_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Small_Leather_Shield_II.png/revision/latest?cb=20200804190000",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11020000.webp",
+          "alt": "Iron Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Iron Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Iron_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3d/Iron_Parma.png/revision/latest?cb=20200804185944",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11030000.webp",
+          "alt": "Foot Soldier Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Foot Soldier Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Foot_Soldier_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Foot_Soldier_Shield.png/revision/latest?cb=20200804185940",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11040000.webp",
+          "alt": "Target Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Target Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Target_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Target_Shield_II.png/revision/latest?cb=20200804190004",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11050000.webp",
+          "alt": "Golden Falcon Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Golden Falcon Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Golden_Falcon_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Golden_Falcon_Shield.png/revision/latest?cb=20200804185942",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11070000.webp",
+          "alt": "Manikin Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Manikin Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Manikin_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Manikin_Shield.png/revision/latest?cb=20200804185950",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11080000.webp",
+          "alt": "Llewellyn Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Llewellyn Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Llewellyn_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Llewelyn_Shield.png/revision/latest?cb=20200804185946",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11091000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11091000.webp",
+          "alt": "Crimson Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crimson Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crimson_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Crimson_Parma.png/revision/latest?cb=20200804185937",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11110000.webp",
+          "alt": "Cleric's Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Cleric's Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Cleric's_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a3/Cleric%27s_Parma.png/revision/latest?cb=20200804185933",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11120000.webp",
+          "alt": "Cleric's Small Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Cleric's Small Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Cleric's_Small_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Cleric%27s_Small_Shield.png/revision/latest?cb=20200804185935",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11130000.webp",
+          "alt": "Magic Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Magic_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ed/Magic_Shield.png/revision/latest?cb=20200804185947",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11140000.webp",
+          "alt": "Cursed Bone Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Cursed Bone Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Cursed_Bone_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/Cursed_Bone_Shield.png/revision/latest?cb=20200804185938",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11150000.webp",
+          "alt": "Sanctum Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sanctum Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sanctum_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/50/Sanctum_Shield.png/revision/latest?cb=20200804185954",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11160000.webp",
+          "alt": "Varangian Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Varangian Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Varangian_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Varangian_Shield.png/revision/latest?cb=20200804190008",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11185000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11185000.webp",
+          "alt": "Watcher's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Watcher's Shield (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Watcher's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Watcher%27s_Shield.png/revision/latest?cb=20200804190010",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11200000.webp",
+          "alt": "Large Leather Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Leather Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Large_Leather_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6f/Large_Leather_Shield.png/revision/latest?cb=20200804193023",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11210000.webp",
+          "alt": "Blue Wooden Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blue Wooden Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blue_Wooden_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dd/Blue_Wooden_Shield.png/revision/latest?cb=20200804192328",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11220000.webp",
+          "alt": "Silver Eagle Kite Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silver Eagle Kite Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silver_Eagle_Kite_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Silver_Eagle_Kite_Shield.png/revision/latest?cb=20200804193419",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11230000.webp",
+          "alt": "Drangleic Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drangleic Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drangleic_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Drangleic_Shield.png/revision/latest?cb=20200804192549",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11240000.webp",
+          "alt": "Lion Clan Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lion Clan Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lion_Clan_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Lion_Clan_Shield.png/revision/latest?cb=20200804193024",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11250000.webp",
+          "alt": "Archdrake Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Archdrake Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Archdrake_Shield.png/revision/latest?cb=20200804192319",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11260000.webp",
+          "alt": "King's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for King's Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:King's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d4/King%27s_Shield.png/revision/latest?cb=20200804193021",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11270000.webp",
+          "alt": "Mirrah Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mirrah Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mirrah_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Mirrah_Shield.png/revision/latest?cb=20200804193027",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11280000.webp",
+          "alt": "Old Knight's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight's Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Old_Knight%27s_Shield.png/revision/latest?cb=20200804193030",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11290000.webp",
+          "alt": "Loyce Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Loyce Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Loyce_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e0/Loyce_Shield.png/revision/latest?cb=20200804193026",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11295000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11295000.webp",
+          "alt": "Charred Loyce Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Charred Loyce Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Charred_Loyce_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Charred_Loyce_Shield.png/revision/latest?cb=20200804192543",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11300000.webp",
+          "alt": "Spirit Tree Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spirit Tree Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Spirit_Tree_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Spirit_Tree_Shield.png/revision/latest?cb=20200804193423",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11310000.webp",
+          "alt": "Golden Wing Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Golden Wing Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golden_Wing_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Golden_Wing_Shield.png/revision/latest?cb=20200804192550",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11320000.webp",
+          "alt": "Vessel Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Vessel Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vessel_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8c/Vessel_Shield.png/revision/latest?cb=20200804193427",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11330000.webp",
+          "alt": "Shield of the Insolent — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shield of the Insolent (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Shield_of_the_Insolent.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Shield_of_the_Insolent.png/revision/latest?cb=20200804193417",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11350000.webp",
+          "alt": "Silverblack Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silverblack Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silverblack_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Silverblack_Shield.png/revision/latest?cb=20200804193421",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11360000.webp",
+          "alt": "Stone Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Stone Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Stone_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Stone_Parma.png/revision/latest?cb=20200804193426",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11370000.webp",
+          "alt": "Grand Spirit Tree Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Grand Spirit Tree Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Grand_Spirit_Tree_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/Grand_Spirit_Tree_Shield.png/revision/latest?cb=20200804192552",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11380000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11380000.webp",
+          "alt": "Moon Butterfly Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Moon Butterfly Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Moon_Butterfly_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e3/Moon_Butterfly_Shield.png/revision/latest?cb=20200804193028",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11390000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11390000.webp",
+          "alt": "Slumbering Dragon Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Slumbering Dragon Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Slumbering_Dragon_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Slumbering_Dragon_Shield.png/revision/latest?cb=20200804185957",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11395000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11395000.webp",
+          "alt": "Chaos Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chaos Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chaos_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Chaos_Shield.png/revision/latest?cb=20200804192541",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11400000.webp",
+          "alt": "Wooden Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wooden Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wooden_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Wooden_Shield_II.png/revision/latest?cb=20200804193431",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11420000.webp",
+          "alt": "Hollow Soldier Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hollow Soldier Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hollow_Soldier_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Hollow_Soldier_Shield_II.png/revision/latest?cb=20200804193017",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11430000.webp",
+          "alt": "Royal Kite Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Royal Kite Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Royal_Kite_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Royal_Kite_Shield.png/revision/latest?cb=20200804193415",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11450000.webp",
+          "alt": "Red Rust Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Red Rust Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Red_Rust_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Red_Rust_Shield.png/revision/latest?cb=20140405142129",
+          "kind": "icon",
+          "width": 200,
+          "height": 150
+        }
+      ]
+    },
+    "ds2_shield_11455000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11455000.webp",
+          "alt": "Rampart Golem Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rampart Golem Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rampart_Golem_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Rampart_Golem_Shield.png/revision/latest?cb=20200804193034",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11470000.webp",
+          "alt": "Bell Keeper Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bell Keeper Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bell_Keeper_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/83/Bell_Keeper_Shield.png/revision/latest?cb=20200804192320",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11475000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11475000.webp",
+          "alt": "Defender's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Defender's Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Defender's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Defender%27s_Shield.png/revision/latest?cb=20200804192545",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11480000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11480000.webp",
+          "alt": "Black Dragon Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Dragon Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Dragon_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Black_Dragon_Shield.png/revision/latest?cb=20200804192322",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11485000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11485000.webp",
+          "alt": "Drakekeeper's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/93/Drakekeeper%27s_Shield.png/revision/latest?cb=20200804192546",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11490000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11490000.webp",
+          "alt": "Porcine Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Porcine Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Porcine_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Porcine_Shield.png/revision/latest?cb=20200804193032",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11495000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11495000.webp",
+          "alt": "Bone Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bone Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bone_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Bone_Shield.png/revision/latest?cb=20200804192537",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11500000.webp",
+          "alt": "Twin Dragon Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twin Dragon Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twin_Dragon_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0b/Twin_Dragon_Shield.png/revision/latest?cb=20200804194740",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11510000.webp",
+          "alt": "Tower Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Tower Shield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Tower_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Tower_Shield_II.png/revision/latest?cb=20200804194739",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11530000.webp",
+          "alt": "Orma's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Orma's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Orma's_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Orma%27s_Greatshield.png/revision/latest?cb=20200804194605",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11540000.webp",
+          "alt": "Reeve's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Reeve's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Reeve's_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/91/Reeve%27s_Greatshield.png/revision/latest?cb=20200804194739",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11550000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11550000.webp",
+          "alt": "King's Mirror — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for King's Mirror (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:King's_Mirror.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/King%27s_Mirror.png/revision/latest?cb=20200804194600",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11560000.webp",
+          "alt": "Dragonrider Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonrider_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Dragonrider_Greatshield.png/revision/latest?cb=20200804194552",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11570000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11570000.webp",
+          "alt": "Mastodon Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mastodon Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mastodon_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Mastodon_Greatshield.png/revision/latest?cb=20200804194601",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11590000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11590000.webp",
+          "alt": "Havel's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Havel's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Havel's_Greatshield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Havel%27s_Greatshield_II.png/revision/latest?cb=20200804194558",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11600000.webp",
+          "alt": "Gyrm Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gyrm Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gyrm_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/09/Gyrm_Greatshield.png/revision/latest?cb=20200804194557",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11610000.webp",
+          "alt": "Pursuer's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pursuer's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pursuer's_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/Pursuer%27s_Greatshield.png/revision/latest?cb=20200804194608",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11620000.webp",
+          "alt": "Pate's Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pate's Shield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pate's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Pate%27s_Shield.png/revision/latest?cb=20200804194606",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11630000.webp",
+          "alt": "Old Knight Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Old_Knight_Greatshield.png/revision/latest?cb=20200804194603",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11640000.webp",
+          "alt": "Drakekeeper's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Drakekeeper%27s_Greatshield.png/revision/latest?cb=20200804194553",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11650000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11650000.webp",
+          "alt": "Greatshield of Glory — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Greatshield of Glory (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Greatshield_of_Glory.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/Greatshield_of_Glory.png/revision/latest?cb=20200804194555",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11700000.webp",
+          "alt": "Phoenix Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Phoenix Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Phoenix_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Phoenix_Parma.png/revision/latest?cb=20200804185952",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11710000.webp",
+          "alt": "Sunlight Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sunlight Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Parma",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Sunlight_Parma.png/revision/latest?cb=20200804190002",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11720000.webp",
+          "alt": "Watchdragon Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Watchdragon Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Watchdragon_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/Watchdragon_Parma.png/revision/latest?cb=20200804193429",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11730000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11730000.webp",
+          "alt": "Blossom Kite Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blossom Kite Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blossom_Kite_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Blossom_Kite_Shield.png/revision/latest?cb=20200804192326",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11740000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11740000.webp",
+          "alt": "Rebel's Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rebel's Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Rebel's_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Rebel%27s_Greatshield.png/revision/latest?cb=20200804194736",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11750000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11750000.webp",
+          "alt": "Wicked Eye Greatshield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wicked Eye Greatshield (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wicked_Eye_Greatshield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/52/Wicked_Eye_Greatshield.png/revision/latest?cb=20200804194741",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11800000.webp",
+          "alt": "Black Flamestone Parma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Flamestone Parma (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Flamestone_Parma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Black_Flamestone_Parma.png/revision/latest?cb=20200804192324",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11810000.webp",
+          "alt": "Yellow Quartz Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Yellow Quartz Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Yellow_Quartz_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Yellow_Quartz_Shield.png/revision/latest?cb=20200804193433",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11820000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11820000.webp",
+          "alt": "Bound Wooden Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bound Wooden Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bound_Wooden_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d3/Bound_Wooden_Shield.png/revision/latest?cb=20200804192539",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11830000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11830000.webp",
+          "alt": "Homunculus Wooden Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homunculus Wooden Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homunculus_Wooden_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Homunculus_Wooden_Shield.png/revision/latest?cb=20200804193019",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_11840000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11840000.webp",
+          "alt": "Transgressor's Leather Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Transgressor's Leather Shield (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Transgressor's_Leather_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7c/Transgressor%27s_Leather_Shield.png/revision/latest?cb=20200804190006",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_torch_60420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_torch_60420000.webp",
+          "alt": "Torch — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Torch (Torches & Lanterns, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Torch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Torch.png/revision/latest?cb=20200810125853",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008407": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3820000.webp",
+          "alt": "Witchtree Branch ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Witchtree Branch ([Alpha / Network Test FMG]) (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Witchtree_Branch.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Witchtree_Branch.png/revision/latest?cb=20200805122752",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008408": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3830000.webp",
+          "alt": "Lizard Staff ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lizard Staff ([Alpha / Network Test FMG]) (Sorcery Catalysts & Staves, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lizard_Staff.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Lizard_Staff.png/revision/latest?cb=20200805122601",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008409": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4060000.webp",
+          "alt": "Dragonknight's Bell ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonknight's Bell ([Alpha / Network Test FMG]) (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Archdrake_Chime.png/revision/latest?cb=20200805123846",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008410": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4080000.webp",
+          "alt": "Bell of the Idol ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bell of the Idol ([Alpha / Network Test FMG]) (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Idol's_Chime.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Idol%27s_Chime.png/revision/latest?cb=20200805123854",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008413": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11040000.webp",
+          "alt": "Target Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Target Shield ([Alpha / Network Test FMG]) (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Target_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Target_Shield_II.png/revision/latest?cb=20200804190004",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008414": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11010000.webp",
+          "alt": "Small Leather Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Leather Shield ([Alpha / Network Test FMG]) (Small Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Leather_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Small_Leather_Shield_II.png/revision/latest?cb=20200804190000",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008415": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11310000.webp",
+          "alt": "Golden Wing Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Golden Wing Shield ([Alpha / Network Test FMG]) (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golden_Wing_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Golden_Wing_Shield.png/revision/latest?cb=20200804192550",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008416": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11250000.webp",
+          "alt": "Dragonknight's Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonknight's Shield ([Alpha / Network Test FMG]) (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Archdrake_Shield.png/revision/latest?cb=20200804192319",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008417": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11220000.webp",
+          "alt": "Silver Eagle Kite Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silver Eagle Kite Shield ([Alpha / Network Test FMG]) (Standard Shields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silver_Eagle_Kite_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Silver_Eagle_Kite_Shield.png/revision/latest?cb=20200804193419",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_shield_nt_900008418": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_shield_11620000.webp",
+          "alt": "Imperial Shield ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Imperial Shield ([Alpha / Network Test FMG]) (Greatshields, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pate's_Shield.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Pate%27s_Shield.png/revision/latest?cb=20200804194606",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008419": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4110000.webp",
+          "alt": "Disc Bell ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Disc Bell ([Alpha / Network Test FMG]) (Sacred Chimes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Disc_Chime",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/15/Disc_Chime.png/revision/latest?cb=20200805123852",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    }
+  }
+}

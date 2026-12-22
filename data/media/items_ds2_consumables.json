@@ -1,0 +1,1960 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Consumables, Ammunition & Upgrade Materials",
+    "policy": "Authentic Dark Souls II in-game menu icons only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_goods_6100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_6100000.webp",
+          "alt": "Binoculars — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Binoculars (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Binoculars_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/83/Binoculars_II.png/revision/latest?cb=20200810100638",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_goods_50880000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_50880000.webp",
+          "alt": "Smooth & Silky Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Smooth & Silky Stone (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Smooth_&_Silky_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ed/Smooth_%26_Silky_Stone.png/revision/latest?cb=20200810112232",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_50885000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_50885000.webp",
+          "alt": "Small Smooth & Silky Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Smooth & Silky Stone (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Smooth_&_Silky_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Small_Smooth_%26_Silky_Stone.png/revision/latest?cb=20200810112233",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_50960000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_50960000.webp",
+          "alt": "Soul Vessel — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Vessel (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Vessel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4c/Soul_Vessel.png/revision/latest?cb=20200810123636",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_51010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_51010000.webp",
+          "alt": "Simpleton's Spice — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Simpleton's Spice (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Simpleton's_Spice.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Simpleton%27s_Spice.png/revision/latest?cb=20200810123559",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_51020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_51020000.webp",
+          "alt": "Skeptic's Spice — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Skeptic's Spice (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Skeptic's_Spice.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Skeptic%27s_Spice.png/revision/latest?cb=20200810123558",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60010000.webp",
+          "alt": "Lifegem — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lifegem (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lifegem.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Lifegem.png/revision/latest?cb=20200810111411",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60020000.webp",
+          "alt": "Radiant Lifegem — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Radiant Lifegem (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Radiant_Lifegem.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Radiant_Lifegem.png/revision/latest?cb=20200810111410",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60030000.webp",
+          "alt": "Old Radiant Lifegem — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Radiant Lifegem (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Radiant_Lifegem",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Old_Radiant_Lifegem.png/revision/latest?cb=20200810111602",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60035000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60035000.webp",
+          "alt": "Elizabeth Mushroom — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Elizabeth Mushroom (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Elizabeth_Mushroom.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Elizabeth_Mushroom.png/revision/latest?cb=20200810111603",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60036000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60036000.webp",
+          "alt": "Dried Root — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dried Root (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dried_Root.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Dried_Root.png/revision/latest?cb=20200810130933",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60040000.webp",
+          "alt": "Amber Herb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Amber Herb (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Amber_Herb",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Amber_Herb.png/revision/latest?cb=20200810111604",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60050000.webp",
+          "alt": "Twilight Herb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twilight Herb (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twilight_Herb",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Twilight_Herb.png/revision/latest?cb=20200810111605",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60060000.webp",
+          "alt": "Wilted Dusk Herb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wilted Dusk Herb (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wilted_Dusk_Herb.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Wilted_Dusk_Herb.png/revision/latest?cb=20200810111606",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60070000.webp",
+          "alt": "Poison Moss — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Poison Moss (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Poison_Moss.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Poison_Moss.png/revision/latest?cb=20200810111721",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60090000.webp",
+          "alt": "Monastery Charm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Monastery Charm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Monastery_Charm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Monastery_Charm.png/revision/latest?cb=20200810111722",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60100000.webp",
+          "alt": "Dragon Charm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragon Charm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragon_Charm.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Dragon_Charm.png/revision/latest?cb=20200810111723",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60105000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60105000.webp",
+          "alt": "Divine Blessing — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Divine Blessing (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Divine_Blessing_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Divine_Blessing_II.png/revision/latest?cb=20200810111816",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60110000.webp",
+          "alt": "Rouge Water — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rouge Water (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Rouge_Water.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Rouge_Water.png/revision/latest?cb=20200810111759",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60120000.webp",
+          "alt": "Crimson Water — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crimson Water (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crimson_Water.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Crimson_Water.png/revision/latest?cb=20200810111807",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60151000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60151000.webp",
+          "alt": "Human Effigy — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Human Effigy (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Human_Effigy",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Human_Effigy.png/revision/latest?cb=20200810111413",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60155000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60155000.webp",
+          "alt": "Estus Flask — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Estus Flask (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Estus_Flask_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Estus_Flask_II.png/revision/latest?cb=20200810111415",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60160000.webp",
+          "alt": "Small Blue Burr — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Blue Burr (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Blue_Burr.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Small_Blue_Burr.png/revision/latest?cb=20200810111934",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60170000.webp",
+          "alt": "Small Yellow Burr — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Yellow Burr (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Yellow_Burr.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Small_Yellow_Burr.png/revision/latest?cb=20200810111933",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60180000.webp",
+          "alt": "Small Orange Burr — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Small Orange Burr (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Small_Orange_Burr.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Small_Orange_Burr.png/revision/latest?cb=20200810111931",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60190000.webp",
+          "alt": "Dark Troches — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Troches (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Troches",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Dark_Troches.png/revision/latest?cb=20200810112128",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60200000.webp",
+          "alt": "Common Fruit — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Common Fruit (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Common_Fruit.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Common_Fruit.png/revision/latest?cb=20200810112129",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60210000.webp",
+          "alt": "Red Leech Troches — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Red Leech Troches (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Red_Leech_Troches.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Red_Leech_Troches.png/revision/latest?cb=20200810112130",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60230000.webp",
+          "alt": "Triclops Snake Troches — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Triclops Snake Troches (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Triclops_Snake_Troches.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Triclops_Snake_Troches.png/revision/latest?cb=20200810112132",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60235000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60235000.webp",
+          "alt": "Old Growth Balm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Growth Balm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Growth_Balm.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/Old_Growth_Balm.png/revision/latest?cb=20200810130747",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60236000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60236000.webp",
+          "alt": "Vine Balm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Vine Balm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Vine_Balm.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Vine_Balm.png/revision/latest?cb=20200810130743",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60237000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60237000.webp",
+          "alt": "Blackweed Balm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blackweed Balm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blackweed_Balm.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Blackweed_Balm.png/revision/latest?cb=20200810130746",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60238000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60238000.webp",
+          "alt": "Goldenfruit Balm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Goldenfruit Balm (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Goldenfruit_Balm",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/5/59/Goldenfruit_Balm.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60239000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60239000.webp",
+          "alt": "Brightbug — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Brightbug (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Brightbug.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e3/Brightbug.png/revision/latest?cb=20200810125637",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60240000.webp",
+          "alt": "Aromatic Ooze — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Aromatic Ooze (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Aromatic_Ooze.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Aromatic_Ooze.png/revision/latest?cb=20200810114804",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60250000.webp",
+          "alt": "Gold Pine Resin — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gold Pine Resin (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gold_Pine_Resin_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Gold_Pine_Resin_II.png/revision/latest?cb=20200810114803",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60260000.webp",
+          "alt": "Charcoal Pine Resin — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Charcoal Pine Resin (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Charcoal_Pine_Resin_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Charcoal_Pine_Resin_II.png/revision/latest?cb=20200810114802",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60270000.webp",
+          "alt": "Dark Pine Resin — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Pine Resin (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Pine_Resin.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Dark_Pine_Resin.png/revision/latest?cb=20200810114801",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60280000.webp",
+          "alt": "Rotten Pine Resin — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rotten Pine Resin (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Rotten_Pine_Resin_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Rotten_Pine_Resin_II.png/revision/latest?cb=20200810114759",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60290000.webp",
+          "alt": "Bleeding Serum — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bleeding Serum (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bleeding_Serum.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Bleeding_Serum.png/revision/latest?cb=20200810114905",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60310000.webp",
+          "alt": "Green Blossom — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Green Blossom (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Green_Blossom_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/Green_Blossom_II.png/revision/latest?cb=20200810111935",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60320000.webp",
+          "alt": "Rusted Coin — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rusted Coin (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rusted_Coin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Rusted_Coin.png/revision/latest?cb=20200810123137",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60350000.webp",
+          "alt": "Homeward Bone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homeward Bone (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homeward_Bone_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Homeward_Bone_II.png/revision/latest?cb=20200810123143",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60355000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60355000.webp",
+          "alt": "Aged Feather — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Aged Feather (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aged_Feather",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8b/Aged_Feather.png/revision/latest?cb=20200810123142",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60370000.webp",
+          "alt": "Silver Talisman — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silver Talisman (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silver_Talisman.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Silver_Talisman.png/revision/latest?cb=20140514065750",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60410000.webp",
+          "alt": "Repair Powder — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Repair Powder (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Repair_Powder_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Repair_Powder_II.png/revision/latest?cb=20200810112234",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60430000.webp",
+          "alt": "Flame Butterfly — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flame Butterfly (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Flame_Butterfly.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0d/Flame_Butterfly.png/revision/latest?cb=20200810123140",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60450000.webp",
+          "alt": "Prism Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Prism Stone (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Prism_Stone_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Prism_Stone_II.png/revision/latest?cb=20200810123135",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60470000.webp",
+          "alt": "Hello Carving — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hello Carving (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hello_Carving_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Hello_Carving_II.png/revision/latest?cb=20140514065748",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60480000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60480000.webp",
+          "alt": "Thank You Carving — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Thank You Carving (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Thank_You_Carving_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/Thank_You_Carving_II.png/revision/latest?cb=20140514070234",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60490000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60490000.webp",
+          "alt": "I'm Sorry Carving — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for I'm Sorry Carving (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:I'm_Sorry_Carving_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/I%27m_Sorry_Carving_II.png/revision/latest?cb=20140514065748",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60500000.webp",
+          "alt": "Very Good! Carving — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Very Good! Carving (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Very_Good!_Carving_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/Very_Good%21_Carving_II.png/revision/latest?cb=20140514070234",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60510000.webp",
+          "alt": "Rubbish — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rubbish (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Rubbish_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a3/Rubbish_II.png/revision/latest?cb=20200810123437",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60511000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60511000.webp",
+          "alt": "Petrified Something — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Petrified Something (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Petrified_Something",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Petrified_Something.png/revision/latest?cb=20200810123555",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60525000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60525000.webp",
+          "alt": "Estus Flask Shard — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Estus Flask Shard (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Estus_Flask_Shard.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Estus_Flask_Shard.png/revision/latest?cb=20200810123434",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60526000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60526000.webp",
+          "alt": "Sublime Bone Dust — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sublime Bone Dust (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sublime_Bone_Dust.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Sublime_Bone_Dust.png/revision/latest?cb=20200810123435",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60527000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60527000.webp",
+          "alt": "Bonfire Ascetic — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bonfire Ascetic (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bonfire_Ascetic.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/Bonfire_Ascetic.png/revision/latest?cb=20200810123436",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60530000.webp",
+          "alt": "Alluring Skull — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Alluring Skull (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Alluring_Skull_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Alluring_Skull_II.png/revision/latest?cb=20140514070234",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_goods_60531000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60531000.webp",
+          "alt": "Lloyd's Talisman — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lloyd's Talisman (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lloyd's_Talisman_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Lloyd%27s_Talisman_II.png/revision/latest?cb=20200810115007",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60536000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60536000.webp",
+          "alt": "Pharros' Lockstone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pharros' Lockstone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pharros'_Lockstone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Pharros%27_Lockstone.png/revision/latest?cb=20200810123557",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60537000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60537000.webp",
+          "alt": "Fragrant Branch of Yore — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fragrant Branch of Yore (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fragrant_Branch_of_Yore",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/Fragrant_Branch_of_Yore.png/revision/latest?cb=20200810123556",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60538000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60538000.webp",
+          "alt": "Fire Seed — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Seed (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fire_Seed.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Fire_Seed.png/revision/latest?cb=20200810144932",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60540000.webp",
+          "alt": "Throwing Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Throwing Knife (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Throwing_Knife_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Throwing_Knife_II.png/revision/latest?cb=20200810114300",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60550000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60550000.webp",
+          "alt": "Witching Urn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Witching Urn (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Witching_Urn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Witching_Urn.png/revision/latest?cb=20200810114100",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60560000.webp",
+          "alt": "Lightning Urn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lightning Urn (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lightning_Urn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8a/Lightning_Urn.png/revision/latest?cb=20200810114059",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60570000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60570000.webp",
+          "alt": "Firebomb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Firebomb (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Firebomb_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Firebomb_II.png/revision/latest?cb=20200810114102",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60575000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60575000.webp",
+          "alt": "Black Firebomb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Firebomb (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Firebomb_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Black_Firebomb_II.png/revision/latest?cb=20200810114101",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60580000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60580000.webp",
+          "alt": "Hexing Urn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hexing Urn (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hexing_Urn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/32/Hexing_Urn.png/revision/latest?cb=20200810114058",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60590000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60590000.webp",
+          "alt": "Poison Throwing Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Poison Throwing Knife (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Poison_Throwing_Knife_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Poison_Throwing_Knife_II.png/revision/latest?cb=20200810114301",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60595000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60595000.webp",
+          "alt": "Dung Pie — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dung Pie (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dung_Pie_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/Dung_Pie_II.png/revision/latest?cb=20200810114311",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60600000.webp",
+          "alt": "Lacerating Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lacerating Knife (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lacerating_Knife.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Lacerating_Knife.png/revision/latest?cb=20200810114302",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60610000.webp",
+          "alt": "Corrosive Urn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Corrosive Urn (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Corrosive_Urn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Corrosive_Urn.png/revision/latest?cb=20200810114055",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60620000.webp",
+          "alt": "Holy Water Urn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Holy Water Urn (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Holy_Water_Urn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/be/Holy_Water_Urn.png/revision/latest?cb=20200810114057",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_60625000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60625000.webp",
+          "alt": "Fading Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fading Soul (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Fading_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/84/Xsmall_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60625000.webp",
+          "alt": "Soul of a Lost Undead — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Lost Undead (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Lost_Undead",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/84/Xsmall_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60625000.webp",
+          "alt": "Large Soul of a Lost Undead — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Soul of a Lost Undead (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Large_Soul_of_a_Lost_Undead",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/84/Xsmall_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60650000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60650000.webp",
+          "alt": "Soul of a Nameless Soldier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Nameless Soldier (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Nameless_Soldier",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/d/df/Small_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60650000.webp",
+          "alt": "Large Soul of a Nameless Soldier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Soul of a Nameless Soldier (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Large_Soul_of_a_Nameless_Soldier",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/d/df/Small_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60670000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60670000.webp",
+          "alt": "Soul of a Proud Knight — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Proud Knight (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Proud_Knight",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/1/13/Medium_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60680000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60670000.webp",
+          "alt": "Large Soul of a Proud Knight — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Soul of a Proud Knight (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Large_Soul_of_a_Proud_Knight",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/1/13/Medium_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60690000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60690000.webp",
+          "alt": "Soul of a Brave Warrior — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Brave Warrior (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Brave_Warrior",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/eb/Large_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60690000.webp",
+          "alt": "Large Soul of a Brave Warrior — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Soul of a Brave Warrior (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Large_Soul_of_a_Brave_Warrior",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/eb/Large_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60710000.webp",
+          "alt": "Soul of a Hero — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Hero (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Hero",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/b/b5/Soul_great_hero.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_goods_60720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_60710000.webp",
+          "alt": "Soul of a Great Hero — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Great Hero (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Great_Hero",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/b/b5/Soul_great_hero.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_ammo_60760000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60760000.webp",
+          "alt": "Wood Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wood Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Wood_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/d/d7/Wood_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60770000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60770000.webp",
+          "alt": "Iron Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Iron Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Iron_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/4/46/Iron_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60780000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60780000.webp",
+          "alt": "Magic Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Magic_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/4/40/Magic_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60790000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60790000.webp",
+          "alt": "Lightning Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lightning Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Lightning_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/c/c1/Lightning_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60800000.webp",
+          "alt": "Fire Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Fire_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/9/9c/Fire_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60810000.webp",
+          "alt": "Dark Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Dark_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/6/6c/Dark_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_ammo_60820000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60820000.webp",
+          "alt": "Poison Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Poison Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Poison_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/80/Poison_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60830000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60830000.webp",
+          "alt": "Lacerating Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lacerating Arrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Lacerating_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/3/30/Lacerating_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 96
+        }
+      ]
+    },
+    "ds2_ammo_60840000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60840000.webp",
+          "alt": "Wooden Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wooden Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Wooden+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/5/59/Wooden_greatarrow.webp",
+          "kind": "icon",
+          "width": 122,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_ammo_60850000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60850000.webp",
+          "alt": "Iron Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Iron Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Iron+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e5/Iron_greatarrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_ammo_60860000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60860000.webp",
+          "alt": "Magic Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Magic+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/74/Magic_greatarrow.webp",
+          "kind": "icon",
+          "width": 122,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_ammo_60870000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60870000.webp",
+          "alt": "Lightning Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lightning Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Lightning+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/d/db/Lightning_greatarrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_ammo_60880000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60880000.webp",
+          "alt": "Fire Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Fire+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/d/d3/Fire_greatarrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_ammo_60890000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60890000.webp",
+          "alt": "Dark Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Dark+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/9/90/Dark_greatarrow.webp",
+          "kind": "icon",
+          "width": 122,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_ammo_60900000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60900000.webp",
+          "alt": "Destructive Greatarrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Destructive Greatarrow (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Destructive+Greatarrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/85/Destructive_greatarrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_ammo_60910000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60910000.webp",
+          "alt": "Wood Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wood Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wood_Bolt_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Wood_Bolt_II.png/revision/latest?cb=20200810135403",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_ammo_60920000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60920000.webp",
+          "alt": "Heavy Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heavy Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heavy_Bolt_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Heavy_Bolt_II.png/revision/latest?cb=20200810135404",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_ammo_60930000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60930000.webp",
+          "alt": "Magic Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Magic_Bolt.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Magic_Bolt.png/revision/latest?cb=20200810135405",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_ammo_60940000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60940000.webp",
+          "alt": "Lightning Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lightning Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lightning_Bolt_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Lightning_Bolt_II.png/revision/latest?cb=20200810135407",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_ammo_60950000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60950000.webp",
+          "alt": "Fire Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fire_Bolt.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Fire_Bolt.png/revision/latest?cb=20200810135406",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_ammo_60960000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_ammo_60960000.webp",
+          "alt": "Dark Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Bolt (Arrows, Greatarrows & Bolts, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Bolt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Dark_Bolt.png/revision/latest?cb=20200810135439",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60970000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60970000.webp",
+          "alt": "Titanite Shard — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Titanite Shard (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Titanite_Shard_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Titanite_Shard_II.png/revision/latest?cb=20200810145237",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60975000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60975000.webp",
+          "alt": "Large Titanite Shard — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Titanite Shard (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Large_Titanite_Shard_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Large_Titanite_Shard_II.png/revision/latest?cb=20200810145216",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60980000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60980000.webp",
+          "alt": "Titanite Chunk — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Titanite Chunk (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Titanite_Chunk_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Titanite_Chunk_II.png/revision/latest?cb=20200810145301",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_60990000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_60990000.webp",
+          "alt": "Titanite Slab — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Titanite Slab (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Titanite_Slab_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Titanite_Slab_II.png/revision/latest?cb=20200810145315",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61000000.webp",
+          "alt": "Twinkling Titanite — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twinkling Titanite (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Twinkling_Titanite_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Twinkling_Titanite_II.png/revision/latest?cb=20200810145345",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61030000.webp",
+          "alt": "Petrified Dragon Bone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Petrified Dragon Bone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Petrified_Dragon_Bone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Petrified_Dragon_Bone.png/revision/latest?cb=20200810144818",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61060000.webp",
+          "alt": "Faintstone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Faintstone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Faintstone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Faintstone.png/revision/latest?cb=20200810144933",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61070000.webp",
+          "alt": "Boltstone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Boltstone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Boltstone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/79/Boltstone.png/revision/latest?cb=20200810144615",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61080000.webp",
+          "alt": "Firedrake Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Firedrake Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Firedrake_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ad/Firedrake_Stone.png/revision/latest?cb=20200810144931",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61090000.webp",
+          "alt": "Darknight Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Darknight Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Darknight_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Darknight_Stone.png/revision/latest?cb=20200810144820",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61100000.webp",
+          "alt": "Poison Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Poison Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Poison_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Poison_Stone.png/revision/latest?cb=20200810144816",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61110000.webp",
+          "alt": "Bleed Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bleed Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bleed_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Bleed_Stone.png/revision/latest?cb=20200810144613",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61130000.webp",
+          "alt": "Raw Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Raw Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Raw_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f3/Raw_Stone.png/revision/latest?cb=20200810144930",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61140000.webp",
+          "alt": "Magic Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Magic_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Magic_Stone.png/revision/latest?cb=20200810145209",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61150000.webp",
+          "alt": "Old Mundane Stone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Mundane Stone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Mundane_Stone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Old_Mundane_Stone.png/revision/latest?cb=20200810144616",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_material_61160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_material_61160000.webp",
+          "alt": "Palestone — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Palestone (Titanite & Upgrade Materials, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Palestone.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Palestone.png/revision/latest?cb=20200810144819",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_goods_62170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_goods_62170000.webp",
+          "alt": "Seed of a Tree of Giants — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Seed of a Tree of Giants (Consumables & Tools, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Seed_of_a_Tree_of_Giants.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Seed_of_a_Tree_of_Giants.png/revision/latest?cb=20200810124840",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    }
+  }
+}

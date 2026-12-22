@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III Bosses, Orders & Denizens of Lothric",
+    "policy": "Authentic in-game screenshots, official promotional/concept art, and canonical in-game statues/relics for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "iudex_and_champion_gundyr": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/iudex_and_champion_gundyr_1.webp",
+          "alt": "Iudex Gundyr standing guard over the Cemetery of Ash with his halberd",
+          "caption": "Iudex Gundyr — Cemetery of Ash",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iudex_Gundyr",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Iudex_Gundyr_-_01.jpg/revision/latest?cb=20170524133508",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 756,
+          "height": 820,
+          "label": "Iudex Gundyr"
+        },
+        {
+          "file": "assets/img/characters/ds3/iudex_and_champion_gundyr_2.webp",
+          "alt": "Champion Gundyr in the darkened Untended Graves arena",
+          "caption": "Champion Gundyr — Untended Graves",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Champion_Gundyr",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Champion_Gundyr_-_01.png/revision/latest?cb=20170325091751",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 542,
+          "height": 820,
+          "label": "Champion Gundyr"
+        }
+      ]
+    },
+    "curse_rotted_greatwood": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/curse_rotted_greatwood.webp",
+          "alt": "Curse-rotted Greatwood towering over the Undead Settlement courtyard",
+          "caption": "Curse-rotted Greatwood — Undead Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Curse-rotted_Greatwood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/Greatwood.jpg/revision/latest?cb=20160423230044",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 580
+        }
+      ]
+    },
+    "crystal_sages": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/crystal_sages.webp",
+          "alt": "Crystal Sage boss wearing a wide-brimmed hat and plague mask along the Road of Sacrifices",
+          "caption": "Crystal Sage — Road of Sacrifices",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Sage",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Crystal_sage_boss_%282%29.jpg/revision/latest?cb=20160510174813",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 541
+        }
+      ]
+    },
+    "archdeacon_royce_and_deacons": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/archdeacon_royce_and_deacons_1.webp",
+          "alt": "Archdeacon Royce rising with the Deep's cursed flame amid the cathedral clergy",
+          "caption": "Archdeacon Royce — Cathedral of the Deep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Deacons_of_the_Deep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Archdeacon-royce.jpg/revision/latest?cb=20160809162755",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Archdeacon Royce"
+        },
+        {
+          "file": "assets/img/characters/ds3/archdeacon_royce_and_deacons_2.webp",
+          "alt": "Congregation of the Deacons of the Deep guarding Aldrich's empty coffin",
+          "caption": "Deacons of the Deep — Aldrich's Tomb",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Deacons_of_the_Deep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/30/AiQcX7p.jpg/revision/latest?cb=20160804221029",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "Deacons of the Deep"
+        }
+      ]
+    },
+    "archdeacon_mcdonnell": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/archdeacon_mcdonnell.webp",
+          "alt": "Corpse of Archdeacon McDonnell inside the flooded Water Reserve beneath Irithyll",
+          "caption": "Archdeacon McDonnell — Water Reserve",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Archdeacon_McDonnell",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Archdeacon_MCDonnell.jpg/revision/latest?cb=20160821010232",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 639,
+          "height": 820
+        }
+      ]
+    },
+    "archdeacon_klimt": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/archdeacon_klimt_1.webp",
+          "alt": "Saint Bident discarded by Archdeacon Klimt upon abandoning the Cathedral of the Deep",
+          "caption": "Represented by Saint Bident of Archdeacon Klimt",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Archdeacon_Klimt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Saint_Bident.png/revision/latest?cb=20160612060917",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Saint Bident"
+        },
+        {
+          "file": "assets/img/characters/ds3/archdeacon_klimt_2.webp",
+          "alt": "Docile Man-grub outside Rosaria's Bedchamber, believed to be reborn Archdeacon Klimt",
+          "caption": "Reborn Man-Grub — Rosaria's Bedchamber",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Man-grub",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Man-grub.jpg/revision/latest?cb=20160422120924",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 600,
+          "height": 568,
+          "label": "Reborn Man-Grub"
+        }
+      ]
+    },
+    "high_lord_wolnir": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/high_lord_wolnir.webp",
+          "alt": "High Lord Wolnir emerging from the Abyss wearing his golden bracelets and crown",
+          "caption": "High Lord Wolnir — Catacombs of Carthus",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/High_Lord_Wolnir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/High_Lord_Wolnir_6.png/revision/latest?cb=20160620200907",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "old_demon_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/old_demon_king.webp",
+          "alt": "Old Demon King wielding his burning greathammer amidst fallen demons in Smouldering Lake",
+          "caption": "Old Demon King — Smouldering Lake",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Demon_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Old_demon_king_%282%29.jpg/revision/latest?cb=20160418174041",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 583
+        }
+      ]
+    },
+    "ancient_wyvern": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ancient_wyvern.webp",
+          "alt": "Ancient Wyvern perched above the courtyard of Archdragon Peak",
+          "caption": "Ancient Wyvern — Archdragon Peak",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ancient_Wyvern",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/81/Ancient_Wyvern_-_01.jpg/revision/latest?cb=20170708194028",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 820,
+          "height": 524
+        }
+      ]
+    },
+    "king_of_the_storm": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/king_of_the_storm_1.webp",
+          "alt": "King of the Stormdrake soaring above the clouds of Archdragon Peak",
+          "caption": "King of the Storm — Archdragon Peak",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Nameless_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/16.jpg/revision/latest?cb=20231018200202",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461,
+          "label": "In-Game"
+        },
+        {
+          "file": "assets/img/characters/ds3/king_of_the_storm_2.webp",
+          "alt": "Official FromSoftware concept art of the Stormdrake, King of the Storm",
+          "caption": "King of the Storm — Official Design Works",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Nameless_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/King_of_the_storm_concept.png/revision/latest?cb=20250331171313",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 535,
+          "label": "Concept Art"
+        }
+      ]
+    },
+    "outrider_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/outrider_knights.webp",
+          "alt": "Irithyll Outrider Knight hunched in frost-bitten armor wielding the Irithyll Straight Sword",
+          "caption": "Irithyll Outrider Knight",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Boreal_Outrider_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Boreal_outrider_knight_%282%29.jpg/revision/latest?cb=20160419202150",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 670
+        }
+      ]
+    },
+    "pontiff_knights_and_fire_witches": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pontiff_knights_and_fire_witches_1.webp",
+          "alt": "Pontiff Knight patrolling the moonlit streets of Irithyll of the Boreal Valley",
+          "caption": "Pontiff Knight — Irithyll",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pontiff_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3b/Pontiff_Knight.jpg/revision/latest?cb=20160426194135",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 452,
+          "height": 820,
+          "label": "Pontiff Knight"
+        },
+        {
+          "file": "assets/img/characters/ds3/pontiff_knights_and_fire_witches_2.webp",
+          "alt": "Irithyll Fire Witch wielding the Immolation Tinder",
+          "caption": "Fire Witch — Irithyll",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fire_Witch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Burning_stake_witch.jpg/revision/latest?cb=20160426194116",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 501,
+          "height": 820,
+          "label": "Fire Witch"
+        }
+      ]
+    },
+    "winged_knights_angelic_faith": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/winged_knights_angelic_faith.webp",
+          "alt": "Gertrude's Winged Knight clad in massive winged armor in Lothric",
+          "caption": "Gertrude's Winged Knight — High Wall of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Winged_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Winged_knight_%282%29.jpg/revision/latest?cb=20160416135805",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 688
+        }
+      ]
+    },
+    "lothric_knights_and_scholars": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/lothric_knights_and_scholars_1.webp",
+          "alt": "Lothric Knight standing guard in full crimson-mantled armor",
+          "caption": "Lothric Knight — Lothric Castle",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/9C020144-2381-4C15-B91B-DF5880309BAA.jpg/revision/latest?cb=20211202192523",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Lothric Knight"
+        },
+        {
+          "file": "assets/img/characters/ds3/lothric_knights_and_scholars_2.webp",
+          "alt": "Grand Archives Scholar in wax-covered hood and robes",
+          "caption": "Grand Archives Scholar",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grand_Archives_Scholar",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Grand_archives_scholar.jpg/revision/latest?cb=20160422121239",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 359,
+          "height": 735,
+          "label": "Archives Scholar"
+        }
+      ]
+    },
+    "cathedral_knights_and_evangelists": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/cathedral_knights_and_evangelists_1.webp",
+          "alt": "Cathedral Knight armed with a greatsword inside the Cathedral of the Deep",
+          "caption": "Cathedral Knight — Cathedral of the Deep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cathedral_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Greatsword_knight.jpg/revision/latest?cb=20160424162234",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 442,
+          "height": 799,
+          "label": "Cathedral Knight"
+        },
+        {
+          "file": "assets/img/characters/ds3/cathedral_knights_and_evangelists_2.webp",
+          "alt": "Evangelist of the Deep carrying a spiked mace in the Undead Settlement",
+          "caption": "Evangelist — Undead Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Evangelist",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8b/Evangelist.jpg/revision/latest?cb=20160416144155",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 664,
+          "height": 820,
+          "label": "Evangelist"
+        }
+      ]
+    },
+    "jailers_and_handmaids_of_profaned_capital": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/jailers_and_handmaids_of_profaned_capital_1.webp",
+          "alt": "Irithyll Dungeon Jailer bearing a glowing lantern and branding iron",
+          "caption": "Irithyll Dungeon Jailer",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Jailer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Jailer_%282%29.jpg/revision/latest?cb=20160417101639",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 565,
+          "height": 531,
+          "label": "Irithyll Jailer"
+        },
+        {
+          "file": "assets/img/characters/ds3/jailers_and_handmaids_of_profaned_capital_2.webp",
+          "alt": "Profaned Handmaid of the Profaned Capital clutching her ceremonial dagger",
+          "caption": "Profaned Handmaid — Profaned Capital",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Jailer_Handmaid",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Jailer_Handmaid.jpg/revision/latest?cb=20160419164916",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 422,
+          "height": 785,
+          "label": "Profaned Handmaid"
+        }
+      ]
+    },
+    "monstrosities_of_sin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/monstrosities_of_sin.webp",
+          "alt": "Monstrosity of Sin with its grotesque hand-shaped maw inside the Profaned Capital",
+          "caption": "Monstrosity of Sin — Profaned Capital",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Monstrosity_of_Sin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Monstrosity_of_sin.jpg/revision/latest?cb=20160430093918",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 482,
+          "height": 493
+        }
+      ]
+    },
+    "sulyvahns_beasts_and_deep_accursed": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sulyvahns_beasts_and_deep_accursed_1.webp",
+          "alt": "Sulyvahn's Beast prowling the Irithyll bridge",
+          "caption": "Sulyvahn's Beast — Irithyll",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sulyvahn%27s_Beast",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3c/Evil_beast_%282%29.jpg/revision/latest?cb=20160417101520",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 587,
+          "height": 616,
+          "label": "Sulyvahn's Beast"
+        },
+        {
+          "file": "assets/img/characters/ds3/sulyvahns_beasts_and_deep_accursed_2.webp",
+          "alt": "Deep Accursed spider-like horror lurking in the Cathedral of the Deep",
+          "caption": "Deep Accursed — Cathedral of the Deep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Deep_Accursed",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Deep_accursed_%282%29.jpg/revision/latest?cb=20160417154921",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 764,
+          "label": "Deep Accursed"
+        }
+      ]
+    },
+    "pus_of_man_and_pilgrim_butterflies": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pus_of_man_and_pilgrim_butterflies_1.webp",
+          "alt": "Pus of Man writhing abyssal serpent erupting from a Hollow on the High Wall",
+          "caption": "Pus of Man — High Wall of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pus_of_Man",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e4/Pus_of_man_%282%29.jpg/revision/latest?cb=20160419165129",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 607,
+          "label": "Pus of Man"
+        },
+        {
+          "file": "assets/img/characters/ds3/pus_of_man_and_pilgrim_butterflies_2.webp",
+          "alt": "Pilgrim Butterfly hovering over Lothric Castle during the Dragonslayer Armour battle",
+          "caption": "Pilgrim Butterfly — Lothric Castle",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pilgrim_Butterfly",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ca/Dragonslayerarmour4_pilgrimbutterfly_tc.jpg/revision/latest?cb=20160816181857",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 820,
+          "height": 461,
+          "label": "Pilgrim Butterfly"
+        }
+      ]
+    },
+    "ghru_and_elder_ghru_of_farron": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ghru_and_elder_ghru_of_farron_1.webp",
+          "alt": "Farron Ghru warrior patrolling the poison swamp of Farron Keep",
+          "caption": "Farron Ghru — Farron Keep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ghru",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Ghru_warrior.jpg/revision/latest?cb=20160425190647",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 686,
+          "height": 820,
+          "label": "Ghru"
+        },
+        {
+          "file": "assets/img/characters/ds3/ghru_and_elder_ghru_of_farron_2.webp",
+          "alt": "Elder Ghru shaman towering over the mire of Farron Keep with a tree-trunk staff",
+          "caption": "Elder Ghru — Farron Keep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elder_Ghru",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1f/Elder_ghru.jpg/revision/latest?cb=20160426195653",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 770,
+          "height": 820,
+          "label": "Elder Ghru"
+        }
+      ]
+    },
+    "londor_pilgrims": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/londor_pilgrims.webp",
+          "alt": "Pilgrim of Londor bent beneath a chained stone shell",
+          "caption": "Pilgrim of Londor — Old Woman of Londor",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Woman_of_Londor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Old_Woman_of_Londor_-_01.png/revision/latest?cb=20170708083105",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 564,
+          "height": 820
+        }
+      ]
+    },
+    "carthus_swordsmen_and_sandworm": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/carthus_swordsmen_and_sandworm_1.webp",
+          "alt": "Carthus Skeleton Swordsman wielding a curved sword in the Catacombs of Carthus",
+          "caption": "Carthus Swordsman — Catacombs of Carthus",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Skeleton_Swordsman_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Skeleton_swordsman.jpg/revision/latest?cb=20160425190745",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 697,
+          "height": 820,
+          "label": "Carthus Swordsman"
+        },
+        {
+          "file": "assets/img/characters/ds3/carthus_swordsmen_and_sandworm_2.webp",
+          "alt": "Giant Carthus Sandworm erupting from the waters of Smouldering Lake",
+          "caption": "Carthus Sandworm — Smouldering Lake",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Sand_Worm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Worm_%282%29.jpg/revision/latest?cb=20160416192159",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 820,
+          "height": 565,
+          "label": "Carthus Sandworm"
+        }
+      ]
+    },
+    "drakeblood_and_havel_summons_archdragon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/drakeblood_and_havel_summons_archdragon_1.webp",
+          "alt": "Man-Serpent Summoner ringing its Mendicant's Staff inside Archdragon Peak",
+          "caption": "Man-Serpent Summoner — Archdragon Peak",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Man_Serpent_Summoner",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Man_Serpent_Summoner_-_02.png/revision/latest?cb=20170409234354",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 456,
+          "height": 820,
+          "label": "Serpent Summoner"
+        },
+        {
+          "file": "assets/img/characters/ds3/drakeblood_and_havel_summons_archdragon_2.webp",
+          "alt": "Summoned Drakeblood Knight spirit inside the Dragon-Kin Mausoleum",
+          "caption": "Drakeblood Knight — Archdragon Peak",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drakeblood_Knight_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Drakeblood_Knight_%28Dark_Souls_III%29.png/revision/latest?cb=20170421224024",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 481,
+          "height": 726,
+          "label": "Drakeblood Phantom"
+        }
+      ]
+    },
+    "eleonora_and_cursed_women_of_profaned_capital": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/eleonora_and_cursed_women_of_profaned_capital.webp",
+          "alt": "Eleonora bell-axe relic carried by the cursed kinswomen of the Profaned Oracle",
+          "caption": "Represented by Eleonora (Profaned Oracle Relic)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eleonora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Eleonora.png/revision/latest?cb=20160612040436",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "grave_wardens_of_carthus_and_cathedral": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/grave_wardens_of_carthus_and_cathedral_1.webp",
+          "alt": "Cathedral Grave Warden wielding dual serrated Warden Twinblades",
+          "caption": "Cathedral Grave Warden — Cathedral of the Deep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grave_Warden_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Cathedral_Grave_Warden.jpg/revision/latest?cb=20160426195707",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 570,
+          "height": 820,
+          "label": "Cathedral Warden"
+        },
+        {
+          "file": "assets/img/characters/ds3/grave_wardens_of_carthus_and_cathedral_2.webp",
+          "alt": "Hatted Carthus Grave Warden skeleton inside the Catacombs of Carthus",
+          "caption": "Carthus Grave Warden Skeleton — Catacombs of Carthus",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Skeleton_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/Nice_hat.jpg/revision/latest?cb=20160426194726",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 446,
+          "height": 820,
+          "label": "Carthus Warden"
+        }
+      ]
+    },
+    "silver_knights_of_irithyll_and_anor_londo_ds3": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/silver_knights_of_irithyll_and_anor_londo_ds3.webp",
+          "alt": "Silver Knight standing sentinel along the sunlit steps of Anor Londo in Dark Souls III",
+          "caption": "Silver Knight — Anor Londo (DS3)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Silver_knight_%282%29.jpg/revision/latest?cb=20160417154954",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 566,
+          "height": 740
+        }
+      ]
+    }
+  }
+}

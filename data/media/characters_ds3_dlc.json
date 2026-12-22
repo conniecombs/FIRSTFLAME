@@ -1,0 +1,636 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III Ashes of Ariandel & The Ringed City",
+    "policy": "Authentic in-game screenshots, official promotional/concept art, and canonical in-game statues/relics for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "sister_friede": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sister_friede_1.webp",
+          "alt": "Sister Friede seated in Ariandel Chapel wearing her dark habit",
+          "caption": "Sister Friede — Ariandel Chapel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sister_Friede",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Sister_Friede_-_01.png/revision/latest?cb=20170324234745",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 543,
+          "height": 820,
+          "label": "Sister Friede"
+        },
+        {
+          "file": "assets/img/characters/ds3/sister_friede_2.webp",
+          "alt": "Blackflame Friede engulfed in dark flames wielding twin scythes",
+          "caption": "Blackflame Friede — Ashes of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sister_Friede",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Blackflame_Friede.png/revision/latest?cb=20161107191756",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Blackflame Friede"
+        }
+      ]
+    },
+    "father_ariandel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/father_ariandel.webp",
+          "alt": "Father Ariandel bound to his chair cradling the Lordvessel bowl of Ariandel",
+          "caption": "Father Ariandel — Ashes of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Father_Ariandel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8c/Father_Ariandel.png/revision/latest?cb=20161027114844",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "slave_knight_gael": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/slave_knight_gael_1.webp",
+          "alt": "Slave Knight Gael kneeling in prayer before the altar of the Cleansing Chapel",
+          "caption": "Slave Knight Gael — Cleansing Chapel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Slave_Knight_Gael",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Dark_Souls_III_The_Fire_Fades_Edition_screenshot2.jpg/revision/latest?cb=20240514113420",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461,
+          "label": "Cleansing Chapel"
+        },
+        {
+          "file": "assets/img/characters/ds3/slave_knight_gael_2.webp",
+          "alt": "Slave Knight Gael towering amid the ash wasteland of Filianore's Rest",
+          "caption": "Slave Knight Gael — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Slave_Knight_Gael",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c5/Slave_Knight_Gael_%28Boss_2nd%29.png/revision/latest?cb=20170331193614",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 442,
+          "label": "Boss (Ringed City)"
+        }
+      ]
+    },
+    "painter_of_ariandel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/painter_of_ariandel.webp",
+          "alt": "The Painter seated before her canvas in the attic of Ariandel Chapel",
+          "caption": "The Painter — Painted World of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Painter",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d4/The_Painter_-_01.png/revision/latest?cb=20170330064304",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 569,
+          "height": 820
+        }
+      ]
+    },
+    "sir_vilhelm": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sir_vilhelm.webp",
+          "alt": "Sir Vilhelm in dark plate armor wielding the Onyx Blade in Ariandel",
+          "caption": "Sir Vilhelm — Corvian Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sir_Vilhelm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/59/Sir_Vilhelm.jpg/revision/latest?cb=20170108131414",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 443,
+          "height": 820
+        }
+      ]
+    },
+    "corvian_settler": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/corvian_settler.webp",
+          "alt": "Forlorn Corvian Settler huddled within the Corvian Settlement of Ariandel",
+          "caption": "Corvian Settler — Ashes of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Forlorn_Corvian_Settler_(character)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cb/Corvian_Settler_-_01.png/revision/latest?cb=20170401003553",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 456,
+          "height": 820
+        }
+      ]
+    },
+    "champions_gravetender_and_greatwolf": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/champions_gravetender_and_greatwolf_1.webp",
+          "alt": "Champion's Gravetender armed with Valorheart amidst the snowfield flowers",
+          "caption": "Champion's Gravetender — Depths of the Painting",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Champion%27s_Gravetender_and_Gravetender_Greatwolf",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Gravetender.jpg/revision/latest?cb=20161028144643",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 450,
+          "label": "Gravetender"
+        },
+        {
+          "file": "assets/img/characters/ds3/champions_gravetender_and_greatwolf_2.webp",
+          "alt": "Gravetender Greatwolf howling across the frozen arena",
+          "caption": "Gravetender Greatwolf — Depths of the Painting",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Champion%27s_Gravetender_and_Gravetender_Greatwolf",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Greatwolf.jpg/revision/latest?cb=20161028145021",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 573,
+          "label": "Greatwolf"
+        }
+      ]
+    },
+    "millwood_knights_and_chieftain": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/millwood_knights_and_chieftain_1.webp",
+          "alt": "Millwood Knight clad in antlered armor standing guard in the Snowy Mountain Pass",
+          "caption": "Millwood Knight — Painted World of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Millwood_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/Millwood_Knight_-_01.jpg/revision/latest?cb=20170404201903",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 690,
+          "height": 820,
+          "label": "Millwood Knight"
+        },
+        {
+          "file": "assets/img/characters/ds3/millwood_knights_and_chieftain_2.webp",
+          "alt": "Millwood Chieftain wielding the Earth Seeker greataxe",
+          "caption": "Millwood Chieftain — Painted World of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Millwood_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Millwood_Chieftain_wearing_the_Earth_Seeker.png/revision/latest?cb=20200305051631",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 408,
+          "height": 454,
+          "label": "Millwood Chieftain"
+        }
+      ]
+    },
+    "livid_pyromancer_dunnel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/livid_pyromancer_dunnel.webp",
+          "alt": "Livid Pyromancer Dunnel invading the Painted World bearing the Pyromancer's Parting Flame",
+          "caption": "Livid Pyromancer Dunnel — Ashes of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Livid_Pyromancer_Dunnel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/04/Livid_Pyromancer_Dunnel_-_01.png/revision/latest?cb=20170709043937",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 505,
+          "height": 724
+        }
+      ]
+    },
+    "corvian_knights_and_storytellers": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/corvian_knights_and_storytellers_1.webp",
+          "alt": "Corvian Knight perched in tattered cloak armed with Crow Quills",
+          "caption": "Corvian Knight — Corvian Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Corvian_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/10/Corvian_knight_%282%29.jpg/revision/latest?cb=20170331110902",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 772,
+          "label": "Corvian Knight"
+        },
+        {
+          "file": "assets/img/characters/ds3/corvian_knights_and_storytellers_2.webp",
+          "alt": "Corvian Storyteller chanting with the Storyteller's Staff",
+          "caption": "Corvian Storyteller — Road of Sacrifices",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Corvian_Storyteller",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Corvian_storyteller.jpg/revision/latest?cb=20160426200548",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 784,
+          "label": "Corvian Storyteller"
+        }
+      ]
+    },
+    "followers_of_farron_in_ariandel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/followers_of_farron_in_ariandel.webp",
+          "alt": "Farron Follower wielding a javelin amidst the snows of Ariandel",
+          "caption": "Follower of Farron — Painted World of Ariandel",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Follower",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Javelin_follower.jpg/revision/latest?cb=20170404201003",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 481,
+          "height": 820
+        }
+      ]
+    },
+    "demon_prince": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/demon_prince_1.webp",
+          "alt": "Demon Prince blazing with revived Chaos flame beneath the Earthen Peak Ruins",
+          "caption": "Demon Prince — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon_Prince",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Demon_prince_%282%29.jpg/revision/latest?cb=20170331215132",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Demon Prince"
+        },
+        {
+          "file": "assets/img/characters/ds3/demon_prince_2.webp",
+          "alt": "Demon in Pain prowling the ruined cavern beneath the Dreg Heap",
+          "caption": "Demon in Pain — The Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon_Prince",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cf/Demon_in_Pain_-_01.png/revision/latest?cb=20170512152450",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 655,
+          "height": 517,
+          "label": "Demon in Pain"
+        }
+      ]
+    },
+    "darkeater_midir": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/darkeater_midir.webp",
+          "alt": "Darkeater Midir roaring over the abyssal waters beneath the Ringed City",
+          "caption": "Darkeater Midir — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkeater_Midir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Roar.jpg/revision/latest?cb=20170404185357",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "princess_filianore": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/princess_filianore.webp",
+          "alt": "Princess Filianore slumbering while cradling her cracked egg atop the Ringed City",
+          "caption": "Princess Filianore — Filianore's Rest",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Filianore",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Filianore_-_01.png/revision/latest?cb=20170331231220",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 683,
+          "height": 820
+        }
+      ]
+    },
+    "shira_knight_of_filianore": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/shira_knight_of_filianore.webp",
+          "alt": "Shira, Knight of Filianore standing amidst the ash ruins of Filianore's Rest",
+          "caption": "Shira, Knight of Filianore — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shira,_Knight_of_Filianore",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Shira_%282%29.png/revision/latest?cb=20170408093348",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 579,
+          "height": 600
+        }
+      ]
+    },
+    "judicator_argo_and_judicators": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/judicator_argo_and_judicators_1.webp",
+          "alt": "Judicator Argo calling forth the Spear of the Church within Filianore's church",
+          "caption": "Judicator Argo — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Judicator_Argo",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Judicator_Argo_-_01.jpg/revision/latest?cb=20170331225934",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 482,
+          "height": 820,
+          "label": "Judicator Argo"
+        },
+        {
+          "file": "assets/img/characters/ds3/judicator_argo_and_judicators_2.webp",
+          "alt": "Judicator Giant standing over the Ringed City lookout summoning phantoms",
+          "caption": "Judicator Giant — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Judicator_Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/881e4568b3.jpg/revision/latest?cb=20170407153734",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 759,
+          "height": 820,
+          "label": "Judicator Giant"
+        }
+      ]
+    },
+    "halflight_spear_of_the_church": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/halflight_spear_of_the_church.webp",
+          "alt": "Halflight, Spear of the Church clad in Antiquated robes defending Filianore's church",
+          "caption": "Halflight, Spear of the Church — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spear_of_the_Church",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Halflight_%282%29.jpg/revision/latest?cb=20170331113343",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 607,
+          "height": 820
+        }
+      ]
+    },
+    "ringed_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ringed_knights.webp",
+          "alt": "Ringed Knight wearing Darksign-branded armor in the Ringed City",
+          "caption": "Ringed Knight — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ringed_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Ringed_Knight_-_01.jpg/revision/latest?cb=20170401140218",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 466,
+          "height": 820
+        }
+      ]
+    },
+    "locust_preachers": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/locust_preachers.webp",
+          "alt": "White-faced Locust Preacher in the abyssal swamp of the Ringed City",
+          "caption": "Locust Preacher — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/White-faced_Locust",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Locust_%282%29.jpg/revision/latest?cb=20170331151535",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 524,
+          "height": 661
+        }
+      ]
+    },
+    "stone_humped_hag": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/stone_humped_hag.webp",
+          "alt": "Stone-humped Hag merchant seated at the entrance of the Dreg Heap",
+          "caption": "Stone-humped Hag — The Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone-humped_Hag",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/89/Stone-humped_Hag.png/revision/latest?cb=20170511225431",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 493,
+          "height": 647
+        }
+      ]
+    },
+    "silver_knight_ledo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/silver_knight_ledo.webp",
+          "alt": "Silver Knight Ledo in heavy Silver Knight armor wielding Ledo's Great Hammer",
+          "caption": "Silver Knight Ledo — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Ledo",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e4/Sllver_knight_Ledo.png/revision/latest?cb=20170406194946",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 372,
+          "height": 678
+        }
+      ]
+    },
+    "harald_legion_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/harald_legion_knights.webp",
+          "alt": "Harald Legion Knight consumed by the Abyss marching up the Ringed City steps",
+          "caption": "Harald Legion Knight — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Harald_Legion_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Harald_Knight_%282%29.jpg/revision/latest?cb=20170403210020",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 599,
+          "height": 590
+        }
+      ]
+    },
+    "desert_pyromancer_zoey": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/desert_pyromancer_zoey.webp",
+          "alt": "Desert Pyromancer Zoey waiting amidst the Earthen Peak Ruins in crimson garb",
+          "caption": "Desert Pyromancer Zoey — The Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Fextralife",
+          "source_url": "https://darksouls3.wiki.fextralife.com/Desert+Pyromancer+Zoey",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls3/6/66/Desert_Pyromancer_Zoey.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "moaning_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/moaning_knight.webp",
+          "alt": "Moaning Knight wearing the Blindfold Mask and wielding Morne's Great Hammer",
+          "caption": "Moaning Knight — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moaning_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/4f3edf6101.png/revision/latest?cb=20170407091935",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 325,
+          "height": 799
+        }
+      ]
+    },
+    "mad_king_crucifix_shira_kin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/mad_king_crucifix_shira_kin.webp",
+          "alt": "Crucifix of the Mad King halberd impaling the undying Pygmy sovereign",
+          "caption": "Represented by Crucifix of the Mad King",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crucifix_of_the_Mad_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Crucifix_of_the_Mad_King.png/revision/latest?cb=20171030071013",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "angels_of_the_dreg_heap": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/angels_of_the_dreg_heap_1.webp",
+          "alt": "Radiant Angel hovering above the ruins of the Dreg Heap",
+          "caption": "Angel of the Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Angel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/31/Angel_-_01.jpg/revision/latest?cb=20170529084556",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 683,
+          "height": 820,
+          "label": "Angel"
+        },
+        {
+          "file": "assets/img/characters/ds3/angels_of_the_dreg_heap_2.webp",
+          "alt": "Chrysalis-bound Pilgrim Pupa tethered to an Angel in the Dreg Heap",
+          "caption": "Pilgrim Pupa — The Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Angel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/Pilgrim_Larva_Side.jpg/revision/latest?cb=20240827180638",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 547,
+          "label": "Pilgrim Pupa"
+        }
+      ]
+    },
+    "murkmen_of_the_deep": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/murkmen_of_the_deep.webp",
+          "alt": "Murkman emerging from the ash-choked ruins of the Dreg Heap",
+          "caption": "Murkman — The Dreg Heap",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Murkman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Murkman.jpg/revision/latest?cb=20170328194147",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 776,
+          "height": 536
+        }
+      ]
+    },
+    "pygmy_lords_of_the_ringed_city": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pygmy_lords_of_the_ringed_city.webp",
+          "alt": "Crawling Pygmy Lord amidst the ash dunes of Filianore's Rest",
+          "caption": "Pygmy Lord — Filianore's Rest",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pygmy_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Pygmy_King_screenshot.jpg/revision/latest?cb=20170412185550",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "abyssal_dragon_slayers_ringed_city_clerics": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/abyssal_dragon_slayers_ringed_city_clerics_1.webp",
+          "alt": "Hollow Turtle Cleric crouched beneath its domed carapace in the Ringed City",
+          "caption": "Hollow Turtle Cleric — The Ringed City",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hobbled_Cleric",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Turtle.png/revision/latest?cb=20170406204854",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 807,
+          "height": 676,
+          "label": "Turtle Cleric"
+        },
+        {
+          "file": "assets/img/characters/ds3/abyssal_dragon_slayers_ringed_city_clerics_2.webp",
+          "alt": "Ruin Phantom Archers summoned along the Mausoleum Lookout bridge in the Ringed City",
+          "caption": "Ruin Phantom Archers — Mausoleum Lookout",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Judicator_Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Summons_%282%29.jpg/revision/latest?cb=20170405211139",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 513,
+          "label": "Ruin Archers"
+        }
+      ]
+    }
+  }
+}

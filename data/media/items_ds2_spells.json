@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Sorceries, Miracles, Pyromancies & Hexes",
+    "policy": "Authentic Dark Souls II in-game menu icons only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_magic_31010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31010000.webp",
+          "alt": "Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/0/0d/Soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31020000.webp",
+          "alt": "Great Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Great_Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/0/06/Great_soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31030000.webp",
+          "alt": "Heavy Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heavy Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Heavy_Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f4/Heavy_soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31040000.webp",
+          "alt": "Great Heavy Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Heavy Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Great_Heavy_Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e6/Great_heavy_soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31050000.webp",
+          "alt": "Homing Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homing Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Homing_Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/1/19/Homing_soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31060000.webp",
+          "alt": "Heavy Homing Soul Arrow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heavy Homing Soul Arrow (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Heavy_Homing_Soul_Arrow",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/2/23/Heavy_homing_soul_arrow.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31070000.webp",
+          "alt": "Homing Soulmass — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homing Soulmass (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homing_Soulmass_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4c/Homing_Soulmass_II.png/revision/latest?cb=20140514062533",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31080000.webp",
+          "alt": "Homing Crystal Soulmass — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homing Crystal Soulmass (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homing_Crystal_Soulmass_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Homing_Crystal_Soulmass_II.png/revision/latest?cb=20140514062532",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31090000.webp",
+          "alt": "Soul Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Spear (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Spear_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/Soul_Spear_II.png/revision/latest?cb=20140514062817",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31100000.webp",
+          "alt": "Crystal Soul Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crystal Soul Spear (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crystal_Soul_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Crystal_Soul_Spear_II.png/revision/latest?cb=20140514062529",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31110000.webp",
+          "alt": "Shockwave — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shockwave (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Shockwave.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Shockwave.png/revision/latest?cb=20140514062816",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_31120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31120000.webp",
+          "alt": "Soul Spear Barrage — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Spear Barrage (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Spear_Barrage",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/90/Soul_Spear_Barrage.png/revision/latest?cb=20140514062817",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31130000.webp",
+          "alt": "Soul Shower — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Shower (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Shower",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Soul_Shower.png/revision/latest?cb=20140514062817",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_31140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31140000.webp",
+          "alt": "Soul Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Greatsword (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/Soul_Greatsword.png/revision/latest?cb=20140514062816",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31150000.webp",
+          "alt": "Soul Vortex — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Vortex (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Vortex",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/52/Soul_Vortex.png/revision/latest?cb=20140514062817",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_31160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31160000.webp",
+          "alt": "Soul Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Bolt (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Bolt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c0/Soul_Bolt.png/revision/latest?cb=20140514062816",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31170000.webp",
+          "alt": "Soul Geyser — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Geyser (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Geyser",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Soul_Geyser.png/revision/latest?cb=20140514062816",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_31180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31180000.webp",
+          "alt": "Magic Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Weapon (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Magic_Weapon_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Magic_Weapon_II.png/revision/latest?cb=20140514062815",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31190000.webp",
+          "alt": "Great Magic Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Magic Weapon (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Magic_Weapon_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Great_Magic_Weapon_II.png/revision/latest?cb=20140514062530",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31200000.webp",
+          "alt": "Crystal Magic Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crystal Magic Weapon (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crystal_Magic_Weapon_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d2/Crystal_Magic_Weapon_II.png/revision/latest?cb=20140526040544",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31210000.webp",
+          "alt": "Strong Magic Shield — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Strong Magic Shield (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Strong_Magic_Shield_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/Strong_Magic_Shield_II.png/revision/latest?cb=20140514062817",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31220000.webp",
+          "alt": "Yearn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Yearn (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Yearn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Yearn.png/revision/latest?cb=20140514062818",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31230000.webp",
+          "alt": "Hush — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hush (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hush_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e3/Hush_II.png/revision/latest?cb=20140514062815",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31240000.webp",
+          "alt": "Fall Control — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fall Control (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fall_Control_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Fall_Control_II.png/revision/latest?cb=20140514062529",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31250000.webp",
+          "alt": "Hidden Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hidden Weapon (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hidden_Weapon_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Hidden_Weapon_II.png/revision/latest?cb=20140514062532",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31260000.webp",
+          "alt": "Repair — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Repair (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Repair_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/Repair_II.png/revision/latest?cb=20140514062815",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31270000.webp",
+          "alt": "Cast Light — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Cast Light (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Cast_Light_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Cast_Light_II.png/revision/latest?cb=20140514062529",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31280000.webp",
+          "alt": "Chameleon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chameleon (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chameleon_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7e/Chameleon_II.png/revision/latest?cb=20140514062529",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31290000.webp",
+          "alt": "Unleash Magic — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Unleash Magic (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Unleash_Magic.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Unleash_Magic.png/revision/latest?cb=20140514062818",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_31300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31300000.webp",
+          "alt": "Soul Flash — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Flash (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Flash",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Soul_Flash.png/revision/latest?cb=20141003013202",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_31310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_31310000.webp",
+          "alt": "Focus Souls — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Focus Souls (Sorceries, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Focus_Souls.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Focus_Souls.png/revision/latest?cb=20140729061701",
+          "kind": "icon",
+          "width": 64,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_magic_32010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32010000.webp",
+          "alt": "Heal — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heal (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heal_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/09/Heal_II.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32020000.webp",
+          "alt": "Med Heal — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Med Heal (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Med_Heal.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0f/Med_Heal.png/revision/latest?cb=20140514062306",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32030000.webp",
+          "alt": "Great Heal Excerpt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Heal Excerpt (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Heal_Excerpt_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8e/Great_Heal_Excerpt_II.png/revision/latest?cb=20140514062304",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32040000.webp",
+          "alt": "Great Heal — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Heal (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Heal_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/10/Great_Heal_II.png/revision/latest?cb=20140514062304",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32050000.webp",
+          "alt": "Soothing Sunlight — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soothing Sunlight (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Soothing_Sunlight_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Soothing_Sunlight_II.png/revision/latest?cb=20140514062527",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32060000.webp",
+          "alt": "Replenishment — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Replenishment (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Replenishment_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Replenishment_II.png/revision/latest?cb=20140514062306",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32070000.webp",
+          "alt": "Resplendent Life — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Resplendent Life (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Resplendent_Life.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Resplendent_Life.png/revision/latest?cb=20140514062306",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32080000.webp",
+          "alt": "Bountiful Sunlight — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bountiful Sunlight (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bountiful_Sunlight_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ed/Bountiful_Sunlight_II.png/revision/latest?cb=20140514062303",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32090000.webp",
+          "alt": "Caressing Prayer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Caressing Prayer (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Caressing_Prayer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/42/Caressing_Prayer.png/revision/latest?cb=20140514062303",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32100000.webp",
+          "alt": "Force — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Force (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Force_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Force_II.png/revision/latest?cb=20140514062304",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32110000.webp",
+          "alt": "Wrath of the Gods — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wrath of the Gods (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wrath_of_the_Gods_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Wrath_of_the_Gods_II.png/revision/latest?cb=20140514062528",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32120000.webp",
+          "alt": "Emit Force — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Emit Force (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Emit_Force_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Emit_Force_II.png/revision/latest?cb=20140514062304",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32130000.webp",
+          "alt": "Heavenly Thunder — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heavenly Thunder (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heavenly_Thunder.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Heavenly_Thunder.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32140000.webp",
+          "alt": "Lightning Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lightning Spear (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lightning_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Lightning_Spear_II.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32150000.webp",
+          "alt": "Great Lightning Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Lightning Spear (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Lightning_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/aa/Great_Lightning_Spear_II.png/revision/latest?cb=20140514062304",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32160000.webp",
+          "alt": "Sunlight Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sunlight Spear (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sunlight_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/Sunlight_Spear_II.png/revision/latest?cb=20140514062528",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32170000.webp",
+          "alt": "Soul Appease — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul Appease (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Soul_Appease.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Soul_Appease.png/revision/latest?cb=20140514062528",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_32180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32180000.webp",
+          "alt": "Blinding Bolt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blinding Bolt (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blinding_Bolt.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Blinding_Bolt.png/revision/latest?cb=20140514062303",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32190000.webp",
+          "alt": "Magic Barrier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Magic Barrier (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Magic_Barrier_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c4/Magic_Barrier_II.png/revision/latest?cb=20140514062306",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32200000.webp",
+          "alt": "Great Magic Barrier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Magic Barrier (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Magic_Barrier_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Great_Magic_Barrier_II.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32210000.webp",
+          "alt": "Homeward — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homeward (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homeward_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Homeward_II.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32220000.webp",
+          "alt": "Guidance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Guidance (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Guidance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/Guidance.png/revision/latest?cb=20140514062305",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32230000.webp",
+          "alt": "Sacred Oath — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sacred Oath (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sacred_Oath.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/Sacred_Oath.png/revision/latest?cb=20140514062527",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32240000.webp",
+          "alt": "Unveil — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Unveil (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Unveil.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Unveil.png/revision/latest?cb=20140514062528",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32250000.webp",
+          "alt": "Perseverance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Perseverance (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Perseverance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Perseverance.png/revision/latest?cb=20140514062306",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_32260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32260000.webp",
+          "alt": "Sunlight Blade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sunlight Blade (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sunlight_Blade_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Sunlight_Blade_II.png/revision/latest?cb=20140514062528",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_32300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32300000.webp",
+          "alt": "Denial — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Denial (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Denial.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Denial.png/revision/latest?cb=20140729061739",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_32310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_32310000.webp",
+          "alt": "Splintering Lightning Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Splintering Lightning Spear (Miracles, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Splintering_Lightning_Spear",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/6/63/Splintering_lightning_spear.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_magic_33010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33010000.webp",
+          "alt": "Fireball — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fireball (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fireball_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Fireball_II.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33020000.webp",
+          "alt": "Fire Orb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Orb (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fire_Orb_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e4/Fire_Orb_II.png/revision/latest?cb=20140514061945",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33030000.webp",
+          "alt": "Great Fireball — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Fireball (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Fireball_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5c/Great_Fireball_II.png/revision/latest?cb=20140514061947",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33040000.webp",
+          "alt": "Great Chaos Fireball — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Chaos Fireball (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Chaos_Fireball_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Great_Chaos_Fireball_II.png/revision/latest?cb=20140514061947",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33050000.webp",
+          "alt": "Firestorm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Firestorm (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Firestorm_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Firestorm_II.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33060000.webp",
+          "alt": "Fire Tempest — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Tempest (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fire_Tempest_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/41/Fire_Tempest_II.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33070000.webp",
+          "alt": "Chaos Storm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chaos Storm (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chaos_Storm_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Chaos_Storm_II.png/revision/latest?cb=20140514061945",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33080000.webp",
+          "alt": "Combustion — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Combustion (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Combustion_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Combustion_II.png/revision/latest?cb=20140514061945",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33090000.webp",
+          "alt": "Great Combustion — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Combustion (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Combustion_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Great_Combustion_II.png/revision/latest?cb=20140514061947",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33100000.webp",
+          "alt": "Fire Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Whip (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fire_Whip_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4c/Fire_Whip_II.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33110000.webp",
+          "alt": "Poison Mist — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Poison Mist (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Poison_Mist_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/df/Poison_Mist_II.png/revision/latest?cb=20140514061948",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33120000.webp",
+          "alt": "Toxic Mist — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Toxic Mist (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Toxic_Mist_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/Toxic_Mist_II.png/revision/latest?cb=20140514061948",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33130000.webp",
+          "alt": "Acid Surge — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Acid Surge (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Acid_Surge_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Acid_Surge_II.png/revision/latest?cb=20140514061945",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33140000.webp",
+          "alt": "Lingering Flame — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lingering Flame (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lingering_Flame.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Lingering_Flame.png/revision/latest?cb=20140514061948",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33150000.webp",
+          "alt": "Flame Swathe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flame Swathe (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Flame_Swathe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/77/Flame_Swathe.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33160000.webp",
+          "alt": "Forbidden Sun — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Forbidden Sun (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Forbidden_Sun.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Forbidden_Sun.png/revision/latest?cb=20140514061947",
+          "kind": "icon",
+          "width": 64,
+          "height": 96
+        }
+      ]
+    },
+    "ds2_magic_33170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33170000.webp",
+          "alt": "Flame Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flame Weapon (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Flame_Weapon.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Flame_Weapon.png/revision/latest?cb=20140514061946",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33180000.webp",
+          "alt": "Flash Sweat — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flash Sweat (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Flash_Sweat_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Flash_Sweat_II.png/revision/latest?cb=20140514061947",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33190000.webp",
+          "alt": "Iron Flesh — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Iron Flesh (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Iron_Flesh_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ac/Iron_Flesh_II.png/revision/latest?cb=20140514061948",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33200000.webp",
+          "alt": "Warmth — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Warmth (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Warmth.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Warmth.png/revision/latest?cb=20140514062303",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33210000.webp",
+          "alt": "Immolation — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Immolation (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Immolation",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Immolation.png/revision/latest?cb=20140514061948",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_33300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33300000.webp",
+          "alt": "Fire Snake — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fire Snake (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Fire_Snake",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/0/0a/Fire-snake-pyromancy-magic-dark-souls-2-wiki-guide-75px.png",
+          "kind": "icon",
+          "width": 68,
+          "height": 68
+        }
+      ]
+    },
+    "ds2_magic_33310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33310000.webp",
+          "alt": "Dance of Fire — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dance of Fire (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Dance_of_Fire",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/1/17/Dance-of-fire-pyromancy-magic-dark-souls-2-wiki-guide-75px.png",
+          "kind": "icon",
+          "width": 68,
+          "height": 68
+        }
+      ]
+    },
+    "ds2_magic_33320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_33320000.webp",
+          "alt": "Outcry — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Outcry (Pyromancies, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Outcry",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/81/Outcry.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34010000.webp",
+          "alt": "Dark Orb — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Orb (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Orb_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Dark_Orb_II.png/revision/latest?cb=20140509054159",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34020000.webp",
+          "alt": "Dark Hail — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Hail (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Hail.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/Dark_Hail.png/revision/latest?cb=20140509054158",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34030000.webp",
+          "alt": "Dark Fog — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Fog (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Fog_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Dark_Fog_II.png/revision/latest?cb=20140509054158",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34040000.webp",
+          "alt": "Affinity — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Affinity (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Affinity",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Affinity.png/revision/latest?cb=20160526205956",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34050000.webp",
+          "alt": "Dead Again — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dead Again (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dead_Again",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Dead_Again.png/revision/latest?cb=20140509054159",
+          "kind": "icon",
+          "width": 64,
+          "height": 88
+        }
+      ]
+    },
+    "ds2_magic_34060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34060000.webp",
+          "alt": "Dark Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Weapon (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Weapon.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Dark_Weapon.png/revision/latest?cb=20140509054159",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34070000.webp",
+          "alt": "Whisper of Despair — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Whisper of Despair (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Whisper_of_Despair.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3b/Whisper_of_Despair.png/revision/latest?cb=20140509054207",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34080000.webp",
+          "alt": "Repel — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Repel (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Repel.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Repel.png/revision/latest?cb=20140509071200",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34090000.webp",
+          "alt": "Twisted Barricade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twisted Barricade (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Twisted_Barricade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Twisted_Barricade.png/revision/latest?cb=20140509054206",
+          "kind": "icon",
+          "width": 64,
+          "height": 99
+        }
+      ]
+    },
+    "ds2_magic_34100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34100000.webp",
+          "alt": "Numbness — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Numbness (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Numbness.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Numbness.png/revision/latest?cb=20140509054202",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_34300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34300000.webp",
+          "alt": "Dark Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Greatsword (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dark_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e0/Dark_Greatsword.png/revision/latest?cb=20140729061746",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_34310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_34310000.webp",
+          "alt": "Recollection — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Recollection (Staff Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Recollection",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/c/c6/Recollection.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35010000.webp",
+          "alt": "Scraps of Life — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scraps of Life (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Scraps_of_Life.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/92/Scraps_of_Life.png/revision/latest?cb=20140509054206",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35020000.webp",
+          "alt": "Darkstorm — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Darkstorm (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Darkstorm.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Darkstorm.png/revision/latest?cb=20140509054159",
+          "kind": "icon",
+          "width": 64,
+          "height": 84
+        }
+      ]
+    },
+    "ds2_magic_35030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35030000.webp",
+          "alt": "Resonant Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Resonant Soul (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Resonant_Soul.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Resonant_Soul.png/revision/latest?cb=20140509054206",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35040000.webp",
+          "alt": "Great Resonant Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Resonant Soul (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Resonant_Soul.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Great_Resonant_Soul.png/revision/latest?cb=20140509054200",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35050000.webp",
+          "alt": "Climax — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Climax (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Climax.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/Climax.png/revision/latest?cb=20140509054158",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35060000.webp",
+          "alt": "Resonant Flesh — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Resonant Flesh (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Resonant_Flesh.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Resonant_Flesh.png/revision/latest?cb=20140509071102",
+          "kind": "icon",
+          "width": 64,
+          "height": 92
+        }
+      ]
+    },
+    "ds2_magic_35070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35070000.webp",
+          "alt": "Resonant Weapon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Resonant Weapon (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Resonant_Weapon.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Resonant_Weapon.png/revision/latest?cb=20140509054206",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35080000.webp",
+          "alt": "Lifedrain Patch — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lifedrain Patch (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lifedrain_Patch.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Lifedrain_Patch.png/revision/latest?cb=20140509054159",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35090000.webp",
+          "alt": "Profound Still — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Profound Still (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Profound_Still.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/27/Profound_Still.png/revision/latest?cb=20140509054202",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    },
+    "ds2_magic_35300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35300000.webp",
+          "alt": "Promised Walk of Peace — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Promised Walk of Peace (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Promised_Walk_of_Peace.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e6/Promised_Walk_of_Peace.png/revision/latest?cb=20140729061752",
+          "kind": "icon",
+          "width": 64,
+          "height": 86
+        }
+      ]
+    },
+    "ds2_magic_35310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_magic_35310000.webp",
+          "alt": "Dark Dance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dark Dance (Chime Hexes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Dark_Dance",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/8/88/Dark_dance.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 80
+        }
+      ]
+    }
+  }
+}

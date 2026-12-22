@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Monarchs, Shards of Dark & Legends Media",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "creighton_the_wanderer": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/creighton_the_wanderer_ds2.webp",
+          "alt": "Creighton the Wanderer in Brightstone Cove Tseldora (Dark Souls II)",
+          "caption": "Creighton the Wanderer in Brightstone Cove Tseldora",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Creighton_the_Wanderer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Creighton_Tseldora.jpg/revision/latest?cb=20140429230801",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 438,
+          "height": 704,
+          "label": "Dark Souls II"
+        },
+        {
+          "file": "assets/img/characters/ds2/creighton_the_wanderer_ds3.webp",
+          "alt": "Creighton the Wanderer in Irithyll of the Boreal Valley (Dark Souls III)",
+          "caption": "Creighton the Wanderer as a Rosaria's Finger invader in Irithyll",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Creighton_the_Wanderer_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Creighton_the_Wanderer_%28DaSIII%29_-_02.png/revision/latest?cb=20170714163837",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 395,
+          "height": 728,
+          "label": "Dark Souls III"
+        }
+      ]
+    },
+    "alva_and_zullie": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/alva_and_zullie_alva.webp",
+          "alt": "Alva, Seeker of the Spurned in Dark Souls III",
+          "caption": "Alva, Seeker of the Spurned outside Irithyll Dungeon",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Alva,_Seeker_of_the_Spurned",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Alva%2C_Seeker_of_the_Spurned_-_02.png/revision/latest?cb=20260808172451",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 380,
+          "height": 478,
+          "label": "Alva, Seeker of the Spurned"
+        },
+        {
+          "file": "assets/img/characters/ds2/alva_and_zullie_zullie.webp",
+          "alt": "Black Witch Hat representing Zullie the Witch",
+          "caption": "Represented by the Black Witch Hat of Zullie the Witch",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Zullie_the_Witch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/Black_Witch_Hat_%28DSIII%29.png/revision/latest?cb=20170914032327",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Zullie the Witch"
+        }
+      ]
+    },
+    "bearer_of_the_curse": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/bearer_of_the_curse.webp",
+          "alt": "The Bearer of the Curse clad in Faraam Armor (official Dark Souls II artwork)",
+          "caption": "The Bearer of the Curse in official Dark Souls II artwork",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bearer_of_the_Curse",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0b/Dark_Souls_II_Warrior.png/revision/latest?cb=20131016071243",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 579,
+          "height": 615
+        }
+      ]
+    },
+    "king_vendrick": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/king_vendrick_hollow.webp",
+          "alt": "Hollowed King Vendrick in the Undead Crypt (Dark Souls II)",
+          "caption": "Hollowed King Vendrick wandering the Undead Crypt",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vendrick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c1/SotFS_Vendrick.jpg/revision/latest?cb=20150503065103",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 469,
+          "label": "Undead Crypt (Hollowed)"
+        },
+        {
+          "file": "assets/img/characters/ds2/king_vendrick_memory.webp",
+          "alt": "King Vendrick seated in the Memory of the King (Dark Souls II)",
+          "caption": "King Vendrick in the Memory of the King",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vendrick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/King_Vendrick.png/revision/latest?cb=20140725125325",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461,
+          "label": "Memory of the King"
+        }
+      ]
+    },
+    "aldia_scholar_of_the_first_sin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/aldia_scholar_of_the_first_sin.webp",
+          "alt": "Aldia, Scholar of the First Sin (Dark Souls II)",
+          "caption": "Aldia, Scholar of the First Sin manifested in burning roots",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aldia,_Scholar_of_the_First_Sin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a2/SotFS_Aldia.jpg/revision/latest?cb=20150506020029",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 478
+        }
+      ]
+    },
+    "emerald_herald_shanalotte": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/emerald_herald_shanalotte.webp",
+          "alt": "Shanalotte, the Emerald Herald overlooking Majula (Dark Souls II)",
+          "caption": "Shanalotte, the Emerald Herald in Majula",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Emerald_Herald",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/06/SotFS_Shanalotte.jpg/revision/latest?cb=20150429032733",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 391
+        }
+      ]
+    },
+    "nashandra": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/nashandra_true.webp",
+          "alt": "Nashandra in her true Abyssal form at the Throne of Want (Dark Souls II)",
+          "caption": "Nashandra in her true form before the Throne of Want",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Nashandra",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/SotFS_Nashandra.jpg/revision/latest?cb=20150501011746",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 398,
+          "label": "True Form"
+        },
+        {
+          "file": "assets/img/characters/ds2/nashandra_queen.webp",
+          "alt": "Queen Nashandra seated on the throne of Drangleic Castle (Dark Souls II)",
+          "caption": "Queen Nashandra upon her throne in Drangleic Castle",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Nashandra",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bc/NashandraQueen.jpg/revision/latest?cb=20150501113524",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 453,
+          "label": "Queen of Drangleic"
+        }
+      ]
+    },
+    "velstadt_royal_aegis": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/velstadt_royal_aegis.webp",
+          "alt": "Velstadt, the Royal Aegis (Dark Souls II)",
+          "caption": "Velstadt, the Royal Aegis guarding King Vendrick's sanctum",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Velstadt,_the_Royal_Aegis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/SotFS_Velstadt.jpg/revision/latest?cb=20150503065322",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 519
+        }
+      ]
+    },
+    "ancient_dragon_drangleic": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/ancient_dragon_drangleic.webp",
+          "alt": "Ancient Dragon (Dark Souls II)",
+          "caption": "The Ancient Dragon atop the Dragon Shrine",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ancient_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Ancient_dragon.png/revision/latest?cb=20210816215624",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 766
+        }
+      ]
+    },
+    "last_giant_and_giant_lord": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/last_giant_and_giant_lord_last.webp",
+          "alt": "The Last Giant (Dark Souls II)",
+          "caption": "The Last Giant bound beneath the Forest of Fallen Giants",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Last_Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/16/The_Last_Giant_-_01.jpg/revision/latest?cb=20170409222638",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 530,
+          "height": 699,
+          "label": "The Last Giant"
+        },
+        {
+          "file": "assets/img/characters/ds2/last_giant_and_giant_lord_lord.webp",
+          "alt": "Giant Lord (Dark Souls II)",
+          "caption": "The Giant Lord leading the siege in the Memory of Jeigh",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/SotFS_GiantKing.jpg/revision/latest?cb=20150503222408",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 465,
+          "label": "Giant Lord"
+        }
+      ]
+    },
+    "the_lost_sinner": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/the_lost_sinner.webp",
+          "alt": "The Lost Sinner (Dark Souls II)",
+          "caption": "The Lost Sinner shackled inside Sinner's Rise",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lost_Sinner",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/SotFS_LostSinner.jpg/revision/latest?cb=20150430060113",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 502
+        }
+      ]
+    },
+    "the_rotten": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/the_rotten.webp",
+          "alt": "The Rotten (Dark Souls II)",
+          "caption": "The Rotten in the depths of the Black Gulch",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Rotten",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/The_Rotten_-_01.jpg/revision/latest?cb=20170427050414",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 684
+        }
+      ]
+    },
+    "dukes_dear_freja": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/dukes_dear_freja.webp",
+          "alt": "The Duke's Dear Freja (Dark Souls II)",
+          "caption": "The Duke's Dear Freja in Brightstone Cove Tseldora",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Duke's_Dear_Freja",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/63/SotFS_Freja.jpg/revision/latest?cb=20150505213259",
+          "kind": "screenshot",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 500
+        }
+      ]
+    },
+    "old_iron_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/old_iron_king.webp",
+          "alt": "Old Iron King (Dark Souls II)",
+          "caption": "The Old Iron King emerging from the molten caldera of Iron Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Iron_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/SotFS_Old_Iron_King.jpg/revision/latest?cb=20150501112053",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 407
+        }
+      ]
+    },
+    "lord_tseldora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/lord_tseldora.webp",
+          "alt": "Lord Tseldora (Dark Souls II)",
+          "caption": "The hollowed Duke Tseldora in his private study past Brightstone Cove",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Duke_Tseldora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Tseldora.jpg/revision/latest?cb=20140825045201",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 640,
+          "height": 360
+        }
+      ]
+    },
+    "darklurker": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/darklurker.webp",
+          "alt": "Darklurker in the Dark Chasm of Old (Dark Souls II)",
+          "caption": "Darklurker hovering within the Dark Chasm of Old",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darklurker",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/UMk1Zdd.jpg/revision/latest?cb=20160803160658",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "pantheon_of_the_name_engraved_ring": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/pantheon_of_the_name_engraved_ring.webp",
+          "alt": "Name-engraved Ring representing the ten gods of Drangleic (Dark Souls II)",
+          "caption": "Represented by the Name-engraved Ring",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wikidot",
+          "source_url": "http://darksouls2.wikidot.com/name-engraved-ring",
+          "original_url": "http://darksouls2.wikidot.com/local--files/_rings/name-engraved-ring.png",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 160,
+          "height": 120
+        }
+      ]
+    },
+    "prince_of_alken_and_princess_of_venn": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/prince_of_alken_and_princess_of_venn_sol.webp",
+          "alt": "Belfry Sol, shrine of the Prince of Alken (Dark Souls II)",
+          "caption": "Represented by Belfry Sol, shrine of the Prince of Alken",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Belfry_Sol",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Belfry_Sol.jpg/revision/latest?cb=20160109002353",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Prince of Alken (Belfry Sol)"
+        },
+        {
+          "file": "assets/img/characters/ds2/prince_of_alken_and_princess_of_venn_luna.webp",
+          "alt": "Belfry Luna, shrine of the Princess of Venn (Dark Souls II)",
+          "caption": "Represented by Belfry Luna, shrine of the Princess of Venn",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Belfry_Luna",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/2014-09-23_00006.jpg/revision/latest?cb=20140924002859",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Princess of Venn (Belfry Luna)"
+        }
+      ]
+    },
+    "pharros_the_vagabond": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/pharros_the_vagabond.webp",
+          "alt": "Pharros' Contraption stone face mechanism (Dark Souls II)",
+          "caption": "Represented by Pharros' Contraption",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pharros'_Contraption",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Pharos_Contraption.png/revision/latest?cb=20180912024352",
+          "kind": "emblem",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "gilleah_father_of_hexing_and_olenford": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/gilleah_father_of_hexing_and_olenford.webp",
+          "alt": "Olenford's Staff relic icon (Dark Souls II)",
+          "caption": "Represented by Olenford's Staff",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Olenford's_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Olenford%27s_Staff.png/revision/latest?cb=20200805122745",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 128,
+          "height": 256,
+          "label": "Master Olenford"
+        }
+      ]
+    },
+    "shieldless_lothian_of_forossa": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/shieldless_lothian_of_forossa.webp",
+          "alt": "Dragonslayer's Axe, relic of Shieldless Lothian",
+          "caption": "Represented by Lothian's Dragonslayer's Crescent Axe",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer's_Crescent_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Dragonslayer%27s_Axe.png/revision/latest?cb=20160612035458",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "durgo_and_aurous_hero_kings_of_jugo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/durgo_and_aurous_aurous.webp",
+          "alt": "Armor of Aurous representing King Aurous of Jugo (Dark Souls II)",
+          "caption": "Represented by the Armor of Aurous",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aurous'_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c4/Aurous%27_Set.jpg/revision/latest?cb=20140708125428",
+          "kind": "emblem",
+          "position": "50% 20%",
+          "width": 292,
+          "height": 562,
+          "label": "King Aurous"
+        },
+        {
+          "file": "assets/img/characters/ds2/durgo_and_aurous_durgo.webp",
+          "alt": "Durgo's Hat representing Blue-eyed Durgo (Dark Souls II)",
+          "caption": "Represented by Durgo's Hat",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Durgo's_Hat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Durgo%27s_Hat.png/revision/latest?cb=20200806124734",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 128,
+          "height": 256,
+          "label": "Royal Archer Durgo"
+        }
+      ]
+    }
+  }
+}

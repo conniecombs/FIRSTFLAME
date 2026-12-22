@@ -1,0 +1,441 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls I Places Media Catalog",
+    "policy": "Authentic in-game screenshots and official promotional vistas only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds1_northern_undead_asylum": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_northern_undead_asylum_1.webp",
+          "alt": "Northern Undead Asylum cliffside promontory overlooking snow-covered mountain peaks in Dark Souls",
+          "caption": "Cliffside promontory of the Northern Undead Asylum overlooking the frozen mountain peaks before the Giant Crow's flight to Lordran.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Northern_Undead_Asylum",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/59/DS1_promotional_screenshot_%28Northern_Undead_Asylum_balcony%29.jpg/revision/latest?cb=20231211125653",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Asylum Precipice",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_northern_undead_asylum_2.webp",
+          "alt": "Torchlit stone corridor and iron-barred prison cells inside the Northern Undead Asylum in Dark Souls",
+          "caption": "The torchlit cellblock corridor of the Northern Undead Asylum, where branded Undead are corralled to await the end of the world.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Northern_Undead_Asylum",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/DS1_promotional_screenshot_%28Northern_Undead_Asylum_cells%29.jpg/revision/latest?cb=20231211125230",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Dungeon Cellblock",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "ds1_firelink_shrine_and_undead_burg": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_firelink_shrine.webp",
+          "alt": "Elevated view of Firelink Shrine's ruined stone terrace, ancient gnarled tree, and glowing central bonfire in Dark Souls",
+          "caption": "Firelink Shrine's ruined cliffside amphitheater, where a lone bonfire burns beneath an ancient tree overlooking Lordran's walls.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Firelink_Shrine",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Firelink_shrine02.jpg/revision/latest?cb=20130219072930",
+          "kind": "screenshot",
+          "width": 1125,
+          "height": 760,
+          "label": "Firelink Shrine",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_undead_burg.webp",
+          "alt": "Undead Burg rooftops and towering stone aqueduct silhouetted against an overcast sky in Dark Souls",
+          "caption": "The tiered tenements and soaring stone aqueduct of Undead Burg rising below the outer curtain walls of Anor Londo.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Burg",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/26/DS1_promotional_screenshot_%28Undead_Burg_1%29.jpg/revision/latest?cb=20231206210938",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Undead Burg",
+          "position": "50% 38%"
+        }
+      ]
+    },
+    "ds1_undead_parish_and_darkroot": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_undead_parish.webp",
+          "alt": "Nave of the Undead Parish church with the golden statue of the mother and child behind a Berenike Knight in Dark Souls",
+          "caption": "The vaulted nave of Undead Parish church beneath the upper Bell of Awakening, dominated by the weathered altar statue.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Parish",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/DS1_Promotional_screenshot_%28Berenike_Knight%29.jpg/revision/latest?cb=20231210130142",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Undead Parish",
+          "position": "50% 38%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_darkroot_garden.webp",
+          "alt": "Mist-shrouded ancient trees and glowing blue flora in moonlit Darkroot Garden in Dark Souls",
+          "caption": "The moonlit, mist-shrouded woodland of Darkroot Garden, grown across the sunken remnants of ancient Oolacile.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkroot_Garden",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0f/DS1_promotional_screenshot_%28Darkroot_Garden%29.jpg/revision/latest?cb=20231211174457",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Darkroot Garden",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds1_lower_burg_depths_and_blighttown": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_blighttown.webp",
+          "alt": "Torchlit wooden scaffolding of Upper Blighttown clinging to colossal stone aqueduct piers above the poison swamp in Dark Souls",
+          "caption": "Upper Blighttown's precarious timber catwalks and flickering torches descending along the colossal masonry piers of Lordran's drainage chasm.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blighttown",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d4/Blight_Town.jpg/revision/latest?cb=20160608111529",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Blighttown",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_the_depths.webp",
+          "alt": "Flooded vaulted stone colonnade and sewage channels of The Depths beneath Lower Undead Burg in Dark Souls",
+          "caption": "The flooded arched stonework and shadowed drainage halls of The Depths beneath Lower Undead Burg.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Depths",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3b/The_Depth.jpg/revision/latest?cb=20160517145128",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Depths",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds1_quelaags_domain_demon_ruins_and_lost_izalith": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_lost_izalith.webp",
+          "alt": "Carved stone domes and giant gnarled Chaos roots spanning the sunken city of Lost Izalith in Dark Souls",
+          "caption": "The sunken, root-choked stepped domes of Lost Izalith, ancient metropolis of the Witch of Izalith and her Daughters of Chaos.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lost_Izalith",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/LostIzalith.jpg/revision/latest?cb=20160608105514",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Lost Izalith",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_demon_ruins.webp",
+          "alt": "Ornate stone colonnades and glowing lava falls cascading through the cavern of the Demon Ruins in Dark Souls",
+          "caption": "Ornate subterranean colonnades of the Demon Ruins overlooking rivers of molten rock beneath Quelaag's Domain.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon_Ruins",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Demon_Ruin.jpg/revision/latest?cb=20160608105531",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Demon Ruins",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_sens_fortress": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_sens_fortress_1.webp",
+          "alt": "Narrow stone catwalk crossed by giant swinging pendulum blades deep inside Sen's Fortress in Dark Souls",
+          "caption": "Narrow stone catwalks and swinging blade pendulums inside Sen's Fortress, the ancient proving ground guarding the ascent to Anor Londo.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sen%27s_Fortress",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/DS1_Promotional_screenshot_%28Sen%27s_Fortress_1%29.jpg/revision/latest?cb=20231210125249",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Pendulum Catwalks",
+          "position": "50% 50%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_sens_fortress_2.webp",
+          "alt": "Sunlit upper stone bridge and towering battlements atop Sen's Fortress in Dark Souls",
+          "caption": "The weathered upper ramparts and sky-high walkways atop Sen's Fortress leading toward the Iron Golem's causeway.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sen%27s_Fortress",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/DS1_promotional_screenshot_%28Sen%27s_Fortress_bridge%29.jpg/revision/latest?cb=20231211180940",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Sunlit Battlements",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_anor_londo": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_anor_londo_sunlit.webp",
+          "alt": "Golden spires, flying buttresses, and cathedral domes of Anor Londo bathed in eternal sunset in Dark Souls",
+          "caption": "Anor Londo, the radiant City of the Gods, illuminated by Gwyndolin's illusion of perpetual golden twilight.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anor_Londo",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Anor-Londo1.jpg/revision/latest?cb=20120608040006",
+          "kind": "screenshot",
+          "width": 1200,
+          "height": 749,
+          "label": "City of the Gods",
+          "position": "50% 40%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_anor_londo_dark.webp",
+          "alt": "Anor Londo's cathedral spires and silent bridge plunged into cold moonlit twilight after dispelling the illusion in Dark Souls",
+          "caption": "Anor Londo unveiled in its true abandoned twilight after shattering the sunlit illusion of Princess Gwynevere.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anor_Londo",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Dark.jpg/revision/latest?cb=20140414094853",
+          "kind": "screenshot",
+          "width": 900,
+          "height": 506,
+          "label": "Dark Anor Londo",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_painted_world_of_ariamis": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_painted_world_of_ariamis.webp",
+          "alt": "Snow-covered rope suspension bridge leading toward the frozen fortress spires of the Painted World of Ariamis in Dark Souls",
+          "caption": "The frost-rimed suspension bridge spanning the chasm toward the secluded keep of the Painted World of Ariamis.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Painted_World_of_Ariamis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Painted_World_of_Ariamis_01.jpg/revision/latest?cb=20130720053403",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_dukes_archives_and_crystal_cave": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_dukes_archives.webp",
+          "alt": "Towering bookshelves and rotating stone staircases soaring across the grand hall of The Duke's Archives in Dark Souls",
+          "caption": "The soaring rotating staircases and crystal-lit bookshelves of Seath the Scaleless's grand library.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Duke%27s_Archives",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8b/DS1_Promotional_screenshot_%28The_Duke%27s_Archives%29.jpg/revision/latest?cb=20231211115630",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Duke's Archives",
+          "position": "50% 35%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_crystal_cave.webp",
+          "alt": "Jagged translucent blue crystal formations and a Moonlight Butterfly soaring inside the Crystal Cave in Dark Souls",
+          "caption": "Jagged translucent formations and invisible crystalline walkways inside the cavern housing Seath's Primordial Crystal.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Cave",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Crystal_Cave.jpg/revision/latest?cb=20160518111412",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Crystal Cave",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds1_catacombs_and_tomb_of_the_giants": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_the_catacombs.webp",
+          "alt": "Torchlit subterranean crypt arches and reanimated skeletons inside The Catacombs beneath Firelink Shrine in Dark Souls",
+          "caption": "The torchlit brick vaults and skeleton-haunted passages of The Catacombs descending beneath Firelink Shrine's graveyard.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Catacombs",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/92/DS1_promotional_screenshot_%28Catacombs%29.jpg/revision/latest?cb=20231211120450",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Catacombs",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_tomb_of_the_giants.webp",
+          "alt": "Pitch-black cliffside tunnel in the Tomb of the Giants opening onto the distant misty Archtrees of Ash Lake in Dark Souls",
+          "caption": "A cliffside passage in the pitch-black Tomb of the Giants revealing the misty subterranean expanse of Ash Lake in the distance.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tomb_of_the_Giants",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Tomb_of_the_Giants.jpg/revision/latest?cb=20130815165747",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 760,
+          "label": "Tomb of the Giants",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds1_new_londo_ruins_and_the_abyss": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_new_londo_ruins.webp",
+          "alt": "Flooded subterranean stonework and spectral blue mist enveloping the drowned city of New Londo Ruins in Dark Souls",
+          "caption": "The submerged ramparts and pale subterranean gloom of New Londo Ruins, flooded to seal away the Four Kings and their Darkwraiths.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/New_Londo_Ruins",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/DS1_promotional_screenshot_%28New_Londo_Ruins%29.jpg/revision/latest?cb=20231211120803",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "New Londo Ruins",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_the_abyss.webp",
+          "alt": "Primordial Serpent Darkstalker Kaathe emerging from the featureless black void of The Abyss beside a blazing bonfire in Dark Souls",
+          "caption": "The featureless black void of The Abyss beneath New Londo, illuminated only by the bonfire and Darkstalker Kaathe.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Abyss",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/KaatheAbyss.jpg/revision/latest?cb=20160404022409",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Abyss",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_great_hollow_and_ash_lake": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_ash_lake.webp",
+          "alt": "White-sand shore, still dark waters, and endless primordial Archtrees rising into misty twilight at Ash Lake in Dark Souls",
+          "caption": "The white-sand causeway and towering primordial Archtrees of Ash Lake, the timeless seabed supporting the world of Lordran.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ash_Lake",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Ash_Lake.jpg/revision/latest?cb=20160522192735",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Ash Lake",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_the_great_hollow.webp",
+          "alt": "Colossal twisting roots descending through misty shafts of light inside the hollowed Archtree of The Great Hollow in Dark Souls",
+          "caption": "Intertwined colossal boughs descending through the hollowed trunk of an ancient Archtree from Blighttown's swamp to Ash Lake.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Great_Hollow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fb/DS1_Promotional_screenshot_%28Great_Hollow%29.jpg/revision/latest?cb=20231204191752",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Great Hollow",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds1_kiln_of_the_first_flame": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_kiln_of_the_first_flame_1.webp",
+          "alt": "Melted stone colonnades, grey dunes of ash, and a dying golden sun above the Kiln of the First Flame in Dark Souls",
+          "caption": "The scorched, melted stone colonnades and endless ash dunes of the Kiln of the First Flame where Lord Gwyn awaits.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kiln_of_the_First_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Kiln_of_the_First_Flame_DS1.jpg/revision/latest?cb=20160627163130",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Melted Colonnades",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_kiln_of_the_first_flame_2.webp",
+          "alt": "Ash-filled circular rotunda housing the solitary coiled sword of the First Flame in Dark Souls",
+          "caption": "The circular cinder rotunda at the heart of the Kiln, where the fading First Flame smolders within a ring of melted stone.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kiln_of_the_First_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Kiln01.jpg/revision/latest?cb=20130204105105",
+          "kind": "screenshot",
+          "width": 1075,
+          "height": 633,
+          "label": "Cinder Rotunda",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds1_oolacile_and_chasm_of_the_abyss": {
+      "images": [
+        {
+          "file": "assets/img/places/ds1/ds1_oolacile_township.webp",
+          "alt": "Shattered stone colosseum and ivy-draped stairways of Oolacile Township silhouetted against a pale moonlit sky in Dark Souls",
+          "caption": "The crumbling colosseum and Abyss-stricken streets of ancient Oolacile Township under a sickly moonlit sky.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Oolacile_Township",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/DS1_PtDE_screenshot_%28Oolacile_Township_1%29.jpg/revision/latest?cb=20231113202215",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Oolacile Township",
+          "position": "50% 38%"
+        },
+        {
+          "file": "assets/img/places/ds1/ds1_chasm_of_the_abyss.webp",
+          "alt": "Glowing Humanity Phantoms drifting along a dark cavern ledge deep inside the Chasm of the Abyss in Dark Souls",
+          "caption": "Drifting Humanity Phantoms haunting the pitch-black precipices of the Chasm of the Abyss beneath fallen Oolacile.",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chasm_of_the_Abyss",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/DS1_PtDE_screenshot_%28Humanity_Phantoms%29.jpg/revision/latest?cb=20231113202218",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Chasm of the Abyss",
+          "position": "50% 45%"
+        }
+      ]
+    }
+  }
+}

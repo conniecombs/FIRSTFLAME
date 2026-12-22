@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — DS1 Sorcerers, Clerics & Pyromancers",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "big_hat_logan": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/big_hat_logan.webp",
+          "alt": "Big Hat Logan wearing his signature broad-brimmed sorcerer's hat at Firelink Shrine",
+          "caption": "Big Hat Logan — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Big_Hat_Logan",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Big_Hat_Logan_in_Firelink_Shrine%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250423213818",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "griggs_of_vinheim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/griggs_of_vinheim.webp",
+          "alt": "Griggs of Vinheim in Dragon School robes in Lower Undead Burg",
+          "caption": "Griggs of Vinheim — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Griggs_of_Vinheim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Griggs_of_Vinheim_in_Undead_Burg_%28half_body%29.webp/revision/latest?cb=20240414165840",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "laurentius_of_the_great_swamp": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/laurentius_of_the_great_swamp.webp",
+          "alt": "Laurentius of the Great Swamp in tattered pyromancer vestments at Firelink Shrine",
+          "caption": "Laurentius of the Great Swamp — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Laurentius_of_the_Great_Swamp",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Laurentius_of_the_Great_Swamp_in_Firelink_Shrine_%28standing%2C_half_body%29.webp/revision/latest?cb=20240421090131",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "quelana_of_izalith": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/quelana_of_izalith.webp",
+          "alt": "Quelana of Izalith in Gold-Hemmed Black robes seated beside a pillar in Blighttown",
+          "caption": "Quelana of Izalith — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Quelana_of_Izalith",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/DS1R_Quelana_of_Izalith_%28half_body%29.webp/revision/latest?cb=20231112194616",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "eingyi": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/eingyi.webp",
+          "alt": "Eingyi the Egg-Burdened bowing before the Fair Lady in Quelaag's Domain",
+          "caption": "Eingyi — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eingyi",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/DS1_R_Eingyi_%28full%29.webp/revision/latest?cb=20231110231059",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "dusk_of_oolacile": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/dusk_of_oolacile.webp",
+          "alt": "Princess Dusk of Oolacile wearing the Crown of Dusk in Darkroot Basin",
+          "caption": "Dusk of Oolacile — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dusk_of_Oolacile",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/DS1R_Dusk_of_Oolacile_in_Darkroot_Basin_%28half_body%29.webp/revision/latest?cb=20231113213450",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "elizabeth_of_oolacile": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/elizabeth_of_oolacile.webp",
+          "alt": "Elizabeth the ancient mushroom guardian tending the Oolacile Sanctuary",
+          "caption": "Elizabeth of Oolacile — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elizabeth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8a/Elizabeth%2C_full-body_portrait_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250504180943",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "oswald_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/oswald_of_carim.webp",
+          "alt": "Oswald of Carim, Pardoner of Velka, standing in black clerical robes inside the Bell Tower",
+          "caption": "Oswald of Carim — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Oswald_of_Carim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/79/Oswald_of_Carim%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250421171002",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "anastacia_of_astora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/anastacia_of_astora.webp",
+          "alt": "Anastacia of Astora, mute Fire Keeper behind the cell bars beneath Firelink Shrine",
+          "caption": "Anastacia of Astora — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anastacia_of_Astora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Anastacia_of_Astora_%28half_body%29.webp/revision/latest?cb=20240602193445",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "petrus_of_thorolund": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/petrus_of_thorolund.webp",
+          "alt": "Petrus of Thorolund, Way of White cleric standing at Firelink Shrine",
+          "caption": "Petrus of Thorolund — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Petrus_of_Thorolund",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/DS1R_Petrus_of_Thorolund_%28half_body%29.webp/revision/latest?cb=20231130210057",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "reah_of_thorolund": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/reah_of_thorolund.webp",
+          "alt": "Reah of Thorolund praying in Maiden robes before the Undead Parish altar",
+          "caption": "Reah of Thorolund — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rhea_of_Thorolund",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/Reah_of_Thorolund_in_Undead_Parish%2C_half_body_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250423213639",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "vince_and_nico_of_thorolund": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/vince_of_thorolund.webp",
+          "alt": "Vince of Thorolund in Cleric armor standing guard at Firelink Shrine",
+          "caption": "Vince of Thorolund — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vince_of_Thorolund",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/30/DS1R_Vince_of_Thorolund_in_Firelink_Shrine_%28half_body%29.webp/revision/latest?cb=20231212221249",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Vince"
+        },
+        {
+          "file": "assets/img/characters/ds1/nico_of_thorolund.webp",
+          "alt": "Nico of Thorolund in heavy Cleric plate accompanying Maiden Reah at Firelink Shrine",
+          "caption": "Nico of Thorolund — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Nico_of_Thorolund",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/DS1R_Nico_of_Thorolund_in_Firelink_Shrine_%28half_body%29.webp/revision/latest?cb=20231212221059",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820,
+          "label": "Nico"
+        }
+      ]
+    },
+    "ingward_of_new_londo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/ingward_of_new_londo.webp",
+          "alt": "Ingward, Crimson-Robed Sealer holding watch atop the flooded ruins of New Londo",
+          "caption": "Ingward, Guardian of the Seal — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ingward",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/DS1R_Ingward_%28half_body%29.webp/revision/latest?cb=20231124215825",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "witch_beatrice": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/witch_beatrice.webp",
+          "alt": "Witch Beatrice in pointed witch's hat and dark cloak wielding her catalyst",
+          "caption": "Witch Beatrice — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witch_Beatrice",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Witch_Beatrice%2C_half-body_portrait_%28Dark_Souls_Remastered%29.webp/revision/latest?cb=20250504113327",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "xanthous_king_jeremiah": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/xanthous_king_jeremiah.webp",
+          "alt": "Xanthous King Jeremiah wearing the towering bulbous Xanthous Crown in Ariamis",
+          "caption": "Xanthous King Jeremiah — Dark Souls Remastered",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Xanthous_King,_Jeremiah",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/DS1R_Xanthous_King%2C_Jeremiah_%28half_body%29.webp/revision/latest?cb=20231112144544",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 656,
+          "height": 820
+        }
+      ]
+    },
+    "rickert_of_vinheim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/rickert_of_vinheim.webp",
+          "alt": "Rickert of Vinheim, imprisoned magic-blacksmith behind cell bars in New Londo Ruins",
+          "caption": "Rickert of Vinheim — New Londo Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wikidot",
+          "source_url": "http://darksouls.wikidot.com/rickert-of-vinheim",
+          "original_url": "http://darksouls.wikidot.com/local--files/npcs/rickert-of-vinheim-large.jpg",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 600,
+          "height": 338
+        }
+      ]
+    },
+    "channelers_of_seath": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/channelers_of_seath.webp",
+          "alt": "Six-Eyed Channeler of Seath in cobalt robes bearing the Channeler's Trident",
+          "caption": "Six-Eyed Channeler — Duke's Archives / Undead Parish",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Channeler",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Channeler_01.jpg/revision/latest?cb=20130202031746",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 593,
+          "height": 820
+        }
+      ]
+    },
+    "izalith_lost_daughter_kirk_guardian": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/izalith_guardian_daughter.webp",
+          "alt": "The unnamed Chaos Witch guarding the approach to the Bed of Chaos in Lost Izalith",
+          "caption": "Guardian Daughter of Chaos — Lost Izalith",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grana,_Daughter_of_Izalith",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5a/Daughter.jpg/revision/latest?cb=20130514195655",
+          "kind": "screenshot",
+          "position": "50% 18%",
+          "width": 300,
+          "height": 446
+        }
+      ]
+    },
+    "beatrice_and_four_kings_expedition": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/oolacile_bloathead.webp",
+          "alt": "Abyss-mutated Bloathead citizen stalking the ruins of Oolacile Township",
+          "caption": "Oolacile Bloathead — Oolacile Township",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bloathead",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Bloathead.jpg/revision/latest?cb=20130131011239",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 501,
+          "height": 758,
+          "label": "Bloathead"
+        },
+        {
+          "file": "assets/img/characters/ds1/oolacile_bloathead_sorcerer.webp",
+          "alt": "Bloathead Sorcerer channeling Dark Magic in Oolacile Township",
+          "caption": "Bloathead Sorcerer — Oolacile Township",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bloathead_Sorcerer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/7987892373_4ffd401d60_o.jpg/revision/latest?cb=20130109122508",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 300,
+          "height": 446,
+          "label": "Bloathead Sorcerer"
+        }
+      ]
+    },
+    "new_londo_other_two_sealers_yulva_remedy": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/yulva_crimson_set.webp",
+          "alt": "The Crimson Set and Mask of the Sealer left behind by Sealer Yulva in Blighttown",
+          "caption": "Represented by the Crimson Set of the Departed Sealers",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crimson_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2d/Crimson_Set%2C_female_%28Dark_Souls%29.png/revision/latest?cb=20130501080303",
+          "kind": "emblem",
+          "position": "50% 18%",
+          "width": 398,
+          "height": 697
+        }
+      ]
+    }
+  }
+}

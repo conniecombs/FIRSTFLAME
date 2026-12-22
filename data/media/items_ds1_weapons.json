@@ -1,0 +1,1912 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls I Weapons Icons",
+    "policy": "Authentic Dark Souls I in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds1_weapon_100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_100000.webp",
+          "alt": "In-game item icon for Dagger (Dark Souls)",
+          "caption": "Dagger — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dagger",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/dagger.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_101000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_101000.webp",
+          "alt": "In-game item icon for Parrying Dagger (Dark Souls)",
+          "caption": "Parrying Dagger — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/parrying-dagger",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/parrying-dagger.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_102000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_102000.webp",
+          "alt": "In-game item icon for Ghost Blade (Dark Souls)",
+          "caption": "Ghost Blade — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/ghost-blade",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/ghost-blade.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_103000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_103000.webp",
+          "alt": "In-game item icon for Bandit's Knife (Dark Souls)",
+          "caption": "Bandit's Knife — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/bandit-s-knife",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/bandit-s-knife.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_104000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_104000.webp",
+          "alt": "In-game item icon for Priscilla's Dagger (Dark Souls)",
+          "caption": "Priscilla's Dagger — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/priscilla-s-dagger",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/priscilla-s-dagger.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_200000.webp",
+          "alt": "In-game item icon for Shortsword (Dark Souls)",
+          "caption": "Shortsword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/shortsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/shortsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_201000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_201000.webp",
+          "alt": "In-game item icon for Longsword (Dark Souls)",
+          "caption": "Longsword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/longsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/longsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_202000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_202000.webp",
+          "alt": "In-game item icon for Broadsword (Dark Souls)",
+          "caption": "Broadsword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/broad-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/broad-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_203000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_203000.webp",
+          "alt": "In-game item icon for Broken Straight Sword (Dark Souls)",
+          "caption": "Broken Straight Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/broken-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/broken-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_204000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_204000.webp",
+          "alt": "In-game item icon for Balder Side Sword (Dark Souls)",
+          "caption": "Balder Side Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/balder-side-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/balder-side-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_205000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_205000.webp",
+          "alt": "In-game item icon for Crystal Straight Sword (Dark Souls)",
+          "caption": "Crystal Straight Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crystal-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/crystal-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_206000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_206000.webp",
+          "alt": "In-game item icon for Sunlight Straight Sword (Dark Souls)",
+          "caption": "Sunlight Straight Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sunlight-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/sunlight-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_207000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_207000.webp",
+          "alt": "In-game item icon for Barbed Straight Sword (Dark Souls)",
+          "caption": "Barbed Straight Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/barbed-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/barbed-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_208000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_208000.webp",
+          "alt": "In-game item icon for Silv. Knight Str. Sword (Dark Souls)",
+          "caption": "Silv. Knight Str. Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/silver-knight-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/silver-knight-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_209000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_209000.webp",
+          "alt": "In-game item icon for Astora's Straight Sword (Dark Souls)",
+          "caption": "Astora's Straight Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/astora-s-straight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/astora-s-straight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_210000.webp",
+          "alt": "In-game item icon for Darksword (Dark Souls)",
+          "caption": "Darksword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dark-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/dark-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_211000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_211000.webp",
+          "alt": "In-game item icon for Drake Sword (Dark Souls)",
+          "caption": "Drake Sword — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/drake-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/drake-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_212000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_212000.webp",
+          "alt": "In-game item icon for Straight Sword Hilt (Dark Souls)",
+          "caption": "Straight Sword Hilt — Straight Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/straight-sword-hilt",
+          "original_url": "http://darksouls.wikidot.com/local--files/straightswords/straight-sword-hilt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_300000.webp",
+          "alt": "In-game item icon for Bastard Sword (Dark Souls)",
+          "caption": "Bastard Sword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/bastard-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/bastard-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_301000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_301000.webp",
+          "alt": "In-game item icon for Claymore (Dark Souls)",
+          "caption": "Claymore — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/claymore",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/claymore.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_302000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_302000.webp",
+          "alt": "In-game item icon for Man-serpent Greatsword (Dark Souls)",
+          "caption": "Man-serpent Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/man-serpent-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/man-serpent-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_303000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_303000.webp",
+          "alt": "In-game item icon for Flamberge (Dark Souls)",
+          "caption": "Flamberge — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/flamberge",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/flamberge.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_304000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_304000.webp",
+          "alt": "In-game item icon for Crystal Greatsword (Dark Souls)",
+          "caption": "Crystal Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crystal-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/crystal-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_306000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_306000.webp",
+          "alt": "In-game item icon for Stone Greatsword (Dark Souls)",
+          "caption": "Stone Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/stone-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/stone-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_307000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_307000.webp",
+          "alt": "In-game item icon for Greatsword of Artorias (True / Divine Variant) (Dark Souls)",
+          "caption": "Greatsword of Artorias (True / Divine Variant) — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/greatsword-of-artorias",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/greatsword-of-artorias.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_308000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_308000.webp",
+          "alt": "In-game item icon for Great Lord Greatsword (Dark Souls)",
+          "caption": "Great Lord Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/great-lord-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/great-lord-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_309000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_309000.webp",
+          "alt": "In-game item icon for Moonlight Greatsword (Dark Souls)",
+          "caption": "Moonlight Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/moonlight-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/moonlight-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_310000.webp",
+          "alt": "In-game item icon for Black Knight Sword (Dark Souls)",
+          "caption": "Black Knight Sword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-knight-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/black-knight-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_311000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_311000.webp",
+          "alt": "In-game item icon for Greatsword of Artorias (Cursed Variant) (Dark Souls)",
+          "caption": "Greatsword of Artorias (Cursed Variant) — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/greatsword-of-artorias-cursed",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/greatsword-of-artorias-cursed.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_350000.webp",
+          "alt": "In-game item icon for Zweihander (Dark Souls)",
+          "caption": "Zweihander — Ultra Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/zweihander",
+          "original_url": "http://darksouls.wikidot.com/local--files/ultra-greatswords/zweihander.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_351000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_351000.webp",
+          "alt": "In-game item icon for Greatsword (Dark Souls)",
+          "caption": "Greatsword — Ultra Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/ultra-greatswords/greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_352000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_352000.webp",
+          "alt": "In-game item icon for Demon Great Machete (Dark Souls)",
+          "caption": "Demon Great Machete — Ultra Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-great-machete",
+          "original_url": "http://darksouls.wikidot.com/local--files/ultra-greatswords/demon-great-machete.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_354000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_354000.webp",
+          "alt": "In-game item icon for Dragon Greatsword (Dark Souls)",
+          "caption": "Dragon Greatsword — Ultra Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/ultra-greatswords/dragon-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_355000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_355000.webp",
+          "alt": "In-game item icon for Black Knight Greatsword (Dark Souls)",
+          "caption": "Black Knight Greatsword — Ultra Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-knight-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/ultra-greatswords/black-knight-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_400000.webp",
+          "alt": "In-game item icon for Scimitar (Dark Souls)",
+          "caption": "Scimitar — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/scimitar",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/scimitar.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_401000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_401000.webp",
+          "alt": "In-game item icon for Falchion (Dark Souls)",
+          "caption": "Falchion — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/falchion",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/falchion.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_402000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_402000.webp",
+          "alt": "In-game item icon for Shotel (Dark Souls)",
+          "caption": "Shotel — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/shotel",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/shotel.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_403000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_403000.webp",
+          "alt": "In-game item icon for Jagged Ghost Blade (Dark Souls)",
+          "caption": "Jagged Ghost Blade — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/jagged-ghost-blade",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/jagged-ghost-blade.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_405000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_405000.webp",
+          "alt": "In-game item icon for Painting Guardian Sword (Dark Souls)",
+          "caption": "Painting Guardian Sword — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/painting-guardian-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/painting-guardian-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_406000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_406000.webp",
+          "alt": "In-game item icon for Quelaag's Furysword (Dark Souls)",
+          "caption": "Quelaag's Furysword — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/quelaag-s-fury-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/quelaag-s-furysword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_450000.webp",
+          "alt": "In-game item icon for Server (Dark Souls)",
+          "caption": "Server — Curved Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/server",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-greatswords/server.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_451000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_451000.webp",
+          "alt": "In-game item icon for Murakumo (Dark Souls)",
+          "caption": "Murakumo — Curved Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/murakumo",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-greatswords/murakumo.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_453000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_453000.webp",
+          "alt": "In-game item icon for Gravelord Sword (Dark Souls)",
+          "caption": "Gravelord Sword — Curved Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gravelord-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-greatswords/gravelord-sword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_500000.webp",
+          "alt": "In-game item icon for Uchigatana (Dark Souls)",
+          "caption": "Uchigatana — Katanas (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/uchigatana",
+          "original_url": "http://darksouls.wikidot.com/local--files/katanas/uchigatana.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_501000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_501000.webp",
+          "alt": "In-game item icon for Washing Pole (Dark Souls)",
+          "caption": "Washing Pole — Katanas (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/washing-pole",
+          "original_url": "http://darksouls.wikidot.com/local--files/katanas/washing-pole.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_502000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_502000.webp",
+          "alt": "In-game item icon for Iaito (Dark Souls)",
+          "caption": "Iaito — Katanas (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/iaito-sword",
+          "original_url": "http://darksouls.wikidot.com/local--files/katanas/iaito.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_503000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_503000.webp",
+          "alt": "In-game item icon for Chaos Blade (Dark Souls)",
+          "caption": "Chaos Blade — Katanas (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/chaos-blade",
+          "original_url": "http://darksouls.wikidot.com/local--files/katanas/chaos-blade.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_600000.webp",
+          "alt": "In-game item icon for Mail Breaker (Dark Souls)",
+          "caption": "Mail Breaker — Thrusting Sword (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/mail-breaker",
+          "original_url": "http://darksouls.wikidot.com/local--files/thrusting-swords/mail-breaker.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_601000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_601000.webp",
+          "alt": "In-game item icon for Rapier (Dark Souls)",
+          "caption": "Rapier — Thrusting Sword (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/rapier",
+          "original_url": "http://darksouls.wikidot.com/local--files/thrusting-swords/rapier.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_602000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_602000.webp",
+          "alt": "In-game item icon for Estoc (Dark Souls)",
+          "caption": "Estoc — Thrusting Sword (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/estoc",
+          "original_url": "http://darksouls.wikidot.com/local--files/thrusting-swords/estoc.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_603000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_603000.webp",
+          "alt": "In-game item icon for Velka's Rapier (Dark Souls)",
+          "caption": "Velka's Rapier — Thrusting Sword (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/velka-s-rapier",
+          "original_url": "http://darksouls.wikidot.com/local--files/thrusting-swords/velka-s-rapier.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_604000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_604000.webp",
+          "alt": "In-game item icon for Ricard's Rapier (Dark Souls)",
+          "caption": "Ricard's Rapier — Thrusting Sword (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/ricard-s-rapier",
+          "original_url": "http://darksouls.wikidot.com/local--files/thrusting-swords/ricard-s-rapier.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_700000.webp",
+          "alt": "In-game item icon for Hand Axe (Dark Souls)",
+          "caption": "Hand Axe — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/hand-axe",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/hand-axe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_701000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_701000.webp",
+          "alt": "In-game item icon for Battle Axe (Dark Souls)",
+          "caption": "Battle Axe — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/battle-axe",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/battle-axe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_702000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_702000.webp",
+          "alt": "In-game item icon for Crescent Axe (Dark Souls)",
+          "caption": "Crescent Axe — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crescent-axe",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/crescent-axe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_703000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_703000.webp",
+          "alt": "In-game item icon for Butcher Knife (Dark Souls)",
+          "caption": "Butcher Knife — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/butcher-knife",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/butcher-knife.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_704000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_704000.webp",
+          "alt": "In-game item icon for Golem Axe (Dark Souls)",
+          "caption": "Golem Axe — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/golem-axe",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/golem-axe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_705000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_705000.webp",
+          "alt": "In-game item icon for Gargoyle Tail Axe (Dark Souls)",
+          "caption": "Gargoyle Tail Axe — Axes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gargoyle-tail-axe",
+          "original_url": "http://darksouls.wikidot.com/local--files/axes/gargoyle-tail-axe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_750000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_750000.webp",
+          "alt": "In-game item icon for Greataxe (Dark Souls)",
+          "caption": "Greataxe — Greataxes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/greataxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/greataxes/greataxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_751000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_751000.webp",
+          "alt": "In-game item icon for Demon's Greataxe (Dark Souls)",
+          "caption": "Demon's Greataxe — Greataxes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-s-greataxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/greataxes/demon-s-greataxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_752000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_752000.webp",
+          "alt": "In-game item icon for Dragon King Greataxe (Dark Souls)",
+          "caption": "Dragon King Greataxe — Greataxes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-king-greataxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/greataxes/dragon-king-greataxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_753000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_753000.webp",
+          "alt": "In-game item icon for Black Knight Greataxe (Dark Souls)",
+          "caption": "Black Knight Greataxe — Greataxes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-knight-greataxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/greataxes/black-knight-greataxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_800000.webp",
+          "alt": "In-game item icon for Club (Dark Souls)",
+          "caption": "Club — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/club",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/club.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_801000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_801000.webp",
+          "alt": "In-game item icon for Mace (Dark Souls)",
+          "caption": "Mace — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/mace",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/mace.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_802000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_802000.webp",
+          "alt": "In-game item icon for Morning Star (Dark Souls)",
+          "caption": "Morning Star — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/morning-star",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/morning-star.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_803000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_803000.webp",
+          "alt": "In-game item icon for Warpick (Dark Souls)",
+          "caption": "Warpick — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/warpick",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/warpick.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_804000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_804000.webp",
+          "alt": "In-game item icon for Pickaxe (Dark Souls)",
+          "caption": "Pickaxe — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/pickaxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/pickaxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_809000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_809000.webp",
+          "alt": "In-game item icon for Reinforced Club (Dark Souls)",
+          "caption": "Reinforced Club — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/reinforced-club",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/reinforced-club.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_810000.webp",
+          "alt": "In-game item icon for Blacksmith Hammer (Dark Souls)",
+          "caption": "Blacksmith Hammer — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/blacksmith-hammer",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/blacksmith-hammer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_811000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_811000.webp",
+          "alt": "In-game item icon for Blacksmith Giant Hammer (Dark Souls)",
+          "caption": "Blacksmith Giant Hammer — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/blacksmith-giant-hammer",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/blacksmith-giant-hammer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_812000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_812000.webp",
+          "alt": "In-game item icon for Hammer of Vamos (Dark Souls)",
+          "caption": "Hammer of Vamos — Hammers & Maces (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/hammer-of-vamos",
+          "original_url": "http://darksouls.wikidot.com/local--files/hammers/hammer-of-vamos.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_850000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_850000.webp",
+          "alt": "In-game item icon for Great Club (Dark Souls)",
+          "caption": "Great Club — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/great-club",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/great-club.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_851000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_851000.webp",
+          "alt": "In-game item icon for Grant (Dark Souls)",
+          "caption": "Grant — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/grant",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/grant.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_852000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_852000.webp",
+          "alt": "In-game item icon for Demon's Great Hammer (Dark Souls)",
+          "caption": "Demon's Great Hammer — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-s-great-hammer",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/demon-s-great-hammer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_854000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_854000.webp",
+          "alt": "In-game item icon for Dragon Tooth (Dark Souls)",
+          "caption": "Dragon Tooth — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-tooth",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/dragon-tooth.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_855000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_855000.webp",
+          "alt": "In-game item icon for Large Club (Dark Souls)",
+          "caption": "Large Club — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-club",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/large-club.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_856000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_856000.webp",
+          "alt": "In-game item icon for Smough's Hammer (Dark Souls)",
+          "caption": "Smough's Hammer — Great Hammers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/smough-s-hammer",
+          "original_url": "http://darksouls.wikidot.com/local--files/great-hammers/smough-s-hammer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_901000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_901000.webp",
+          "alt": "In-game item icon for Caestus (Dark Souls)",
+          "caption": "Caestus — Fists & Claws (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/caestus",
+          "original_url": "http://darksouls.wikidot.com/local--files/fist/caestus.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_902000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_902000.webp",
+          "alt": "In-game item icon for Claw (Dark Souls)",
+          "caption": "Claw — Fists & Claws (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/claw",
+          "original_url": "http://darksouls.wikidot.com/local--files/fist/claw.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_903000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_903000.webp",
+          "alt": "In-game item icon for Dragon Bone Fist (Dark Souls)",
+          "caption": "Dragon Bone Fist — Fists & Claws (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-bone-fist",
+          "original_url": "http://darksouls.wikidot.com/local--files/fist/dragon-bone-fist.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_904000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_904000.webp",
+          "alt": "In-game item icon for Dark Hand (Dark Souls)",
+          "caption": "Dark Hand — Fists & Claws (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dark-hand",
+          "original_url": "http://darksouls.wikidot.com/local--files/fist/dark-hand.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1000000.webp",
+          "alt": "In-game item icon for Spear (Dark Souls)",
+          "caption": "Spear — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/spear",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/spear.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1001000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1001000.webp",
+          "alt": "In-game item icon for Winged Spear (Dark Souls)",
+          "caption": "Winged Spear — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/winged-spear",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/winged-spear.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1002000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1002000.webp",
+          "alt": "In-game item icon for Partizan (Dark Souls)",
+          "caption": "Partizan — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/partizan",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/partizan.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1003000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1003000.webp",
+          "alt": "In-game item icon for Demon's Spear (Dark Souls)",
+          "caption": "Demon's Spear — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-s-spear",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/demon-s-spear.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1004000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1004000.webp",
+          "alt": "In-game item icon for Channeler's Trident (Dark Souls)",
+          "caption": "Channeler's Trident — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/channeler-s-trident",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/channeler-s-trident.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1006000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1006000.webp",
+          "alt": "In-game item icon for Silver Knight Spear (Dark Souls)",
+          "caption": "Silver Knight Spear — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/silver-knight-spear",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/silver-knight-spear.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1050000.webp",
+          "alt": "In-game item icon for Pike (Dark Souls)",
+          "caption": "Pike — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/pike",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/pike.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1051000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1051000.webp",
+          "alt": "In-game item icon for Dragonslayer Spear (Dark Souls)",
+          "caption": "Dragonslayer Spear — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-slayer-spear",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/dragon-slayer-spear.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1052000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1052000.webp",
+          "alt": "In-game item icon for Moonlight Butterfly Horn (Dark Souls)",
+          "caption": "Moonlight Butterfly Horn — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/moonlight-butterfly-horn",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/moonlight-butterfly-horn.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1100000.webp",
+          "alt": "In-game item icon for Halberd (Dark Souls)",
+          "caption": "Halberd — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/halberd",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/halberd.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1101000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1101000.webp",
+          "alt": "In-game item icon for Giant's Halberd (Dark Souls)",
+          "caption": "Giant's Halberd — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/giant-s-halberd",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/giant-s-halberd.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1102000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1102000.webp",
+          "alt": "In-game item icon for Titanite Catch Pole (Dark Souls)",
+          "caption": "Titanite Catch Pole — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/titanite-catch-pole",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/titanite-catch-pole.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1103000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1103000.webp",
+          "alt": "In-game item icon for Gargoyle's Halberd (Dark Souls)",
+          "caption": "Gargoyle's Halberd — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gargoyle-halberd",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/gargoyle-s-halberd.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1105000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1105000.webp",
+          "alt": "In-game item icon for Black Knight Halberd (Dark Souls)",
+          "caption": "Black Knight Halberd — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-knight-halberd",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/black-knight-halberd.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1106000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1106000.webp",
+          "alt": "In-game item icon for Lucerne (Dark Souls)",
+          "caption": "Lucerne — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/lucerne",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/lucerne.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1107000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1107000.webp",
+          "alt": "In-game item icon for Scythe (Dark Souls)",
+          "caption": "Scythe — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/scythe",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/scythe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1150000.webp",
+          "alt": "In-game item icon for Great Scythe (Dark Souls)",
+          "caption": "Great Scythe — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/great-scythe",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/great-scythe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1151000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1151000.webp",
+          "alt": "In-game item icon for Lifehunt Scythe (Dark Souls)",
+          "caption": "Lifehunt Scythe — Halberds (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/lifehunt-scythe",
+          "original_url": "http://darksouls.wikidot.com/local--files/halberds/lifehunt-scythe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1200000.webp",
+          "alt": "In-game item icon for Short Bow (Dark Souls)",
+          "caption": "Short Bow — Bows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/short-bow",
+          "original_url": "http://darksouls.wikidot.com/local--files/bows/short-bow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1201000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1201000.webp",
+          "alt": "In-game item icon for Longbow (Dark Souls)",
+          "caption": "Longbow — Bows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/long-bow",
+          "original_url": "http://darksouls.wikidot.com/local--files/bows/long-bow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1202000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1202000.webp",
+          "alt": "In-game item icon for Black Bow of Pharis (Dark Souls)",
+          "caption": "Black Bow of Pharis — Bows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-bow-of-pharis",
+          "original_url": "http://darksouls.wikidot.com/local--files/bows/black-bow-of-pharis.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1203000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1203000.webp",
+          "alt": "In-game item icon for Dragonslayer Greatbow (Dark Souls)",
+          "caption": "Dragonslayer Greatbow — Greatbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragonslayer-greatbow",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatbows/dragonslayer-greatbow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1204000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1204000.webp",
+          "alt": "In-game item icon for Composite Bow (Dark Souls)",
+          "caption": "Composite Bow — Bows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/composite-bow",
+          "original_url": "http://darksouls.wikidot.com/local--files/bows/composite-bow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1205000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1205000.webp",
+          "alt": "In-game item icon for Darkmoon Bow (Dark Souls)",
+          "caption": "Darkmoon Bow — Bows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/darkmoon-bow",
+          "original_url": "http://darksouls.wikidot.com/local--files/bows/darkmoon-bow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1250000.webp",
+          "alt": "In-game item icon for Light Crossbow (Dark Souls)",
+          "caption": "Light Crossbow — Crossbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/light-crossbow",
+          "original_url": "http://darksouls.wikidot.com/local--files/crossbows/light-crossbow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1251000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1251000.webp",
+          "alt": "In-game item icon for Heavy Crossbow (Dark Souls)",
+          "caption": "Heavy Crossbow — Crossbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/heavy-crossbow",
+          "original_url": "http://darksouls.wikidot.com/local--files/crossbows/heavy-crossbow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1252000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1252000.webp",
+          "alt": "In-game item icon for Avelyn (Dark Souls)",
+          "caption": "Avelyn — Crossbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/avelyn",
+          "original_url": "http://darksouls.wikidot.com/local--files/crossbows/avelyn.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1253000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1253000.webp",
+          "alt": "In-game item icon for Sniper Crossbow (Dark Souls)",
+          "caption": "Sniper Crossbow — Crossbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sniper-crossbow",
+          "original_url": "http://darksouls.wikidot.com/local--files/crossbows/sniper-crossbow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1600000.webp",
+          "alt": "In-game item icon for Whip (Dark Souls)",
+          "caption": "Whip — Whips (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/whip",
+          "original_url": "http://darksouls.wikidot.com/local--files/whips/whip.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1601000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1601000.webp",
+          "alt": "In-game item icon for Notched Whip (Dark Souls)",
+          "caption": "Notched Whip — Whips (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/notched-whip",
+          "original_url": "http://darksouls.wikidot.com/local--files/whips/notched-whip.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9010000.webp",
+          "alt": "In-game item icon for Gold Tracer (Dark Souls)",
+          "caption": "Gold Tracer — Curved Swords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gold-tracer",
+          "original_url": "http://darksouls.wikidot.com/local--files/curved-swords/gold-tracer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9011000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9011000.webp",
+          "alt": "In-game item icon for Dark Silver Tracer (Dark Souls)",
+          "caption": "Dark Silver Tracer — Daggers (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dark-silver-tracer",
+          "original_url": "http://darksouls.wikidot.com/local--files/daggers/dark-silver-tracer.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9012000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9012000.webp",
+          "alt": "In-game item icon for Abyss Greatsword (Dark Souls)",
+          "caption": "Abyss Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/abyss-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/abyss-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9015000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9015000.webp",
+          "alt": "In-game item icon for Stone Greataxe (Dark Souls)",
+          "caption": "Stone Greataxe — Greataxes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/stone-greataxe",
+          "original_url": "http://darksouls.wikidot.com/local--files/greataxes/stone-greataxe.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9016000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9016000.webp",
+          "alt": "In-game item icon for Four-pronged Plow (Dark Souls)",
+          "caption": "Four-pronged Plow — Spears & Pikes (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/four-pronged-plow",
+          "original_url": "http://darksouls.wikidot.com/local--files/spears/four-pronged-plow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9019000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9019000.webp",
+          "alt": "In-game item icon for Guardian Tail (Dark Souls)",
+          "caption": "Guardian Tail — Whips (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/guardian-tail",
+          "original_url": "http://darksouls.wikidot.com/local--files/whips/guardian-tail.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9020000.webp",
+          "alt": "In-game item icon for Obsidian Greatsword (Dark Souls)",
+          "caption": "Obsidian Greatsword — Greatswords (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/obsidian-greatsword",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatswords/obsidian-greatsword.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9021000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9021000.webp",
+          "alt": "In-game item icon for Gough's Greatbow (Dark Souls)",
+          "caption": "Gough's Greatbow — Greatbows (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gough-s-greatbow",
+          "original_url": "http://darksouls.wikidot.com/local--files/greatbows/gough-s-greatbow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    }
+  }
+}

@@ -1691,7 +1691,87 @@ def compile_site(data_dir: Path, out_dir: Path, strict: bool = False, dry_run: b
         for g in CANONICAL_GAMES
     }
 
+    repo_root = data_dir.parent
+    media_dir = data_dir / "media"
+    media_valid_ids: Dict[str, Set[str]] = {
+        "places": {r["id"] for r in regions_norm},
+        "characters": {c["id"] for c in merged_characters},
+        "items": {i["id"] for i in normalized_items} | {l["id"] for l in normalized_loading},
+    }
+    media_payload: Dict[str, Any] = {
+        "places": {},
+        "characters": {},
+        "items": {},
+        "meta": {"places": 0, "characters": 0, "items": 0, "total_images": 0},
+    }
+    media_errors: List[str] = []
+    for section, valid_set in media_valid_ids.items():
+        manifest_paths = sorted(media_dir.glob(f"{section}*.json")) if media_dir.exists() else []
+        if not manifest_paths:
+            continue
+        compiled_section: Dict[str, List[Dict[str, Any]]] = {}
+        for manifest_path in manifest_paths:
+            raw_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            entries = raw_manifest.get("entries", {})
+            if not isinstance(entries, dict):
+                media_errors.append(f"{manifest_path.name}: 'entries' must be an object")
+                continue
+            for entity_id, rec in entries.items():
+                if entity_id not in valid_set:
+                    media_errors.append(f"media/{manifest_path.name}: unknown entity id '{entity_id}'")
+                    continue
+                raw_imgs = rec.get("images", []) if isinstance(rec, dict) else rec
+                if not isinstance(raw_imgs, list) or not raw_imgs:
+                    continue
+                norm_imgs: List[Dict[str, Any]] = []
+                for idx_img, img in enumerate(raw_imgs):
+                    rel_file = str(img.get("file", "")).replace("\\", "/").strip()
+                    alt = str(img.get("alt", "")).strip()
+                    source_url = str(img.get("source_url", "")).strip()
+                    if not rel_file:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'file'")
+                        continue
+                    disk_path = repo_root / rel_file
+                    if not disk_path.exists() or disk_path.stat().st_size == 0:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing/empty file '{rel_file}'")
+                        continue
+                    if not alt:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'alt'")
+                    if not source_url:
+                        media_errors.append(f"media/{manifest_path.name}:{entity_id}[{idx_img}]: missing 'source_url'")
+                    entry_obj: Dict[str, Any] = {
+                        "file": rel_file,
+                        "alt": alt,
+                        "caption": str(img.get("caption", "")).strip(),
+                        "game": str(img.get("game", "")).strip(),
+                        "source_name": str(img.get("source_name", "")).strip(),
+                        "source_url": source_url,
+                        "kind": str(img.get("kind", "screenshot")).strip(),
+                    }
+                    if img.get("label"):
+                        entry_obj["label"] = str(img["label"]).strip()
+                    if img.get("position"):
+                        entry_obj["position"] = str(img["position"]).strip()
+                    if img.get("width") and img.get("height"):
+                        entry_obj["width"] = int(img["width"])
+                        entry_obj["height"] = int(img["height"])
+                    norm_imgs.append(entry_obj)
+                if norm_imgs:
+                    if entity_id in compiled_section:
+                        media_errors.append(f"media/{manifest_path.name}: duplicate entity id '{entity_id}'")
+                        continue
+                    compiled_section[entity_id] = norm_imgs
+                    media_payload["meta"]["total_images"] += len(norm_imgs)
+        media_payload[section] = compiled_section
+        media_payload["meta"][section] = len(compiled_section)
+
+    if media_errors and strict:
+        raise ValueError("Media manifest validation failed:\n  - " + "\n  - ".join(media_errors))
+    elif media_errors:
+        print("[WARN] Media manifest issues:\n  - " + "\n  - ".join(media_errors), file=sys.stderr)
+
     bundles = {
+        "ds_media.js": ("media", media_payload),
         "ds_story.js": (
             "story",
             {

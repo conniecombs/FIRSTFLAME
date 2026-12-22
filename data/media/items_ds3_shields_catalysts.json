@@ -1,0 +1,1624 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III — Shields, Torches, Catalysts, Talismans, Chimes & Flames",
+    "policy": "Authentic Dark Souls III in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds3_weapon_12070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_12070000.webp",
+          "alt": "In-game menu icon of Rose of Ariandel in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rose of Ariandel.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rose_of_Ariandel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Rose_of_Ariandel.png/revision/latest?cb=20171026030319",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13050000.webp",
+          "alt": "In-game menu icon of Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Talisman_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dd/Talisman_%28DSIII%29.png/revision/latest?cb=20160613030002",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13060000.webp",
+          "alt": "In-game menu icon of Sorcerer's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sorcerer's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer%27s_Staff_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d3/Sorcerer%27s_Staff_%28DSIII%29.png/revision/latest?cb=20160613024656",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13070000.webp",
+          "alt": "In-game menu icon of Storyteller's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Storyteller's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Storyteller%27s_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d3/Storyteller%27s_Staff.png/revision/latest?cb=20160613024633",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13080000.webp",
+          "alt": "In-game menu icon of Mendicant's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Mendicant's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mendicant%27s_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Mendicant%27s_Staff.png/revision/latest?cb=20160613024631",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13100000.webp",
+          "alt": "In-game menu icon of Man-grub's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Man-grub's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Man-grub%27s_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Man-grub%27s_Staff.png/revision/latest?cb=20160613024630",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13110000.webp",
+          "alt": "In-game menu icon of Archdeacon's Great Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Archdeacon's Great Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Archdeacon%27s_Great_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Archdeacon%27s_Great_Staff.png/revision/latest?cb=20160613024628",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13120000.webp",
+          "alt": "In-game menu icon of Golden Ritual Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Golden Ritual Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golden_Ritual_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ac/Golden_Ritual_Spear.png/revision/latest?cb=20160612060915",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13140000.webp",
+          "alt": "In-game menu icon of Yorshka's Chime in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Yorshka's Chime.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yorshka%27s_Chime",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Yorshka%27s_Chime.png/revision/latest?cb=20160613031032",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_13150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_13150000.webp",
+          "alt": "Unused in-game menu icon of Sacred Beast Catalyst in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Sacred Beast Catalyst (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/1391724416_Data1.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13160000.webp",
+          "alt": "In-game menu icon of Sage's Crystal Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sage's Crystal Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sage%27s_Crystal_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Sage%27s_Crystal_Staff.png/revision/latest?cb=20160613024655",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13170000.webp",
+          "alt": "In-game menu icon of Heretic's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heretic's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heretic%27s_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Heretic%27s_Staff.png/revision/latest?cb=20160613024629",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13180000.webp",
+          "alt": "In-game menu icon of Court Sorcerer's Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Court Sorcerer's Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Court_Sorcerer%27s_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/Court_Sorcerer%27s_Staff.png/revision/latest?cb=20160613024653",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13190000.webp",
+          "alt": "In-game menu icon of Witchtree Branch in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Witchtree Branch.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Witchtree_Branch_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f6/Witchtree_Branch_%28DSIII%29.png/revision/latest?cb=20160629191607",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13200000.webp",
+          "alt": "In-game menu icon of Izalith Staff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Izalith Staff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Izalith_Staff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Izalith_Staff.png/revision/latest?cb=20160613024655",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13210000.webp",
+          "alt": "In-game menu icon of Cleric's Sacred Chime in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cleric's Sacred Chime.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cleric%27s_Sacred_Chime_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Cleric%27s_Sacred_Chime_%28DSIII%29.png/revision/latest?cb=20160613031031",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13220000.webp",
+          "alt": "In-game menu icon of Priest's Chime in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Priest's Chime.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Priest%27s_Chime_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/42/Priest%27s_Chime_%28DSIII%29.png/revision/latest?cb=20160613031031",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13230000.webp",
+          "alt": "In-game menu icon of Saint-tree Bellvine in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Saint-tree Bellvine.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Saint-tree_Bellvine",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Saint-tree_Bellvine.png/revision/latest?cb=20160613031032",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13240000.webp",
+          "alt": "In-game menu icon of Caitha's Chime in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Caitha's Chime.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Caitha%27s_Chime_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d4/Caitha%27s_Chime_%28DSIII%29.png/revision/latest?cb=20160613031026",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13250000.webp",
+          "alt": "In-game menu icon of Crystal Chime in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Chime.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Chime",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Crystal_Chime.png/revision/latest?cb=20160613031031",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13260000.webp",
+          "alt": "In-game menu icon of Sunlight Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunlight Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Talisman_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Sunlight_Talisman_%28DSIII%29.png/revision/latest?cb=20160613030001",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13270000.webp",
+          "alt": "In-game menu icon of Canvas Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Canvas Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Canvas_Talisman_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/Canvas_Talisman_%28DSIII%29.png/revision/latest?cb=20160613030000",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13280000.webp",
+          "alt": "In-game menu icon of Sunless Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunless Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunless_Talisman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Sunless_Talisman.png/revision/latest?cb=20160613030001",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13290000.webp",
+          "alt": "In-game menu icon of Saint's Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Saint's Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Saint%27s_Talisman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ca/Saint%27s_Talisman.png/revision/latest?cb=20160613030001",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13300000.webp",
+          "alt": "In-game menu icon of White Hair Talisman in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for White Hair Talisman.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/White_Hair_Talisman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/White_Hair_Talisman.png/revision/latest?cb=20160613030002",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13400000.webp",
+          "alt": "In-game menu icon of Pyromancy Flame in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pyromancy Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pyromancy_Flame_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Pyromancy_Flame_%28DSIII%29.png/revision/latest?cb=20160613031636",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13410000.webp",
+          "alt": "In-game menu icon of Pyromancer's Parting Flame in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pyromancer's Parting Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pyromancer%27s_Parting_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Pyromancer%27s_Parting_Flame.png/revision/latest?cb=20171026031044",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13420000.webp",
+          "alt": "In-game menu icon of Murky Longstaff in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Murky Longstaff.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Murky_Longstaff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Murky_Longstaff.png/revision/latest?cb=20171030055457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13430000.webp",
+          "alt": "In-game menu icon of Sacred Chime of Filianore in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sacred Chime of Filianore.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sacred_Chime_of_Filianore",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Sacred_Chime_of_Filianore.png/revision/latest?cb=20171030055731",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13440000.webp",
+          "alt": "In-game menu icon of Preacher's Right Arm in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Preacher's Right Arm.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Preacher%27s_Right_Arm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Preacher%27s_Right_Arm.png/revision/latest?cb=20171030055605",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_13450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_13450000.webp",
+          "alt": "Unused in-game menu icon of Flickering Pyromancy Flame in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Flickering Pyromancy Flame (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Pyromancy%20Flame%20%28Alt%201%29.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_13500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_13500000.webp",
+          "alt": "Unused in-game menu icon of Deep Pyromancy Flame in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Deep Pyromancy Flame (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Pyromancy%20Flame%20%28Alt%202%29.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_13510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_13510000.webp",
+          "alt": "Unused in-game menu icon of Pitch-Dark Pyromancy Flame in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Pitch-Dark Pyromancy Flame (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Pyromancy%20Flame%20%28Alt%203%29.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_13600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_13600000.webp",
+          "alt": "In-game menu icon of Dragonslayer Greatbow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer Greatbow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Greatbow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Dragonslayer_Greatbow_%28DSIII%29.png/revision/latest?cb=20160613022347",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_16120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_16120000.webp",
+          "alt": "In-game menu icon of Giant Door Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Giant Door Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Door_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Giant_Door_Shield.png/revision/latest?cb=20171030060015",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20000000.webp",
+          "alt": "In-game menu icon of Buckler in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Buckler.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Buckler_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Buckler_%28DSIII%29.png/revision/latest?cb=20160613072428",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20010000.webp",
+          "alt": "In-game menu icon of Small Leather Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Small Leather Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Small_Leather_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/98/Small_Leather_Shield_%28DSIII%29.png/revision/latest?cb=20160613072436",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20030000.webp",
+          "alt": "In-game menu icon of Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Round_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Round_Shield.png/revision/latest?cb=20160613075527",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20040000.webp",
+          "alt": "In-game menu icon of Large Leather Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Large Leather Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Large_Leather_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Large_Leather_Shield_%28DSIII%29.png/revision/latest?cb=20160613075525",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20070000.webp",
+          "alt": "In-game menu icon of Hawkwood's Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hawkwood's Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hawkwood%27s_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Hawkwood%27s_Shield.png/revision/latest?cb=20160613072431",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20080000.webp",
+          "alt": "In-game menu icon of Iron Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Iron Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Round_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/22/Iron_Round_Shield_%28DSIII%29.png/revision/latest?cb=20160613072432",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20110000.webp",
+          "alt": "In-game menu icon of Wooden Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wooden Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wooden_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Wooden_Shield_%28DSIII%29.png/revision/latest?cb=20160613075613",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20120000.webp",
+          "alt": "In-game menu icon of Kite Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Kite Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kite_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Kite_Shield.png/revision/latest?cb=20160613075524",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20130000.webp",
+          "alt": "In-game menu icon of Ghru Rotshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ghru Rotshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ghru_Rotshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Ghru_Rotshield.png/revision/latest?cb=20160613072430",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20150000.webp",
+          "alt": "In-game menu icon of Havel's Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Havel's Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Havel%27s_Greatshield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Havel%27s_Greatshield_%28DSIII%29.png/revision/latest?cb=20160613083145",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20160000.webp",
+          "alt": "In-game menu icon of Target Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Target Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Target_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/Target_Shield_%28DSIII%29.png/revision/latest?cb=20160613072436",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20170000.webp",
+          "alt": "In-game menu icon of Elkhorn Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Elkhorn Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Elkhorn_Round_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Elkhorn_Round_Shield.png/revision/latest?cb=20160613072430",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20180000.webp",
+          "alt": "In-game menu icon of Warrior's Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Warrior's Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Warrior%27s_Round_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Warrior%27s_Round_Shield_%28DSIII%29.png/revision/latest?cb=20160613072436",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20190000.webp",
+          "alt": "In-game menu icon of Caduceus Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Caduceus Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Caduceus_Round_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/37/Caduceus_Round_Shield_%28DSIII%29.png/revision/latest?cb=20160613072429",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20200000.webp",
+          "alt": "In-game menu icon of Red and White Round Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Red and White Round Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Red_and_White_Round_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Red_and_White_Shield.png/revision/latest?cb=20160613072435",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20210000.webp",
+          "alt": "In-game menu icon of Plank Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Plank Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Plank_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/68/Plank_Shield_%28DSIII%29.png/revision/latest?cb=20160613072434",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20220000.webp",
+          "alt": "In-game menu icon of Leather Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Leather Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leather_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Leather_Shield_%28DSIII%29.png/revision/latest?cb=20160613072432",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20230000.webp",
+          "alt": "In-game menu icon of Crimson Parma in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crimson Parma.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crimson_Parma_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Crimson_Parma_%28DSIII%29.png/revision/latest?cb=20160613072429",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20240000.webp",
+          "alt": "In-game menu icon of Eastern Iron Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Eastern Iron Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eastern_Iron_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/27/Eastern_Iron_Shield.png/revision/latest?cb=20160613072429",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20250000.webp",
+          "alt": "In-game menu icon of Llewellyn Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Llewellyn Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Llewellyn_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/29/Llewellyn_Shield_%28DSIII%29.png/revision/latest?cb=20160613072432",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20270000.webp",
+          "alt": "In-game menu icon of Golden Falcon Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Golden Falcon Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golden_Falcon_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Golden_Falcon_Shield_%28DSIII%29.png/revision/latest?cb=20160613072431",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20280000.webp",
+          "alt": "In-game menu icon of Sacred Bloom Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sacred Bloom Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sacred_Bloom_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Sacred_Bloom_Shield.png/revision/latest?cb=20160613072435",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20290000.webp",
+          "alt": "In-game menu icon of Ancient Dragon Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ancient Dragon Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ancient_Dragon_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Ancient_Dragon_Greatshield.png/revision/latest?cb=20160613083142",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20300000.webp",
+          "alt": "In-game menu icon of Follower Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Follower Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Follower_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fe/Follower_Shield.png/revision/latest?cb=20171026025318",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_20310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_20310000.webp",
+          "alt": "In-game menu icon of Dragonhead Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonhead Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonhead_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cb/Dragonhead_Shield.png/revision/latest?cb=20171030055915",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21010000.webp",
+          "alt": "In-game menu icon of Lothric Knight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric Knight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Lothric_Knight_Shield.png/revision/latest?cb=20160613075525",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21040000.webp",
+          "alt": "In-game menu icon of Knight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Knight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ec/Knight_Shield_%28DSIII%29.png/revision/latest?cb=20160613075524",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21060000.webp",
+          "alt": "In-game menu icon of Pontiff Knight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pontiff Knight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pontiff_Knight_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Pontiff_Knight_Shield.png/revision/latest?cb=20160613075526",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21070000.webp",
+          "alt": "In-game menu icon of Carthus Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b7/Carthus_Shield.png/revision/latest?cb=20160613075522",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21100000.webp",
+          "alt": "In-game menu icon of Black Knight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Knight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Knight_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/04/Black_Knight_Shield_%28DSIII%29.png/revision/latest?cb=20160613075521",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_21110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_21110000.webp",
+          "alt": "Unused in-game menu icon of Prince's Shield in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Prince's Shield (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Prince's%20Shield.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21120000.webp",
+          "alt": "In-game menu icon of Silver Knight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Silver Knight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Knight_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/24/Silver_Knight_Shield_%28DSIII%29.png/revision/latest?cb=20160613075528",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21130000.webp",
+          "alt": "In-game menu icon of Spiked Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spiked Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spiked_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2c/Spiked_Shield_%28DSIII%29.png/revision/latest?cb=20160613075611",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21140000.webp",
+          "alt": "In-game menu icon of Pierce Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pierce Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pierce_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Pierce_Shield_%28DSIII%29.png/revision/latest?cb=20160613075526",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21150000.webp",
+          "alt": "In-game menu icon of East-West Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for East-West Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/East-West_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/East-West_Shield_%28DSIII%29.png/revision/latest?cb=20160613075523",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21160000.webp",
+          "alt": "In-game menu icon of Sunlight Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunlight Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ef/Sunlight_Shield_%28DSIII%29.png/revision/latest?cb=20160613075612",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21170000.webp",
+          "alt": "In-game menu icon of Crest Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crest Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crest_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Crest_Shield_%28DSIII%29.png/revision/latest?cb=20160613075522",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21180000.webp",
+          "alt": "In-game menu icon of Dragon Crest Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragon Crest Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon_Crest_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Dragon_Crest_Shield_%28DSIII%29.png/revision/latest?cb=20160613075523",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21190000.webp",
+          "alt": "In-game menu icon of Spider Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spider Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spider_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/Spider_Shield_%28DSIII%29.png/revision/latest?cb=20160613075528",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21200000.webp",
+          "alt": "In-game menu icon of Grass Crest Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Grass Crest Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grass_Crest_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Grass_Crest_Shield_%28DSIII%29.png/revision/latest?cb=20160613075524",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21210000.webp",
+          "alt": "In-game menu icon of Sunset Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunset Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunset_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Sunset_Shield.png/revision/latest?cb=20160613075613",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21220000.webp",
+          "alt": "In-game menu icon of Golden Wing Crest Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Golden Wing Crest Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Golden_Wing_Crest_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Golden_Wing_Crest_Shield.png/revision/latest?cb=20160613075523",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21230000.webp",
+          "alt": "In-game menu icon of Blue Wooden Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Blue Wooden Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blue_Wooden_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/24/Blue_Wooden_Shield_%28DSIII%29.png/revision/latest?cb=20160613075522",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21240000.webp",
+          "alt": "In-game menu icon of Silver Eagle Kite Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Silver Eagle Kite Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Silver_Eagle_Kite_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Silver_Eagle_Kite_Shield_%28DSIII%29.png/revision/latest?cb=20160613075527",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21250000.webp",
+          "alt": "In-game menu icon of Stone Parma in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Stone Parma.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Parma_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Stone_Parma_%28DSIII%29.png/revision/latest?cb=20160613075612",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21260000.webp",
+          "alt": "In-game menu icon of Spirit Tree Crest Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spirit Tree Crest Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spirit_Tree_Crest_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cb/Spirit_Tree_Crest_Shield.png/revision/latest?cb=20160613075611",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21270000.webp",
+          "alt": "In-game menu icon of Porcine Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Porcine Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Porcine_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Porcine_Shield_%28DSIII%29.png/revision/latest?cb=20160613075526",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21280000.webp",
+          "alt": "In-game menu icon of Shield of Want in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Shield of Want.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shield_of_Want",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Shield_of_Want.png/revision/latest?cb=20160613075527",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21290000.webp",
+          "alt": "In-game menu icon of Wargod Wooden Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wargod Wooden Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wargod_Wooden_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Wargod_Wooden_Shield.png/revision/latest?cb=20160613075613",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21300000.webp",
+          "alt": "In-game menu icon of Ethereal Oak Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Ethereal Oak Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ethereal_Oak_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Ethereal_Oak_Shield.png/revision/latest?cb=20171026024638",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_21310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_21310000.webp",
+          "alt": "In-game menu icon of Dragonhead Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonhead Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonhead_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Dragonhead_Greatshield.png/revision/latest?cb=20171030055842",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22010000.webp",
+          "alt": "In-game menu icon of Lothric Knight Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lothric Knight Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Knight_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bb/Lothric_Knight_Greatshield.png/revision/latest?cb=20160613083146",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22020000.webp",
+          "alt": "In-game menu icon of Cathedral Knight Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cathedral Knight Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cathedral_Knight_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Cathedral_Knight_Greatshield.png/revision/latest?cb=20160613083144",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22040000.webp",
+          "alt": "In-game menu icon of Dragonslayer Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dragonslayer Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Dragonslayer_Greatshield.png/revision/latest?cb=20160613083145",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22050000.webp",
+          "alt": "In-game menu icon of Moaning Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Moaning Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moaning_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/31/Moaning_Shield.png/revision/latest?cb=20160613083146",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_cut_22060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_cut_22060000.webp",
+          "alt": "Unused in-game menu icon of Ancient Dragon Great Shield in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Ancient Dragon Great Shield (Cut / Unused).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Ancient%20Dragon%20Greatshield.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22070000.webp",
+          "alt": "In-game menu icon of Yhorm's Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Yhorm's Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yhorm%27s_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Yhorm%27s_Greatshield.png/revision/latest?cb=20160613083148",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22080000.webp",
+          "alt": "In-game menu icon of Black Iron Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Iron Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Iron_Greatshield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Black_Iron_Greatshield_%28DSIII%29.png/revision/latest?cb=20160613083143",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22090000.webp",
+          "alt": "In-game menu icon of Wolf Knight's Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wolf Knight's Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wolf_Knight%27s_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9a/Wolf_Knight%27s_Greatshield.png/revision/latest?cb=20160613083147",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22100000.webp",
+          "alt": "In-game menu icon of Twin Dragon Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Twin Dragon Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twin_Dragon_Greatshield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e3/Twin_Dragon_Greatshield_%28DSIII%29.png/revision/latest?cb=20160613083147",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22110000.webp",
+          "alt": "In-game menu icon of Greatshield of Glory in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Greatshield of Glory.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greatshield_of_Glory_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Greatshield_of_Glory_%28DSIII%29.png/revision/latest?cb=20160613083145",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22120000.webp",
+          "alt": "In-game menu icon of Curse Ward Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Curse Ward Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Curse_Ward_Greatshield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8c/Curse_Ward_Greatshield.png/revision/latest?cb=20160613083144",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22130000.webp",
+          "alt": "In-game menu icon of Bonewheel Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bonewheel Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bonewheel_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/ba/Bonewheel_Shield_%28DSIII%29.png/revision/latest?cb=20160613083144",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_22140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_22140000.webp",
+          "alt": "In-game menu icon of Stone Greatshield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Stone Greatshield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Greatshield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Stone_Greatshield_%28DSIII%29.png/revision/latest?cb=20160613083146",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_23000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_23000000.webp",
+          "alt": "In-game menu icon of Torch in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Torch.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Torch_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/Torch_%28DSIII%29.png/revision/latest?cb=20160729181452",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_weapon_23010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_weapon_23010000.webp",
+          "alt": "In-game menu icon of Follower Torch in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Follower Torch.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Follower_Torch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/10/Follower_Torch.png/revision/latest?cb=20171026025512",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    }
+  }
+}

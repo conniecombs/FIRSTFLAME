@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Bosses, Knights & Denizens of Drangleic Media",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "looking_glass_knight": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/looking_glass_knight.webp",
+          "alt": "Looking Glass Knight (Dark Souls II)",
+          "caption": "The Looking Glass Knight on the storm-swept ramparts of Drangleic Castle",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Looking_Glass_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ed/SotFS_LGKnight.jpg/revision/latest?cb=20150501011721",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 476
+        }
+      ]
+    },
+    "mytha_baneful_queen": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/mytha_baneful_queen.webp",
+          "alt": "Mytha, the Baneful Queen (Dark Souls II)",
+          "caption": "Mytha, the Baneful Queen in the poisoned summit of Earthen Peak",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mytha,_the_Baneful_Queen",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/81/SotFS_Mytha.jpg/revision/latest?cb=20150501111730",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 479
+        }
+      ]
+    },
+    "scorpioness_najka": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/scorpioness_najka.webp",
+          "alt": "Scorpioness Najka (Dark Souls II)",
+          "caption": "Scorpioness Najka in the Shaded Ruins",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scorpioness_Najka",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/SotFS_Najka.jpg/revision/latest?cb=20150502083933",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 451
+        }
+      ]
+    },
+    "royal_rat_vanguard_and_authority": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/royal_rat_vanguard.webp",
+          "alt": "Royal Rat Vanguard (Dark Souls II)",
+          "caption": "The Royal Rat Vanguard in the Grave of Saints",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Rat_Vanguard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/df/15448757994_bf2863b776_o.jpg/revision/latest?cb=20141222105730",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 679,
+          "height": 523,
+          "label": "Royal Rat Vanguard"
+        },
+        {
+          "file": "assets/img/characters/ds2/royal_rat_authority.webp",
+          "alt": "Royal Rat Authority (Dark Souls II)",
+          "caption": "The Royal Rat Authority in the Doors of Pharros",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Rat_Authority",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/87/SotFS_RatAuthority.jpg/revision/latest?cb=20150502084030",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 471,
+          "label": "Royal Rat Authority"
+        }
+      ]
+    },
+    "the_pursuer": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/the_pursuer.webp",
+          "alt": "The Pursuer (Dark Souls II)",
+          "caption": "The Pursuer hunting Undead across Drangleic",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Pursuer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9a/SotFS_Pursuer.jpg/revision/latest?cb=20150429032419",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 493
+        }
+      ]
+    },
+    "dragonriders_of_drangleic": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/dragonriders_heide.webp",
+          "alt": "Dragonrider (Heide's Tower of Flame) (Dark Souls II)",
+          "caption": "The Dragonrider guarding Heide's Tower of Flame",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonrider",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/15971548456_402a88efc4_o.jpg/revision/latest?cb=20141213110853",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 611,
+          "height": 530,
+          "label": "Heide Dragonrider"
+        },
+        {
+          "file": "assets/img/characters/ds2/dragonriders_drangleic.webp",
+          "alt": "Black-armored Dragonrider of Drangleic Castle (Dark Souls II)",
+          "caption": "Dragonrider sentinel of Drangleic Castle",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonrider",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Dragonrider_2.png/revision/latest?cb=20140513080910",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 566,
+          "height": 820,
+          "label": "Drangleic Dragonrider"
+        }
+      ]
+    },
+    "old_dragonslayer_heide": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/old_dragonslayer_heide.webp",
+          "alt": "Old Dragonslayer (Dark Souls II)",
+          "caption": "The Old Dragonslayer inside the Cathedral of Blue",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Dragonslayer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/SotFS_Ornstein.jpg/revision/latest?cb=20150429032549",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 487
+        }
+      ]
+    },
+    "executioners_chariot": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/executioners_chariot.webp",
+          "alt": "Executioner's Chariot (Dark Souls II)",
+          "caption": "The Executioner's Chariot thundering through Undead Purgatory",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Executioner's_Chariot",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fc/Executioner%27s_Chariot.png/revision/latest?cb=20140910034750",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 434
+        }
+      ]
+    },
+    "skeleton_lords": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/skeleton_lords.webp",
+          "alt": "The Skeleton Lords (Dark Souls II)",
+          "caption": "The Skeleton Lords in the bone hall of Huntsman's Copse",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Skeleton_Lords",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2c/SotFS_SLords.jpg/revision/latest?cb=20150502084110",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 478
+        }
+      ]
+    },
+    "covetous_demon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/covetous_demon.webp",
+          "alt": "Covetous Demon (Dark Souls II)",
+          "caption": "The Covetous Demon beneath Earthen Peak",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Covetous_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/SotFS_Covetous.jpg/revision/latest?cb=20150506020233",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 490
+        }
+      ]
+    },
+    "flexile_sentry": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/flexile_sentry.webp",
+          "alt": "Flexile Sentry (Dark Souls II)",
+          "caption": "The twin-bodied Flexile Sentry aboard the prison ship at No-man's Wharf",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Flexile_Sentry",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/SotFS_Sentry.jpg/revision/latest?cb=20150501013047",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 470
+        }
+      ]
+    },
+    "ruin_sentinels": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/ruin_sentinels.webp",
+          "alt": "Ruin Sentinels (Dark Souls II)",
+          "caption": "The Ruin Sentinels patrolling the Lost Bastille",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ruin_Sentinels",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/SotFS_Sentinel.jpg/revision/latest?cb=20150501111908",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 497
+        }
+      ]
+    },
+    "belfry_gargoyles": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/belfry_gargoyles.webp",
+          "alt": "Belfry Gargoyles (Dark Souls II)",
+          "caption": "The Belfry Gargoyles atop Belfry Luna",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Belfry_Gargoyles",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Belfry_Gargoyles_%28Luna%29.png/revision/latest?cb=20210816221050",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 680,
+          "height": 588
+        }
+      ]
+    },
+    "demon_of_song": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/demon_of_song.webp",
+          "alt": "Demon of Song (Dark Souls II)",
+          "caption": "The Demon of Song lurking in the Shrine of Amana",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon_of_Song",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fe/SotFS_SongDemon.jpg/revision/latest?cb=20150503065020",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 519
+        }
+      ]
+    },
+    "guardian_dragon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/guardian_dragon.webp",
+          "alt": "Guardian Dragon (Dark Souls II)",
+          "caption": "The Guardian Dragon caged beyond Aldia's Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c1/SotFS_GDragon.jpg/revision/latest?cb=20150501011622",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 463
+        }
+      ]
+    },
+    "throne_watcher_and_defender": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/throne_watcher_and_defender.webp",
+          "alt": "Throne Watcher & Throne Defender (Dark Souls II)",
+          "caption": "Throne Watcher and Throne Defender guarding the Throne of Want",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Throne_Watcher_and_Defender",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/SotFS_ThroneWatcherDefender.jpg/revision/latest?cb=20150502084520",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 496
+        }
+      ]
+    },
+    "prowling_magus_and_congregation": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/prowling_magus_and_congregation.webp",
+          "alt": "Prowling Magus and Congregation (Dark Souls II)",
+          "caption": "Prowling Magus and Congregation in Brightstone Cove Tseldora",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Prowling_Magus_and_Congregation",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/SotFS_TseldoraBoss.jpg/revision/latest?cb=20150502084619",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 465
+        }
+      ]
+    },
+    "alonne_knights_and_captains": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/alonne_knights_knight.webp",
+          "alt": "Alonne Knight (Dark Souls II)",
+          "caption": "An Alonne Knight patrolling the Iron Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Alonne_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2d/Alonne_Knight_%28archer%29_-_01.jpg/revision/latest?cb=20170327224150",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 250,
+          "height": 450,
+          "label": "Alonne Knight"
+        },
+        {
+          "file": "assets/img/characters/ds2/alonne_knights_captain.webp",
+          "alt": "Alonne Knight Captain (Dark Souls II)",
+          "caption": "An Alonne Knight Captain of the Old Iron King's elite guard",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Alonne_Knight_Captain",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/AlonneCaptain.png/revision/latest?cb=20180129133703",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 474,
+          "height": 768,
+          "label": "Alonne Knight Captain"
+        }
+      ]
+    },
+    "syans_knights_and_royal_soldiers": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/syans_knights_syan.webp",
+          "alt": "Syan Knight golden armor of Vendrick's royal guard (Dark Souls II)",
+          "caption": "Golden armor of Sir Syan and the Syan Knights",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Syan's_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/ff/SyanArmorSet.png/revision/latest?cb=20140914235428",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 385,
+          "height": 656,
+          "label": "Syan Knight"
+        },
+        {
+          "file": "assets/img/characters/ds2/syans_knights_royal_soldier.webp",
+          "alt": "Royal Swordsman of Drangleic's army (Dark Souls II)",
+          "caption": "A Royal Swordsman of Drangleic's regular army",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Swordsman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Royal_Swordsman.png/revision/latest?cb=20140925024222",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 429,
+          "height": 637,
+          "label": "Royal Swordsman"
+        }
+      ]
+    },
+    "milfanito_and_fenito": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/milfanito_and_fenito.webp",
+          "alt": "A Milfanito singing within the Shrine of Amana (Dark Souls II)",
+          "caption": "A Milfanito singing to soothe the Dark in the Shrine of Amana",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Milfanito",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Milfanito_-_05.png/revision/latest?cb=20160225130038",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "forlorn_invaders": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/forlorn_invaders.webp",
+          "alt": "The Forlorn dark spirit invader (Dark Souls II)",
+          "caption": "A Forlorn invader wandering Drangleic without a world of their own",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Forlorn",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Forlorn.png/revision/latest?cb=20220128171812",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 458,
+          "height": 820
+        }
+      ]
+    },
+    "maldron_the_assassin": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/maldron_the_assassin.webp",
+          "alt": "Maldron the Assassin (Dark Souls II)",
+          "caption": "Maldron the Assassin in Brume Tower and Frozen Eleum Loyce",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maldron_the_Assassin",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Maldron.PNG/revision/latest?cb=20141004214428",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 398,
+          "height": 491
+        }
+      ]
+    },
+    "jester_thomas": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/jester_thomas.webp",
+          "alt": "Jester Thomas (Dark Souls II)",
+          "caption": "Jester Thomas, pyromancer phantom of Earthen Peak and Shulva",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Jester_Thomas",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Jester_Thomas.png/revision/latest?cb=20140920013400",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 567,
+          "height": 767
+        }
+      ]
+    },
+    "bradley_of_the_old_guard": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/bradley_of_the_old_guard.webp",
+          "alt": "Bradley of the Old Guard (Dark Souls II)",
+          "caption": "Bradley of the Old Guard summoned as a white phantom",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bradley_of_the_Old_Guard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/BradleyShade.png/revision/latest?cb=20200302171104",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "sellsword_luet_and_bashful_ray": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sellsword_luet_and_bashful_ray_luet.webp",
+          "alt": "Sellsword Luet wielding twin Greatshields (Dark Souls II)",
+          "caption": "Sellsword Luet wielding twin greatshields",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sellsword_Luet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cf/Sin_Luet.jpg/revision/latest?cb=20150806084904",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 462,
+          "label": "Sellsword Luet"
+        },
+        {
+          "file": "assets/img/characters/ds2/sellsword_luet_and_bashful_ray_ray.webp",
+          "alt": "Bashful Ray (Dark Souls II)",
+          "caption": "Bashful Ray summoned as a shade",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bashful_Ray",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Ray.jpg/revision/latest?cb=20150721205745",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 462,
+          "label": "Bashful Ray"
+        }
+      ]
+    },
+    "masterless_glencour_and_pilgrim_bellclaire": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/masterless_glencour.webp",
+          "alt": "Masterless Glencour (Dark Souls II)",
+          "caption": "Masterless Glencour swinging a Zweihander",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Masterless_Glencour",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Glencour.JPG/revision/latest?cb=20140410225222",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 220,
+          "height": 280,
+          "label": "Masterless Glencour"
+        },
+        {
+          "file": "assets/img/characters/ds2/pilgrim_bellclaire.webp",
+          "alt": "Pilgrim Bellclaire (Dark Souls II)",
+          "caption": "Pilgrim Bellclaire summoned in the Lost Bastille",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pilgrim_Bellclaire",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/68/Wpbellclaire1.png/revision/latest?cb=20200308165133",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 550,
+          "height": 820,
+          "label": "Pilgrim Bellclaire"
+        }
+      ]
+    },
+    "armorer_dennis_and_fencer_sharron": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/armorer_dennis.webp",
+          "alt": "Armorer Dennis (Dark Souls II)",
+          "caption": "Dark Spirit Armorer Dennis",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Armorer_Dennis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Armorer_Dennis.jpg/revision/latest?cb=20200428162819",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 245,
+          "height": 244,
+          "label": "Armorer Dennis"
+        },
+        {
+          "file": "assets/img/characters/ds2/fencer_sharron.webp",
+          "alt": "Fencer Sharron (Dark Souls II)",
+          "caption": "Dark Spirit Fencer Sharron",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fencer_Sharron",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Fencer_Sharron_-_01.png/revision/latest?cb=20170927214450",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 390,
+          "height": 735,
+          "label": "Fencer Sharron"
+        }
+      ]
+    },
+    "peculiar_kindalur_and_rhoy": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/peculiar_kindalur.webp",
+          "alt": "Peculiar Kindalur (Dark Souls II)",
+          "caption": "Dark Spirit Peculiar Kindalur in the Shrine of Amana",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Peculiar_Kindalur",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6a/Peculiar_Kindalur_-_01.png/revision/latest?cb=20150721174551",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 247,
+          "height": 440,
+          "label": "Peculiar Kindalur"
+        },
+        {
+          "file": "assets/img/characters/ds2/rhoy_the_explorer.webp",
+          "alt": "Rhoy the Explorer (Dark Souls II)",
+          "caption": "Dark Spirit Rhoy the Explorer in the Grave of Saints",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rhoy_the_Explorer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Rhoy_the_Explorer.png/revision/latest?cb=20150108230349",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 190,
+          "height": 348,
+          "label": "Rhoy the Explorer"
+        }
+      ]
+    },
+    "king_olaphis_and_leyydia_witches": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/leydia_witch.webp",
+          "alt": "Leydia Witch (Dark Souls II)",
+          "caption": "A Leydia Witch haunting the Undead Crypt",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leydia_Witch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/16003662792_eaa5e191a9_o.jpg/revision/latest?cb=20141214053407",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 414,
+          "height": 612,
+          "label": "Leydia Witch"
+        },
+        {
+          "file": "assets/img/characters/ds2/leydia_pyromancer.webp",
+          "alt": "Leydia Pyromancer (Dark Souls II)",
+          "caption": "A Leydia Pyromancer emerging from the tombs of the Undead Crypt",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Leydia_Pyromancer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/16044721016_039dd56629_o.jpg/revision/latest?cb=20141221144552",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 517,
+          "height": 495,
+          "label": "Leydia Pyromancer"
+        }
+      ]
+    },
+    "ivory_warrior_forossa_lion_knights": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/forossa_lion_warrior.webp",
+          "alt": "Lion Clan Warrior (Dark Souls II)",
+          "caption": "A Lion Clan Warrior in the Shaded Ruins",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lion_Clan_Warrior",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/69/Lion_Warrior.png/revision/latest?cb=20140901080024",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 353,
+          "height": 362,
+          "label": "Lion Clan Warrior"
+        },
+        {
+          "file": "assets/img/characters/ds2/forossa_faraam_knight.webp",
+          "alt": "Forossa Lion Knight Faraam Armor official concept artwork (Dark Souls II)",
+          "caption": "Lion Knight of Forossa in Faraam Armor (official concept art)",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Faraam_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Faraam_Set_Concept.jpg/revision/latest?cb=20140402195714",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 426,
+          "height": 750,
+          "label": "Forossa Lion Knight"
+        }
+      ]
+    },
+    "emerald_dragon_acolyte_aldia_warlocks": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/aldia_dragon_acolyte.webp",
+          "alt": "Dragon Acolyte (Dark Souls II)",
+          "caption": "A Dragon Acolyte of Aldia's Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon_Acolyte",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fb/15883026288_a74edb3db5_o.jpg/revision/latest?cb=20141222114501",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 506,
+          "height": 553,
+          "label": "Dragon Acolyte"
+        },
+        {
+          "file": "assets/img/characters/ds2/aldia_warlock.webp",
+          "alt": "Aldia Warlock wearing the Warlock Mask (Dark Souls II)",
+          "caption": "A Warlock of Aldia in the Warlock Mask",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Prowling_Magus",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/ProwlingMagus1.png/revision/latest?cb=20231118002105",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 729,
+          "height": 820,
+          "label": "Aldia Warlock"
+        }
+      ]
+    },
+    "archdrake_sect_of_lindelt": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/archdrake_sect_of_lindelt.webp",
+          "alt": "Archdrake Pilgrim (Lindelt Cleric) in the Shrine of Amana (Dark Souls II)",
+          "caption": "An Archdrake Pilgrim of Lindelt wading through the Shrine of Amana",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lindelt_Cleric",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/15/Sin_LindeltCleric.jpg/revision/latest?cb=20150729101958",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 462
+        }
+      ]
+    },
+    "mytha_wardens_and_desert_sorceresses": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/desert_sorceress.webp",
+          "alt": "Desert Sorceress (Dark Souls II)",
+          "caption": "A Desert Sorceress of Jugo in Earthen Peak",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Desert_Sorceress",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/SotFS_Desert.jpg/revision/latest?cb=20150506030850",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 468,
+          "label": "Desert Sorceress"
+        },
+        {
+          "file": "assets/img/characters/ds2/earthen_peak_grave_warden.webp",
+          "alt": "Grave Warden of Earthen Peak (Dark Souls II)",
+          "caption": "A Grave Warden serving Mytha's court in Earthen Peak",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grave_Warden",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Grave_Warden.png/revision/latest?cb=20140921092916",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 541,
+          "height": 633,
+          "label": "Earthen Peak Warden"
+        }
+      ]
+    }
+  }
+}

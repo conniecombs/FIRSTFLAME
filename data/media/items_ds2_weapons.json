@@ -1,0 +1,3816 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Weapons",
+    "policy": "Authentic Dark Souls II in-game menu icons only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_weapon_1000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1000000.webp",
+          "alt": "Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dagger_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0d/Dagger_II.png/revision/latest?cb=20200805090158",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1010000.webp",
+          "alt": "Bandit's Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bandit's Knife (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bandit's_Knife_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Bandit%27s_Knife_II.png/revision/latest?cb=20200805090152",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1040000.webp",
+          "alt": "Mytha's Bent Blade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mytha's Bent Blade (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mytha's_Bent_Blade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Mytha%27s_Bent_Blade.png/revision/latest?cb=20200805090201",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1050000.webp",
+          "alt": "Shadow Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shadow Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Shadow_Dagger.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Shadow_Dagger.png/revision/latest?cb=20200805090514",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1060000.webp",
+          "alt": "Thief Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Thief Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Thief_Dagger.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Thief_Dagger.png/revision/latest?cb=20200805090515",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1070000.webp",
+          "alt": "Broken Thief Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Broken Thief Sword (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Broken_Thief_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/Broken_Thief_Sword.png/revision/latest?cb=20200805090156",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1100000.webp",
+          "alt": "Parrying Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Parrying Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Parrying_Dagger_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Parrying_Dagger_II.png/revision/latest?cb=20200805090510",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1110000.webp",
+          "alt": "Manikin Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Manikin Knife (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Manikin_Knife.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Manikin_Knife.png/revision/latest?cb=20200805090159",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1130000.webp",
+          "alt": "Royal Dirk — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Royal Dirk (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Dirk",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Royal_Dirk.png/revision/latest?cb=20200805090512",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1140000.webp",
+          "alt": "Blue Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blue Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blue_Dagger.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Blue_Dagger.png/revision/latest?cb=20200805090156",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1150000.webp",
+          "alt": "Umbral Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Umbral Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Umbral_Dagger.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ac/Umbral_Dagger.png/revision/latest?cb=20200805090516",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1160000.webp",
+          "alt": "Retainer's Short Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Retainer's Short Sword (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Retainer's_Short_Sword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ef/Retainer%27s_Short_Sword_II.png/revision/latest?cb=20200805090511",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1200000.webp",
+          "alt": "Broken Straight Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Broken Straight Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Broken_Straight_Sword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Broken_Straight_Sword_II.png/revision/latest?cb=20200805130238",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1210000.webp",
+          "alt": "Shortsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shortsword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shortsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/29/Shortsword_II.png/revision/latest?cb=20200805131059",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1220000.webp",
+          "alt": "Longsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Longsword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Longsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Longsword_II.png/revision/latest?cb=20200805130244",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1230000.webp",
+          "alt": "Broadsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Broadsword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Broadsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Broadsword_II.png/revision/latest?cb=20200805130237",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1240000.webp",
+          "alt": "Foot Soldier Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Foot Soldier Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Foot_Soldier_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Foot_Soldier_Sword.png/revision/latest?cb=20200805130240",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1250000.webp",
+          "alt": "Puzzling Stone Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Puzzling Stone Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Puzzling_Stone_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/30/Puzzling_Stone_Sword.png/revision/latest?cb=20200805130246",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1260000.webp",
+          "alt": "Possessed Armor Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Possessed Armor Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Possessed_Armor_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Possessed_Armor_Sword.png/revision/latest?cb=20200805131051",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1270000.webp",
+          "alt": "Varangian Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Varangian Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Varangian_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d9/Varangian_Sword.png/revision/latest?cb=20200805131056",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1280000.webp",
+          "alt": "Blue Flame — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blue Flame (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blue_Flame.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Blue_Flame.png/revision/latest?cb=20200805130236",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1290000.webp",
+          "alt": "Fume Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fume Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fume_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Fume_Sword.png/revision/latest?cb=20200805130242",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1320000.webp",
+          "alt": "Heide Knight Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heide Knight Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heide_Knight_Sword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Heide_Knight_Sword.png/revision/latest?cb=20200805130243",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1330000.webp",
+          "alt": "Red Rust Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Red Rust Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Red_Rust_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Red_Rust_Sword.png/revision/latest?cb=20200805130247",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1350000.webp",
+          "alt": "Black Dragon Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Dragon Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Dragon_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/Black_Dragon_Sword.png/revision/latest?cb=20200805130235",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1360000.webp",
+          "alt": "Sun Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sun Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sun_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Sun_Sword.png/revision/latest?cb=20200805131057",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1370000.webp",
+          "alt": "Drakekeeper's Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Drakekeeper%27s_Sword.png/revision/latest?cb=20200805130239",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1380000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1380000.webp",
+          "alt": "Ashen Warrior Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ashen Warrior Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ashen_Warrior_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/Ashen_Warrior_Sword.png/revision/latest?cb=20200805131053",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1390000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1390000.webp",
+          "alt": "Ivory Straight Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ivory Straight Sword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ivory_Straight_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Ivory_Straight_Sword.png/revision/latest?cb=20200805131048",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1400000.webp",
+          "alt": "Estoc — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Estoc (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Estoc_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Estoc_II.png/revision/latest?cb=20200805125346",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1410000.webp",
+          "alt": "Mail Breaker — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mail Breaker (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mail_Breaker_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Mail_Breaker_II.png/revision/latest?cb=20200805125347",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1420000.webp",
+          "alt": "Chaos Rapier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chaos Rapier (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chaos_Rapier.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Chaos_Rapier.png/revision/latest?cb=20200805125343",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1430000.webp",
+          "alt": "Spider's Silk — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spider's Silk (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Wikidot)",
+          "source_url": "http://darksouls2.wikidot.com/spider-s-silk",
+          "original_url": "http://darksouls2.wikidot.com/local--files/_thrusting-swords/spider-s-silk-lg.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 150
+        }
+      ]
+    },
+    "ds2_weapon_1440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1440000.webp",
+          "alt": "Espada Ropera — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Espada Ropera (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Espada_Ropera.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ac/Espada_Ropera.png/revision/latest?cb=20200805125344",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1500000.webp",
+          "alt": "Rapier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rapier (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rapier_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Rapier_II.png/revision/latest?cb=20200805125348",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1520000.webp",
+          "alt": "Black Scorpion Stinger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Scorpion Stinger (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Scorpion_Stinger.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f8/Black_Scorpion_Stinger.png/revision/latest?cb=20200805125342",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1530000.webp",
+          "alt": "Ricard's Rapier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ricard's Rapier (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ricard's_Rapier_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Ricard%27s_Rapier_II.png/revision/latest?cb=20200805125350",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1580000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1580000.webp",
+          "alt": "Ice Rapier — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ice Rapier (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ice_Rapier.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5a/Ice_Rapier.png/revision/latest?cb=20200805125352",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1600000.webp",
+          "alt": "Falchion — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Falchion (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Falchion_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Falchion_II.png/revision/latest?cb=20200805125744",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1610000.webp",
+          "alt": "Shotel — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shotel (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shotel_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Shotel_II.png/revision/latest?cb=20200805125751",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1620000.webp",
+          "alt": "Warped Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Warped Sword (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Warped_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Warped_Sword.png/revision/latest?cb=20200805125753",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1630000.webp",
+          "alt": "Eleum Loyce — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Eleum Loyce (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Eleum_Loyce.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Eleum_Loyce.png/revision/latest?cb=20200805125743",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1640000.webp",
+          "alt": "Manikin Sabre — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Manikin Sabre (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Manikin_Sabre.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b0/Manikin_Sabre.png/revision/latest?cb=20200805125745",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1650000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1650000.webp",
+          "alt": "Scimitar — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scimitar (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scimitar_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Scimitar_II.png/revision/latest?cb=20200805125750",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1660000.webp",
+          "alt": "Red Rust Scimitar — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Red Rust Scimitar (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Red_Rust_Scimitar.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fb/Red_Rust_Scimitar.png/revision/latest?cb=20200805125748",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1670000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1670000.webp",
+          "alt": "Spider Fang — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spider Fang (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Spider_Fang.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/25/Spider_Fang.png/revision/latest?cb=20200805125752",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1680000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1680000.webp",
+          "alt": "Melu Scimitar — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Melu Scimitar (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Melu_Scimitar.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Melu_Scimitar.png/revision/latest?cb=20200805125746",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1690000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1690000.webp",
+          "alt": "Monastery Scimitar — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Monastery Scimitar (Curved Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Monastery_Scimitar.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Monastery_Scimitar.png/revision/latest?cb=20200805125747",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1700000.webp",
+          "alt": "Uchigatana — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Uchigatana (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Uchigatana_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7e/Uchigatana_II.png/revision/latest?cb=20200805124443",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1710000.webp",
+          "alt": "Washing Pole — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Washing Pole (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Washing_Pole_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Washing_Pole_II.png/revision/latest?cb=20200805124444",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1720000.webp",
+          "alt": "Chaos Blade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chaos Blade (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chaos_Blade_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Chaos_Blade_II.png/revision/latest?cb=20200805124439",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1730000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1730000.webp",
+          "alt": "Blacksteel Katana (Standard Blacksteel Variant) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blacksteel Katana (Standard Blacksteel Variant) (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blacksteel_Katana",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Blacksteel_Katana.png/revision/latest?cb=20200805124438",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1740000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1740000.webp",
+          "alt": "Manslayer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Manslayer (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Manslayer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/41/Manslayer.png/revision/latest?cb=20200805124442",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1760000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1760000.webp",
+          "alt": "Darkdrift — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Darkdrift (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkdrift",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Darkdrift.png/revision/latest?cb=20200805124441",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1770000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1770000.webp",
+          "alt": "Berserker Blade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Berserker Blade (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Berserker_Blade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1d/Berserker_Blade.png/revision/latest?cb=20200805124436",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1790000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1790000.webp",
+          "alt": "Bewitched Alonne Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bewitched Alonne Sword (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bewitched_Alonne_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/09/Bewitched_Alonne_Sword.png/revision/latest?cb=20200805124437",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1800000.webp",
+          "alt": "Bastard Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bastard Sword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bastard_Sword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Bastard_Sword_II.png/revision/latest?cb=20200805131653",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1810000.webp",
+          "alt": "Flamberge — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flamberge (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Flamberge_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Flamberge_II.png/revision/latest?cb=20200805132027",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1820000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1820000.webp",
+          "alt": "Claymore — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Claymore (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Claymore_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/89/Claymore_II.png/revision/latest?cb=20200805131659",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1830000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1830000.webp",
+          "alt": "Majestic Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Majestic Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Majestic_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d6/Majestic_Greatsword.png/revision/latest?cb=20200805132315",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1850000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1850000.webp",
+          "alt": "Drangleic Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drangleic Sword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drangleic_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1f/Drangleic_Sword.png/revision/latest?cb=20200805131702",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1860000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1860000.webp",
+          "alt": "Thorned Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Thorned Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Thorned_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Thorned_Greatsword.png/revision/latest?cb=20200805132312",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1870000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1870000.webp",
+          "alt": "Bluemoon Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bluemoon Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bluemoon_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Bluemoon_Greatsword.png/revision/latest?cb=20200805131657",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1871000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1871000.webp",
+          "alt": "Moonlight Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Moonlight Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Moonlight_Greatsword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Moonlight_Greatsword_II.png/revision/latest?cb=20200805132032",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1880000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1880000.webp",
+          "alt": "Mastodon Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mastodon Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mastodon_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Mastodon_Greatsword.png/revision/latest?cb=20200805132029",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1900000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1900000.webp",
+          "alt": "Ruler's Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ruler's Sword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ruler's_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/88/Ruler%27s_Sword.png/revision/latest?cb=20200805132311",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1910000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1910000.webp",
+          "alt": "Mirrah Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mirrah Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mirrah_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Mirrah_Greatsword.png/revision/latest?cb=20200805132030",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1911000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1911000.webp",
+          "alt": "Old Mirrah Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Mirrah Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Mirrah_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/Old_Mirrah_Greatsword.png/revision/latest?cb=20140329041256",
+          "kind": "icon",
+          "width": 200,
+          "height": 150
+        }
+      ]
+    },
+    "ds2_weapon_1920000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1920000.webp",
+          "alt": "Black Dragon Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Dragon Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Dragon_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Black_Dragon_Greatsword.png/revision/latest?cb=20200805131655",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1930000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1930000.webp",
+          "alt": "Black Knight Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Knight Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Knight_Greatsword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/79/Black_Knight_Greatsword_II.png/revision/latest?cb=20200805131656",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1940000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1940000.webp",
+          "alt": "Royal Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Royal Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Royal_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/83/Royal_Greatsword.png/revision/latest?cb=20200805132310",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1950000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1950000.webp",
+          "alt": "Old Knight Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Old_Knight_Greatsword.png/revision/latest?cb=20200805132033",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1960000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1960000.webp",
+          "alt": "Defender Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Defender Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Defender_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Defender_Greatsword.png/revision/latest?cb=20200805131700",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1970000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1970000.webp",
+          "alt": "Watcher Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Watcher Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Watcher_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/91/Watcher_Greatsword.png/revision/latest?cb=20200805132313",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1980000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1980000.webp",
+          "alt": "Key to the Embedded — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Key to the Embedded (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Key_to_the_Embedded",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/Key_to_the_Embedded.png/revision/latest?cb=20200805132028",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1990000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1990000.webp",
+          "alt": "Drakeblood Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakeblood Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakeblood_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/60/Drakeblood_Greatsword.png/revision/latest?cb=20200805131701",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1995000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1995000.webp",
+          "alt": "Loyce Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Loyce Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Loyce_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Loyce_Greatsword.png/revision/latest?cb=20200805132316",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1996000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1996000.webp",
+          "alt": "Charred Loyce Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Charred Loyce Greatsword (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Charred_Loyce_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f6/Charred_Loyce_Greatsword.png/revision/latest?cb=20200805132317",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_1997000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1997000.webp",
+          "alt": "Greatsword of the Forlorn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Greatsword of the Forlorn (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Greatsword_of_the_Forlorn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d2/Greatsword_of_the_Forlorn.png/revision/latest?cb=20200805131703",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2000000.webp",
+          "alt": "Hand Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hand Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hand_Axe_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Hand_Axe_II.png/revision/latest?cb=20200805090903",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2010000.webp",
+          "alt": "Battle Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Battle Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Battle_Axe_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Battle_Axe_II.png/revision/latest?cb=20200805090857",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2020000.webp",
+          "alt": "Bandit Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bandit Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bandit_Axe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Bandit_Axe.png/revision/latest?cb=20200805090856",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2030000.webp",
+          "alt": "Infantry Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Infantry Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Infantry_Axe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Infantry_Axe.png/revision/latest?cb=20200805090904",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2070000.webp",
+          "alt": "Gyrm Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gyrm Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gyrm_Axe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Gyrm_Axe.png/revision/latest?cb=20200805090902",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2080000.webp",
+          "alt": "Dragonslayer's Crescent Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonslayer's Crescent Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer%27s_Crescent_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Dragonslayer%27s_Crescent_Axe.png/revision/latest?cb=20200805090901",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2090000.webp",
+          "alt": "Butcher's Knife — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Butcher's Knife (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Butcher's_Knife_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/41/Butcher%27s_Knife_II.png/revision/latest?cb=20200805090859",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2100000.webp",
+          "alt": "Silverblack Sickle — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silverblack Sickle (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silverblack_Sickle.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Silverblack_Sickle.png/revision/latest?cb=20200805094436",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2200000.webp",
+          "alt": "Crescent Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crescent Axe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crescent_Axe_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Crescent_Axe_II.png/revision/latest?cb=20200805091849",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2210000.webp",
+          "alt": "Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greataxe_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Greataxe_II.png/revision/latest?cb=20200805091852",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2220000.webp",
+          "alt": "Bandit Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bandit Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bandit_Greataxe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/51/Bandit_Greataxe.png/revision/latest?cb=20200805091846",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2240000.webp",
+          "alt": "Lion Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lion Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lion_Greataxe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/Lion_Greataxe.png/revision/latest?cb=20200805091856",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2250000.webp",
+          "alt": "Giant Stone Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Giant Stone Axe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant_Stone_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Giant_Stone_Axe.png/revision/latest?cb=20200805091853",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2260000.webp",
+          "alt": "Gyrm Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gyrm Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gyrm_Greataxe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/71/Gyrm_Greataxe.png/revision/latest?cb=20200805091854",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2290000.webp",
+          "alt": "Black Dragon Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Dragon Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Dragon_Greataxe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Black_Dragon_Greataxe.png/revision/latest?cb=20200805091847",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2300000.webp",
+          "alt": "Black Knight Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Knight Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Knight_Greataxe_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2c/Black_Knight_Greataxe_II.png/revision/latest?cb=20200805091848",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2310000.webp",
+          "alt": "Drakekeeper's Greataxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Greataxe (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Greataxe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Drakekeeper%27s_Greataxe.png/revision/latest?cb=20200805091850",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2400000.webp",
+          "alt": "Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Club (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Club_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2d/Club_II.png/revision/latest?cb=20200805113446",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2410000.webp",
+          "alt": "Mace — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mace (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mace_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/23/Mace_II.png/revision/latest?cb=20200805113450",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2420000.webp",
+          "alt": "Morning Star — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Morning Star (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Morning_Star_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Morning_Star_II.png/revision/latest?cb=20200805113453",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2430000.webp",
+          "alt": "Reinforced Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Reinforced Club (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Reinforced_Club_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Reinforced_Club_II.png/revision/latest?cb=20200805113454",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2440000.webp",
+          "alt": "Craftsman's Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Craftsman's Hammer (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Craftsman%27s_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Craftsman_Hammer.png/revision/latest?cb=20200805113447",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2470000.webp",
+          "alt": "Mace of the Insolent — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mace of the Insolent (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mace_of_the_Insolent.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ca/Mace_of_the_Insolent.png/revision/latest?cb=20200805113452",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2500000.webp",
+          "alt": "Handmaid's Ladle — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Handmaid's Ladle (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Handmaid's_Ladle.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Handmaid%27s_Ladle.png/revision/latest?cb=20200805113448",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2520000.webp",
+          "alt": "Blacksmith's Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blacksmith's Hammer (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Wikidot)",
+          "source_url": "http://darksouls2.wikidot.com/blacksmith-s-hammer",
+          "original_url": "http://darksouls2.wikidot.com/local--files/_hammers/blacksmith-s-hammer-lg.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 150
+        }
+      ]
+    },
+    "ds2_weapon_2530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2530000.webp",
+          "alt": "Black Dragon Warpick — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Dragon Warpick (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Dragon_Warpick.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Black_Dragon_Warpick.png/revision/latest?cb=20200805113444",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2540000.webp",
+          "alt": "Aldia Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Aldia Hammer (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Aldia_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Aldia_Hammer.png/revision/latest?cb=20200805113441",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2560000.webp",
+          "alt": "Barbed Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Barbed Club (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Barbed_Club.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Barbed_Club.png/revision/latest?cb=20200805113442",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2600000.webp",
+          "alt": "Large Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Large Club (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Large_Club_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Large_Club_II.png/revision/latest?cb=20200805114000",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2610000.webp",
+          "alt": "Pickaxe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pickaxe (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pickaxe_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/Pickaxe_II.png/revision/latest?cb=20200805114005",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2620000.webp",
+          "alt": "Great Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Club (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Club_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Great_Club_II.png/revision/latest?cb=20200805114553",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2630000.webp",
+          "alt": "Gyrm Great Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gyrm Great Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gyrm_Great_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Gyrm_Great_Hammer.png/revision/latest?cb=20200805113809",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2660000.webp",
+          "alt": "Iron King Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Iron King Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Iron_King_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f2/Iron_King_Hammer.png/revision/latest?cb=20200805113810",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2670000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2670000.webp",
+          "alt": "Malformed Skull — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Malformed Skull (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Malformed_Skull.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d2/Malformed_Skull.png/revision/latest?cb=20200805114003",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2680000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2680000.webp",
+          "alt": "Dragon Tooth — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragon Tooth (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragon_Tooth_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Dragon_Tooth_II.png/revision/latest?cb=20200805113803",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2690000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2690000.webp",
+          "alt": "Giant Warrior Club — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Giant Warrior Club (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Giant_Warrior_Club.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Giant_Warrior_Club.png/revision/latest?cb=20200805113807",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2700000.webp",
+          "alt": "Malformed Shell — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Malformed Shell (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Malformed_Shell.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Malformed_Shell.png/revision/latest?cb=20200805114001",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2710000.webp",
+          "alt": "Demon's Great Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Demon's Great Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon%27s_Great_Hammer_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Demon%27s_Great_Hammer_II.png/revision/latest?cb=20200805113802",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2720000.webp",
+          "alt": "Archdrake Mace — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Archdrake Mace (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Archdrake_Mace.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Archdrake_Mace.png/revision/latest?cb=20200805113801",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2730000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2730000.webp",
+          "alt": "Old Knight Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Old_Knight_Hammer.png/revision/latest?cb=20200805114003",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2740000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2740000.webp",
+          "alt": "Drakekeeper's Great Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Great Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Great_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/ba/Drakekeeper%27s_Great_Hammer.png/revision/latest?cb=20200805113804",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2750000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2750000.webp",
+          "alt": "Sacred Chime Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sacred Chime Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sacred_Chime_Hammer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3d/Sacred_Chime_Hammer.png/revision/latest?cb=20200805114006",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2760000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2760000.webp",
+          "alt": "Sanctum Mace — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sanctum Mace (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sanctum_Mace.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Sanctum_Mace.png/revision/latest?cb=20200805114007",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2800000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2800000.webp",
+          "alt": "Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spear_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Spear_II.png/revision/latest?cb=20200805093516",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2810000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2810000.webp",
+          "alt": "Winged Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Winged Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Winged_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/Winged_Spear_II.png/revision/latest?cb=20200805093520",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2820000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2820000.webp",
+          "alt": "Pike — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pike (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pike_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Pike_II.png/revision/latest?cb=20200805093513",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2830000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2830000.webp",
+          "alt": "Partizan — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Partizan (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Partizan_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e0/Partizan_II.png/revision/latest?cb=20200805093511",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2840000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2840000.webp",
+          "alt": "Stone Soldier Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Stone Soldier Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Stone_Soldier_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8e/Stone_Soldier_Spear.png/revision/latest?cb=20200805093519",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2850000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2850000.webp",
+          "alt": "Spitfire Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spitfire Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Spitfire_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Spitfire_Spear.png/revision/latest?cb=20200805093517",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2855000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2855000.webp",
+          "alt": "Yorgh's Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Yorgh's Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Yorgh's_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/Yorgh%27s_Spear.png/revision/latest?cb=20200805093522",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2860000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2860000.webp",
+          "alt": "Silverblack Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Silverblack Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Silverblack_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Silverblack_Spear.png/revision/latest?cb=20200805093514",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2870000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2870000.webp",
+          "alt": "Heide Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heide Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heide_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Heide_Spear.png/revision/latest?cb=20200805093509",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2880000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2880000.webp",
+          "alt": "Pate's Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pate's Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pate's_Spear.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c5/Pate%27s_Spear.png/revision/latest?cb=20200805093512",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2890000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2890000.webp",
+          "alt": "Channeler's Trident — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Channeler's Trident (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Channeler's_Trident_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Channeler%27s_Trident_II.png/revision/latest?cb=20200805093506",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2895000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2895000.webp",
+          "alt": "Gargoyle Bident — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Gargoyle Bident (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Gargoyle_Bident.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Gargoyle_Bident.png/revision/latest?cb=20200805093508",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2896000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2896000.webp",
+          "alt": "Dragonslayer Spear — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonslayer Spear (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonslayer_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/96/Dragonslayer_Spear_II.png/revision/latest?cb=20200805093507",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2900000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2900000.webp",
+          "alt": "Heide Lance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heide Lance (Lances, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heide_Lance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Heide_Lance.png/revision/latest?cb=20200805094700",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2920000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2920000.webp",
+          "alt": "Heide Greatlance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heide Greatlance (Lances, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heide_Greatlance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Heide_Greatlance.png/revision/latest?cb=20200805094659",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2930000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2930000.webp",
+          "alt": "Grand Lance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Grand Lance (Lances, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Grand_Lance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a2/Grand_Lance.png/revision/latest?cb=20200805094657",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2940000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2940000.webp",
+          "alt": "Chariot Lance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Chariot Lance (Lances, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Chariot_Lance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/Chariot_Lance.png/revision/latest?cb=20200805094656",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2950000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2950000.webp",
+          "alt": "Rampart Golem Lance — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Rampart Golem Lance (Lances, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Rampart_Golem_Lance.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Rampart_Golem_Lance.png/revision/latest?cb=20200805094701",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_2960000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2960000.webp",
+          "alt": "Smelter Hammer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Smelter Hammer (Great Hammers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Smelter_Hammer.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Smelter_Hammer.png/revision/latest?cb=20200805114008",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3000000.webp",
+          "alt": "Great Scythe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Scythe (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Scythe_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ea/Great_Scythe_II.png/revision/latest?cb=20200805094431",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3010000.webp",
+          "alt": "Great Machete — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Great Machete (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Great_Machete.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Great_Machete.png/revision/latest?cb=20200805094430",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3020000.webp",
+          "alt": "Full Moon Sickle — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Full Moon Sickle (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Full_Moon_Sickle.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Full_Moon_Sickle.png/revision/latest?cb=20200805094428",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3040000.webp",
+          "alt": "Crescent Sickle — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crescent Sickle (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crescent_Sickle.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Crescent_Sickle.png/revision/latest?cb=20200805094427",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3050000.webp",
+          "alt": "Scythe of Nahr Alma — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scythe of Nahr Alma (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Scythe_of_Nahr_Alma.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/Scythe_of_Nahr_Alma.png/revision/latest?cb=20200805094432",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3060000.webp",
+          "alt": "Bone Scythe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bone Scythe (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bone_Scythe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Bone_Scythe.png/revision/latest?cb=20200805094426",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3070000.webp",
+          "alt": "Scythe of Want — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scythe of Want (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Scythe_of_Want.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/97/Scythe_of_Want.png/revision/latest?cb=20200805094434",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3080000.webp",
+          "alt": "Scythe of the Forlorn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scythe of the Forlorn (Reapers & Scythes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Scythe_of_the_forlorn.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4c/Scythe_of_the_forlorn.png/revision/latest?cb=20200805094433",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3200000.webp",
+          "alt": "Lucerne — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lucerne (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lucerne_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Lucerne_II.png/revision/latest?cb=20200805092925",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3210000.webp",
+          "alt": "Scythe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scythe (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scythe_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Scythe.png/revision/latest?cb=20200805092935",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3220000.webp",
+          "alt": "Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Halberd_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Halberd_II.png/revision/latest?cb=20200805092923",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3240000.webp",
+          "alt": "Helix Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Helix Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Helix_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Helix_Halberd.png/revision/latest?cb=20200805092924",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3250000.webp",
+          "alt": "Santier's Spear (Unbroken Stone Statue Head) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Santier's Spear (Unbroken Stone Statue Head) (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Santier%27s_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Santier%27s_Spear.png/revision/latest?cb=20200805092932",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3251000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3251000.webp",
+          "alt": "Santier's Spear (Broken True Spearhead) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Santier's Spear (Broken True Spearhead) (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Santier%27s_Spear",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/52/Santier%27s_Spear_%28Broken%29.png/revision/latest?cb=20200805092933",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3270000.webp",
+          "alt": "Mastodon Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mastodon Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mastodon_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3f/Mastodon_Halberd.png/revision/latest?cb=20200805092927",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3280000.webp",
+          "alt": "Blue Knight's Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blue Knight's Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blue_Knight's_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b7/Blue_Knight%27s_Halberd.png/revision/latest?cb=20200805092921",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3290000.webp",
+          "alt": "Dragonrider's Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider's Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonrider's_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Dragonrider%27s_Halberd.png/revision/latest?cb=20200805092923",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3300000.webp",
+          "alt": "Black Knight Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Knight Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Knight_Halberd_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e8/Black_Knight_Halberd_II.png/revision/latest?cb=20200805092919",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3310000.webp",
+          "alt": "Syan's Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Syan's Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Syan's_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Syan%27s_Halberd.png/revision/latest?cb=20200805092936",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3320000.webp",
+          "alt": "Roaring Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Roaring Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Roaring_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/50/Roaring_Halberd.png/revision/latest?cb=20200805092930",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3330000.webp",
+          "alt": "Old Knight Halberd — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Halberd (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Old_Knight_Halberd.png/revision/latest?cb=20200805092928",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3340000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3340000.webp",
+          "alt": "Old Knight Pike — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Pike (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Pike.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Old_Knight_Pike.png/revision/latest?cb=20200805092929",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3350000.webp",
+          "alt": "Drakekeeper's Warpick — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Warpick (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Warpick.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/97/Drakekeeper%27s_Warpick.png/revision/latest?cb=20200805113805",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3370000.webp",
+          "alt": "Wrathful Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Wrathful Axe (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Wrathful_Axe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Wrathful_Axe.png/revision/latest?cb=20200805092937",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3410000.webp",
+          "alt": "Claws — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Claws (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Claws_(weapon)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c5/Claws_II.png/revision/latest?cb=20200804232805",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3420000.webp",
+          "alt": "Malformed Claws — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Malformed Claws (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Malformed_Claws.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Malformed_Claws.png/revision/latest?cb=20200804232807",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3430000.webp",
+          "alt": "Manikin Claws — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Manikin Claws (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Manikin_Claws.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Manikin_Claws.png/revision/latest?cb=20200804232808",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3440000.webp",
+          "alt": "Work Hook — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Work Hook (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Work_Hook.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Work_Hook.png/revision/latest?cb=20200804232810",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3500000.webp",
+          "alt": "Caestus — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Caestus (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Caestus_(Dark_Souls_II).png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Caestus_%28Dark_Souls_II%29.png/revision/latest?cb=20200804232318",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3530000.webp",
+          "alt": "Bone Fist — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bone Fist (Fists & Claws, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bone_Fist.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Bone_Fist.png/revision/latest?cb=20200804232329",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3600000.webp",
+          "alt": "Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Whip (Whips, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Whip_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/71/Whip.png/revision/latest?cb=20200804233042",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3610000.webp",
+          "alt": "Notched Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Notched Whip (Whips, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Notched_Whip.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4b/Notched_Whip.png/revision/latest?cb=20200804233038",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3620000.webp",
+          "alt": "Bloodied Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bloodied Whip (Whips, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bloodied_Whip.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Bloodied_Whip.png/revision/latest?cb=20200804233037",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3630000.webp",
+          "alt": "Spotted Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Spotted Whip (Whips, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Spotted_Whip.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bd/Spotted_Whip.png/revision/latest?cb=20200804233040",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_3660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3660000.webp",
+          "alt": "Old Whip — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Whip (Whips, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Whip.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2d/Old_Whip.png/revision/latest?cb=20200804233039",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4200000.webp",
+          "alt": "Short Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Short Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Short_Bow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Short_Bow_II.png/revision/latest?cb=20200805121022",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4210000.webp",
+          "alt": "Long Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Long Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Long_Bow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/41/Long_Bow_II.png/revision/latest?cb=20200805121019",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4220000.webp",
+          "alt": "Composite Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Composite Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Composite_Bow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Composite_Bow_II.png/revision/latest?cb=20200805121016",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4230000.webp",
+          "alt": "Sea Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sea Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sea_Bow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/32/Sea_Bow.png/revision/latest?cb=20200805121020",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4240000.webp",
+          "alt": "Dragonrider Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonrider_Bow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Dragonrider_Bow.png/revision/latest?cb=20200805121017",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4270000.webp",
+          "alt": "Bell Keeper Bow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bell Keeper Bow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bell_Keeper_Bow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Bell_Keeper_Bow.png/revision/latest?cb=20200805121014",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4280000.webp",
+          "alt": "Bow of Want — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bow of Want (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bow_of_Want.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Bow_of_Want.png/revision/latest?cb=20200805121015",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4290000.webp",
+          "alt": "Hunter's Blackbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Hunter's Blackbow (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Hunter's_Blackbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a4/Hunter%27s_Blackbow.png/revision/latest?cb=20200805121018",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4400000.webp",
+          "alt": "Alonne Greatbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Alonne Greatbow (Greatbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Alonne_Greatbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b7/Alonne_Greatbow.png/revision/latest?cb=20200805121337",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4420000.webp",
+          "alt": "Dragonslayer Greatbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonslayer Greatbow (Greatbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonslayer_Greatbow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/Dragonslayer_Greatbow_II.png/revision/latest?cb=20200805121338",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4430000.webp",
+          "alt": "Possessed Armor Greatbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Possessed Armor Greatbow (Greatbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Possessed_Armor_Greatbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/27/Possessed_Armor_Greatbow.png/revision/latest?cb=20200805121339",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4440000.webp",
+          "alt": "Twin-headed Greatbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twin-headed Greatbow (Greatbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Twin-headed_Greatbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Twin-headed_Greatbow.png/revision/latest?cb=20200805121340",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4600000.webp",
+          "alt": "Light Crossbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Light Crossbow (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Light_Crossbow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Light_Crossbow_II.png/revision/latest?cb=20200805122142",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4610000.webp",
+          "alt": "Heavy Crossbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Heavy Crossbow (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Heavy_Crossbow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/00/Heavy_Crossbow_II.png/revision/latest?cb=20200805122140",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4630000.webp",
+          "alt": "Shield Crossbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shield Crossbow (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Shield_Crossbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Shield_Crossbow.png/revision/latest?cb=20200805122143",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4660000.webp",
+          "alt": "Avelyn — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Avelyn (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Avelyn_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Avelyn_II.png/revision/latest?cb=20200805122139",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4670000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4670000.webp",
+          "alt": "Sanctum Crossbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sanctum Crossbow (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sanctum_Crossbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Sanctum_Crossbow.png/revision/latest?cb=20200805122144",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_4680000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4680000.webp",
+          "alt": "Sanctum Repeating Crossbow — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sanctum Repeating Crossbow (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Sanctum_Repeating_Crossbow.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b7/Sanctum_Repeating_Crossbow.png/revision/latest?cb=20200805122145",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5000000.webp",
+          "alt": "Murakumo — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Murakumo (Curved Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Murakumo_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Murakumo_II.png/revision/latest?cb=20200805124656",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5010000.webp",
+          "alt": "Arced Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Arced Sword (Curved Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Arced_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/df/Arced_Sword.png/revision/latest?cb=20200805124702",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5040000.webp",
+          "alt": "Curved Dragon Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Curved Dragon Greatsword (Curved Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Curved_Dragon_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/14/Curved_Dragon_Greatsword.png/revision/latest?cb=20200805124658",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5050000.webp",
+          "alt": "Curved Nil Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Curved Nil Greatsword (Curved Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Curved_Nil_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Curved_Nil_Greatsword.png/revision/latest?cb=20200805124659",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5200000.webp",
+          "alt": "Zweihander — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Zweihander (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Zweihander_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Zweihander_II.png/revision/latest?cb=20200805134001",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5210000.webp",
+          "alt": "Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greatsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/Greatsword_II.png/revision/latest?cb=20200805133805",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5220000.webp",
+          "alt": "Smelter Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Smelter Sword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Smelter_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c1/Smelter_Sword.png/revision/latest?cb=20200805133958",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5225000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5225000.webp",
+          "alt": "Aged Smelter Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Aged Smelter Sword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Aged_Smelter_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f7/Aged_Smelter_Sword.png/revision/latest?cb=20200805133959",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5230000.webp",
+          "alt": "Drakewing Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakewing Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Drakewing_Ultra_Greatsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/Drakewing_Ultra_Greatsword.png/revision/latest?cb=20200805133737",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5240000.webp",
+          "alt": "King's Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for King's Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:King's_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/King%27s_Ultra_Greatsword.png/revision/latest?cb=20200805133806",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5250000.webp",
+          "alt": "Fume Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Fume Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Fume_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Fume_Ultra_Greatsword.png/revision/latest?cb=20200805134002",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5255000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5255000.webp",
+          "alt": "Ivory King Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ivory King Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Ivory_King_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/71/Ivory_King_Ultra_Greatsword.png/revision/latest?cb=20200805134003",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5270000.webp",
+          "alt": "Pursuer's Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pursuer's Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pursuer's_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Pursuer%27s_Ultra_Greatsword.png/revision/latest?cb=20200805133956",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5275000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5275000.webp",
+          "alt": "Drakekeeper's Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Drakekeeper's Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Drakekeeper's_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Drakekeeper%27s_Ultra_Greatsword.png/revision/latest?cb=20200805133802",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5280000.webp",
+          "alt": "Crypt Blacksword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Crypt Blacksword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Crypt_Blacksword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/12/Crypt_Blacksword.png/revision/latest?cb=20200805133801",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5285000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5285000.webp",
+          "alt": "Old Knight Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Knight Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Old_Knight_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Old_Knight_Ultra_Greatsword.png/revision/latest?cb=20200805133955",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5290000.webp",
+          "alt": "Black Knight Ultra Greatsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Knight Ultra Greatsword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Black_Knight_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/Black_Knight_Ultra_Greatsword.png/revision/latest?cb=20200805133800",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5295000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5295000.webp",
+          "alt": "Lost Sinner's Sword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Lost Sinner's Sword (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Lost_Sinner's_Sword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Lost_Sinner%27s_Sword.png/revision/latest?cb=20200805133954",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5310000.webp",
+          "alt": "Stone Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Stone Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Stone_Twinblade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Stone_Twinblade.png/revision/latest?cb=20200804232010",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5330000.webp",
+          "alt": "Dragonrider Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonrider_Twinblade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Dragonrider_Twinblade.png/revision/latest?cb=20200804232005",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5340000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5340000.webp",
+          "alt": "Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twinblade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3d/Twinblade.png/revision/latest?cb=20200804232011",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5350000.webp",
+          "alt": "Red Iron Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Red Iron Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Red_Iron_Twinblade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Red_Iron_Twinblade.png/revision/latest?cb=20200804232006",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5360000.webp",
+          "alt": "Curved Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Curved Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Curved_Twinblade.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0a/Curved_Twinblade.png/revision/latest?cb=20200804232004",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5370000.webp",
+          "alt": "Sorcerer's Twinblade — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Sorcerer's Twinblade (Twinblades, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sorcerer%27s_Twinblade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Sorcerer_Twin.png/revision/latest?cb=20200804232008",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5500000.webp",
+          "alt": "Black Flamestone Dagger — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Black Flamestone Dagger (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Flamestone_Dagger",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Black_Flamestone_Dagger.png/revision/latest?cb=20200805090154",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5510000.webp",
+          "alt": "Yellow Quartz Longsword — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Yellow Quartz Longsword (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Yellow_Quartz_Longsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/04/Yellow_Quartz_Longsword.png/revision/latest?cb=20200805131054",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5520000.webp",
+          "alt": "Bound Hand Axe — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bound Hand Axe (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bound_Hand_Axe.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Bound_Hand_Axe.png/revision/latest?cb=20200805090858",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5530000.webp",
+          "alt": "Homunculus Mace — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Homunculus Mace (Hammers & Maces, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Homunculus_Mace.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Homunculus_Mace.png/revision/latest?cb=20200805113449",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_5620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5620000.webp",
+          "alt": "Blacksteel Katana (Whitesteel Promotional Variant) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Blacksteel Katana (Whitesteel Promotional Variant) (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blacksteel_Katana",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/White_Blacksteel_Katana.png/revision/latest?cb=20140828102652",
+          "kind": "icon",
+          "width": 200,
+          "height": 150
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008400": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1000000.webp",
+          "alt": "Dagger ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dagger ([Alpha / Network Test FMG]) (Daggers, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dagger_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0d/Dagger_II.png/revision/latest?cb=20200805090158",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008402": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1220000.webp",
+          "alt": "Longsword ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Longsword ([Alpha / Network Test FMG]) (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Longsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Longsword_II.png/revision/latest?cb=20200805130244",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008403": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1210000.webp",
+          "alt": "Shortsword ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Shortsword ([Alpha / Network Test FMG]) (Straight Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shortsword_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/29/Shortsword_II.png/revision/latest?cb=20200805131059",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008404": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2080000.webp",
+          "alt": "Dragonslayer's Crescent Axe ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonslayer's Crescent Axe ([Alpha / Network Test FMG]) (Axes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer%27s_Crescent_Axe",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Dragonslayer%27s_Crescent_Axe.png/revision/latest?cb=20200805090901",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008405": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2210000.webp",
+          "alt": "Greataxe ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Greataxe ([Alpha / Network Test FMG]) (Greataxes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greataxe_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/Greataxe_II.png/revision/latest?cb=20200805091852",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008406": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_3290000.webp",
+          "alt": "Dragonrider's Halberd ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider's Halberd ([Alpha / Network Test FMG]) (Halberds, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Dragonrider's_Halberd.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Dragonrider%27s_Halberd.png/revision/latest?cb=20200805092923",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008411": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4200000.webp",
+          "alt": "Short Bow ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Short Bow ([Alpha / Network Test FMG]) (Bows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Short_Bow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Short_Bow_II.png/revision/latest?cb=20200805121022",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008412": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_4600000.webp",
+          "alt": "Light Crossbow ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Light Crossbow ([Alpha / Network Test FMG]) (Crossbows, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Light_Crossbow_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Light_Crossbow_II.png/revision/latest?cb=20200805122142",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008420": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5270000.webp",
+          "alt": "Pursuer's Greatsword ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Pursuer's Greatsword ([Alpha / Network Test FMG]) (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Pursuer's_Ultra_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Pursuer%27s_Ultra_Greatsword.png/revision/latest?cb=20200805133956",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008421": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_5200000.webp",
+          "alt": "Zweihander ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Zweihander ([Alpha / Network Test FMG]) (Ultra Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Zweihander_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/65/Zweihander_II.png/revision/latest?cb=20200805134001",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008422": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_2810000.webp",
+          "alt": "Winged Spear ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Winged Spear ([Alpha / Network Test FMG]) (Spears & Pikes, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Winged_Spear_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/Winged_Spear_II.png/revision/latest?cb=20200805093520",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008423": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1400000.webp",
+          "alt": "Estoc ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Estoc ([Alpha / Network Test FMG]) (Piercing & Thrusting Swords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Estoc_(Dark_Souls_II)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Estoc_II.png/revision/latest?cb=20200805125346",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008424": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1800000.webp",
+          "alt": "Bastard Sword ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Bastard Sword ([Alpha / Network Test FMG]) (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Bastard_Sword_II.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Bastard_Sword_II.png/revision/latest?cb=20200805131653",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008425": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1910000.webp",
+          "alt": "Knight's Greatsword ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Knight's Greatsword ([Alpha / Network Test FMG]) (Greatswords, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Mirrah_Greatsword.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/43/Mirrah_Greatsword.png/revision/latest?cb=20200805132030",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    },
+    "ds2_weapon_nt_900008426": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_weapon_1730000.webp",
+          "alt": "Inquisitor's Blade ([Alpha / Network Test FMG]) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Inquisitor's Blade ([Alpha / Network Test FMG]) (Katanas, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/File:Blacksteel_Katana.png",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Blacksteel_Katana.png/revision/latest?cb=20200805124438",
+          "kind": "icon",
+          "width": 100,
+          "height": 200
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Lord Souls, Boss Souls & Cinders",
+    "policy": "Authentic Dark Souls II in-game menu icons only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_soul_50920000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_50920000.webp",
+          "alt": "Soul of a Giant — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of a Giant (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_a_Giant",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/73/Soul_of_a_Giant.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_53300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_53300000.webp",
+          "alt": "Soul of Nadalia, Bride of Ash (Soul Fragment (Ashen Idol)) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Nadalia, Bride of Ash (Soul Fragment (Ashen Idol)) (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Nadalia,_Bride_of_Ash",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e4/Soul_of_nashandra.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of the Pursuer — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Pursuer (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Pursuer",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64010000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of the Last Giant — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Last Giant (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Last_Giant",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64020000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Dragonrider Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Dragonrider Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Dragonrider_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64030000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Old Dragonslayer Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Dragonslayer Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_Dragonslayer_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64040000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Flexile Sentry Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Flexile Sentry Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Flexile_Sentry_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64050000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Ruin Sentinel Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ruin Sentinel Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Ruin_Sentinel_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64060000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Soul of the Lost Sinner — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Lost Sinner (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Lost_Sinner",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64070000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Executioner's Chariot Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Executioner's Chariot Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Executioner%27s_Chariot_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64080000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Skeleton Lord's Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Skeleton Lord's Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Skeleton_Lord%27s_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64090000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Covetous Demon Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Covetous Demon Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Covetous_Demon_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Mytha, the Baneful Queen Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Mytha, the Baneful Queen Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Mytha,_the_Baneful_Queen_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64110000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Smelter Demon Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Smelter Demon Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Smelter_Demon_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64120000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Old Iron King Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Iron King Soul (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_Iron_King_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64130000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Royal Rat Vanguard Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Royal Rat Vanguard Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Royal_Rat_Vanguard_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64140000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Soul of the Rotten — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Rotten (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Rotten",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64150000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Scorpioness Najka Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Scorpioness Najka Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Scorpioness_Najka_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64160000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Royal Rat Authority Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Royal Rat Authority Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Royal_Rat_Authority_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64170000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of the Duke's Dear Freja — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Duke's Dear Freja (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Duke%27s_Dear_Freja",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64180000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Looking Glass Knight Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Looking Glass Knight Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Looking_Glass_Knight_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64190000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Demon of Song Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Demon of Song Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Demon_of_Song_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64200000.webp",
+          "alt": "Soul of Velstadt — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Velstadt (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Velstadt",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/3/32/Defender_soul.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Soul of the King — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the King (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/File:Soul_of_the_king.png",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64220000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Guardian Dragon Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Guardian Dragon Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Guardian_Dragon_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64230000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Ancient Dragon Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Ancient Dragon Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Ancient_Dragon_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64240000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Giant Lord Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Giant Lord Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Giant_Lord_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64250000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64250000.webp",
+          "alt": "Soul of Nashandra — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Nashandra (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Nashandra",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Soul_of_Nashandra.png/revision/latest?cb=20200810134141",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64260000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64200000.webp",
+          "alt": "Throne Defender Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Throne Defender Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Throne_Defender_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/3/32/Defender_soul.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64270000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64200000.webp",
+          "alt": "Throne Watcher Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Throne Watcher Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Throne_Watcher_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/3/32/Defender_soul.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64280000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Darklurker Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Darklurker Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Darklurker_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64290000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Belfry Gargoyle Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Belfry Gargoyle Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Belfry_Gargoyle_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64300000.webp",
+          "alt": "Old Witch Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Witch Soul (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_Witch_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/7b/Old_one_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64300000.webp",
+          "alt": "Old King Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old King Soul (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_King_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/7b/Old_one_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64320000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64300000.webp",
+          "alt": "Old Dead One Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Dead One Soul (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_Dead_One_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/7b/Old_one_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64300000.webp",
+          "alt": "Old Paledrake Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Old Paledrake Soul (Great Souls & Old Ones, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Old_Paledrake_Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/7/7b/Old_one_soul.png",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of Sinh, the Slumbering Dragon — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Sinh, the Slumbering Dragon (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Sinh,_the_Slumbering_Dragon",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64510000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64200000.webp",
+          "alt": "Soul of the Fume Knight — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Fume Knight (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Fume_Knight",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/3/32/Defender_soul.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of Aava, the King's Pet — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Aava, the King's Pet (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Aava,_the_King%27s_Pet",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_53300000.webp",
+          "alt": "Soul of Elana, Squalid Queen — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Elana, Squalid Queen (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Elana,_Squalid_Queen",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e4/Soul_of_nashandra.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_53300000.webp",
+          "alt": "Soul of Nadalia, Bride of Ash (Complete Soul of Nadalia) — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Nadalia, Bride of Ash (Complete Soul of Nadalia) (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Nadalia,_Bride_of_Ash",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e4/Soul_of_nashandra.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64550000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_53300000.webp",
+          "alt": "Soul of Alsanna, Silent Oracle — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Alsanna, Silent Oracle (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul+of+Alsanna,+Silent+Oracle",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/e/e4/Soul_of_nashandra.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 95
+        }
+      ]
+    },
+    "ds2_soul_64560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of Sir Alonne — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Sir Alonne (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Sir_Alonne",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64580000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64060000.webp",
+          "alt": "Soul of the Ivory King — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of the Ivory King (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_the_Ivory_King",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/f3/Soul_of_the_king.png",
+          "kind": "icon",
+          "width": 64,
+          "height": 128
+        }
+      ]
+    },
+    "ds2_soul_64590000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of Zallen, the King's Pet — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Zallen, the King's Pet (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Zallen,_the_King%27s_Pet",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64600000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Loyce Soul — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Loyce Soul (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Loyce+Soul",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    },
+    "ds2_soul_64610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds2/ds2_soul_64000000.webp",
+          "alt": "Soul of Lud, the King's Pet — Dark Souls II in-game icon",
+          "caption": "Authentic in-game menu icon for Soul of Lud, the King's Pet (Boss & Giant Souls, Dark Souls II).",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls II Wiki (Fextralife)",
+          "source_url": "https://darksouls2.wiki.fextralife.com/Soul_of_Lud,_the_King%27s_Pet",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls2/f/fb/Boss_soul.png",
+          "kind": "icon",
+          "width": 81,
+          "height": 90
+        }
+      ]
+    }
+  }
+}

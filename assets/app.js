@@ -18,6 +18,7 @@
   };
   const ITEMS_DATA = DATA.items || { items: [], loading_screens: [], continuity_groups: {} };
   const DIALOGUE_DATA = DATA.dialogue || { speakers: [] };
+  const MEDIA = DATA.media || { places: {}, characters: {}, items: {} };
   const XREF = DATA.xref || {
     counts_by_game: {},
     totals: {},
@@ -349,6 +350,354 @@
       return formatted;
     }
     return `\u201c${formatted}\u201d`;
+  }
+
+  // --------------------------------------------------------------------------
+  // Editorial Codex Media Helpers, Lightbox (<dialog>) & In-Place Switchers
+  // --------------------------------------------------------------------------
+  const MEDIA_KIND_LABELS = {
+    screenshot: "In-Game Screenshot",
+    official_art: "Official Artwork",
+    icon: "In-Game Icon",
+    emblem: "Emblematic Relic"
+  };
+
+  function getMedia(section, id) {
+    if (!section || !id) return [];
+    const store = (window.DS_DATA && window.DS_DATA.media) || MEDIA;
+    const bucket = store && store[section];
+    if (!bucket || !Object.prototype.hasOwnProperty.call(bucket, id)) return [];
+    const list = bucket[id];
+    if (!Array.isArray(list)) return [];
+    return list.filter((img) => img && typeof img.file === "string" && img.file.trim().length > 0);
+  }
+
+  function getMediaKindLabel(kind) {
+    return MEDIA_KIND_LABELS[kind] || "Archival Image";
+  }
+
+  function safeObjectPosition(pos, fallback = "50% 20%") {
+    const s = typeof pos === "string" ? pos.trim() : "";
+    return /^[0-9a-zA-Z%.\s-]+$/.test(s) ? s : fallback;
+  }
+
+  function safeExternalUrl(url) {
+    const s = typeof url === "string" ? url.trim() : "";
+    return /^https?:\/\//i.test(s) ? s : "";
+  }
+
+  function mediaDimsAttrs(img) {
+    return (img && img.width && img.height)
+      ? ` width="${Number(img.width)}" height="${Number(img.height)}"`
+      : "";
+  }
+
+  function getPortraitCaptionParts(img) {
+    const label = (img && img.label ? String(img.label) : "").trim();
+    const rawCap = (img && img.caption ? String(img.caption) : "").trim();
+    const cap = rawCap && rawCap.toLowerCase() !== label.toLowerCase()
+      ? rawCap
+      : (!label ? (img && img.alt ? String(img.alt) : "").trim() : "");
+    return { label, cap };
+  }
+
+  function getMediaEntityTitle(section, id) {
+    if (section === "characters") return IDX.charById.get(id)?.name || "";
+    if (section === "places") return IDX.regionById.get(id)?.name || "";
+    if (section === "items") {
+      const it = IDX.itemById.get(id);
+      if (it) return it.variant_label ? `${it.name} (${it.variant_label})` : it.name;
+      return IDX.loadingById.get(id)?.title || "";
+    }
+    return "";
+  }
+
+  const lightboxState = {
+    section: "",
+    id: "",
+    images: [],
+    index: 0,
+    opener: null
+  };
+
+  function ensureMediaLightbox() {
+    let dlg = document.getElementById("media-lightbox");
+    if (dlg) return dlg;
+    dlg = document.createElement("dialog");
+    dlg.id = "media-lightbox";
+    dlg.className = "media-lightbox";
+    dlg.setAttribute("aria-labelledby", "media-lightbox-title");
+    dlg.innerHTML = `
+      <div class="media-lightbox-shell">
+        <div class="media-lightbox-header">
+          <div class="media-lightbox-heading">
+            <h2 id="media-lightbox-title" class="media-lightbox-title"></h2>
+            <div id="media-lightbox-badges" class="badge-row"></div>
+          </div>
+          <button type="button" class="media-lightbox-close" data-lightbox-close aria-label="Close image viewer (Esc)">
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-close"></use></svg>
+          </button>
+        </div>
+        <div id="media-lightbox-stage" class="media-lightbox-stage">
+          <button type="button" class="media-lightbox-nav media-lightbox-prev" data-lightbox-prev aria-label="Previous image" hidden>&#8249;</button>
+          <figure id="media-lightbox-figure" class="media-lightbox-figure">
+            <img id="media-lightbox-img" class="media-lightbox-img" loading="eager" decoding="async" alt="">
+          </figure>
+          <button type="button" class="media-lightbox-nav media-lightbox-next" data-lightbox-next aria-label="Next image" hidden>&#8250;</button>
+        </div>
+        <div class="media-lightbox-footer">
+          <p id="media-lightbox-caption" class="media-lightbox-caption"></p>
+          <div class="media-lightbox-meta">
+            <a id="media-lightbox-source" class="media-lightbox-source" target="_blank" rel="noopener noreferrer" hidden></a>
+            <div id="media-lightbox-thumbs" class="media-lightbox-thumbs" role="group" aria-label="Select image" hidden></div>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(dlg);
+
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg) {
+        dlg.close();
+        return;
+      }
+      if (e.target.closest("[data-lightbox-close]")) {
+        dlg.close();
+        return;
+      }
+      if (e.target.closest("[data-lightbox-prev]")) {
+        stepMediaLightbox(-1);
+        return;
+      }
+      if (e.target.closest("[data-lightbox-next]")) {
+        stepMediaLightbox(1);
+        return;
+      }
+      const jumpBtn = e.target.closest("[data-lightbox-jump]");
+      if (jumpBtn) {
+        const idx = Number(jumpBtn.dataset.lightboxJump);
+        if (Number.isInteger(idx)) {
+          lightboxState.index = idx;
+          renderMediaLightboxSlide();
+        }
+      }
+    });
+
+    dlg.addEventListener("keydown", (e) => {
+      if (lightboxState.images.length > 1) {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          stepMediaLightbox(-1);
+          return;
+        }
+        if (e.key === "ArrowRight") {
+          e.preventDefault();
+          stepMediaLightbox(1);
+          return;
+        }
+      }
+    });
+
+    dlg.addEventListener("close", () => {
+      const imgEl = dlg.querySelector("#media-lightbox-img");
+      if (imgEl) imgEl.removeAttribute("src");
+      const opener = lightboxState.opener;
+      lightboxState.opener = null;
+      if (opener && opener.isConnected && typeof opener.focus === "function") {
+        opener.focus({ preventScroll: true });
+      }
+    });
+
+    return dlg;
+  }
+
+  const mediaLightboxEl = ensureMediaLightbox();
+
+  function renderMediaLightboxSlide() {
+    const dlg = ensureMediaLightbox();
+    const imgs = lightboxState.images;
+    if (!imgs.length) return;
+    const total = imgs.length;
+    const idx = ((lightboxState.index % total) + total) % total;
+    lightboxState.index = idx;
+    const img = imgs[idx];
+
+    const entityTitle = getMediaEntityTitle(lightboxState.section, lightboxState.id);
+    const titleEl = dlg.querySelector("#media-lightbox-title");
+    const badgesEl = dlg.querySelector("#media-lightbox-badges");
+    const stageEl = dlg.querySelector("#media-lightbox-stage");
+    const figEl = dlg.querySelector("#media-lightbox-figure");
+    const imgEl = dlg.querySelector("#media-lightbox-img");
+    const capEl = dlg.querySelector("#media-lightbox-caption");
+    const srcEl = dlg.querySelector("#media-lightbox-source");
+    const prevBtn = dlg.querySelector("[data-lightbox-prev]");
+    const nextBtn = dlg.querySelector("[data-lightbox-next]");
+    const thumbsEl = dlg.querySelector("#media-lightbox-thumbs");
+
+    const titleText = entityTitle
+      ? (img.label && img.label.toLowerCase() !== entityTitle.toLowerCase() ? `${entityTitle} — ${img.label}` : entityTitle)
+      : (img.label || img.alt || "Archival Plate");
+    if (titleEl) titleEl.textContent = titleText;
+
+    if (badgesEl) {
+      const badgeParts = [];
+      if (img.game) {
+        const gCls = GAME_BADGE_CLASS[img.game] || "badge-dlc";
+        badgeParts.push(`<span class="badge ${gCls}">${escHtml(img.game)}</span>`);
+      }
+      badgeParts.push(`<span class="badge badge-media-kind">${escHtml(getMediaKindLabel(img.kind))}</span>`);
+      if (total > 1) {
+        badgeParts.push(`<span class="badge badge-fmg">${idx + 1} / ${total}</span>`);
+      }
+      badgesEl.innerHTML = badgeParts.join("");
+    }
+
+    if (stageEl) stageEl.classList.toggle("is-single", total <= 1);
+    const isCompactSpecimen = img.kind === "icon" || (img.kind === "emblem" && img.width && img.height && img.width <= 260 && img.height <= 260);
+    if (figEl) figEl.classList.toggle("is-icon", Boolean(isCompactSpecimen));
+    if (imgEl) {
+      imgEl.src = img.file;
+      imgEl.alt = img.alt || titleText;
+      if (img.width && img.height) {
+        imgEl.width = Number(img.width);
+        imgEl.height = Number(img.height);
+      } else {
+        imgEl.removeAttribute("width");
+        imgEl.removeAttribute("height");
+      }
+    }
+
+    const capText = (img.caption || img.alt || "").trim();
+    if (capEl) {
+      capEl.textContent = capText;
+      capEl.hidden = !capText;
+    }
+
+    const href = safeExternalUrl(img.source_url);
+    if (srcEl) {
+      if (href) {
+        srcEl.href = href;
+        srcEl.textContent = `Source: ${img.source_name || "External Archive"} \u2197`;
+        srcEl.hidden = false;
+      } else {
+        srcEl.removeAttribute("href");
+        srcEl.textContent = "";
+        srcEl.hidden = true;
+      }
+    }
+
+    if (prevBtn) prevBtn.hidden = total <= 1;
+    if (nextBtn) nextBtn.hidden = total <= 1;
+
+    if (thumbsEl) {
+      if (total > 1) {
+        thumbsEl.hidden = false;
+        thumbsEl.innerHTML = imgs.map((im, i) => `
+          <button type="button" class="media-lightbox-thumb${i === idx ? " is-active" : ""}" data-lightbox-jump="${i}" aria-pressed="${i === idx ? "true" : "false"}">${escHtml(im.label || im.game || `View ${i + 1}`)}</button>
+        `).join("");
+      } else {
+        thumbsEl.hidden = true;
+        thumbsEl.replaceChildren();
+      }
+    }
+  }
+
+  function stepMediaLightbox(delta) {
+    if (lightboxState.images.length <= 1) return;
+    lightboxState.index = (lightboxState.index + delta + lightboxState.images.length) % lightboxState.images.length;
+    renderMediaLightboxSlide();
+  }
+
+  function openMediaLightbox(section, id, startIndex = 0, opener = document.activeElement) {
+    const imgs = getMedia(section, id);
+    if (!imgs.length) return;
+    const dlg = ensureMediaLightbox();
+    lightboxState.section = section;
+    lightboxState.id = id;
+    lightboxState.images = imgs;
+    lightboxState.index = Math.max(0, Math.min(imgs.length - 1, Number(startIndex) || 0));
+    lightboxState.opener = opener || null;
+    renderMediaLightboxSlide();
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector("[data-lightbox-close]")?.focus({ preventScroll: true });
+  }
+
+  function switchMediaInPlace(switcherEl, targetIdx) {
+    const section = switcherEl.dataset.mediaSwitcher;
+    const id = switcherEl.dataset.entityId;
+    const imgs = getMedia(section, id);
+    if (!imgs.length || targetIdx < 0 || targetIdx >= imgs.length) return;
+    const img = imgs[targetIdx];
+
+    if (section === "characters") {
+      const trigger = switcherEl.querySelector(".dossier-portrait-trigger");
+      const imgEl = switcherEl.querySelector(".dossier-portrait-img");
+      const emblemPill = switcherEl.querySelector(".media-emblem-pill");
+      const labelEl = switcherEl.querySelector(".dossier-portrait-label");
+      const capEl = switcherEl.querySelector(".dossier-portrait-captext");
+      const entityName = getMediaEntityTitle("characters", id);
+      if (imgEl) {
+        imgEl.src = img.file;
+        imgEl.alt = img.alt || entityName;
+        imgEl.style.objectPosition = safeObjectPosition(img.position, "50% 20%");
+        if (img.width && img.height) {
+          imgEl.width = Number(img.width);
+          imgEl.height = Number(img.height);
+        } else {
+          imgEl.removeAttribute("width");
+          imgEl.removeAttribute("height");
+        }
+      }
+      if (trigger) {
+        trigger.dataset.lightboxIndex = String(targetIdx);
+        trigger.classList.toggle("is-emblem", img.kind === "emblem");
+        trigger.setAttribute("aria-label", `Inspect full image: ${img.alt || entityName}`);
+      }
+      if (emblemPill) emblemPill.hidden = img.kind !== "emblem";
+      const { label, cap } = getPortraitCaptionParts(img);
+      if (labelEl) {
+        labelEl.textContent = label;
+        labelEl.hidden = !label;
+      }
+      if (capEl) {
+        capEl.textContent = cap;
+        capEl.hidden = !cap;
+      }
+      switcherEl.querySelectorAll(".dossier-thumb-btn").forEach((btn) => {
+        const isActive = Number(btn.dataset.switchMediaIndex) === targetIdx;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+    } else if (section === "places") {
+      const trigger = switcherEl.querySelector(".region-vista-trigger");
+      const imgEl = switcherEl.querySelector(".region-vista-img");
+      const capEl = switcherEl.querySelector(".region-vista-caption");
+      const entityName = getMediaEntityTitle("places", id);
+      if (imgEl) {
+        imgEl.src = img.file;
+        imgEl.alt = img.alt || entityName;
+        imgEl.style.objectPosition = safeObjectPosition(img.position, "50% 45%");
+        if (img.width && img.height) {
+          imgEl.width = Number(img.width);
+          imgEl.height = Number(img.height);
+        } else {
+          imgEl.removeAttribute("width");
+          imgEl.removeAttribute("height");
+        }
+      }
+      if (trigger) {
+        trigger.dataset.lightboxIndex = String(targetIdx);
+        trigger.setAttribute("aria-label", `Inspect full vista: ${img.alt || entityName}`);
+      }
+      if (capEl) {
+        capEl.textContent = img.label || img.caption || entityName;
+      }
+      switcherEl.querySelectorAll(".region-vista-pill").forEach((btn) => {
+        const isActive = Number(btn.dataset.switchMediaIndex) === targetIdx;
+        btn.classList.toggle("is-active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+    }
   }
 
   // --------------------------------------------------------------------------
@@ -1151,6 +1500,8 @@
   window.DS_CODEX = {
     runGlobalSearch,
     resolveEntityChip,
+    getMedia,
+    openMediaLightbox,
     setGameScope: (g) => {
       state.gameScope = g;
       updateScopeBarUI();
@@ -1255,16 +1606,27 @@
           </div>
           ${state.drawerCompareAll ? `
             <div class="continuity-compare-grid">
-              ${siblings.map((sib) => `
-                <div class="continuity-col">
-                  <div class="badge-row" style="margin-bottom:6px">${renderGameBadges(sib)}</div>
-                  <h4 style="margin:0 0 6px;color:var(--accent-gold-bright);font-family:var(--font-display)">${escMd(sib.name)}${sib.variant_label ? ` <small>(${escMd(sib.variant_label)})</small>` : ""}</h4>
-                  ${sib.info ? `<p style="font-size:0.8rem;color:var(--text-muted);margin:0 0 8px">${formatFmgText(sib.info, sib.game)}</p>` : ""}
-                  <div style="font-size:0.85rem;color:var(--text-primary)">
-                    ${sib.caption.split(/\n\s*\n/).map((p) => `<p style="margin:0 0 8px">${formatFmgText(p, sib.game)}</p>`).join("")}
+              ${siblings.map((sib) => {
+                const sibIcon = getMedia("items", sib.id)[0] || null;
+                return `
+                  <div class="continuity-col">
+                    ${sibIcon ? `
+                      <div class="compare-item-icon-wrap">
+                        <button type="button" class="compare-item-icon" data-lightbox-section="items" data-lightbox-id="${escHtml(sib.id)}" data-lightbox-index="0" aria-label="Inspect icon for ${escHtml(sib.name)} (${escHtml(sib.game)})">
+                          <img src="${escHtml(sibIcon.file)}" alt="${escHtml(sibIcon.alt || sib.name)}" loading="lazy" decoding="async"${mediaDimsAttrs(sibIcon)}>
+                          <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+                        </button>
+                      </div>
+                    ` : ""}
+                    <div class="badge-row" style="margin-bottom:6px">${renderGameBadges(sib)}</div>
+                    <h4 style="margin:0 0 6px;color:var(--accent-gold-bright);font-family:var(--font-display)">${escMd(sib.name)}${sib.variant_label ? ` <small>(${escMd(sib.variant_label)})</small>` : ""}</h4>
+                    ${sib.info ? `<p style="font-size:0.8rem;color:var(--text-muted);margin:0 0 8px">${formatFmgText(sib.info, sib.game)}</p>` : ""}
+                    <div style="font-size:0.85rem;color:var(--text-primary)">
+                      ${sib.caption.split(/\n\s*\n/).map((p) => `<p style="margin:0 0 8px">${formatFmgText(p, sib.game)}</p>`).join("")}
+                    </div>
                   </div>
-                </div>
-              `).join("")}
+                `;
+              }).join("")}
             </div>
           ` : ""}
         </div>
@@ -1273,13 +1635,31 @@
 
     const linkedCharIds = (XREF.item_to_chars && XREF.item_to_chars[item.id]) || [];
     const linkedChars = linkedCharIds.map((cid) => IDX.charById.get(cid)).filter(Boolean);
+    const itemMedia = getMedia("items", item.id);
+    const primaryItemIcon = itemMedia[0] || null;
 
     const paragraphs = String(item.caption || "").split(/\n\s*\n/).filter(Boolean);
-    drawerBodyEl.innerHTML = `
+    const drawerHeaderHtml = primaryItemIcon ? `
+      <div class="drawer-item-head">
+        <button type="button" class="drawer-item-specimen" data-lightbox-section="items" data-lightbox-id="${escHtml(item.id)}" data-lightbox-index="0" aria-label="Inspect full icon: ${escHtml(primaryItemIcon.alt || item.name)}">
+          <img src="${escHtml(primaryItemIcon.file)}" alt="${escHtml(primaryItemIcon.alt || item.name)}" loading="eager" decoding="async"${mediaDimsAttrs(primaryItemIcon)}>
+          <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+        </button>
+        <div class="drawer-item-head-info">
+          <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(item.id)}">${escMd(item.name)}${item.variant_label ? ` <span style="font-size:0.75em;color:var(--text-secondary)">(${escMd(item.variant_label)})</span>` : ""}</h2>
+          <div class="drawer-item-sub">
+            <strong>${escHtml(item.game)}</strong>${item.subcategory ? ` · ${escHtml(item.subcategory)}` : ""}
+          </div>
+        </div>
+      </div>
+    ` : `
       <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(item.id)}">${escMd(item.name)}${item.variant_label ? ` <span style="font-size:0.75em;color:var(--text-secondary)">(${escMd(item.variant_label)})</span>` : ""}</h2>
       <div style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:10px">
         <strong>${escHtml(item.game)}</strong>${item.subcategory ? ` · ${escHtml(item.subcategory)}` : ""}
       </div>
+    `;
+    drawerBodyEl.innerHTML = `
+      ${drawerHeaderHtml}
       ${continuityHtml}
       ${item.info ? `<div class="reader-summary" style="margin-bottom:12px">${formatFmgText(item.info, item.game)}</div>` : ""}
       <div class="section-kicker">Verbatim FMG Item Caption</div>
@@ -1311,8 +1691,20 @@
       </div>
     `;
     const paragraphs = String(ld.text || "").split(/\n\s*\n/).filter(Boolean);
+    const ldIcon = getMedia("items", ld.id)[0] || null;
     drawerBodyEl.innerHTML = `
-      <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(ld.id)}">${escMd(ld.title)}</h2>
+      ${ldIcon ? `
+        <div class="drawer-item-head">
+          <button type="button" class="drawer-item-specimen" data-lightbox-section="items" data-lightbox-id="${escHtml(ld.id)}" data-lightbox-index="0" aria-label="Inspect full image: ${escHtml(ldIcon.alt || ld.title)}">
+            <img src="${escHtml(ldIcon.file)}" alt="${escHtml(ldIcon.alt || ld.title)}" loading="eager" decoding="async"${mediaDimsAttrs(ldIcon)}>
+            <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+          </button>
+          <div class="drawer-item-head-info">
+            <h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(ld.id)}">${escMd(ld.title)}</h2>
+            <div class="drawer-item-sub"><strong>${escHtml(ld.game)}</strong></div>
+          </div>
+        </div>
+      ` : `<h2 class="drawer-title" id="drawer-title" data-archive-item="${escHtml(ld.id)}">${escMd(ld.title)}</h2>`}
       <div class="section-kicker" style="margin-top:14px">Verbatim Menu &amp; Loading Screen Text</div>
       <div class="verbatim-caption-box">
         ${paragraphs.map((p) => `<p>${formatFmgText(p, ld.game)}</p>`).join("")}
@@ -1829,13 +2221,26 @@
         <div class="section-kicker">All Cross-Referenced Relics in Scope (${linkedItems.length})</div>
         ${linkedItems.length ? `
           <div class="cards-grid" style="margin-top:10px">
-            ${linkedItems.map((it) => `
-              <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
-                <div class="badge-row">${renderGameBadges(it)}</div>
-                <h4 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small>(${escMd(it.variant_label)})</small>` : ""}</h4>
-                <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
-              </a>
-            `).join("")}
+            ${linkedItems.map((it) => {
+              const icon = getMedia("items", it.id)[0] || null;
+              return `
+                <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
+                  ${icon ? `
+                    <div class="item-card-head">
+                      <img class="item-card-icon" src="${escHtml(icon.file)}" alt="${escHtml(icon.alt || it.name)}" loading="lazy" decoding="async"${mediaDimsAttrs(icon)}>
+                      <div class="item-card-head-text">
+                        <div class="badge-row">${renderGameBadges(it)}</div>
+                        <h4 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small>(${escMd(it.variant_label)})</small>` : ""}</h4>
+                      </div>
+                    </div>
+                  ` : `
+                    <div class="badge-row">${renderGameBadges(it)}</div>
+                    <h4 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small>(${escMd(it.variant_label)})</small>` : ""}</h4>
+                  `}
+                  <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
+                </a>
+              `;
+            }).join("")}
           </div>
         ` : `<div class="empty-state">No linked items in active scope.</div>`}
       `;
@@ -1879,15 +2284,53 @@
       `;
     }
 
+    const charMedia = getMedia("characters", ch.id);
+    const primaryCharImg = charMedia[0] || null;
+    const headerMetaHtml = `
+      <div class="badge-row">
+        ${renderGameBadges(ch)}
+        <span class="badge badge-cat">${escHtml(ch.category)}</span>
+      </div>
+      <h2 class="reader-title">${escMd(ch.name)}</h2>
+      ${ch.aliases && ch.aliases.length ? `<div style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px">Also known as: ${ch.aliases.map(escMd).join(" · ")}</div>` : ""}
+      ${ch.affiliations && ch.affiliations.length ? `<div style="margin-bottom:6px">${renderAffiliationChips(ch.affiliations)}</div>` : ""}
+    `;
+    let dossierTopHtml = headerMetaHtml;
+    if (primaryCharImg) {
+      const { label: pLabel, cap: pCap } = getPortraitCaptionParts(primaryCharImg);
+      dossierTopHtml = `
+        <div class="dossier-header-grid">
+          <div class="dossier-header-info">
+            ${headerMetaHtml}
+          </div>
+          <figure class="dossier-portrait-card" data-media-switcher="characters" data-entity-id="${escHtml(ch.id)}">
+            <button type="button" class="dossier-portrait-trigger${primaryCharImg.kind === "emblem" ? " is-emblem" : ""}" data-lightbox-section="characters" data-lightbox-id="${escHtml(ch.id)}" data-lightbox-index="0" aria-label="Inspect full image: ${escHtml(primaryCharImg.alt || ch.name)}">
+              <img class="dossier-portrait-img" src="${escHtml(primaryCharImg.file)}" alt="${escHtml(primaryCharImg.alt || ch.name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(primaryCharImg.position, "50% 20%")}"${mediaDimsAttrs(primaryCharImg)}>
+              <span class="media-emblem-pill"${primaryCharImg.kind === "emblem" ? "" : " hidden"}>Emblematic Relic</span>
+              <span class="media-expand-hint" aria-hidden="true">&#10530;</span>
+            </button>
+            <figcaption class="dossier-portrait-caption">
+              <span class="dossier-portrait-label"${pLabel ? "" : " hidden"}>${escHtml(pLabel)}</span>
+              <span class="dossier-portrait-captext"${pCap ? "" : " hidden"}>${escHtml(pCap)}</span>
+            </figcaption>
+            ${charMedia.length > 1 ? `
+              <div class="dossier-thumb-strip" role="group" aria-label="Switch character portrait">
+                ${charMedia.map((im, idx) => `
+                  <button type="button" class="dossier-thumb-btn${idx === 0 ? " is-active" : ""}" data-switch-media-index="${idx}" aria-pressed="${idx === 0 ? "true" : "false"}" title="${escHtml(im.label || im.game || `View ${idx + 1}`)}">
+                    <img src="${escHtml(im.file)}" alt="${escHtml(im.label || im.alt || `View ${idx + 1}`)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(im.position, "50% 20%")}">
+                    ${im.label ? `<span class="dossier-thumb-tag">${escHtml(im.label)}</span>` : ""}
+                  </button>
+                `).join("")}
+              </div>
+            ` : ""}
+          </figure>
+        </div>
+      `;
+    }
+
     return `
       <article class="reader-card">
-        <div class="badge-row">
-          ${renderGameBadges(ch)}
-          <span class="badge badge-cat">${escHtml(ch.category)}</span>
-        </div>
-        <h2 class="reader-title">${escMd(ch.name)}</h2>
-        ${ch.aliases && ch.aliases.length ? `<div style="font-size:0.86rem;color:var(--text-muted);margin-bottom:8px">Also known as: ${ch.aliases.map(escMd).join(" · ")}</div>` : ""}
-        ${ch.affiliations && ch.affiliations.length ? `<div style="margin-bottom:6px">${renderAffiliationChips(ch.affiliations)}</div>` : ""}
+        ${dossierTopHtml}
 
         <div class="sub-tabs" role="tablist">
           <button type="button" class="sub-tab-btn ${activeTab === "bio" ? "is-active" : ""}" data-nav-hash="#characters?id=${encodeURIComponent(ch.id)}&tab=bio">Lore Biography</button>
@@ -2382,6 +2825,13 @@
     const last = flat.findIndex((line, i) => i >= first && String(line.fmg_id) === state.params.end);
     const selection = new Set(first >= 0 ? flat.slice(first, Math.max(first, last) + 1) : []);
     const limit = resultLimit(120);
+    const spMedia = activeSp && activeSp.character_id ? getMedia("characters", activeSp.character_id) : [];
+    let spMediaIdx = 0;
+    if (spMedia.length > 1 && activeSp && activeSp.game) {
+      const matchIdx = spMedia.findIndex((im) => im.game === activeSp.game);
+      if (matchIdx >= 0) spMediaIdx = matchIdx;
+    }
+    const spAvatar = spMedia[spMediaIdx] || null;
     container.innerHTML = `
       <div class="section-header">
         <div class="section-kicker">Source archive</div>
@@ -2429,8 +2879,20 @@
                 ${renderGameBadges(activeSp)}
                 <span class="badge badge-cat">${escHtml(activeSp.line_count)} verbatim lines</span>
               </div>
-              <h2 class="reader-title">${escMd(activeSp.speaker_name)}</h2>
-              ${activeSp.role ? `<p style="color:var(--text-secondary);margin:0 0 12px">${escMd(activeSp.role)}</p>` : ""}
+              ${spAvatar ? `
+                <div class="dialogue-speaker-head">
+                  <button type="button" class="dialogue-speaker-avatar" data-lightbox-section="characters" data-lightbox-id="${escHtml(activeSp.character_id)}" data-lightbox-index="${spMediaIdx}" aria-label="Inspect portrait of ${escHtml(activeSp.speaker_name)}">
+                    <img src="${escHtml(spAvatar.file)}" alt="${escHtml(spAvatar.alt || activeSp.speaker_name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(spAvatar.position, "50% 20%")}"${mediaDimsAttrs(spAvatar)}>
+                  </button>
+                  <div class="dialogue-speaker-meta">
+                    <h2 class="reader-title">${escMd(activeSp.speaker_name)}</h2>
+                    ${activeSp.role ? `<p class="dialogue-speaker-role">${escMd(activeSp.role)}</p>` : ""}
+                  </div>
+                </div>
+              ` : `
+                <h2 class="reader-title">${escMd(activeSp.speaker_name)}</h2>
+                ${activeSp.role ? `<p style="color:var(--text-secondary);margin:0 0 12px">${escMd(activeSp.role)}</p>` : ""}
+              `}
               <div class="chip-list" style="margin-bottom:18px">
                 ${activeSp.character_id && IDX.charById.has(activeSp.character_id) ? `<a class="entity-chip" href="#characters?id=${encodeURIComponent(activeSp.character_id)}">Open Character Dossier →</a>` : ""}
                 ${(activeSp.regions || []).map((r) => `<span class="badge badge-dlc">${escHtml(r)}</span>`).join("")}
@@ -2548,26 +3010,59 @@
 
       ${!visibleSlice.length ? `<div class="empty-state">No records match the current filter in active game scope.</div>` : `
         <div class="cards-grid">
-          ${isLoadingMode ? visibleSlice.map((ld) => `
-            <a class="item-card" href="#items?loading=${encodeURIComponent(ld.id)}">
-              <div class="badge-row">
-                ${renderGameBadges(ld)}
-                <span class="badge badge-cat">Loading / Origin Lore</span>
-              </div>
-              <h3 class="item-card-title">${escMd(ld.title)}</h3>
-              <p class="item-card-excerpt">${formatFmgText(ld.text, ld.game)}</p>
-            </a>
-          `).join("") : visibleSlice.map((it) => `
-            <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
-              <div class="badge-row">
-                ${renderGameBadges(it)}
-                ${it.is_cross_trilogy ? `<span class="badge badge-trilogy">${escHtml(getContinuityEvoLabel(it))}</span>` : ""}
-              </div>
-              <h3 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small style="color:var(--text-secondary)">(${escMd(it.variant_label)})</small>` : ""}</h3>
-              <div style="font-size:0.76rem;color:var(--text-muted)">${escHtml(it.category)}${it.subcategory ? ` · ${escHtml(it.subcategory)}` : ""}</div>
-              <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
-            </a>
-          `).join("")}
+          ${isLoadingMode ? visibleSlice.map((ld) => {
+            const icon = getMedia("items", ld.id)[0] || null;
+            return `
+              <a class="item-card" href="#items?loading=${encodeURIComponent(ld.id)}">
+                ${icon ? `
+                  <div class="item-card-head">
+                    <img class="item-card-icon" src="${escHtml(icon.file)}" alt="${escHtml(icon.alt || ld.title)}" loading="lazy" decoding="async"${mediaDimsAttrs(icon)}>
+                    <div class="item-card-head-text">
+                      <div class="badge-row">
+                        ${renderGameBadges(ld)}
+                        <span class="badge badge-cat">Loading / Origin Lore</span>
+                      </div>
+                      <h3 class="item-card-title">${escMd(ld.title)}</h3>
+                    </div>
+                  </div>
+                ` : `
+                  <div class="badge-row">
+                    ${renderGameBadges(ld)}
+                    <span class="badge badge-cat">Loading / Origin Lore</span>
+                  </div>
+                  <h3 class="item-card-title">${escMd(ld.title)}</h3>
+                `}
+                <p class="item-card-excerpt">${formatFmgText(ld.text, ld.game)}</p>
+              </a>
+            `;
+          }).join("") : visibleSlice.map((it) => {
+            const icon = getMedia("items", it.id)[0] || null;
+            return `
+              <a class="item-card" href="#items?item=${encodeURIComponent(it.id)}">
+                ${icon ? `
+                  <div class="item-card-head">
+                    <img class="item-card-icon" src="${escHtml(icon.file)}" alt="${escHtml(icon.alt || it.name)}" loading="lazy" decoding="async"${mediaDimsAttrs(icon)}>
+                    <div class="item-card-head-text">
+                      <div class="badge-row">
+                        ${renderGameBadges(it)}
+                        ${it.is_cross_trilogy ? `<span class="badge badge-trilogy">${escHtml(getContinuityEvoLabel(it))}</span>` : ""}
+                      </div>
+                      <h3 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small style="color:var(--text-secondary)">(${escMd(it.variant_label)})</small>` : ""}</h3>
+                      <div style="font-size:0.76rem;color:var(--text-muted)">${escHtml(it.category)}${it.subcategory ? ` · ${escHtml(it.subcategory)}` : ""}</div>
+                    </div>
+                  </div>
+                ` : `
+                  <div class="badge-row">
+                    ${renderGameBadges(it)}
+                    ${it.is_cross_trilogy ? `<span class="badge badge-trilogy">${escHtml(getContinuityEvoLabel(it))}</span>` : ""}
+                  </div>
+                  <h3 class="item-card-title">${escMd(it.name)}${it.variant_label ? ` <small style="color:var(--text-secondary)">(${escMd(it.variant_label)})</small>` : ""}</h3>
+                  <div style="font-size:0.76rem;color:var(--text-muted)">${escHtml(it.category)}${it.subcategory ? ` · ${escHtml(it.subcategory)}` : ""}</div>
+                `}
+                <p class="item-card-excerpt">${formatFmgText(it.caption, it.game)}</p>
+              </a>
+            `;
+          }).join("")}
         </div>
 
         ${filteredList.length > state.itemRenderLimit ? `
@@ -2642,28 +3137,52 @@
     } else if (activeTab === "regions") {
       bodyHtml = visRegions.length ? `
         <div style="display:flex;flex-direction:column;gap:16px">
-          ${visRegions.map((reg) => `
-            <article class="card" id="world-entity-${escHtml(reg.id)}" style="${reg.id === targetId ? "border-color:var(--accent-ember-bright);box-shadow:0 0 0 2px rgba(224,107,45,0.28)" : ""}">
-              <div class="badge-row">${renderGameBadges(reg)}</div>
-              <h2 style="font-family:var(--font-display);color:var(--accent-gold-bright);margin:8px 0 4px">${escMd(reg.name)}</h2>
-              ${reg.era_character ? `<div style="font-size:0.88rem;color:var(--accent-gold);margin-bottom:10px">${escMd(reg.era_character)}</div>` : ""}
-              <div class="prose-block">${(reg.overview || []).map((p) => `<p>${escMd(p)}</p>`).join("")}</div>
-              ${reg.subregions && reg.subregions.length ? `
-                <div style="margin-top:14px">
-                  <div class="section-kicker">Subregions &amp; Landmarks (${reg.subregions.length})</div>
-                  <div class="citations-grid">
-                    ${reg.subregions.map((sr) => `
-                      <div class="citation-card">
-                        <strong style="color:var(--accent-gold-bright)">${escMd(sr.name)}</strong>
-                        <p class="citation-insight">${escMd(sr.lore)}</p>
-                      </div>
+          ${visRegions.map((reg) => {
+            const regMedia = getMedia("places", reg.id);
+            const firstVista = regMedia[0] || null;
+            const vistaHtml = firstVista ? `
+              <div class="region-vista-wrap" data-media-switcher="places" data-entity-id="${escHtml(reg.id)}">
+                <button type="button" class="region-vista-trigger" data-lightbox-section="places" data-lightbox-id="${escHtml(reg.id)}" data-lightbox-index="0" aria-label="Inspect full vista: ${escHtml(firstVista.alt || reg.name)}">
+                  <img class="region-vista-img" src="${escHtml(firstVista.file)}" alt="${escHtml(firstVista.alt || reg.name)}" loading="lazy" decoding="async" style="object-position:${safeObjectPosition(firstVista.position, "50% 45%")}"${mediaDimsAttrs(firstVista)}>
+                  <span class="region-vista-vignette" aria-hidden="true"></span>
+                  <span class="region-vista-badge">
+                    <span class="region-vista-caption">${escHtml(firstVista.label || firstVista.caption || reg.name)}</span>
+                    <span class="region-vista-expand" aria-hidden="true">&#10530;</span>
+                  </span>
+                </button>
+                ${regMedia.length > 1 ? `
+                  <div class="region-vista-pills" role="group" aria-label="Switch region vista">
+                    ${regMedia.map((im, idx) => `
+                      <button type="button" class="region-vista-pill${idx === 0 ? " is-active" : ""}" data-switch-media-index="${idx}" aria-pressed="${idx === 0 ? "true" : "false"}">${escHtml(im.label || `View ${idx + 1}`)}</button>
                     `).join("")}
                   </div>
-                </div>
-              ` : ""}
-              ${reg.key_bosses_and_npcs && reg.key_bosses_and_npcs.length ? `<div style="margin-top:14px"><div class="section-kicker">Key Bosses &amp; Residents</div>${renderFigureChips(reg.key_bosses_and_npcs)}</div>` : ""}
-            </article>
-          `).join("")}
+                ` : ""}
+              </div>
+            ` : "";
+            return `
+              <article class="card${firstVista ? " has-vista" : ""}" id="world-entity-${escHtml(reg.id)}" style="${reg.id === targetId ? "border-color:var(--accent-ember-bright);box-shadow:0 0 0 2px rgba(224,107,45,0.28)" : ""}">
+                ${vistaHtml}
+                <div class="badge-row">${renderGameBadges(reg)}</div>
+                <h2 style="font-family:var(--font-display);color:var(--accent-gold-bright);margin:8px 0 4px">${escMd(reg.name)}</h2>
+                ${reg.era_character ? `<div style="font-size:0.88rem;color:var(--accent-gold);margin-bottom:10px">${escMd(reg.era_character)}</div>` : ""}
+                <div class="prose-block">${(reg.overview || []).map((p) => `<p>${escMd(p)}</p>`).join("")}</div>
+                ${reg.subregions && reg.subregions.length ? `
+                  <div style="margin-top:14px">
+                    <div class="section-kicker">Subregions &amp; Landmarks (${reg.subregions.length})</div>
+                    <div class="citations-grid">
+                      ${reg.subregions.map((sr) => `
+                        <div class="citation-card">
+                          <strong style="color:var(--accent-gold-bright)">${escMd(sr.name)}</strong>
+                          <p class="citation-insight">${escMd(sr.lore)}</p>
+                        </div>
+                      `).join("")}
+                    </div>
+                  </div>
+                ` : ""}
+                ${reg.key_bosses_and_npcs && reg.key_bosses_and_npcs.length ? `<div style="margin-top:14px"><div class="section-kicker">Key Bosses &amp; Residents</div>${renderFigureChips(reg.key_bosses_and_npcs)}</div>` : ""}
+              </article>
+            `;
+          }).join("")}
         </div>
       ` : `<div class="empty-state">No Regions match the active Game / Release filter.</div>`;
     } else if (activeTab === "gazetteer") {
@@ -3043,6 +3562,7 @@
   history.scrollRestoration = "manual";
   function onHashChange() {
     toggleMenu(false);
+    if (mediaLightboxEl && mediaLightboxEl.open) mediaLightboxEl.close();
     if (!drawerEl.hidden) hideDrawer();
     const {route, params} = parseHash();
     const directEnding = route === "endings" && params.id;
@@ -3089,6 +3609,22 @@
   document.addEventListener("click", (e) => {
     const target = e.target;
     if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const switchMediaBtn = target.closest("[data-switch-media-index]");
+    if (switchMediaBtn) {
+      const switcher = switchMediaBtn.closest("[data-media-switcher]");
+      if (switcher) {
+        switchMediaInPlace(switcher, Number(switchMediaBtn.dataset.switchMediaIndex));
+      }
+      return;
+    }
+    const lbTrigger = target.closest("[data-lightbox-section][data-lightbox-id]");
+    if (lbTrigger) {
+      const section = lbTrigger.dataset.lightboxSection;
+      const id = lbTrigger.dataset.lightboxId;
+      const idx = parseInt(lbTrigger.dataset.lightboxIndex, 10) || 0;
+      openMediaLightbox(section, id, idx, lbTrigger);
+      return;
+    }
     const link = target.closest('a[href^="#"]');
     if (link && !target.closest("dialog") && VALID_ROUTES.has(link.hash.slice(1).split("?")[0])) {
       e.preventDefault();

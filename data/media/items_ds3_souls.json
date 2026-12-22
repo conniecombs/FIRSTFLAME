@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III — Lord Souls, Boss Souls & Cinders",
+    "policy": "Authentic Dark Souls III in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds3_goods_712": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_712.webp",
+          "alt": "In-game menu icon of Soul of Champion Gundyr in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Champion Gundyr.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Champion_Gundyr",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Soul_of_Champion_Gundyr.png/revision/latest?cb=20160615102455",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_alpha_713": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_alpha_713.webp",
+          "alt": "Unused in-game menu icon of Soul of a Wicked Spirit in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Soul of a Wicked Spirit (Alpha / Pre-Release FMG).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Boss%20Soul%201.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_714": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_714.webp",
+          "alt": "In-game menu icon of Soul of the Dancer in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Dancer.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Dancer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bf/Soul_of_the_Dancer.png/revision/latest?cb=20160615102458",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_715": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_715.webp",
+          "alt": "In-game menu icon of Soul of a Crystal Sage in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of a Crystal Sage.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_a_Crystal_Sage",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/64/Soul_of_a_Crystal_Sage.png/revision/latest?cb=20160615102453",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_717": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_717.webp",
+          "alt": "In-game menu icon of Soul of the Blood of the Wolf in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Blood of the Wolf.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Blood_of_the_Wolf",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b9/Soul_of_the_Blood_of_the_Wolf.png/revision/latest?cb=20160615102457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_718": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_718.webp",
+          "alt": "In-game menu icon of Soul of Consumed Oceiros in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Consumed Oceiros.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Consumed_Oceiros",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Soul_of_Consumed_Oceiros.png/revision/latest?cb=20160615103754",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_719": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_719.webp",
+          "alt": "In-game menu icon of Soul of Boreal Valley Vordt in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Boreal Valley Vordt.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Boreal_Valley_Vordt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cf/Soul_of_Boreal_Valley_Vordt.png/revision/latest?cb=20160615102455",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_720": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_720.webp",
+          "alt": "In-game menu icon of Soul of the Old Demon King in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Old Demon King.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Old_Demon_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Soul_of_the_Old_Demon_King.png/revision/latest?cb=20160615102459",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_721": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_721.webp",
+          "alt": "In-game menu icon of Soul of Dragonslayer Armour in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Dragonslayer Armour.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Dragonslayer_Armour",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Soul_of_Dragonslayer_Armour.png/revision/latest?cb=20160615102456",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_722": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_722.webp",
+          "alt": "In-game menu icon of Soul of the Nameless King in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Nameless King.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Nameless_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7b/Soul_of_the_Nameless_King.png/revision/latest?cb=20160625060019",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_alpha_723": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_alpha_723.webp",
+          "alt": "Unused in-game menu icon of Soul of the Great Bat in Dark Souls III",
+          "caption": "Authentic unused Dark Souls III in-game menu icon for Soul of the Great Bat (Alpha / Pre-Release FMG).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Wikidot",
+          "source_url": "http://darksouls3.wikidot.com/unused-content",
+          "original_url": "http://darksouls3.wdfiles.com/local--files/image-set-unused/Boss%20Soul%202.png",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_724": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_724.webp",
+          "alt": "In-game menu icon of Soul of Pontiff Sulyvahn in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Pontiff Sulyvahn.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Pontiff_Sulyvahn",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/85/Soul_of_Pontiff_Sulyvahn.png/revision/latest?cb=20160615102457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_725": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_725.webp",
+          "alt": "In-game menu icon of Soul of Aldrich in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Aldrich.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Aldrich",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ca/Soul_of_Aldrich.png/revision/latest?cb=20160615102454",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_726": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_726.webp",
+          "alt": "In-game menu icon of Soul of High Lord Wolnir in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of High Lord Wolnir.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_High_Lord_Wolnir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Soul_of_High_Lord_Wolnir.png/revision/latest?cb=20160615102456",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_727": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_727.webp",
+          "alt": "In-game menu icon of Soul of the Rotted Greatwood in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Rotted Greatwood.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Rotted_Greatwood",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Soul_of_the_Rotted_Greatwood.png/revision/latest?cb=20160615102459",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_728": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_728.webp",
+          "alt": "In-game menu icon of Soul of Rosaria in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Rosaria.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Rosaria",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/94/Soul_of_Rosaria.png/revision/latest?cb=20160615102457",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_729": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_729.webp",
+          "alt": "In-game menu icon of Soul of the Deacons of the Deep in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Deacons of the Deep.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Deacons_of_the_Deep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Soul_of_the_Deacons_of_the_Deep.png/revision/latest?cb=20160615102458",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_731": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_731.webp",
+          "alt": "In-game menu icon of Soul of the Twin Princes in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Twin Princes.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Twin_Princes",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/db/Soul_of_the_Twin_Princes.png/revision/latest?cb=20160615102500",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_732": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_732.webp",
+          "alt": "In-game menu icon of Soul of Yhorm the Giant in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Yhorm the Giant.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Yhorm_the_Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Soul_of_Yhorm_the_Giant.png/revision/latest?cb=20160615102500",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_733": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_733.webp",
+          "alt": "In-game menu icon of Soul of the Lords in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Lords.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Lords",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c4/Soul_of_the_Lords.png/revision/latest?cb=20160615102458",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_739": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_739.webp",
+          "alt": "In-game menu icon of Soul of a Demon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of a Demon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_a_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/27/Soul_of_a_Demon.png/revision/latest?cb=20160615102454",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_743": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_743.webp",
+          "alt": "In-game menu icon of Soul of a Stray Demon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of a Stray Demon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_a_Stray_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Soul_of_a_Stray_Demon.png/revision/latest?cb=20160625061257",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_744": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_744.webp",
+          "alt": "In-game menu icon of Soul of Sister Friede in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Sister Friede.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Sister_Friede",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Soul_of_Sister_Friede.png/revision/latest?cb=20180127080304",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_745": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_745.webp",
+          "alt": "In-game menu icon of Soul of Slave Knight Gael in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Slave Knight Gael.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Slave_Knight_Gael",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Soul_of_Slave_Knight_Gael.png/revision/latest?cb=20170417213010",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_746": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_746.webp",
+          "alt": "In-game menu icon of Soul of the Demon Prince in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of the Demon Prince.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_the_Demon_Prince",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Soul_of_the_Demon_Prince.png/revision/latest?cb=20170417213714",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_747": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_747.webp",
+          "alt": "In-game menu icon of Soul of Darkeater Midir in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul of Darkeater Midir.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Darkeater_Midir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Soul_of_Darkeater_Midir.png/revision/latest?cb=20170417215154",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_2123": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_2123.webp",
+          "alt": "In-game menu icon of Cinders of a Lord (Abyss Watchers) in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cinders of a Lord (Abyss Watchers).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cinders_of_a_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Cinders_of_a_Lord_%28Abyss_Watchers%29.png/revision/latest?cb=20160614223558",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_2124": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_2124.webp",
+          "alt": "In-game menu icon of Cinders of a Lord (Aldrich, Devourer of Gods) in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cinders of a Lord (Aldrich, Devourer of Gods).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cinders_of_a_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Cinders_of_a_Lord_%28Aldrich%2C_Devourer_of_Gods%29.png/revision/latest?cb=20160614223558",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_2125": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_2125.webp",
+          "alt": "In-game menu icon of Cinders of a Lord (Yhorm the Giant) in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cinders of a Lord (Yhorm the Giant).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cinders_of_a_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Cinders_of_a_Lord_%28Yhorm_the_Giant%29.png/revision/latest?cb=20160614223600",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_goods_2126": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_goods_2126.webp",
+          "alt": "In-game menu icon of Cinders of a Lord (Lothric, Younger Prince) in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cinders of a Lord (Lothric, Younger Prince).",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cinders_of_a_Lord",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Cinders_of_a_Lord_%28Lothric%2C_Younger_Prince%29.png/revision/latest?cb=20160614223600",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    }
+  }
+}

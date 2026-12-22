@@ -1,0 +1,1192 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls I Consumables & Upgrade Materials Icons",
+    "policy": "Authentic Dark Souls I in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds1_goods_200": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_200.webp",
+          "alt": "In-game item icon for Estus Flask (Dark Souls)",
+          "caption": "Estus Flask — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/estus-flask",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/estus-flask.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_230": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_230.webp",
+          "alt": "In-game item icon for Elizabeth's Mushroom (Dark Souls)",
+          "caption": "Elizabeth's Mushroom — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/elizabeth-s-mushroom",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/elizabeth-s-mushroom.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_240": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_240.webp",
+          "alt": "In-game item icon for Divine Blessing (Dark Souls)",
+          "caption": "Divine Blessing — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/divine-blessing",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/divine-blessing.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_260": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_260.webp",
+          "alt": "In-game item icon for Green Blossom (Dark Souls)",
+          "caption": "Green Blossom — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/green-blossom",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/green-blossom1.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_270": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_270.webp",
+          "alt": "In-game item icon for Bloodred Moss Clump (Dark Souls)",
+          "caption": "Bloodred Moss Clump — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/bloodred-moss-clump",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/bloodred-moss-clump.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_271": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_271.webp",
+          "alt": "In-game item icon for Purple Moss Clump (Dark Souls)",
+          "caption": "Purple Moss Clump — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/purple-moss-clump",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/purple-moss-clump.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_272": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_272.webp",
+          "alt": "In-game item icon for Blooming Purple Moss Clump (Dark Souls)",
+          "caption": "Blooming Purple Moss Clump — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/blooming-purple-moss-clump",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/blooming-purple-moss-clump.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_274": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_274.webp",
+          "alt": "In-game item icon for Purging Stone (Dark Souls)",
+          "caption": "Purging Stone — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/purging-stone",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/purging-stone.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_275": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_275.webp",
+          "alt": "In-game item icon for Egg Vermifuge (Dark Souls)",
+          "caption": "Egg Vermifuge — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/egg-vermifuge",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/egg-vermifuge.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_280": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_280.webp",
+          "alt": "In-game item icon for Repair Powder (Dark Souls)",
+          "caption": "Repair Powder — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/repair-powder",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/repair-powder.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_290": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_290.webp",
+          "alt": "In-game item icon for Throwing Knife (Dark Souls)",
+          "caption": "Throwing Knife — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/throwing-knife",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/throwing-knife.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_291": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_291.webp",
+          "alt": "In-game item icon for Poison Throwing Knife (Dark Souls)",
+          "caption": "Poison Throwing Knife — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/poison-throwing-knife",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/poison-throwing-knife.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_292": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_292.webp",
+          "alt": "In-game item icon for Firebomb (Dark Souls)",
+          "caption": "Firebomb — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/firebomb",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/firebomb.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_293": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_293.webp",
+          "alt": "In-game item icon for Dung Pie (Dark Souls)",
+          "caption": "Dung Pie — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dung-pie",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/dung-pie.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_294": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_294.webp",
+          "alt": "In-game item icon for Alluring Skull (Dark Souls)",
+          "caption": "Alluring Skull — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/alluring-skull",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/alluring-skull.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_296": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_296.webp",
+          "alt": "In-game item icon for Lloyd's Talisman (Dark Souls)",
+          "caption": "Lloyd's Talisman — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/lloyd-s-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/lloyd-s-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_297": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_297.webp",
+          "alt": "In-game item icon for Black Firebomb (Dark Souls)",
+          "caption": "Black Firebomb — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-firebomb",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/black-firebomb.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_310": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_310.webp",
+          "alt": "In-game item icon for Charcoal Pine Resin (Dark Souls)",
+          "caption": "Charcoal Pine Resin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/charcoal-pine-resin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/charcoal-pine-resin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_311": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_311.webp",
+          "alt": "In-game item icon for Gold Pine Resin (Dark Souls)",
+          "caption": "Gold Pine Resin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gold-pine-resin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/gold-pine-resin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_312": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_312.webp",
+          "alt": "In-game item icon for Transient Curse (Dark Souls)",
+          "caption": "Transient Curse — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/transient-curse",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/transient-curse.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_313": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_313.webp",
+          "alt": "In-game item icon for Rotten Pine Resin (Dark Souls)",
+          "caption": "Rotten Pine Resin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/rotten-pine-resin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/rotten-pine-resin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_330": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_330.webp",
+          "alt": "In-game item icon for Homeward Bone (Dark Souls)",
+          "caption": "Homeward Bone — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/homeward-bone",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/homeward-bone.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_370": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_370.webp",
+          "alt": "In-game item icon for Prism Stone (Dark Souls)",
+          "caption": "Prism Stone — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/prism-stone",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/prism-stone.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_371": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_371.webp",
+          "alt": "In-game item icon for Binoculars (Dark Souls)",
+          "caption": "Binoculars — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/binoculars",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/binoculars.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_cut_372": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_cut_372.webp",
+          "alt": "In-game item icon for Affidavit ([Cut / Unused]) (Dark Souls)",
+          "caption": "Affidavit ([Cut / Unused]) — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Affidavit",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Affidavit.png/revision/latest?cb=20200808010739",
+          "kind": "icon",
+          "width": 163,
+          "height": 182
+        }
+      ]
+    },
+    "ds1_goods_380": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_380.webp",
+          "alt": "In-game item icon for Rubbish (Dark Souls)",
+          "caption": "Rubbish — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/rubbish",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/rubbish.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_381": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_381.webp",
+          "alt": "In-game item icon for Copper Coin (Dark Souls)",
+          "caption": "Copper Coin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/copper-coin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/copper-coin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_382": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_382.webp",
+          "alt": "In-game item icon for Silver Coin (Dark Souls)",
+          "caption": "Silver Coin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/silver-coin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/silver-coin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_383": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_383.webp",
+          "alt": "In-game item icon for Gold Coin (Dark Souls)",
+          "caption": "Gold Coin — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gold-coin",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/gold-coin.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_400": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_400.webp",
+          "alt": "In-game item icon for Soul of a Lost Undead (Dark Souls)",
+          "caption": "Soul of a Lost Undead — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-lost-undead",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-lost-undead.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_401": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_401.webp",
+          "alt": "In-game item icon for Large Soul of a Lost Undead (Dark Souls)",
+          "caption": "Large Soul of a Lost Undead — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-soul-of-a-lost-undead",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/large-soul-of-a-lost-undead.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_402": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_402.webp",
+          "alt": "In-game item icon for Soul of a Nameless Soldier (Dark Souls)",
+          "caption": "Soul of a Nameless Soldier — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-nameless-soldier",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-nameless-soldier.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_403": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_403.webp",
+          "alt": "In-game item icon for Large Soul of a Nameless Soldier (Dark Souls)",
+          "caption": "Large Soul of a Nameless Soldier — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-soul-of-a-nameless-soldier",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/large-soul-of-a-nameless-soldier.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_404": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_404.webp",
+          "alt": "In-game item icon for Soul of a Proud Knight (Dark Souls)",
+          "caption": "Soul of a Proud Knight — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-proud-knight",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-proud-knight.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_405": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_405.webp",
+          "alt": "In-game item icon for Large Soul of a Proud Knight (Dark Souls)",
+          "caption": "Large Soul of a Proud Knight — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-soul-of-a-proud-knight",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/large-soul-of-a-proud-knight.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_406": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_406.webp",
+          "alt": "In-game item icon for Soul of a Brave Warrior (Dark Souls)",
+          "caption": "Soul of a Brave Warrior — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-brave-warrior",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-brave-warrior.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_407": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_407.webp",
+          "alt": "In-game item icon for Large Soul of a Brave Warrior (Dark Souls)",
+          "caption": "Large Soul of a Brave Warrior — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-soul-of-a-brave-warrior",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/large-soul-of-a-brave-warrior.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_408": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_408.webp",
+          "alt": "In-game item icon for Soul of a Hero (Dark Souls)",
+          "caption": "Soul of a Hero — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-hero",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-hero.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_409": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_409.webp",
+          "alt": "In-game item icon for Soul of a Great Hero (Dark Souls)",
+          "caption": "Soul of a Great Hero — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/soul-of-a-great-hero",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/soul-of-a-great-hero.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_500": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_500.webp",
+          "alt": "In-game item icon for Humanity (Dark Souls)",
+          "caption": "Humanity — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/humanity",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/humanity.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_501": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_501.webp",
+          "alt": "In-game item icon for Twin Humanities (Dark Souls)",
+          "caption": "Twin Humanities — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/twin-humanities",
+          "original_url": "http://darksouls.wikidot.com/local--files/consumables/twin-humanities.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_510": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_510.webp",
+          "alt": "In-game item icon for Hello Carving (Dark Souls)",
+          "caption": "Hello Carving — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/hello-carving",
+          "original_url": "http://darksouls.wikidot.com/local--files/multiplayer-items/hello-carving.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_511": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_511.webp",
+          "alt": "In-game item icon for Thank you Carving (Dark Souls)",
+          "caption": "Thank you Carving — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/thank-you-carving",
+          "original_url": "http://darksouls.wikidot.com/local--files/multiplayer-items/thank-you-carving.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_512": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_512.webp",
+          "alt": "In-game item icon for Very good! Carving (Dark Souls)",
+          "caption": "Very good! Carving — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/very-good-carving",
+          "original_url": "http://darksouls.wikidot.com/local--files/multiplayer-items/very-good-carving.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_513": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_513.webp",
+          "alt": "In-game item icon for I'm sorry Carving (Dark Souls)",
+          "caption": "I'm sorry Carving — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/i-m-sorry-carving",
+          "original_url": "http://darksouls.wikidot.com/local--files/multiplayer-items/i-m-sorry-carving.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_514": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_514.webp",
+          "alt": "In-game item icon for Help me! Carving (Dark Souls)",
+          "caption": "Help me! Carving — Consumables & Tools (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/help-me-carving",
+          "original_url": "http://darksouls.wikidot.com/local--files/multiplayer-items/help-me-carving.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1000.webp",
+          "alt": "In-game item icon for Titanite Shard (Dark Souls)",
+          "caption": "Titanite Shard — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/titanite-shard",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/titanite-shard.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1010": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1010.webp",
+          "alt": "In-game item icon for Large Titanite Shard (Dark Souls)",
+          "caption": "Large Titanite Shard — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-titanite-shard",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/large-titanite-shard.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1020": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1020.webp",
+          "alt": "In-game item icon for Green Titanite Shard (Dark Souls)",
+          "caption": "Green Titanite Shard — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/green-titanite-shard",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/green-titanite-shard.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1030": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1030.webp",
+          "alt": "In-game item icon for Titanite Chunk (Dark Souls)",
+          "caption": "Titanite Chunk — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/titanite-chunk",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/titanite-chunk.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1040": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1040.webp",
+          "alt": "In-game item icon for Blue Titanite Chunk (Dark Souls)",
+          "caption": "Blue Titanite Chunk — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/blue-titanite-chunk",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/blue-titanite-chunk.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1050": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1050.webp",
+          "alt": "In-game item icon for White Titanite Chunk (Dark Souls)",
+          "caption": "White Titanite Chunk — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/white-titanite-chunk",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/white-titanite-chunk.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1060": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1060.webp",
+          "alt": "In-game item icon for Red Titanite Chunk (Dark Souls)",
+          "caption": "Red Titanite Chunk — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/red-titanite-chunk",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/red-titanite-chunk.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1070": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1070.webp",
+          "alt": "In-game item icon for Titanite Slab (Dark Souls)",
+          "caption": "Titanite Slab — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/titanite-slab",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/titanite-slab.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1080": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1080.webp",
+          "alt": "In-game item icon for Blue Titanite Slab (Dark Souls)",
+          "caption": "Blue Titanite Slab — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/blue-titanite-slab",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/blue-titanite-slab.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1090": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1090.webp",
+          "alt": "In-game item icon for White Titanite Slab (Dark Souls)",
+          "caption": "White Titanite Slab — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/white-titanite-slab",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/white-titanite-slab.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1100": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1100.webp",
+          "alt": "In-game item icon for Red Titanite Slab (Dark Souls)",
+          "caption": "Red Titanite Slab — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/red-titanite-slab",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/red-titanite-slab.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1110": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1110.webp",
+          "alt": "In-game item icon for Dragon Scale (Dark Souls)",
+          "caption": "Dragon Scale — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-scale",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/dragon-scale.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1120": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1120.webp",
+          "alt": "In-game item icon for Demon Titanite (Dark Souls)",
+          "caption": "Demon Titanite — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-titanite",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/demon-titanite.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_goods_1130": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_goods_1130.webp",
+          "alt": "In-game item icon for Twinkling Titanite (Dark Souls)",
+          "caption": "Twinkling Titanite — Titanite & Upgrade Materials (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/twinkling-titanite",
+          "original_url": "http://darksouls.wikidot.com/local--files/upgrade/twinkling-titanite.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2000000.webp",
+          "alt": "In-game item icon for Standard Arrow (Dark Souls)",
+          "caption": "Standard Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/standard-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/standard-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2001000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2001000.webp",
+          "alt": "In-game item icon for Large Arrow (Dark Souls)",
+          "caption": "Large Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/large-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2002000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2002000.webp",
+          "alt": "In-game item icon for Feather Arrow (Dark Souls)",
+          "caption": "Feather Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/feather-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/feather-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2003000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2003000.webp",
+          "alt": "In-game item icon for Fire Arrow (Dark Souls)",
+          "caption": "Fire Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/fire-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/fire-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2004000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2004000.webp",
+          "alt": "In-game item icon for Poison Arrow (Dark Souls)",
+          "caption": "Poison Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/poison-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/poison-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2005000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2005000.webp",
+          "alt": "In-game item icon for Moonlight Arrow (Dark Souls)",
+          "caption": "Moonlight Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/moonlight-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/moonlight-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2006000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2006000.webp",
+          "alt": "In-game item icon for Wooden Arrow (Dark Souls)",
+          "caption": "Wooden Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/wooden-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/wooden-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2007000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2007000.webp",
+          "alt": "In-game item icon for Dragonslayer Arrow (Dark Souls)",
+          "caption": "Dragonslayer Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragonslayer-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/dragonslayer-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2008000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2008000.webp",
+          "alt": "In-game item icon for Gough's Great Arrow (Dark Souls)",
+          "caption": "Gough's Great Arrow — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gough-s-great-arrow",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/gough-s-great-arrow.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2100000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2100000.webp",
+          "alt": "In-game item icon for Standard Bolt (Dark Souls)",
+          "caption": "Standard Bolt — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/standard-bolt",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/standard-bolt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2101000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2101000.webp",
+          "alt": "In-game item icon for Heavy Bolt (Dark Souls)",
+          "caption": "Heavy Bolt — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/heavy-bolt",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/heavy-bolt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2102000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2102000.webp",
+          "alt": "In-game item icon for Sniper Bolt (Dark Souls)",
+          "caption": "Sniper Bolt — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sniper-bolt",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/sniper-bolt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2103000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2103000.webp",
+          "alt": "In-game item icon for Wood Bolt (Dark Souls)",
+          "caption": "Wood Bolt — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/wood-bolt",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/wood-bolt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_2104000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_2104000.webp",
+          "alt": "In-game item icon for Lightning Bolt (Dark Souls)",
+          "caption": "Lightning Bolt — Arrows, Greatarrows & Bolts (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/lightning-bolt",
+          "original_url": "http://darksouls.wikidot.com/local--files/ammo/lightning-bolt.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    }
+  }
+}

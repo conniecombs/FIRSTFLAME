@@ -1,0 +1,1032 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls I Shields, Catalysts, Talismans & Flames Icons",
+    "policy": "Authentic Dark Souls I in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds1_weapon_1300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1300000.webp",
+          "alt": "In-game item icon for Sorcerer's Catalyst (Dark Souls)",
+          "caption": "Sorcerer's Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sorcerer-s-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/sorcerer-s-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1301000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1301000.webp",
+          "alt": "In-game item icon for Beatrice's Catalyst (Dark Souls)",
+          "caption": "Beatrice's Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/beatrice-s-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/beatrice-s-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1302000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1302000.webp",
+          "alt": "In-game item icon for Tin Banishment Catalyst (Dark Souls)",
+          "caption": "Tin Banishment Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/tin-banishment-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/tin-banishment-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1303000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1303000.webp",
+          "alt": "In-game item icon for Logan's Catalyst (Dark Souls)",
+          "caption": "Logan's Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/logan-s-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/logan-s-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1304000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1304000.webp",
+          "alt": "In-game item icon for Tin Darkmoon Catalyst (Dark Souls)",
+          "caption": "Tin Darkmoon Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/tin-darkmoon-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/tin-darkmoon-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1305000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1305000.webp",
+          "alt": "In-game item icon for Oolacile Ivory Catalyst (Dark Souls)",
+          "caption": "Oolacile Ivory Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/oolacile-ivory-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/oolacile-ivory-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1306000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1306000.webp",
+          "alt": "In-game item icon for Tin Crystallization Ctlyst. (Dark Souls)",
+          "caption": "Tin Crystallization Ctlyst. — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/tin-crystallization-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/tin-crystallization-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1307000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1307000.webp",
+          "alt": "In-game item icon for Demon's Catalyst (Dark Souls)",
+          "caption": "Demon's Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/demon-s-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/demon-s-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1308000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1308000.webp",
+          "alt": "In-game item icon for Izalith Catalyst (Dark Souls)",
+          "caption": "Izalith Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/izalith-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/izalith-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_pyromancy_flame.webp",
+          "alt": "In-game item icon for Pyromancy Flame (Standard Pyromancy Flame) (Dark Souls)",
+          "caption": "Pyromancy Flame (Standard Pyromancy Flame) — Pyromancy Flames (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/pyromancy-flame",
+          "original_url": "http://darksouls.wikidot.com/local--files/pyromancy-flames/pyromancy-flame.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1332000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_pyromancy_flame.webp",
+          "alt": "In-game item icon for Pyromancy Flame (Ascended Pyromancy Flame (Quelana)) (Dark Souls)",
+          "caption": "Pyromancy Flame (Ascended Pyromancy Flame (Quelana)) — Pyromancy Flames (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/pyromancy-flame",
+          "original_url": "http://darksouls.wikidot.com/local--files/pyromancy-flames/pyromancy-flame.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1360000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1360000.webp",
+          "alt": "In-game item icon for Talisman (Dark Souls)",
+          "caption": "Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1361000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1361000.webp",
+          "alt": "In-game item icon for Canvas Talisman (Dark Souls)",
+          "caption": "Canvas Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/canvas-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/canvas-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1362000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1362000.webp",
+          "alt": "In-game item icon for Thorolund Talisman (Dark Souls)",
+          "caption": "Thorolund Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/thorolund-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/thorolund-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1363000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1363000.webp",
+          "alt": "In-game item icon for Ivory Talisman (Dark Souls)",
+          "caption": "Ivory Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/ivory-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/ivory-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1365000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1365000.webp",
+          "alt": "In-game item icon for Sunlight Talisman (Dark Souls)",
+          "caption": "Sunlight Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sunlight-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/sunlight-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1366000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1366000.webp",
+          "alt": "In-game item icon for Darkmoon Talisman (Dark Souls)",
+          "caption": "Darkmoon Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/darkmoon-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/darkmoon-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1367000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1367000.webp",
+          "alt": "In-game item icon for Velka's Talisman (Dark Souls)",
+          "caption": "Velka's Talisman — Talismans (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/velka-s-talisman",
+          "original_url": "http://darksouls.wikidot.com/local--files/talismans/velka-s-talisman.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1396000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1396000.webp",
+          "alt": "In-game item icon for Skull Lantern (Dark Souls)",
+          "caption": "Skull Lantern — Torches & Lanterns (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Skull_Lantern",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/56/Skull_Lantern.png/revision/latest?cb=20120122035030",
+          "kind": "icon",
+          "width": 80,
+          "height": 90
+        }
+      ]
+    },
+    "ds1_weapon_1400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1400000.webp",
+          "alt": "In-game item icon for East-West Shield (Dark Souls)",
+          "caption": "East-West Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/east-west-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/east-west-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1401000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1401000.webp",
+          "alt": "In-game item icon for Wooden Shield (Dark Souls)",
+          "caption": "Wooden Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/wooden-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/wooden-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1402000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1402000.webp",
+          "alt": "In-game item icon for Large Leather Shield (Dark Souls)",
+          "caption": "Large Leather Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/large-leather-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/large-leather-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1403000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1403000.webp",
+          "alt": "In-game item icon for Small Leather Shield (Dark Souls)",
+          "caption": "Small Leather Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/small-leather-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/small-leather-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1404000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1404000.webp",
+          "alt": "In-game item icon for Target Shield (Dark Souls)",
+          "caption": "Target Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/target-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/target-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1405000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1405000.webp",
+          "alt": "In-game item icon for Buckler (Dark Souls)",
+          "caption": "Buckler — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/buckler",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/buckler.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1406000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1406000.webp",
+          "alt": "In-game item icon for Cracked Round Shield (Dark Souls)",
+          "caption": "Cracked Round Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/cracked-round-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/cracked-round-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1408000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1408000.webp",
+          "alt": "In-game item icon for Leather Shield (Dark Souls)",
+          "caption": "Leather Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/leather-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/leather-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1409000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1409000.webp",
+          "alt": "In-game item icon for Plank Shield (Dark Souls)",
+          "caption": "Plank Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/plank-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/plank-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1410000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1410000.webp",
+          "alt": "In-game item icon for Caduceus Round Shield (Dark Souls)",
+          "caption": "Caduceus Round Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/caduceus-round-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/caduceus-round-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1411000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1411000.webp",
+          "alt": "In-game item icon for Crystal Ring Shield (Dark Souls)",
+          "caption": "Crystal Ring Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crystal-ring-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/unique-shields/crystal-ring-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1450000.webp",
+          "alt": "In-game item icon for Heater Shield (Dark Souls)",
+          "caption": "Heater Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/heater-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/heater-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1451000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1451000.webp",
+          "alt": "In-game item icon for Knight Shield (Dark Souls)",
+          "caption": "Knight Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/knight-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/knight-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1452000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1452000.webp",
+          "alt": "In-game item icon for Tower Kite Shield (Dark Souls)",
+          "caption": "Tower Kite Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/tower-kite-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/tower-kite-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1453000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1453000.webp",
+          "alt": "In-game item icon for Grass Crest Shield (Dark Souls)",
+          "caption": "Grass Crest Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/grass-crest-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/grass-crest-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1454000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1454000.webp",
+          "alt": "In-game item icon for Hollow Soldier Shield (Dark Souls)",
+          "caption": "Hollow Soldier Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/hollow-soldier-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/hollow-soldier-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1455000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1455000.webp",
+          "alt": "In-game item icon for Balder Shield (Dark Souls)",
+          "caption": "Balder Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/balder-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/balder-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1456000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1456000.webp",
+          "alt": "In-game item icon for Crest Shield (Dark Souls)",
+          "caption": "Crest Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crest-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/crest-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1457000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1457000.webp",
+          "alt": "In-game item icon for Dragon Crest Shield (Dark Souls)",
+          "caption": "Dragon Crest Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/dragon-crest-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/dragon-crest-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1460000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1460000.webp",
+          "alt": "In-game item icon for Warrior's Round Shield (Dark Souls)",
+          "caption": "Warrior's Round Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/warrior-s-round-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/warrior-s-round-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1461000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1461000.webp",
+          "alt": "In-game item icon for Iron Round Shield (Dark Souls)",
+          "caption": "Iron Round Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/iron-round-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/iron-round-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1462000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1462000.webp",
+          "alt": "In-game item icon for Spider Shield (Dark Souls)",
+          "caption": "Spider Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/spider-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/spider-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1470000.webp",
+          "alt": "In-game item icon for Spiked Shield (Dark Souls)",
+          "caption": "Spiked Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/spiked-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/unique-shields/spiked-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1471000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1471000.webp",
+          "alt": "In-game item icon for Crystal Shield (Dark Souls)",
+          "caption": "Crystal Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/crystal-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/unique-shields/crystal-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1472000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1472000.webp",
+          "alt": "In-game item icon for Sunlight Shield (Dark Souls)",
+          "caption": "Sunlight Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sunlight-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/sunlight-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1473000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1473000.webp",
+          "alt": "In-game item icon for Silver Knight Shield (Dark Souls)",
+          "caption": "Silver Knight Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/silver-knight-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/silver-knight-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1474000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1474000.webp",
+          "alt": "In-game item icon for Black Knight Shield (Dark Souls)",
+          "caption": "Black Knight Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-knight-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/black-knight-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1475000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1475000.webp",
+          "alt": "In-game item icon for Pierce Shield (Dark Souls)",
+          "caption": "Pierce Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/pierce-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/unique-shields/pierce-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1476000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1476000.webp",
+          "alt": "In-game item icon for Red and White Round Shield (Dark Souls)",
+          "caption": "Red and White Round Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/red-and-white-round-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/red-and-white-round-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1477000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1477000.webp",
+          "alt": "In-game item icon for Caduceus Kite Shield (Dark Souls)",
+          "caption": "Caduceus Kite Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/caduceus-kite-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/caduceus-kite-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1478000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1478000.webp",
+          "alt": "In-game item icon for Gargoyle's Shield (Dark Souls)",
+          "caption": "Gargoyle's Shield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/gargoyle-s-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/gargoyle-s-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1500000.webp",
+          "alt": "In-game item icon for Eagle Shield (Dark Souls)",
+          "caption": "Eagle Shield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/eagle-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/eagle-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1501000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1501000.webp",
+          "alt": "In-game item icon for Tower Shield (Dark Souls)",
+          "caption": "Tower Shield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/tower-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/tower-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1502000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1502000.webp",
+          "alt": "In-game item icon for Giant Shield (Dark Souls)",
+          "caption": "Giant Shield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/giant-s-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/giant-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1503000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1503000.webp",
+          "alt": "In-game item icon for Stone Greatshield (Dark Souls)",
+          "caption": "Stone Greatshield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/stone-greatshield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/stone-greatshield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1505000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1505000.webp",
+          "alt": "In-game item icon for Havel's Greatshield (Dark Souls)",
+          "caption": "Havel's Greatshield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/havel-s-greatshield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/havel-s-greatshield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1506000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1506000.webp",
+          "alt": "In-game item icon for Bonewheel Shield (Dark Souls)",
+          "caption": "Bonewheel Shield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/bonewheel-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/bonewheel-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_1507000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_1507000.webp",
+          "alt": "In-game item icon for Greatshield of Artorias (Dark Souls)",
+          "caption": "Greatshield of Artorias — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/greatshield-of-artorias",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/greatshield-of-artorias.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9000000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9000000.webp",
+          "alt": "In-game item icon for Effigy Shield (Dark Souls)",
+          "caption": "Effigy Shield — Small Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/effigy-shield",
+          "original_url": "http://darksouls.wikidot.com/local--files/small-shields/effigy-shield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9001000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9001000.webp",
+          "alt": "In-game item icon for Sanctus (Dark Souls)",
+          "caption": "Sanctus — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/sanctus",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/sanctus.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9002000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9002000.webp",
+          "alt": "In-game item icon for Bloodshield (Dark Souls)",
+          "caption": "Bloodshield — Standard Shields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/bloodshield",
+          "original_url": "http://darksouls.wikidot.com/local--files/normal-shields/bloodshield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9003000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9003000.webp",
+          "alt": "In-game item icon for Black Iron Greatshield (Dark Souls)",
+          "caption": "Black Iron Greatshield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/black-iron-greatshield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/black-iron-greatshield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9014000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9014000.webp",
+          "alt": "In-game item icon for Cleansing Greatshield (Dark Souls)",
+          "caption": "Cleansing Greatshield — Greatshields (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/cleansing-greatshield",
+          "original_url": "http://darksouls.wikidot.com/local--files/large-shields/cleansing-greatshield.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9017000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9017000.webp",
+          "alt": "In-game item icon for Manus Catalyst (Dark Souls)",
+          "caption": "Manus Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/manus-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/manus-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    },
+    "ds1_weapon_9018000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds1/ds1_weapon_9018000.webp",
+          "alt": "In-game item icon for Oolacile Catalyst (Dark Souls)",
+          "caption": "Oolacile Catalyst — Sorcery Catalysts & Staves (Dark Souls)",
+          "game": "Dark Souls",
+          "source_name": "Wikidot (Dark Souls)",
+          "source_url": "http://darksouls.wikidot.com/oolacile-catalyst",
+          "original_url": "http://darksouls.wikidot.com/local--files/catalysts/oolacile-catalyst.png",
+          "kind": "icon",
+          "width": 102,
+          "height": 120
+        }
+      ]
+    }
+  }
+}

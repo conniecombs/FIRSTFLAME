@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III Unkindled, Covenants & Firelink Companions",
+    "policy": "Authentic in-game screenshots, official promotional/concept art, and canonical in-game statues/relics for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ashen_one": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ashen_one.webp",
+          "alt": "The Ashen One clad in Firelink armor kneeling before a bonfire",
+          "caption": "The Ashen One — Unkindled Champion of Ash",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ashen_One",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Red_Knight_-_Ashen_One_01.jpg/revision/latest?cb=20240708091634",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "fire_keeper_ds3": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/fire_keeper_ds3.webp",
+          "alt": "Fire Keeper wearing her silver blindfold crown at Firelink Shrine",
+          "caption": "Fire Keeper — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fire_Keeper_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/18/Maiden_%282%29.jpg/revision/latest?cb=20160416135817",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 447,
+          "height": 820
+        }
+      ]
+    },
+    "betrayed_fire_keeper_untended_graves": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/betrayed_fire_keeper_untended_graves.webp",
+          "alt": "Eyes of a Fire Keeper relic recovered from the first Fire Keeper's corpse in the Untended Graves",
+          "caption": "Represented by Eyes of a Fire Keeper",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eyes_of_a_Fire_Keeper",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d5/Eyes_of_a_Fire_Keeper.png/revision/latest?cb=20160615024323",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "shrine_handmaid": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/shrine_handmaid.webp",
+          "alt": "Shrine Handmaid in red robes seated inside Firelink Shrine",
+          "caption": "Shrine Handmaid — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shrine_Handmaid",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Handmaiden.jpg/revision/latest?cb=20160418011635",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 619,
+          "height": 820
+        }
+      ]
+    },
+    "hawkwood_the_deserter": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/hawkwood_the_deserter.webp",
+          "alt": "Hawkwood the Deserter seated upon the steps of Firelink Shrine",
+          "caption": "Hawkwood the Deserter — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hawkwood_the_Deserter",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/ba/Hawkwood.jpg/revision/latest?cb=20160417070413",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 731,
+          "height": 820
+        }
+      ]
+    },
+    "siegward_of_catarina": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/siegward_of_catarina.webp",
+          "alt": "Siegward of Catarina raising a Siegbrau mug in his Catarina armor",
+          "caption": "Siegward of Catarina — Undead Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Siegward_of_Catarina",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9b/A_toast.png/revision/latest?cb=20160509161313",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 506,
+          "height": 630
+        }
+      ]
+    },
+    "anri_of_astora": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/anri_of_astora.webp",
+          "alt": "Anri of Astora in Elite Knight armor along the Road of Sacrifices",
+          "caption": "Anri of Astora — Unkindled Knight",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anri_of_Astora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Anri.jpg/revision/latest?cb=20160417095039",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 694,
+          "height": 758
+        }
+      ]
+    },
+    "horace_the_hushed": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/horace_the_hushed.webp",
+          "alt": "Horace the Hushed clad in Executioner armor along the Road of Sacrifices",
+          "caption": "Horace the Hushed — Blue Sentinel Companion",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Horace_the_Hushed",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Horace.jpg/revision/latest?cb=20160417095317",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 485,
+          "height": 776
+        }
+      ]
+    },
+    "greirat_of_the_undead_settlement": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/greirat_of_the_undead_settlement.webp",
+          "alt": "Greirat of the Undead Settlement wearing his Thrall Hood at Firelink Shrine",
+          "caption": "Greirat of the Undead Settlement — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Greirat_of_the_Undead_Settlement",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ec/Grierat_%282%29.jpg/revision/latest?cb=20160416135848",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 684
+        }
+      ]
+    },
+    "yoel_of_londor": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/yoel_of_londor.webp",
+          "alt": "Yoel of Londor hunched beneath his chained pilgrim shell at Firelink Shrine",
+          "caption": "Yoel of Londor — Pilgrim of the Sable Church",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yoel_of_Londor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6f/Yoel.jpg/revision/latest?cb=20160418010753",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 650,
+          "height": 820
+        }
+      ]
+    },
+    "yuria_of_londor": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/yuria_of_londor.webp",
+          "alt": "Yuria of Londor wearing the Billed Mask and Black Set at Firelink Shrine",
+          "caption": "Yuria of Londor — Sable Church Matriarch",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yuria_of_Londor",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Yuria.jpg/revision/latest?cb=20160509161326",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 349,
+          "height": 820
+        }
+      ]
+    },
+    "liliane_of_londor": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/liliane_of_londor_1.webp",
+          "alt": "Londor Braille Divine Tome authored by Liliane of the Sable Church",
+          "caption": "Represented by Londor Braille Divine Tome",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Liliane",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Londor_Braille_Divine_Tome.png/revision/latest?cb=20160614070421",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Divine Tome"
+        },
+        {
+          "file": "assets/img/characters/ds3/liliane_of_londor_2.webp",
+          "alt": "Sable Church sisters kneeling behind the Lord of Hollows in the Usurpation of Fire cutscene",
+          "caption": "Usurpation of Fire — Sable Church Assembly",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ending_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Usurpating_the_Fire.png/revision/latest?cb=20240113200428",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 431,
+          "label": "Usurpation Cutscene"
+        }
+      ]
+    },
+    "pale_shade_of_londor": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pale_shade_of_londor.webp",
+          "alt": "Londor Pale Shade wearing the Pale Shade mask and wielding Manikin Claws",
+          "caption": "Londor Pale Shade — Sable Church Assassin",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Londor_Pale_Shade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Londor_Pale_Shade.png/revision/latest?cb=20170122125622",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 462,
+          "height": 543
+        }
+      ]
+    },
+    "sirris_of_the_sunless_realms": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sirris_of_the_sunless_realms.webp",
+          "alt": "Sirris of the Sunless Realms standing in Firelink Shrine in Sunless armor",
+          "caption": "Sirris of the Sunless Realms — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sirris_of_the_Sunless_Realms",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ec/Sirris.jpg/revision/latest?cb=20160416171948",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 483,
+          "height": 820
+        }
+      ]
+    },
+    "holy_knight_hodrick": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/holy_knight_hodrick.webp",
+          "alt": "Holy Knight Hodrick wearing the Sunset Armor set and wielding the Flamberge",
+          "caption": "Holy Knight Hodrick — Patriarch of the Mound-Makers",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Holy_Knight_Hodrick",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Hodrick.jpg/revision/latest?cb=20160424162248",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 526,
+          "height": 820
+        }
+      ]
+    },
+    "company_captain_yorshka": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/company_captain_yorshka.webp",
+          "alt": "Company Captain Yorshka awaiting Darkmoon supplicants atop the Prison Tower",
+          "caption": "Company Captain Yorshka — Church of Yorshka Prison Tower",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Company_Captain_Yorshka",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c0/Yorshka_%282%29.jpg/revision/latest?cb=20160417155009",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 604,
+          "height": 820
+        }
+      ]
+    },
+    "ringfinger_leonhard": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ringfinger_leonhard.webp",
+          "alt": "Ringfinger Leonhard leaning against Lothric's throne in Firelink Shrine",
+          "caption": "Ringfinger Leonhard — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ringfinger_Leonhard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d3/Ringfinger_Leonhard_-_01.jpg/revision/latest?cb=20170405061550",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 594,
+          "height": 820
+        }
+      ]
+    },
+    "rosaria_mother_of_rebirth": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/rosaria_mother_of_rebirth.webp",
+          "alt": "Rosaria, Mother of Rebirth reclining in her bedchamber cradling a man-grub",
+          "caption": "Rosaria, Mother of Rebirth — Cathedral of the Deep",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rosaria,_Mother_of_Rebirth",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e5/Rosaria_no_HUD.jpg/revision/latest?cb=20160422223353",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 529
+        }
+      ]
+    },
+    "yellowfinger_heysel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/yellowfinger_heysel.webp",
+          "alt": "Yellowfinger Heysel wearing the Xanthous Crown and wielding Heysel Pick",
+          "caption": "Yellowfinger Heysel — Road of Sacrifices",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yellowfinger_Heysel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/81/Yellowfinger_Heysel_-_01.png/revision/latest?cb=20170709042421",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 456,
+          "height": 757
+        }
+      ]
+    },
+    "orbeck_of_vinheim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/orbeck_of_vinheim.webp",
+          "alt": "Orbeck of Vinheim in clandestine Vinheim robes at Firelink Shrine",
+          "caption": "Orbeck of Vinheim — Dragon School Sorcerer",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Orbeck_of_Vinheim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/49/Orbeck.jpg/revision/latest?cb=20160430093919",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 443,
+          "height": 820
+        }
+      ]
+    },
+    "irina_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/irina_of_carim.webp",
+          "alt": "Irina of Carim seated in prayer within Firelink Shrine",
+          "caption": "Irina of Carim — Blind Maiden of Carim",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Irina_of_Carim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/26/Irina.jpg/revision/latest?cb=20160417184532",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 671,
+          "height": 758
+        }
+      ]
+    },
+    "eygon_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/eygon_of_carim.webp",
+          "alt": "Eygon of Carim in Morne's armor bearing the Moaning Shield and Great Hammer",
+          "caption": "Eygon of Carim — Knight of Morne",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Eygon_of_Carim",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Eygon_firelink.jpg/revision/latest?cb=20160425190630",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 515,
+          "height": 820
+        }
+      ]
+    },
+    "cornyx_of_the_great_swamp": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/cornyx_of_the_great_swamp.webp",
+          "alt": "Cornyx of the Great Swamp in feathered pyromancer garb at Firelink Shrine",
+          "caption": "Cornyx of the Great Swamp — Master Pyromancer",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cornyx_of_the_Great_Swamp",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Coryx_%282%29.jpg/revision/latest?cb=20160416140135",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 663,
+          "height": 740
+        }
+      ]
+    },
+    "cuculus_of_the_great_swamp": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/cuculus_of_the_great_swamp.webp",
+          "alt": "Great Swamp Cuculus clad in Cornyx's tattered robes wielding the Spotted Whip",
+          "caption": "Great Swamp Cuculus — Pyromancer Phantom",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Swamp_Cuculus",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Culculus.png/revision/latest?cb=20170108184249",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 397,
+          "height": 582
+        }
+      ]
+    },
+    "karla_child_of_the_abyss": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/karla_child_of_the_abyss.webp",
+          "alt": "Karla wearing her pointed witch hat in Firelink Shrine",
+          "caption": "Karla — Child of the Abyss",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Karla",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Karla_%282%29.jpg/revision/latest?cb=20160417101619",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 769,
+          "height": 745
+        }
+      ]
+    },
+    "old_wolf_of_farron": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/old_wolf_of_farron.webp",
+          "alt": "Old Wolf of Farron slumbering atop the tower above Farron Keep",
+          "caption": "Old Wolf of Farron — Watchdogs of Farron",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Wolf_of_Farron",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/81/Old_Wolf_of_Farron.png/revision/latest?cb=20160909073033",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 500,
+          "height": 277
+        }
+      ]
+    },
+    "giant_of_the_undead_settlement": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/giant_of_the_undead_settlement.webp",
+          "alt": "Giant Archer of the Undead Settlement standing beside his greatbow atop the tower",
+          "caption": "Giant Archer of the Undead Settlement",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Fextralife",
+          "source_url": "https://darksouls3.wiki.fextralife.com/Giant+of+the+Undead+Settlement",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls3/c/cd/Dark_souls_3_giant_archer.png",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 700,
+          "height": 700
+        }
+      ]
+    },
+    "pickle_pee_pump_a_rum": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pickle_pee_pump_a_rum.webp",
+          "alt": "In-game screenshot of the Pickle Pee, Pump-a-Rum crow's nest atop Firelink Shrine",
+          "caption": "Represented by Firelink Shrine Crow's Nest",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Nestling",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Nestling_-_01.png/revision/latest?cb=20170429210443",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 820,
+          "height": 340
+        }
+      ]
+    },
+    "sword_master_saber": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sword_master_saber.webp",
+          "alt": "Sword Master standing outside Firelink Shrine wielding the Uchigatana",
+          "caption": "Sword Master — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sword_Master",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/03/Sword_Master_-_02.jpg/revision/latest?cb=20170403074744",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 400,
+          "height": 726
+        }
+      ]
+    },
+    "knight_slayer_torig": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/knight_slayer_torig.webp",
+          "alt": "Knight Slayer Tsorig in Black Iron armor wielding the Fume Ultra Greatsword",
+          "caption": "Knight Slayer Tsorig — Catacombs of Carthus",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Knight_Slayer_Tsorig",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Knight_Slayer_Tsorig_-_01.png/revision/latest?cb=20170709073506",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 470,
+          "height": 820
+        }
+      ]
+    },
+    "apostle_morne_and_archbishop_of_carim": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/apostle_morne_and_archbishop_of_carim_1.webp",
+          "alt": "Morne's Armor forged in the image of the grotesque gargoyle of Carim's Apostle Morne",
+          "caption": "Represented by Morne's Armor of Carim",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Morne%27s_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Morne%27s_Set.png/revision/latest?cb=20220123233336",
+          "kind": "emblem",
+          "position": "50% 20%",
+          "width": 423,
+          "height": 820,
+          "label": "Morne's Armor"
+        },
+        {
+          "file": "assets/img/characters/ds3/apostle_morne_and_archbishop_of_carim_2.webp",
+          "alt": "Morne's Ring in-game relic icon carved with the visage of Apostle Morne",
+          "caption": "Represented by Morne's Ring",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Morne%27s_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Morne%27s_Ring.png/revision/latest?cb=20160612045716",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Morne's Ring"
+        }
+      ]
+    },
+    "old_king_of_the_eclipse_and_sunless_realms": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/old_king_of_the_eclipse_and_sunless_realms_1.webp",
+          "alt": "Sunless Talisman relic dedicated to the nameless moon of the Sunless Realms",
+          "caption": "Represented by Sunless Talisman",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunless_Talisman",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/53/Sunless_Talisman.png/revision/latest?cb=20160613030001",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Sunless Talisman"
+        },
+        {
+          "file": "assets/img/characters/ds3/old_king_of_the_eclipse_and_sunless_realms_2.webp",
+          "alt": "Sunset Shield bearing the crest of the Holy Knights of the Sunless Realms",
+          "caption": "Represented by Sunset Shield",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunset_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d1/Sunset_Shield.png/revision/latest?cb=20160613075613",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Sunset Shield"
+        }
+      ]
+    }
+  }
+}

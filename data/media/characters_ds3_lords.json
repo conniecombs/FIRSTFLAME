@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III Lords of Cinder & Royal House of Lothric",
+    "policy": "Authentic in-game screenshots, official promotional/concept art, and canonical in-game statues/relics for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "soul_of_cinder": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/soul_of_cinder.webp",
+          "alt": "Soul of Cinder kneeling beside the First Flame in the Kiln",
+          "caption": "Soul of Cinder — Avatar of the First Flame",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_of_Cinder",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Soul_of_Cinder_-_02.png/revision/latest?cb=20160726222623",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 612,
+          "height": 792
+        }
+      ]
+    },
+    "prince_lothric": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/prince_lothric.webp",
+          "alt": "Lothric, Younger Prince in the Grand Archives throne chamber",
+          "caption": "Lothric, Younger Prince of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric,_Younger_Prince",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/23/Lothric2.jpg/revision/latest?cb=20170227022655",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 450
+        }
+      ]
+    },
+    "lorian_elder_prince": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/lorian_elder_prince.webp",
+          "alt": "Lorian, Elder Prince wielding his blazing greatsword in the Twin Princes chamber",
+          "caption": "Lorian, Elder Prince of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lorian,_Elder_Prince_and_Lothric,_Younger_Prince",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9f/The_brothers.jpg/revision/latest?cb=20160422121321",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 576
+        }
+      ]
+    },
+    "oceiros_consumed_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/oceiros_consumed_king.webp",
+          "alt": "Oceiros, the Consumed King in the Consumed King's Garden",
+          "caption": "Oceiros, the Consumed King",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Oceiros,_the_Consumed_King",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Oceiros_-_01.png/revision/latest?cb=20170327063945",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 731,
+          "height": 820
+        }
+      ]
+    },
+    "ocelotte_child_of_dragons": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ocelotte_child_of_dragons.webp",
+          "alt": "Divine Blessing in-game relic icon associated with the birth of Prince Ocelotte",
+          "caption": "Represented by Divine Blessing (Queen's Holy Water)",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Divine_Blessing_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/99/Divine_Blessing_%28DSIII%29.png/revision/latest?cb=20160613233850",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "queen_of_lothric": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/queen_of_lothric.webp",
+          "alt": "In-game stone statue depicting the Queen of Lothric holding a vessel",
+          "caption": "Represented by Statue of the Queen of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Queen_of_Lothric",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Irithyll_Queen_Statue.png/revision/latest?cb=20250518002941",
+          "kind": "emblem",
+          "position": "50% 20%",
+          "width": 800,
+          "height": 820
+        }
+      ]
+    },
+    "gertrude_heavenly_daughter": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/gertrude_heavenly_daughter.webp",
+          "alt": "In-game screenshot of Gertrude's corpse inside the gilded cage atop the Grand Archives",
+          "caption": "Represented by Gertrude's Gilded Cage Atop the Grand Archives",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gertrude",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/Gertrude_Corpse.png/revision/latest?cb=20240909094545",
+          "kind": "emblem",
+          "position": "50% 40%",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "high_priestess_emma": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/high_priestess_emma.webp",
+          "alt": "High Priestess Emma seated in the cathedral of the High Wall of Lothric",
+          "caption": "High Priestess Emma — Lothric Castle",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Emma,_High_Priestess_of_Lothric_Castle",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Emma.jpg/revision/latest?cb=20160418004912",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 529,
+          "height": 820
+        }
+      ]
+    },
+    "first_scholar_of_grand_archives": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/first_scholar_of_grand_archives.webp",
+          "alt": "Scholar Ring in-game relic icon depicting the First Scholar of the Grand Archives",
+          "caption": "Represented by Scholar Ring",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Scholar_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Scholar_Ring.png/revision/latest?cb=20160612045725",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    },
+    "abyss_watchers": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/abyss_watchers.webp",
+          "alt": "Abyss Watchers of Farron's Undead Legion in Farron Keep",
+          "caption": "Abyss Watchers — Farron's Undead Legion",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Abyss_Watchers",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Abyss_Watchers.jpg/revision/latest?cb=20160414211515",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "aldrich_devourer_of_gods": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/aldrich_devourer_of_gods.webp",
+          "alt": "Aldrich, Devourer of Gods inside the Cathedral of Anor Londo",
+          "caption": "Aldrich, Devourer of Gods — Anor Londo",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aldrich,_Devourer_of_Gods",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/aa/Aldrich_Devourer_of_Gods.png/revision/latest?cb=20181105092040",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 700
+        }
+      ]
+    },
+    "yhorm_the_giant": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/yhorm_the_giant.webp",
+          "alt": "Yhorm the Giant seated upon his throne in the Profaned Capital",
+          "caption": "Yhorm the Giant — Lord of the Profaned Capital",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Yhorm_the_Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Yhorm_the_Giant.png/revision/latest?cb=20160416230601",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "ludleth_of_courland": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/ludleth_of_courland.webp",
+          "alt": "Ludleth of Courland seated upon his Lord of Cinder throne at Firelink Shrine",
+          "caption": "Ludleth of Courland — Firelink Shrine",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ludleth_of_Courland",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/Ludleth.jpg/revision/latest?cb=20160523031140",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "pontiff_sulyvahn": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/pontiff_sulyvahn.webp",
+          "alt": "Pontiff Sulyvahn wielding the Profaned Greatsword and Greatsword of Judgment in Irithyll",
+          "caption": "Pontiff Sulyvahn — Cathedral of Irithyll",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pontiff_Sulyvahn",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7d/Sulyvahn.jpg/revision/latest?cb=20160416175247",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 553,
+          "height": 749
+        }
+      ]
+    },
+    "vordt_of_the_boreal_valley": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/vordt_of_the_boreal_valley.webp",
+          "alt": "Vordt of the Boreal Valley armed with his frost great hammer at the High Wall",
+          "caption": "Vordt of the Boreal Valley — High Wall of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vordt_of_the_Boreal_Valley",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/Vordt_of_the_Boreal_Valley.jpg/revision/latest?cb=20160414211515",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "dancer_of_the_boreal_valley": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/dancer_of_the_boreal_valley.webp",
+          "alt": "Dancer of the Boreal Valley with her veiled helm and twin blades",
+          "caption": "Dancer of the Boreal Valley — High Wall of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dancer_of_the_Boreal_Valley",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Dancer_of_the_Boreal_Valley.jpg/revision/latest?cb=20160414211516",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "dragonslayer_armour": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/dragonslayer_armour.webp",
+          "alt": "Dragonslayer Armour standing guard upon the bridge of Lothric Castle",
+          "caption": "Dragonslayer Armour — Lothric Castle",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragonslayer_Armour",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c1/Dragonslayer_Armour_-_01.png/revision/latest?cb=20170325092431",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 581,
+          "height": 820
+        }
+      ]
+    },
+    "black_hand_gotthard": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/black_hand_gotthard.webp",
+          "alt": "Black Hand Gotthard in royal hunter attire wielding the Gotthard Twinswords",
+          "caption": "Black Hand Gotthard — Royal Hunter of Lothric",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Hand_Gotthard",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Black_Hand_Gotthard_-_02.png/revision/latest?cb=20170430061216",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 523,
+          "height": 820
+        }
+      ]
+    },
+    "black_hand_kamui": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/black_hand_kamui.webp",
+          "alt": "Black Hand Kamui wielding Onikiri and Ubadachi in the Grand Archives",
+          "caption": "Black Hand Kamui — Grand Archives",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Hand_Kamui",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Black_Hand_Kamui.png/revision/latest?cb=20170421224023",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 408,
+          "height": 507
+        }
+      ]
+    },
+    "lion_knight_albert": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/lion_knight_albert.webp",
+          "alt": "Lion Knight Albert wearing the Faraam Helm and wielding the Greataxe",
+          "caption": "Lion Knight Albert — Lothric Castle",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lion_Knight_Albert",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/25/Albert.png/revision/latest?cb=20170122125622",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 416,
+          "height": 552
+        }
+      ]
+    },
+    "daughter_of_crystal_kriemhild": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/daughter_of_crystal_kriemhild.webp",
+          "alt": "Daughter of Crystal Kriemhild wielding the Crystal Sage's Staff",
+          "caption": "Daughter of Crystal Kriemhild — Grand Archives",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Daughter_of_Crystal_Kriemhild",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/68/Daughter_of_Crystal_Kriemhild.png/revision/latest?cb=20170421224022",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 451,
+          "height": 512
+        }
+      ]
+    },
+    "soulfeeder_beast_and_kingdom_of_courland": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/soulfeeder_beast_and_kingdom_of_courland_1.webp",
+          "alt": "Skull Ring in-game relic icon forged from the cremated Soulfeeder beast",
+          "caption": "Represented by Skull Ring of the Soulfeeder",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Skull_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/32/Skull_Ring.png/revision/latest?cb=20160612045814",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Skull Ring"
+        },
+        {
+          "file": "assets/img/characters/ds3/soulfeeder_beast_and_kingdom_of_courland_2.webp",
+          "alt": "Transposing Kiln in-game relic icon of lost Courland's soul transposition art",
+          "caption": "Represented by Transposing Kiln of Courland",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Transposing_Kiln",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Transposing_Kiln.png/revision/latest?cb=20160615054251",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Transposing Kiln"
+        }
+      ]
+    },
+    "sulyvahns_scholar_brother_and_grand_archives_trio": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/sulyvahns_scholar_brother_and_grand_archives_trio_1.webp",
+          "alt": "Twin Crystal Sage encountered inside the Grand Archives library",
+          "caption": "Grand Archives Crystal Sage",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Sage",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Enemy_crystal_sage_%282%29.jpg/revision/latest?cb=20160422121206",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 703,
+          "height": 735,
+          "label": "Archives Sage"
+        },
+        {
+          "file": "assets/img/characters/ds3/sulyvahns_scholar_brother_and_grand_archives_trio_2.webp",
+          "alt": "Wax-dipped Grand Archives Scholar wielding a ceremonial candlestick",
+          "caption": "Grand Archives Wax Scholar",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls III Fextralife",
+          "source_url": "https://darksouls3.wiki.fextralife.com/Scholar",
+          "original_url": "https://static0.fextralifeimages.com/file/darksouls3/7/7a/Grand_Archives_Scholar.png",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 292,
+          "height": 439,
+          "label": "Wax Scholar"
+        }
+      ]
+    },
+    "faraam_lion_knight_and_black_hands_lineage": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds3/faraam_lion_knight_and_black_hands_lineage_1.webp",
+          "alt": "Full in-game Black Hand hunter armor set worn by the King's Black Hands of Lothric",
+          "caption": "King's Black Hand Hunter Attire",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Hand_Set",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Black_Hand_Set.png/revision/latest?cb=20220123195748",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 478,
+          "height": 820,
+          "label": "Black Hand Attire"
+        },
+        {
+          "file": "assets/img/characters/ds3/faraam_lion_knight_and_black_hands_lineage_2.webp",
+          "alt": "Hunter's Ring in-game relic icon bestowed upon the King's Black Hands of Lothric",
+          "caption": "Represented by Hunter's Ring",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hunter%27s_Ring",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Hunter%27s_Ring.png/revision/latest?cb=20160612045519",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512,
+          "label": "Hunter's Ring"
+        }
+      ]
+    }
+  }
+}

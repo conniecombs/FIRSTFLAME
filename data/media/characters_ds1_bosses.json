@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — DS1 Bosses, Demons & Denizens of Lordran",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ceaseless_discharge": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/ceaseless_discharge.webp",
+          "alt": "Ceaseless Discharge, lava-wreathed chaos brother keeping vigil in Demon Ruins",
+          "caption": "Ceaseless Discharge — Demon Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ceaseless_Discharge",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Ceaseless_Discharge.png/revision/latest?cb=20130808000356",
+          "kind": "official_art",
+          "position": "50% 22%",
+          "width": 466,
+          "height": 753
+        }
+      ]
+    },
+    "centipede_demon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/centipede_demon.webp",
+          "alt": "Centipede Demon, fiery many-limbed Chaos demon born from the Orange Charred Ring",
+          "caption": "Centipede Demon — Demon Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Centipede_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Centipede_Demon_Render.png/revision/latest?cb=20130709183510",
+          "kind": "official_art",
+          "position": "50% 45%",
+          "width": 719,
+          "height": 399
+        }
+      ]
+    },
+    "demon_firesage": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/demon_firesage.webp",
+          "alt": "Demon Firesage, flaming horned master of fire arts inside the Demon Ruins",
+          "caption": "Demon Firesage — Demon Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Demon_Firesage",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/aa/Demon_Firesage.jpg/revision/latest?cb=20160608105549",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 479
+        }
+      ]
+    },
+    "asylum_and_stray_demons": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/asylum_demon.webp",
+          "alt": "Asylum Demon wielding its colossal stone hammer in the Northern Undead Asylum",
+          "caption": "Asylum Demon — Northern Undead Asylum",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Asylum_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7e/Asylum_Demon.png/revision/latest?cb=20130813183314",
+          "kind": "official_art",
+          "position": "50% 28%",
+          "width": 478,
+          "height": 460,
+          "label": "Asylum Demon"
+        },
+        {
+          "file": "assets/img/characters/ds1/stray_demon.webp",
+          "alt": "Official Dark Souls promotional screenshot of the Stray Demon beneath the Asylum floor",
+          "caption": "Stray Demon — Northern Undead Asylum",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stray_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/DS1_promotional_screenshot_%28Stray_Demon%29.jpg/revision/latest?cb=20231211172735",
+          "kind": "official_art",
+          "position": "64% 30%",
+          "width": 820,
+          "height": 461,
+          "label": "Stray Demon"
+        }
+      ]
+    },
+    "capra_and_taurus_demons": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/taurus_demon.webp",
+          "alt": "Taurus Demon wielding its Demon's Greataxe atop the Undead Burg ramparts",
+          "caption": "Taurus Demon — Undead Burg",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Taurus_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/Taurus_Demon_Render.png/revision/latest?cb=20250621112252",
+          "kind": "official_art",
+          "position": "72% 25%",
+          "width": 600,
+          "height": 402,
+          "label": "Taurus Demon"
+        },
+        {
+          "file": "assets/img/characters/ds1/capra_demon.webp",
+          "alt": "Capra Demon wielding twin Demon Great Machetes in Lower Undead Burg",
+          "caption": "Capra Demon — Lower Undead Burg",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Capra_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Capra_demon.jpg/revision/latest?cb=20130202033643",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 750,
+          "height": 820,
+          "label": "Capra Demon"
+        }
+      ]
+    },
+    "executioner_smough": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/executioner_smough.webp",
+          "alt": "Executioner Smough wielding his massive golden greathammer in Anor Londo",
+          "caption": "Executioner Smough — Anor Londo",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Executioner_Smough",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Executioner_Smough.png/revision/latest?cb=20130813220705",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 463
+        }
+      ]
+    },
+    "crossbreed_priscilla": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/crossbreed_priscilla.webp",
+          "alt": "Crossbreed Priscilla in white fur-trimmed robes wielding the Lifehunt Scythe",
+          "caption": "Crossbreed Priscilla — Painted World of Ariamis",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crossbreed_Priscilla",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b6/Priscilla.png/revision/latest?cb=20210810055608",
+          "kind": "official_art",
+          "position": "32% 18%",
+          "width": 680,
+          "height": 820
+        }
+      ]
+    },
+    "black_dragon_kalameet": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/black_dragon_kalameet.webp",
+          "alt": "Black Dragon Kalameet, one-eyed calamity dragon of ancient Oolacile",
+          "caption": "Black Dragon Kalameet — Royal Wood",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Dragon_Kalameet",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a1/Kalameet.png/revision/latest?cb=20130808154007",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 820,
+          "height": 661
+        }
+      ]
+    },
+    "great_grey_wolf_sif": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/great_grey_wolf_sif.webp",
+          "alt": "Official Dark Souls promotional screenshot of Great Grey Wolf Sif wielding the Greatsword of Artorias",
+          "caption": "Great Grey Wolf Sif — Darkroot Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Grey_Wolf_Sif",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/DS1_promotional_screenshot_%28Great_Grey_Wolf_Sif%29.jpg/revision/latest?cb=20231210162307",
+          "kind": "official_art",
+          "position": "68% 18%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "four_kings_of_new_londo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/four_kings_of_new_londo.webp",
+          "alt": "Abyss-warped monarch of the Four Kings of New Londo wielding a towering broadsword",
+          "caption": "Four Kings — The Abyss",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Four_Kings",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/46/Four_Kings_Model.png/revision/latest?cb=20210810055919",
+          "kind": "official_art",
+          "position": "50% 22%",
+          "width": 569,
+          "height": 820
+        }
+      ]
+    },
+    "darkwraiths_of_new_londo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/darkwraiths_of_new_londo.webp",
+          "alt": "Darkwraith Knight of New Londo clad in skull-visored dark armor",
+          "caption": "Darkwraith Knight — New Londo Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkwraith_(enemy)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/20/Darkwraith.png/revision/latest?cb=20130818194730",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 281,
+          "height": 483
+        }
+      ]
+    },
+    "pinwheel": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/pinwheel.webp",
+          "alt": "Pinwheel, three-masked necromancer floating within the Catacombs crypt",
+          "caption": "Pinwheel — The Catacombs",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pinwheel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2f/Pinwheel_Ingame.jpg/revision/latest?cb=20160614065326",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 499
+        }
+      ]
+    },
+    "snuggly_the_crow": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/snuggly_the_crow.webp",
+          "alt": "Snuggly the Crow's cliffside trading nest at the Northern Undead Asylum",
+          "caption": "Snuggly the Crow's Nest — Northern Undead Asylum",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Snuggly_the_Crow",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2a/Crows_nest.jpg/revision/latest?cb=20130128014420",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 535,
+          "height": 569
+        }
+      ]
+    },
+    "bell_gargoyles": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/bell_gargoyles.webp",
+          "alt": "Bell Gargoyle perched atop the Undead Parish belfry with halberd and bronze shield",
+          "caption": "Bell Gargoyle — Undead Parish Belfry",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bell_Gargoyles",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/44/Gargoyle.png/revision/latest?cb=20130715164337",
+          "kind": "official_art",
+          "position": "50% 30%",
+          "width": 712,
+          "height": 383
+        }
+      ]
+    },
+    "iron_golem": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/iron_golem.webp",
+          "alt": "The Iron Golem, towering armored sentinel guarding the summit of Sen's Fortress",
+          "caption": "Iron Golem — Sen's Fortress",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Golem",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0d/Iron_Golem.png/revision/latest?cb=20130817165910",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 773
+        }
+      ]
+    },
+    "moonlight_butterfly": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/moonlight_butterfly.webp",
+          "alt": "The radiant Moonlight Butterfly conjured by Seath gliding over Darkroot Garden",
+          "caption": "Moonlight Butterfly — Darkroot Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Moonlight_Butterfly",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/MoonLightButterfly.png/revision/latest?cb=20130716143108",
+          "kind": "official_art",
+          "position": "50% 45%",
+          "width": 472,
+          "height": 286
+        }
+      ]
+    },
+    "gaping_dragon": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/gaping_dragon.webp",
+          "alt": "The Gaping Dragon, ribcage-mawed descendant of the Everlasting Dragons in the Depths",
+          "caption": "Gaping Dragon — The Depths",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gaping_Dragon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Gaping_Dragon.png/revision/latest?cb=20130807151818",
+          "kind": "official_art",
+          "position": "50% 40%",
+          "width": 820,
+          "height": 493
+        }
+      ]
+    },
+    "sanctuary_guardian": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/sanctuary_guardian.webp",
+          "alt": "The Sanctuary Guardian, winged chimerical manticore defending the Oolacile Sanctuary Garden",
+          "caption": "Sanctuary Guardian — Sanctuary Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sanctuary_Guardian",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/34/Sanctuary_Guardian.png/revision/latest?cb=20130812200330",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 820,
+          "height": 474
+        }
+      ]
+    },
+    "hydra_of_ash_lake": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/hydra_of_ash_lake.webp",
+          "alt": "Seven-headed Great Hydra rising from the waters of Darkroot Basin",
+          "caption": "Great Hydra — Darkroot Basin & Ash Lake",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hydra",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Hydra_001.jpg/revision/latest?cb=20130426213330",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 620,
+          "height": 349
+        }
+      ]
+    },
+    "hellkite_wyvern": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/hellkite_wyvern.webp",
+          "alt": "The crimson Hellkite Wyvern perching over the Undead Burg greatbridge",
+          "caption": "Hellkite Wyvern — Undead Burg Bridge",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hellkite_Drake",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a6/Hellkite_Wyvern_Render.png/revision/latest?cb=20130714154316",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 772,
+          "height": 741,
+          "label": "Hellkite Wyvern"
+        },
+        {
+          "file": "assets/img/characters/ds1/blue_drake.webp",
+          "alt": "Lightning-breathing Blue Drake inhabiting the Valley of Drakes",
+          "caption": "Blue Drake — Valley of Drakes",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blue_Drake",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Drake.png/revision/latest?cb=20130710010203",
+          "kind": "official_art",
+          "position": "50% 40%",
+          "width": 529,
+          "height": 374,
+          "label": "Blue Drake"
+        }
+      ]
+    },
+    "chaos_eaters_and_burrowing_rockworms": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/chaos_eater.webp",
+          "alt": "Chaos Eater, tentacled toothed aberration lurking in the lava swamps of Lost Izalith",
+          "caption": "Chaos Eater — Lost Izalith",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chaos_Eater",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/26/Chaos_Eater.png/revision/latest?cb=20130807205927",
+          "kind": "official_art",
+          "position": "50% 35%",
+          "width": 428,
+          "height": 490,
+          "label": "Chaos Eater"
+        },
+        {
+          "file": "assets/img/characters/ds1/burrowing_rockworm.webp",
+          "alt": "Burrowing Rockworm emerging from volcanic stone walls in the Demon Ruins",
+          "caption": "Burrowing Rockworm — Demon Ruins",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wikidot",
+          "source_url": "http://darksouls.wikidot.com/burrowing-rockworm",
+          "original_url": "http://darksouls.wikidot.com/local--files/enemies/burrowing-rockworm-large.jpg",
+          "kind": "screenshot",
+          "position": "50% 40%",
+          "width": 600,
+          "height": 338,
+          "label": "Burrowing Rockworm"
+        }
+      ]
+    },
+    "pisaca_maidens": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/pisaca_maidens.webp",
+          "alt": "Blue-skinned tentacled Pisaca maiden mutated by Seath's experiments in the Duke's Archives",
+          "caption": "Pisaca Maiden — Duke's Archives Prison",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pisaca",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Pisaca_Render.png/revision/latest?cb=20130707120750",
+          "kind": "official_art",
+          "position": "50% 30%",
+          "width": 440,
+          "height": 343
+        }
+      ]
+    },
+    "sen_and_fortress_golems": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/sens_gatekeeper_giant.webp",
+          "alt": "Masked Gatekeeper Giant tasked with hauling the iron portcullis of Sen's Fortress",
+          "caption": "Gatekeeper Giant — Sen's Fortress",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Giant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4a/Giant_gate_keeper_render.png/revision/latest?cb=20130816221924",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 438,
+          "height": 607,
+          "label": "Fortress Giant"
+        },
+        {
+          "file": "assets/img/characters/ds1/man_serpent.webp",
+          "alt": "Man-Serpent warrior patrolling the trap-laden bridges of Sen's Fortress",
+          "caption": "Man-Serpent — Sen's Fortress",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Man-Serpent",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cb/Man_Serpent_-_02.png/revision/latest?cb=20170409234353",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 531,
+          "height": 820,
+          "label": "Man-Serpent"
+        }
+      ]
+    },
+    "undead_king_jareel_cut": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/undead_king_jareel.webp",
+          "alt": "Restored in-engine model of cut boss Undead King Jar-Eel from Dark Souls game files",
+          "caption": "Undead King Jar-Eel — Restored Cut Content Model (c2380)",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_King_Jar-Eel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Undead_King_Jar-Eel.jpg/revision/latest?cb=20130923211949",
+          "kind": "screenshot",
+          "position": "62% 20%",
+          "width": 820,
+          "height": 461
+        }
+      ]
+    },
+    "stone_knights_and_ancient_ents_of_oolacile": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/stone_knight.webp",
+          "alt": "Moss-grown Stone Knight rising in Darkroot Garden with Stone Greatsword and Greatshield",
+          "caption": "Stone Knight — Darkroot Garden",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Knight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/44/Stone_knight.jpg/revision/latest?cb=20130131012157",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 632,
+          "height": 820,
+          "label": "Stone Knight"
+        },
+        {
+          "file": "assets/img/characters/ds1/stone_guardian.webp",
+          "alt": "Towering Stone Guardian wielding a stone greataxe in the Royal Wood of Oolacile",
+          "caption": "Stone Guardian — Royal Wood",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Guardian",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c4/Guardian01.jpg/revision/latest?cb=20130301190213",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 414,
+          "height": 662,
+          "label": "Stone Guardian"
+        }
+      ]
+    },
+    "crow_demons_and_engorged_exiles_of_ariamis": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/crow_demon.webp",
+          "alt": "Feathered Crow Demon of Velka perched within the Painted World of Ariamis",
+          "caption": "Crow Demon — Painted World of Ariamis",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crow_Demon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Crow_demon01.jpg/revision/latest?cb=20130215080455",
+          "kind": "screenshot",
+          "position": "50% 22%",
+          "width": 474,
+          "height": 778,
+          "label": "Crow Demon"
+        },
+        {
+          "file": "assets/img/characters/ds1/phalanx_ariamis.webp",
+          "alt": "Official Dark Souls promotional screenshot of the spear-bristling Phalanx in Ariamis",
+          "caption": "Phalanx — Painted World of Ariamis",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Phalanx",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8f/DS1_promotional_screenshot_%28Phalanx%29.jpg/revision/latest?cb=20231207200417",
+          "kind": "official_art",
+          "position": "50% 45%",
+          "width": 820,
+          "height": 461,
+          "label": "Phalanx"
+        }
+      ]
+    },
+    "vagrant_and_drift_item_phenomena": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds1/vagrant_evil.webp",
+          "alt": "Hostile Red Evil Vagrant aberration materializing from lost drift-item Humanity",
+          "caption": "Evil Vagrant (Red Phantom) — Rare Drift-Item Phenomenon",
+          "game": "Dark Souls",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vagrant",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/RedVagrant%28Hostile%29.jpg/revision/latest?cb=20200706140307",
+          "kind": "screenshot",
+          "position": "50% 50%",
+          "width": 594,
+          "height": 613
+        }
+      ]
+    }
+  }
+}

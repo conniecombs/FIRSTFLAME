@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Companions, Merchants & Covenants Media",
+    "policy": "Authentic in-game screenshots, official renders/concept art, and canonical in-game relics/statues for unseen figures only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "lucatiel_of_mirrah": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/lucatiel_of_mirrah.webp",
+          "alt": "Lucatiel of Mirrah (Dark Souls II)",
+          "caption": "Lucatiel of Mirrah on her fading quest through Drangleic",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lucatiel_of_Mirrah",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Lucatiel.jpg/revision/latest?cb=20250426143301",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 778
+        }
+      ]
+    },
+    "aslatiel_of_mirrah": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/aslatiel_of_mirrah.webp",
+          "alt": "Aslatiel of Mirrah (Dark Souls II)",
+          "caption": "Dark Spirit Aslatiel of Mirrah in Aldia's Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aslatiel_of_Mirrah",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7a/Aslatiel.jpg/revision/latest?cb=20180130191517",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 544,
+          "height": 768
+        }
+      ]
+    },
+    "benhart_of_jugo": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/benhart_of_jugo.webp",
+          "alt": "Benhart of Jugo (Dark Souls II)",
+          "caption": "Benhart of Jugo with his Bluemoon Greatsword",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Benhart_of_Jugo",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/05/Benhart_of_Jugo_-_Talk.jpg/revision/latest?cb=20250423172307",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 766
+        }
+      ]
+    },
+    "mild_mannered_pate": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/mild_mannered_pate.webp",
+          "alt": "Mild-Mannered Pate (Dark Souls II)",
+          "caption": "Mild-Mannered Pate in the Forest of Fallen Giants",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Mild-Mannered_Pate",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d8/Mild_Mannered_Pate.png/revision/latest?cb=20140903002421",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 295,
+          "height": 663
+        }
+      ]
+    },
+    "sweet_shalquoir": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/sweet_shalquoir.webp",
+          "alt": "Sweet Shalquoir (Dark Souls II)",
+          "caption": "Sweet Shalquoir resting in her Majula cottage",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sweet_Shalquoir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/Sweet_Shalquoir.png/revision/latest?cb=20140815053142",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 629,
+          "height": 820
+        }
+      ]
+    },
+    "crestfallen_saulden": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/crestfallen_saulden.webp",
+          "alt": "Crestfallen Saulden (Dark Souls II)",
+          "caption": "Crestfallen Saulden beside the Far Fire obelisk in Majula",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crestfallen_Saulden",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Crestfallen_Saulden.png/revision/latest?cb=20251017123744",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 784,
+          "height": 820
+        }
+      ]
+    },
+    "fire_keepers_things_betwixt": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/fire_keepers_things_betwixt_sisters.webp",
+          "alt": "The aged Fire Keepers and Milibeth in Things Betwixt (Dark Souls II)",
+          "caption": "The three aged Fire Keepers and Milibeth in Things Betwixt",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Ladies",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9c/Old_Ladies_%26_Milibeth.png/revision/latest?cb=20140203094637",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 725,
+          "height": 412,
+          "label": "Fire Keepers & Milibeth"
+        },
+        {
+          "file": "assets/img/characters/ds2/fire_keepers_things_betwixt_milibeth.webp",
+          "alt": "Housekeeper Milibeth in Things Betwixt (Dark Souls II)",
+          "caption": "Milibeth, hereditary caretaker of the Things Betwixt Fire Keepers",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Milibeth_the_Housekeeper",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0b/15882742778_cf74a9a5d1_o.jpg/revision/latest?cb=20150104062604",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 326,
+          "height": 626,
+          "label": "Housekeeper Milibeth"
+        }
+      ]
+    },
+    "straid_of_olaphis": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/straid_of_olaphis.webp",
+          "alt": "Straid of Olaphis (Dark Souls II)",
+          "caption": "Straid of Olaphis freed from petrification in the Lost Bastille",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Straid_of_Olaphis",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Straid_of_Olaphis.png/revision/latest?cb=20140417140000",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 237,
+          "height": 438
+        }
+      ]
+    },
+    "weaponsmith_ornifex": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/weaponsmith_ornifex.webp",
+          "alt": "Weaponsmith Ornifex (Dark Souls II)",
+          "caption": "Weaponsmith Ornifex at her workshop in Brightstone Cove Tseldora",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Weaponsmith_Ornifex",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Weaponsmith_Ornifex.jpg/revision/latest?cb=20140509035737",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 456,
+          "height": 550
+        }
+      ]
+    },
+    "steady_hand_mcduff": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/steady_hand_mcduff.webp",
+          "alt": "Steady Hand McDuff (Dark Souls II)",
+          "caption": "Steady Hand McDuff at his forge in the Lost Bastille",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Steady_Hand_McDuff",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Steady_Hand_McDuff.png/revision/latest?cb=20140804153536",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 739,
+          "height": 820
+        }
+      ]
+    },
+    "blacksmith_lenigrast": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/blacksmith_lenigrast.webp",
+          "alt": "Blacksmith Lenigrast (Dark Souls II)",
+          "caption": "Blacksmith Lenigrast at his anvil in Majula",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blacksmith_Lenigrast",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f0/Blacksmith_Lenigrast_-_Anvil.png/revision/latest?cb=20251017124431",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 641
+        }
+      ]
+    },
+    "stone_trader_chloanne": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/stone_trader_chloanne.webp",
+          "alt": "Stone Trader Chloanne (Dark Souls II)",
+          "caption": "Stone Trader Chloanne overlooking Harvest Valley",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Stone_Trader_Chloanne",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Stone_Trader_Chloanne.png/revision/latest?cb=20140903002654",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 386,
+          "height": 610
+        }
+      ]
+    },
+    "merchant_hag_melentia": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/merchant_hag_melentia.webp",
+          "alt": "Merchant Hag Melentia (Dark Souls II)",
+          "caption": "Merchant Hag Melentia in the Cardinal Tower",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Merchant_Hag_Melentia",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Merchant_Hag_Malentia_-_Forest.jpg/revision/latest?cb=20250423001550",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 739,
+          "height": 820
+        }
+      ]
+    },
+    "cale_the_cartographer": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/cale_the_cartographer.webp",
+          "alt": "Cale the Cartographer (Dark Souls II)",
+          "caption": "Cale the Cartographer examining the great map in Majula",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cale_the_Cartographer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Cale_the_Cartographer_-_Majula.jpg/revision/latest?cb=20250423164304",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 721,
+          "height": 820
+        }
+      ]
+    },
+    "licia_of_lindelt": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/licia_of_lindelt.webp",
+          "alt": "Licia of Lindeldt (Dark Souls II)",
+          "caption": "Licia of Lindelt, wandering cleric of the Monastery",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Licia_of_Lindeldt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4e/Licia.png/revision/latest?cb=20140901202440",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 285,
+          "height": 743
+        }
+      ]
+    },
+    "felkin_the_outcast": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/felkin_the_outcast.webp",
+          "alt": "Felkin the Outcast (Dark Souls II)",
+          "caption": "Felkin the Outcast seated at the threshold of Huntsman's Copse",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Felkin_the_Outcast",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Felkin_the_Outcast.png/revision/latest?cb=20140917042009",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 700
+        }
+      ]
+    },
+    "carhillion_of_the_fold": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/carhillion_of_the_fold.webp",
+          "alt": "Carhillion of the Fold (Dark Souls II)",
+          "caption": "Carhillion of the Fold along the docks of No-man's Wharf",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carhillion_of_the_Fold",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/50/Carhillion_of_the_Fold.png/revision/latest?cb=20140909022811",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 653,
+          "height": 767
+        }
+      ]
+    },
+    "rosabeth_of_melfia": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/rosabeth_of_melfia.webp",
+          "alt": "Rosabeth of Melfia (Dark Souls II)",
+          "caption": "Rosabeth of Melfia after being unpetrified",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rosabeth_of_Melfia",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/09/Sin_Rosabeth.jpg/revision/latest?cb=20250424174730",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 768,
+          "height": 768
+        }
+      ]
+    },
+    "laddersmith_gilligan": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/laddersmith_gilligan.webp",
+          "alt": "Laddersmith Gilligan (Dark Souls II)",
+          "caption": "Laddersmith Gilligan beside the Majula pit",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Laddersmith_Gilligan",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/55/Laddersmith_Gilligan.png/revision/latest?cb=20140923205735",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 783,
+          "height": 767
+        }
+      ]
+    },
+    "maughlin_the_armorer": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/maughlin_the_armorer.webp",
+          "alt": "Maughlin the Armorer (Dark Souls II)",
+          "caption": "Maughlin the Armorer in his Majula shop",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Maughlin_the_Armorer",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Maughlin_the_Armorer_-_Initial_state.jpg/revision/latest?cb=20250422224407",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 792,
+          "height": 820
+        }
+      ]
+    },
+    "magerold_of_lanafir": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/magerold_of_lanafir.webp",
+          "alt": "Magerold of Lanafir (Dark Souls II)",
+          "caption": "Magerold of Lanafir inside the threshold hall of Iron Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Magerold_of_Lanafir",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/76/Magerold_of_Lanafir_-_Idle.jpg/revision/latest?cb=20250423001700",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 820
+        }
+      ]
+    },
+    "lonesome_gavlan": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/lonesome_gavlan.webp",
+          "alt": "Lonesome Gavlan (Dark Souls II)",
+          "caption": "Lonesome Gavlan trading in the Doors of Pharros",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lonesome_Gavlan",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cf/Lonesome_Gavlan_-_Idle_%28Pharros%29.jpg/revision/latest?cb=20250422233431",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 814,
+          "height": 820
+        }
+      ]
+    },
+    "chancellor_wellager": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/chancellor_wellager.webp",
+          "alt": "Chancellor Wellager (Dark Souls II)",
+          "caption": "The spectral Chancellor Wellager in the foyer of Drangleic Castle",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chancellor_Wellager",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/28/Chancellor_Wellager.png/revision/latest?cb=20251025201615",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 694,
+          "height": 683
+        }
+      ]
+    },
+    "captain_drummond": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/captain_drummond.webp",
+          "alt": "Captain Drummond (Dark Souls II)",
+          "caption": "Captain Drummond in the Memory of Vammar",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Captain_Drummond",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/Captain_drummond.png/revision/latest?cb=20251025201029",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 719,
+          "height": 669
+        }
+      ]
+    },
+    "head_of_vengarl": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/head_of_vengarl_head.webp",
+          "alt": "Head of Vengarl (Dark Souls II)",
+          "caption": "The severed Head of Vengarl resting in the Shaded Woods",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vengarl_of_Forossa",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Vengral_Head.png/revision/latest?cb=20140901005327",
+          "kind": "screenshot",
+          "position": "50% 35%",
+          "width": 322,
+          "height": 263,
+          "label": "Head of Vengarl"
+        },
+        {
+          "file": "assets/img/characters/ds2/head_of_vengarl_body.webp",
+          "alt": "Body of Vengarl official Dark Souls II concept artwork",
+          "caption": "Body of Vengarl (official concept artwork)",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vengarl_of_Forossa",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Body_of_Vengarl_Artwork.jpg/revision/latest?cb=20140427115716",
+          "kind": "official_art",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 579,
+          "label": "Body of Vengarl"
+        }
+      ]
+    },
+    "manscorpion_tark": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/manscorpion_tark.webp",
+          "alt": "Manscorpion Tark in the Shaded Ruins (Dark Souls II)",
+          "caption": "Manscorpion Tark waiting in the Shaded Ruins",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Manscorpion_Tark",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Manscorpian_Tark.png/revision/latest?cb=20140901002859",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 820,
+          "height": 604
+        }
+      ]
+    },
+    "royal_sorcerer_navlaan": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/royal_sorcerer_navlaan.webp",
+          "alt": "Royal Sorcerer Navlaan (Dark Souls II)",
+          "caption": "Royal Sorcerer Navlaan sealed within Aldia's Keep",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Royal_Sorcerer_Navlaan",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Royal_Sorcerer_Navlaan_-_02.png/revision/latest?cb=20170727090309",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 579,
+          "height": 820
+        }
+      ]
+    },
+    "cromwell_the_pardoner": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/cromwell_the_pardoner.webp",
+          "alt": "Cromwell the Pardoner (Dark Souls II)",
+          "caption": "Cromwell the Pardoner atop the Brightstone Cove chapel",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cromwell_the_Pardoner",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f1/Cromwell_the_Pardoner.png/revision/latest?cb=20140717184632",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 699,
+          "height": 820
+        }
+      ]
+    },
+    "blue_sentinel_targray": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/blue_sentinel_targray.webp",
+          "alt": "Blue Sentinel Targray (Dark Souls II)",
+          "caption": "Blue Sentinel Targray at the Cathedral of Blue",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blue_Sentinel_Targray",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Sin_Targray.jpg/revision/latest?cb=20160313142045",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 820,
+          "height": 462
+        }
+      ]
+    },
+    "titchy_gren": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/titchy_gren.webp",
+          "alt": "Titchy Gren (Dark Souls II)",
+          "caption": "Titchy Gren of the Brotherhood of Blood in Undead Purgatory",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Titchy_Gren",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/Titchy_Gren.png/revision/latest?cb=20140318215639",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 290,
+          "height": 347
+        }
+      ]
+    },
+    "darkdiver_grandahl": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/darkdiver_grandahl.webp",
+          "alt": "Darkdiver Grandahl (Dark Souls II)",
+          "caption": "Darkdiver Grandahl, leader of the Pilgrims of Dark",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkdiver_Grandahl",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/40/Darkdiver_grandahl.png/revision/latest?cb=20140405224155",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 246,
+          "height": 436
+        }
+      ]
+    },
+    "grave_warden_agdayne": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/grave_warden_agdayne.webp",
+          "alt": "Grave Warden Agdayne (Dark Souls II)",
+          "caption": "Grave Warden Agdayne in the Undead Crypt",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grave_Warden_Agdayne",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/72/Grave_Warden_Agdayne.png/revision/latest?cb=20140810173608",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 543,
+          "height": 820
+        }
+      ]
+    },
+    "rat_king": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/rat_king.webp",
+          "alt": "The Rat King in the Grave of Saints (Dark Souls II)",
+          "caption": "The Rat King presiding over the Rat King Covenant",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rat_King_(character)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4e/15883900330_103279f2ff_o.jpg/revision/latest?cb=20141222110041",
+          "kind": "screenshot",
+          "position": "50% 30%",
+          "width": 355,
+          "height": 367
+        }
+      ]
+    },
+    "bell_keepers_alken_and_venn": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/bell_keepers_alken_and_venn_alken.webp",
+          "alt": "Bell Keeper of Alken at Belfry Luna (Dark Souls II)",
+          "caption": "Bell Keeper of Alken guarding Belfry Luna",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bell_Keeper_of_Alken",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a2/16062386512_63ee5cea40_o.jpg/revision/latest?cb=20141223062554",
+          "kind": "screenshot",
+          "position": "50% 20%",
+          "width": 428,
+          "height": 648,
+          "label": "Bell Keeper NPC"
+        },
+        {
+          "file": "assets/img/characters/ds2/bell_keepers_alken_and_venn_marionette.webp",
+          "alt": "Bell Keeper marionette sentinel (Dark Souls II)",
+          "caption": "A Bell Keeper marionette sentinel of Alken and Venn",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bell_Keeper_(enemy)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/ee/Darksouls2bellkeepermarionette.png/revision/latest?cb=20140901174137",
+          "kind": "screenshot",
+          "position": "50% 25%",
+          "width": 489,
+          "height": 470,
+          "label": "Marionette Guard"
+        }
+      ]
+    },
+    "master_smith_llewellyn_and_chancellor_ghosts": {
+      "images": [
+        {
+          "file": "assets/img/characters/ds2/master_smith_llewellyn_and_chancellor_ghosts.webp",
+          "alt": "Llewellyn Shield representing Master Smith Llewellyn of Mirrah",
+          "caption": "Represented by the Llewellyn Shield",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Llewellyn",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/29/Llewellyn_Shield_%28DSIII%29.png/revision/latest?cb=20160613072432",
+          "kind": "emblem",
+          "position": "50% 50%",
+          "width": 512,
+          "height": 512
+        }
+      ]
+    }
+  }
+}

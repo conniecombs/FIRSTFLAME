@@ -1,0 +1,456 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls II Places Media Catalog",
+    "policy": "Authentic in-game screenshots and official Bandai Namco / FromSoftware promotional vistas only. Zero AI-generated artwork."
+  },
+  "entries": {
+    "ds2_things_betwixt_and_majula": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_things_betwixt_and_majula_1.webp",
+          "alt": "Majula coastal cliffs and stone archway bathed in golden sunset light",
+          "caption": "Perpetual amber light washes over Majula's crumbling stone arches and cliffside monument overlooking the sea.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Scholar of the First Sin)",
+          "source_url": "https://store.steampowered.com/app/335300/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_589f08dc4d8580785923c89749101a15014bcdf9.1920x1080.jpg?t=1760721873",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Majula",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_things_betwixt_and_majula_2.webp",
+          "alt": "Things Betwixt shadowed canyon of tall grass beneath a narrow cleft of sky",
+          "caption": "The liminal canyon of Things Betwixt, where travelers emerge amid tall grass toward the retired Fire Keepers' hut.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Things_Betwixt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ab/Things_Betwixt.jpg/revision/latest?cb=20140203110446",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Things Betwixt",
+          "position": "50% 55%"
+        }
+      ]
+    },
+    "ds2_forest_of_fallen_giants": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_forest_of_fallen_giants_1.webp",
+          "alt": "Overgrown ruined stone fortress walls of the Forest of Fallen Giants",
+          "caption": "Crumbling stone ramparts and root-draped bastions of Drangleic's coastal fortress in the Forest of Fallen Giants.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Scholar of the First Sin)",
+          "source_url": "https://store.steampowered.com/app/335300/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_724c043f3005c09c71e683e4d4b633711d7ccd49.1920x1080.jpg?t=1760721873",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Forest of Fallen Giants",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_forest_of_fallen_giants_2.webp",
+          "alt": "Flaming siege fireballs raining across the battlements in the Memory of Jeigh",
+          "caption": "Flaming catapult volleys streak across the sea-wall ramparts during the Giants' assault preserved in the Memory of Jeigh.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Memory_of_Jeigh",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Memory_of_Jeigh.jpg/revision/latest?cb=20160109014925",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Memory of Jeigh",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds2_heides_tower_and_no_mans_wharf": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_heides_tower_and_no_mans_wharf_1.webp",
+          "alt": "Sunlit white marble spires of the Cathedral of Blue and domed rotunda of Heide's Tower of Flame",
+          "caption": "The half-submerged white stone rotundas of Heide's Tower of Flame rising beside the gothic facade of the Cathedral of Blue.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heide%27s_Tower_of_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/36/Heide_Ruins_Cathedral_and_Dome.png/revision/latest?cb=20240516160003",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 729,
+          "label": "Heide's Tower of Flame",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_heides_tower_and_no_mans_wharf_2.webp",
+          "alt": "Torchlit subterranean sea cavern, timber piers, and docked ship of No-Man's Wharf",
+          "caption": "Torchlit timber shanties and the moored Varangian prison hulk tucked inside the sea cavern of No-Man's Wharf.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Scholar of the First Sin)",
+          "source_url": "https://store.steampowered.com/app/335300/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_a6af51265aac7894c2f233f67089715899d9fe7c.1920x1080.jpg?t=1760721873",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "No-Man's Wharf",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds2_lost_bastille_and_sinners_rise": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_lost_bastille_and_sinners_rise_1.webp",
+          "alt": "Moonlit stone prison towers and battlements of the Lost Bastille",
+          "caption": "The austere sea-cliff prison ramparts of the Lost Bastille silhouetted beneath silver nocturnal clouds.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Lost_Bastille",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/2014-09-24_00018.jpg/revision/latest?cb=20140925024747",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Lost Bastille",
+          "position": "50% 40%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_lost_bastille_and_sinners_rise_2.webp",
+          "alt": "Solitary stone watchtower and causeway of Sinners' Rise against the full moon",
+          "caption": "The isolated stone keep and sea causeway of Sinners' Rise standing watch over the flooded cells of the Lost Sinner.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sinners%27_Rise",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f5/2014-09-24_00014.jpg/revision/latest?cb=20140925024840",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Sinners' Rise",
+          "position": "50% 40%"
+        }
+      ]
+    },
+    "ds2_huntsmans_copse_harvest_valley_and_earthen_peak": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_huntsmans_copse_harvest_valley_and_earthen_peak_1.webp",
+          "alt": "Tattered rope suspension bridge spanning the misty ravine from Huntsman's Copse to Undead Purgatory",
+          "caption": "A decaying rope bridge spans the moonlit ravine between Huntsman's Copse and the coliseum of Undead Purgatory.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Purgatory",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Dark_souls_2_hanging_bridege.jpg/revision/latest?cb=20131105220946",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Huntsman's Copse",
+          "position": "50% 50%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_huntsmans_copse_harvest_valley_and_earthen_peak_2.webp",
+          "alt": "Poison-mist mining quarries of Harvest Valley with the wooden windmill of Earthen Peak",
+          "caption": "Overlooking the toxic ore quarries of Harvest Valley toward the looming wooden sails of the Earthen Peak windmill.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Harvest_Valley",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/2014-09-19_00013.jpg/revision/latest?cb=20140920052015",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Harvest Valley & Earthen Peak",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_iron_keep_and_belfry_sol": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_iron_keep_and_belfry_sol_1.webp",
+          "alt": "Sinking iron castle spires and lava-flanked threshold bridge of Iron Keep",
+          "caption": "The Old Iron King's blackened fortress sinking into a caldera of magma beyond the threshold bridge of Iron Keep.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Keep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/2014-09-19_00007.jpg/revision/latest?cb=20140920012908",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Iron Keep",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_iron_keep_and_belfry_sol_2.webp",
+          "alt": "Rooftop iron domes and bell tower arches of Belfry Sol against a glowing magma horizon",
+          "caption": "The sunlit iron rooftops and bell tower of Belfry Sol overlooking the volcanic ridges surrounding Iron Keep.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Belfry_Sol",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9e/Belfry_Sol.jpg/revision/latest?cb=20160109002353",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Belfry Sol",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_shaded_woods_pharros_and_tseldora": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_shaded_woods_pharros_and_tseldora_1.webp",
+          "alt": "Jagged crystalline brightstone formations jutting from the quarries of Brightstone Cove Tseldora",
+          "caption": "Pale brightstone crystal formations erupting across the fractured mining chasm of Brightstone Cove Tseldora.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Brightstone_Cove_Tseldora",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/62/15885064719_5cc1bba76b_o.jpg/revision/latest?cb=20150102140831",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Brightstone Cove Tseldora",
+          "position": "50% 55%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_shaded_woods_pharros_and_tseldora_2.webp",
+          "alt": "Towering carved stone vaults rising inside the subterranean cavern of Doors of Pharros",
+          "caption": "Ancient tiered masonry and Rat King contraption vaults rising through the flooded caverns of the Doors of Pharros.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Doors_of_Pharros",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/51/16070510372_d7d25e28e6_o.jpg/revision/latest?cb=20150102135010",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Doors of Pharros",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_the_gutter_and_black_gulch": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_the_gutter_and_black_gulch_1.webp",
+          "alt": "Torchlit rickety wooden scaffolding suspended over the dark chasm of The Gutter",
+          "caption": "Rickety timber walkways and lonely sconce fires spanning the pitch-black refuse chasm of The Gutter.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Scholar of the First Sin)",
+          "source_url": "https://store.steampowered.com/app/335300/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/ss_fe75766ecb5828879ce1ee74b0ff345343ec33b2.1920x1080.jpg?t=1760721873",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Gutter",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_the_gutter_and_black_gulch_2.webp",
+          "alt": "Emerald-lit subterranean fissure lined with poison-spitting statues and tar pools in Black Gulch",
+          "caption": "Bioluminescent emerald cliffs, tar pits, and rows of poison-spitting effigies lining the narrow ledge of Black Gulch.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Gulch",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5f/BlackGulch.jpg/revision/latest?cb=20160109004617",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Black Gulch",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds2_drangleic_castle_and_throne_of_want": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_drangleic_castle_and_throne_of_want_1.webp",
+          "alt": "Rain-slicked brazier stairway framing the towering black obsidian silhouette of Drangleic Castle",
+          "caption": "Brazier-lit stone steps ascend through relentless rain toward the towering black silhouette of Drangleic Castle.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II)",
+          "source_url": "https://store.steampowered.com/app/236430/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236430/ss_68739c2bc0dde7006dec0420208df923a728ae22.1920x1080.jpg?t=1726158600",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Drangleic Castle",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_drangleic_castle_and_throne_of_want_2.webp",
+          "alt": "Colossal carved stone seat of the Throne of Want bathed in stark kiln light",
+          "caption": "The monumental stone seat of the Throne of Want illuminated inside the sealed kiln dome beneath Drangleic Castle.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Throne_of_Want",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5c/Vendrick_Throne_of_Want.png/revision/latest?cb=20240520155644",
+          "kind": "screenshot",
+          "width": 1257,
+          "height": 642,
+          "label": "Throne of Want",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_shrine_of_amana_and_undead_crypt": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_shrine_of_amana_and_undead_crypt_1.webp",
+          "alt": "Glowing blue water-flora, sunken stone paths, and ruined arches inside Shrine of Amana",
+          "caption": "Bioluminescent blue flora and sunken stone colonnades shimmer beneath the ancient roots of Shrine of Amana.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Shrine_of_Amana",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8d/Shrine_of_Amana.jpg/revision/latest?cb=20141110150647",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Shrine of Amana",
+          "position": "50% 55%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_shrine_of_amana_and_undead_crypt_2.webp",
+          "alt": "Kneeling torch-bearing stone statues lining the darkened halls of the Undead Crypt",
+          "caption": "Kneeling funerary statues cradle dim braziers along the hushed, light-forbidding corridors of the Undead Crypt.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Crypt",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/66/15450894913_9504d773cb_o.jpg/revision/latest?cb=20141225111555",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Undead Crypt",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds2_aldias_keep_dragon_aerie_and_shrine": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_aldias_keep_dragon_aerie_and_shrine_1.webp",
+          "alt": "Golden sandstone towers of the Dragon Shrine perched high above the cliffs of Dragon Aerie",
+          "caption": "Sun-drenched sandstone spires of the Dragon Shrine rising high above the cloud-ringed pillars of the Dragon Aerie.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon_Shrine",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/ce/15884662447_de1c1b65a1_o.jpg/revision/latest?cb=20141225102834",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Dragon Shrine",
+          "position": "50% 42%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_aldias_keep_dragon_aerie_and_shrine_2.webp",
+          "alt": "Colossal skeletal dragon spanning the grand foyer staircase of Aldia's Keep",
+          "caption": "A colossal fossilized dragon arches across the twin marble staircases inside the foyer of Aldia's Keep.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aldia%27s_Keep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a4/15448175554_d5a0bb67d3_o.jpg/revision/latest?cb=20150102135607",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "Aldia's Keep",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_shulva_sanctum_city": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_shulva_sanctum_city_1.webp",
+          "alt": "Stepped subterranean ziggurat pyramid and stone bridge of Shulva, Sanctum City",
+          "caption": "The stepped subterranean pyramid of Dragon's Sanctum rising across the emerald-lit chasm of Shulva, Sanctum City.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dragon%27s_Sanctum",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4d/Dragon%27s_Sanctum_-_02.png/revision/latest?cb=20160309042549",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Shulva, Sanctum City",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_shulva_sanctum_city_2.webp",
+          "alt": "Candlelit monumental carved stone mural of Sinh, the Slumbering Dragon inside Dragon's Sanctum",
+          "caption": "Rows of candles illuminate the ancient carved mural honoring Sinh, the Slumbering Dragon deep within Shulva's sanctum.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Crown of the Sunken King)",
+          "source_url": "https://store.steampowered.com/app/271942/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271942/ss_d2bae62cc9d7c8e6c0c81dcbe1d3ef96e915f484.1920x1080.jpg?t=1721683384",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Dragon's Sanctum",
+          "position": "50% 45%"
+        }
+      ]
+    },
+    "ds2_brume_tower": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_brume_tower_1.webp",
+          "alt": "Colossal iron chains spanning an ash-filled abyss toward Brume Tower",
+          "caption": "Colossal forged chain links bridge the ash-choked abyss toward the iron foundry towers of Brume Tower.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Crown of the Old Iron King)",
+          "source_url": "https://store.steampowered.com/app/271943/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271943/ss_203e2e4b434a3013244b9ad004746683dcf34f2d.1920x1080.jpg?t=1721683394",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Brume Tower",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_brume_tower_2.webp",
+          "alt": "Sunlit gothic arches and mirror-polished marble floor inside the Memory of the Old Iron King",
+          "caption": "Golden sunlight streams across the mirror-polished marble audience hall of Sir Alonne in the Memory of the Old Iron King.",
+          "game": "Dark Souls II",
+          "source_name": "Steam Store (Dark Souls II: Crown of the Old Iron King)",
+          "source_url": "https://store.steampowered.com/app/271943/",
+          "original_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271943/ss_6c02fe9258ecced2a6ada4773a9fcbe1ee2ab264.1920x1080.jpg?t=1721683394",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Memory of the Old Iron King",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds2_frozen_eleum_loyce": {
+      "images": [
+        {
+          "file": "assets/img/places/ds2/ds2_frozen_eleum_loyce_1.webp",
+          "alt": "Snow-blanketed gothic spires and curved ice ramparts of Frozen Eleum Loyce",
+          "caption": "Frost-bound gothic spires and sweeping battlement walkways of Frozen Eleum Loyce beneath pale northern skies.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Frozen_Eleum_Loyce",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d2/CotIK_location_Eleum_Loyce.jpg/revision/latest?cb=20141001150832",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Frozen Eleum Loyce",
+          "position": "50% 45%"
+        },
+        {
+          "file": "assets/img/places/ds2/ds2_frozen_eleum_loyce_2.webp",
+          "alt": "Blazing molten inferno and charred stone portals of The Old Chaos",
+          "caption": "Charred archways and root-tangled stone pillars frame the searing furnace of the Old Chaos beneath Eleum Loyce.",
+          "game": "Dark Souls II",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Old_Chaos",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3a/16068301691_e96817109f_o.jpg/revision/latest?cb=20150102134538",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 721,
+          "label": "The Old Chaos",
+          "position": "50% 50%"
+        }
+      ]
+    }
+  }
+}

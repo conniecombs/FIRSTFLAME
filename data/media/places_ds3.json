@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III Regions Media Catalog",
+    "policy": "Authentic in-game screenshots and official promotional vistas from Dark Souls III only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds3_cemetery_of_ash_firelink_and_untended_graves": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_firelink_shrine.webp",
+          "alt": "In-game vista of the Five Thrones rotunda and central bonfire pit inside Firelink Shrine in Dark Souls III",
+          "caption": "The candlelit Five Thrones rotunda and central bonfire pit of Firelink Shrine, awaiting the resurrected Lords of Cinder.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Firelink_Shrine_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Firelink_Shrine_%28DSIII%29_-_01.jpg/revision/latest?cb=20161026144632",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Firelink Shrine",
+          "position": "50% 54%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_untended_graves.webp",
+          "alt": "In-game vista of the pitch-black amphitheater and flickering candles of the Untended Graves in Dark Souls III",
+          "caption": "The lightless stone amphitheater of the Untended Graves beneath a pitch-black sky devoid of fire.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Untended_Graves",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7c/Untended_Graves_-_02.jpg/revision/latest?cb=20161026150239",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Untended Graves",
+          "position": "50% 66%"
+        }
+      ]
+    },
+    "ds3_high_wall_of_lothric": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_high_wall_of_lothric.webp",
+          "alt": "In-game panoramic vista of the High Wall of Lothric battlements, crimson banners, and stone aqueduct in Dark Souls III",
+          "caption": "The towering battlements, crimson banners, and stone aqueduct of the High Wall of Lothric rising beneath pale ash-choked skies.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/High_Wall_of_Lothric",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b1/High_Wall_of_Lothric_-_06.jpg/revision/latest?cb=20161026144636",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "position": "50% 44%"
+        }
+      ]
+    },
+    "ds3_undead_settlement": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_undead_settlement.webp",
+          "alt": "In-game panoramic vista of the Undead Settlement rooftops, giant's bell tower, and distant Cathedral of the Deep in Dark Souls III",
+          "caption": "The mist-shrouded timber gables and giant's bell tower of the Undead Settlement, with the distant Cathedral of the Deep on the ridge.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Undead_Settlement",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Undead_Settlement_-_10.jpg/revision/latest?cb=20161026150238",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "position": "50% 56%"
+        }
+      ]
+    },
+    "ds3_road_of_sacrifices_and_cathedral_of_the_deep": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_road_of_sacrifices.webp",
+          "alt": "In-game vista of crumbling stone arches, overgrown woods, and a bonfire along the Road of Sacrifices in Dark Souls III",
+          "caption": "Crumbling stone arches, overgrown marshes, and a lone bonfire along the Road of Sacrifices and Crucifixion Woods.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Road_of_Sacrifices",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/44/Road_of_Sacrifices_-_10.jpg/revision/latest?cb=20161026145942",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Road of Sacrifices",
+          "position": "50% 52%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_cathedral_of_the_deep.webp",
+          "alt": "In-game panoramic vista of the colossal gothic Cathedral of the Deep crowning a misty crag in Dark Souls III",
+          "caption": "The colossal gothic nave and flying buttresses of the Cathedral of the Deep crowning its mist-wreathed mountain crag.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cathedral_of_the_Deep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/07/DARK_SOULS%E2%84%A2_III_The_Fire_Fades%E2%84%A2_Edition_20180307131623.jpg/revision/latest?cb=20180318160641",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Cathedral of the Deep",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "ds3_farron_keep_and_catacombs_of_carthus": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_farron_keep.webp",
+          "alt": "In-game vista of the twilight poison swamp, dead trees, and glowing braziers of Farron Keep in Dark Souls III",
+          "caption": "The twilight mire of Farron Keep, where stagnant poison waters and ritual flame braziers encircle the ruins of the Undead Legion.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Keep",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Farron_Keep_-_02.jpg/revision/latest?cb=20161026144631",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Farron Keep",
+          "position": "50% 56%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_catacombs_of_carthus.webp",
+          "alt": "In-game vista of torchlit masonry pillars and vaulted skeletal halls inside the Catacombs of Carthus in Dark Souls III",
+          "caption": "Torchlit skeletal vaults and towering masonry pillars beneath Farron within the subterranean Catacombs of Carthus.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Catacombs_of_Carthus",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Catacombs_of_Carthus_-_09.jpg/revision/latest?cb=20161026144625",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Catacombs of Carthus",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds3_smouldering_lake_and_demon_ruins": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_smouldering_lake.webp",
+          "alt": "In-game vista of the ash-filled subterranean cavern, archtrees, glowing Demon Ruins masonry, and Carthus Sandworm at Smouldering Lake in Dark Souls III",
+          "caption": "The subterranean ash-shallows of Smouldering Lake beneath Carthus, ringed by petrified archtrees, glowing Demon Ruins masonry, and the Carthus Sandworm.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Smouldering_Lake",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a7/Smouldering_Lake_-_01.jpg/revision/latest?cb=20160921175538",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "position": "50% 54%"
+        }
+      ]
+    },
+    "ds3_irithyll_and_darkened_anor_londo": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_irithyll_of_the_boreal_valley.webp",
+          "alt": "In-game moonlit vista of the bridge and silver-blue gothic spires of Irithyll of the Boreal Valley in Dark Souls III",
+          "caption": "The moonlit stone viaduct and frost-silver spires of Irithyll of the Boreal Valley gleaming beneath a crescent boreal moon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Irithyll_of_the_Boreal_Valley",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/af/Irithyll_of_the_Boreal_Valley_-_12.jpg/revision/latest?cb=20161026145931",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Irithyll of the Boreal Valley",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_darkened_anor_londo.webp",
+          "alt": "In-game vista of snow-blanketed Darkened Anor Londo cathedral beneath a starry night sky in Dark Souls III",
+          "caption": "The abandoned, snow-blanketed cathedral of Darkened Anor Londo towering beneath a starlit night sky above Irithyll.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Anor_Londo_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/7f/Anor_Londo_%28DSIII%29_-_02.jpg/revision/latest?cb=20161026144622",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Darkened Anor Londo",
+          "position": "50% 42%"
+        }
+      ]
+    },
+    "ds3_irithyll_dungeon_and_profaned_capital": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_irithyll_dungeon.webp",
+          "alt": "In-game vista of the cavernous verdigris-lit prison ward and hanging iron cages of Irithyll Dungeon in Dark Souls III",
+          "caption": "The cavernous, verdigris-lit prison ward of Irithyll Dungeon lined with suspended iron cages and sunken watchtowers.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Irithyll_Dungeon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/de/Irithyll_Dungeon_-_01.jpg/revision/latest?cb=20160921175536",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Irithyll Dungeon",
+          "position": "50% 48%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_profaned_capital.webp",
+          "alt": "In-game subterranean cavern vista of the sunken golden-stone ruins and burning brazier of the Profaned Capital in Dark Souls III",
+          "caption": "The sunken subterranean ruins and unfading brazier of the Profaned Capital carved into the abyssal cliffs below Irithyll Dungeon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Profaned_Capital",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/48/Profaned_Capital_-_02.jpg/revision/latest?cb=20160921175537",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Profaned Capital",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "ds3_lothric_castle_garden_and_grand_archives": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_lothric_castle.webp",
+          "alt": "In-game vista of Lothric Castle bridges and gothic spires silhouetted against the orange eclipse sky in Dark Souls III",
+          "caption": "The gothic bridges, spires, and royal bastion of Lothric Castle silhouetted against the burning sky of the fading Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lothric_Castle",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/Lothric_Castle_-_06.jpg/revision/latest?cb=20161026145940",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Lothric Castle",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_grand_archives.webp",
+          "alt": "In-game interior vista of the candlelit wax-dripping galleries and towering bookshelves of the Grand Archives in Dark Souls III",
+          "caption": "Candlelit wax-dripping galleries and towering shelves of forbidden crystal scholarship inside the Grand Archives of Lothric.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Grand_Archives",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/35/Grand_Archives_-_05.jpg/revision/latest?cb=20161026144634",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Grand Archives",
+          "position": "50% 50%"
+        }
+      ]
+    },
+    "ds3_archdragon_peak_and_kiln_of_the_first_flame": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_archdragon_peak.webp",
+          "alt": "In-game sunlit mountain vista of the stone sanctuaries of Archdragon Peak and the distant Ancient Dragon ridge above the clouds in Dark Souls III",
+          "caption": "Sun-bleached stone sanctuaries of Archdragon Peak perched above a sea of clouds beneath the colossal ridge of the fallen Ancient Dragon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Archdragon_Peak",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Archdragon_Peak_-_06.jpg/revision/latest?cb=20161026144623",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Archdragon Peak",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_kiln_of_the_first_flame.webp",
+          "alt": "In-game vista of the bleeding Darksign eclipse over the converging ruins and ash crater of the Kiln of the First Flame in Dark Souls III",
+          "caption": "The bleeding Darksign eclipse pouring embers over the twisted archtree crater and flower-strewn ash of the Kiln of the First Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Kiln_of_the_First_Flame_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Kiln_of_the_First_Flame_%28DSIII%29_-_06.jpg/revision/latest?cb=20161026145939",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Kiln of the First Flame",
+          "position": "50% 48%"
+        }
+      ]
+    },
+    "ds3_painted_world_of_ariandel": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_painted_world_ariandel_bridge.webp",
+          "alt": "Official in-game vista of the snow-lashed rope suspension bridge leading to Ariandel Chapel in the Painted World of Ariandel in Dark Souls III",
+          "caption": "The snow-lashed rope suspension bridge spanning the frozen chasm toward Ariandel Chapel inside the Painted World of Ariandel.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ashes_of_Ariandel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/47/Mapon_bridge05.jpg/revision/latest?cb=20161024205532",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Ariandel Chapel Bridge",
+          "position": "50% 46%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_painted_world_ariandel_snowfield.webp",
+          "alt": "Official in-game vista of the windswept blizzard snowfield and skeletal pines of the Painted World of Ariandel in Dark Souls III",
+          "caption": "Windswept blizzard drifts and skeletal pines across the desolate Snowfield of the Painted World of Ariandel.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Ashes_of_Ariandel",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d0/Map-snowhill.jpg/revision/latest?cb=20161024205655",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "Snowfield",
+          "position": "50% 52%"
+        }
+      ]
+    },
+    "ds3_dreg_heap_ringed_city_and_filianores_rest": {
+      "images": [
+        {
+          "file": "assets/img/places/ds3/ds3_the_dreg_heap.webp",
+          "alt": "Official in-game vista of toppled Lothric towers and converging kingdoms inside The Dreg Heap in Dark Souls III: The Ringed City",
+          "caption": "Toppled towers of Lothric and shattered kingdoms converging into the tectonic sinkhole of The Dreg Heap at the world's end.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Dreg_Heap",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/92/WGFbC6Q.jpg/revision/latest?cb=20170123180055",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Dreg Heap",
+          "position": "50% 44%"
+        },
+        {
+          "file": "assets/img/places/ds3/ds3_the_ringed_city.webp",
+          "alt": "Official in-game vista overlooking the gilded domes, overgrown ramparts, and sunken streets of The Ringed City in Dark Souls III",
+          "caption": "Sun-washed domes, cliff-bound ramparts, and overgrown abyssal streets of The Ringed City poised at the edge of time.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/The_Ringed_City",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e7/The_Ringed_City.jpg/revision/latest?cb=20170123174005",
+          "kind": "screenshot",
+          "width": 1280,
+          "height": 720,
+          "label": "The Ringed City",
+          "position": "50% 44%"
+        }
+      ]
+    }
+  }
+}

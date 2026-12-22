@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "title": "The First Flame Codex — Dark Souls III — Sorceries, Miracles, Pyromancies & Dark Magic",
+    "policy": "Authentic Dark Souls III in-game item icons only. Zero AI-generated artwork or unofficial fan art."
+  },
+  "entries": {
+    "ds3_magic_1200000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1200000.webp",
+          "alt": "In-game menu icon of Farron Dart in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Farron Dart.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Dart",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d7/Farron_Dart.png/revision/latest?cb=20160614100327",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1210000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1210000.webp",
+          "alt": "In-game menu icon of Great Farron Dart in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Farron Dart.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Farron_Dart",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cc/Great_Farron_Dart.png/revision/latest?cb=20160614101153",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1300000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1300000.webp",
+          "alt": "In-game menu icon of Soul Arrow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul Arrow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Arrow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/bb/Soul_Arrow_%28DSIII%29.png/revision/latest?cb=20160614103119",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1301000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1301000.webp",
+          "alt": "In-game menu icon of Great Soul Arrow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Soul Arrow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Soul_Arrow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/87/Great_Soul_Arrow_%28DSIII%29.png/revision/latest?cb=20160614101644",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1302000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1302000.webp",
+          "alt": "In-game menu icon of Heavy Soul Arrow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heavy Soul Arrow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heavy_Soul_Arrow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Heavy_Soul_Arrow_%28DSIII%29.png/revision/latest?cb=20160614101646",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1303000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1303000.webp",
+          "alt": "In-game menu icon of Great Heavy Soul Arrow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Heavy Soul Arrow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Heavy_Soul_Arrow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1a/Great_Heavy_Soul_Arrow_%28DSIII%29.png/revision/latest?cb=20160614101154",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1304000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1304000.webp",
+          "alt": "In-game menu icon of Homing Soulmass in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Homing Soulmass.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Homing_Soulmass_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2e/Homing_Soulmass_%28DSIII%29.png/revision/latest?cb=20160614101648",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1305000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1305000.webp",
+          "alt": "In-game menu icon of Homing Crystal Soulmass in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Homing Crystal Soulmass.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Homing_Crystal_Soulmass_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Homing_Crystal_Soulmass_%28DSIII%29.png/revision/latest?cb=20160614101647",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1306000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1306000.webp",
+          "alt": "In-game menu icon of Soul Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b5/Soul_Spear_%28DSIII%29.png/revision/latest?cb=20160614103120",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1307000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1307000.webp",
+          "alt": "In-game menu icon of Crystal Soul Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Soul Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Soul_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5b/Crystal_Soul_Spear_%28DSIII%29.png/revision/latest?cb=20160614100103",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1308000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1308000.webp",
+          "alt": "In-game menu icon of Deep Soul in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Deep Soul.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Deep_Soul",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/11/Deep_Soul.png/revision/latest?cb=20160614100325",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1309000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1309000.webp",
+          "alt": "In-game menu icon of Great Deep Soul in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Deep Soul.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Deep_Soul",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/64/Great_Deep_Soul.png/revision/latest?cb=20160614101152",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1310000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1310000.webp",
+          "alt": "In-game menu icon of Magic Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Magic Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Magic_Weapon_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Magic_Weapon_%28DaSIII%29.png/revision/latest?cb=20160614102039",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1311000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1311000.webp",
+          "alt": "In-game menu icon of Great Magic Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Magic Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Magic_Weapon_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/8b/Great_Magic_Weapon_%28DaSIII%29.png/revision/latest?cb=20160614101156",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1312000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1312000.webp",
+          "alt": "In-game menu icon of Crystal Magic Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Magic Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Magic_Weapon_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6b/Crystal_Magic_Weapon_%28DaSIII%29.png/revision/latest?cb=20160614100102",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1313000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1313000.webp",
+          "alt": "In-game menu icon of Frozen Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Frozen Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Frozen_Weapon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6d/Frozen_Weapon.png/revision/latest?cb=20170405143541",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1330000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1330000.webp",
+          "alt": "In-game menu icon of Magic Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Magic Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Magic_Shield_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/01/Magic_Shield_%28DSIII%29.png/revision/latest?cb=20160614102039",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1331000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1331000.webp",
+          "alt": "In-game menu icon of Great Magic Shield in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Magic Shield.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Magic_Shield",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e2/Great_Magic_Shield.png/revision/latest?cb=20160614101155",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1340000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1340000.webp",
+          "alt": "In-game menu icon of Hidden Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hidden Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hidden_Weapon_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/38/Hidden_Weapon_%28DSIII%29.png/revision/latest?cb=20160614101647",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1341000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1341000.webp",
+          "alt": "In-game menu icon of Hidden Body in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Hidden Body.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Hidden_Body_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/57/Hidden_Body_%28DSIII%29.png/revision/latest?cb=20160614101646",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1350000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1350000.webp",
+          "alt": "In-game menu icon of Cast Light in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Cast Light.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Cast_Light_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/10/Cast_Light_%28DSIII%29.png/revision/latest?cb=20160614100100",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1353000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1353000.webp",
+          "alt": "In-game menu icon of Repair in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Repair.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Repair_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Repair_%28DSIII%29.png/revision/latest?cb=20160614102408",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1354000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1354000.webp",
+          "alt": "In-game menu icon of Spook in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Spook.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Spook",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Spook.png/revision/latest?cb=20160614103121",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1355000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1355000.webp",
+          "alt": "In-game menu icon of Chameleon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Chameleon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chameleon_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e0/Chameleon_%28DSIII%29.png/revision/latest?cb=20160614100100",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1356000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1356000.webp",
+          "alt": "In-game menu icon of Aural Decoy in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Aural Decoy.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Aural_Decoy_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Aural_Decoy_%28DaSIII%29.png/revision/latest?cb=20160614095811",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1370000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1370000.webp",
+          "alt": "In-game menu icon of White Dragon Breath in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for White Dragon Breath.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/White_Dragon_Breath_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/21/White_Dragon_Breath_%28DSIII%29.png/revision/latest?cb=20160614103328",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1372000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1372000.webp",
+          "alt": "In-game menu icon of Farron Hail in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Farron Hail.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Hail",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e4/Farron_Hail.png/revision/latest?cb=20160614100729",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1373000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1373000.webp",
+          "alt": "In-game menu icon of Crystal Hail in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Crystal Hail.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Crystal_Hail",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Crystal_Hail.png/revision/latest?cb=20160615083947",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1374000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1374000.webp",
+          "alt": "In-game menu icon of Soul Greatsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul Greatsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Greatsword_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/82/Soul_Greatsword_%28DSIII%29.png/revision/latest?cb=20160614103119",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1375000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1375000.webp",
+          "alt": "In-game menu icon of Farron Flashsword in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Farron Flashsword.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Farron_Flashsword",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f4/Farron_Flashsword.png/revision/latest?cb=20160614100729",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1376000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1376000.webp",
+          "alt": "In-game menu icon of Old Moonlight in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Old Moonlight.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Old_Moonlight",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/67/Old_Moonlight.png/revision/latest?cb=20170405143913",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1603000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1603000.webp",
+          "alt": "In-game menu icon of Affinity in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Affinity.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Affinity_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c8/Affinity_%28DSIII%29.png/revision/latest?cb=20160614095810",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1604000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1604000.webp",
+          "alt": "In-game menu icon of Great Soul Dregs in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Soul Dregs.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Soul_Dregs",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/eb/Great_Soul_Dregs.png/revision/latest?cb=20170405111331",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1613000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1613000.webp",
+          "alt": "In-game menu icon of Dark Edge in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dark Edge.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Edge",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b3/Dark_Edge.png/revision/latest?cb=20160614100323",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1620000.webp",
+          "alt": "In-game menu icon of Soul Stream in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soul Stream.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soul_Stream",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a9/Soul_Stream.png/revision/latest?cb=20160614103120",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1651000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1651000.webp",
+          "alt": "In-game menu icon of Twisted Wall of Light in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Twisted Wall of Light.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Twisted_Wall_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Twisted_Wall_of_Light.png/revision/latest?cb=20160614103123",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1740000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1740000.webp",
+          "alt": "In-game menu icon of Pestilent Mist in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Pestilent Mist.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Pestilent_Mist",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c6/Pestilent_Mercury.png/revision/latest?cb=20160614102040",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_1741000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_1741000.webp",
+          "alt": "In-game menu icon of Snap Freeze in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Snap Freeze.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Snap_Freeze",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c9/Snap_Freeze.png/revision/latest?cb=20170405144313",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2400000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2400000.webp",
+          "alt": "In-game menu icon of Fireball in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fireball.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fireball_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c7/Fireball_%28DSIII%29.png/revision/latest?cb=20160614100731",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2402000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2402000.webp",
+          "alt": "In-game menu icon of Fire Orb in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fire Orb.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fire_Orb_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/74/Fire_Orb_%28DSIII%29.png/revision/latest?cb=20160614100730",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2403000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2403000.webp",
+          "alt": "In-game menu icon of Firestorm in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Firestorm.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Firestorm_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/89/Firestorm_%28DSIII%29.png/revision/latest?cb=20160614100731",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2405000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2405000.webp",
+          "alt": "In-game menu icon of Fire Surge in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fire Surge.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fire_Surge_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Fire_Surge_%28DSIII%29.png/revision/latest?cb=20160614100730",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2407000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2407000.webp",
+          "alt": "In-game menu icon of Black Serpent in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Serpent.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Serpent",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6c/Black_Serpent.png/revision/latest?cb=20160614095812",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2411000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2411000.webp",
+          "alt": "In-game menu icon of Great Combustion in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Combustion.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Combustion_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e9/Great_Combustion_%28DSIII%29.png/revision/latest?cb=20160614101152",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2420000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2420000.webp",
+          "alt": "In-game menu icon of Poison Mist in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Poison Mist.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Poison_Mist_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/13/Poison_Mist_%28DSIII%29.png/revision/latest?cb=20160614102406",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2421000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2421000.webp",
+          "alt": "In-game menu icon of Toxic Mist in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Toxic Mist.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Toxic_Mist_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/33/Toxic_Mist_%28DSIII%29.png/revision/latest?cb=20160614103122",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2422000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2422000.webp",
+          "alt": "In-game menu icon of Acid Surge in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Acid Surge.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Acid_Surge_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4f/Acid_Surge_%28DSIII%29.png/revision/latest?cb=20160614095810",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2430000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2430000.webp",
+          "alt": "In-game menu icon of Iron Flesh in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Iron Flesh.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Iron_Flesh_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/31/Iron_Flesh_%28DSIII%29.png/revision/latest?cb=20160614101648",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2431000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2431000.webp",
+          "alt": "In-game menu icon of Flash Sweat in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Flash Sweat.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Flash_Sweat_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Flash_Sweat_%28DSIII%29.png/revision/latest?cb=20160614100732",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2435000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2435000.webp",
+          "alt": "In-game menu icon of Carthus Flame Arc in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Flame Arc.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Flame_Arc",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/50/Carthus_Flame_Arc.png/revision/latest?cb=20160614100100",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2436000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2436000.webp",
+          "alt": "In-game menu icon of Rapport in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Rapport.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Rapport",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/02/Rapport.png/revision/latest?cb=20160614102408",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2440000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2440000.webp",
+          "alt": "In-game menu icon of Power Within in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Power Within.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Power_Within_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/6e/Power_Within_%28DSIII%29.png/revision/latest?cb=20160614102407",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2450000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2450000.webp",
+          "alt": "In-game menu icon of Great Chaos Fire Orb in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Chaos Fire Orb.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Chaos_Fire_Orb",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Great_Chaos_Fire_Orb.png/revision/latest?cb=20160614101151",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2451000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2451000.webp",
+          "alt": "In-game menu icon of Chaos Storm in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Chaos Storm.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chaos_Storm_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Chaos_Storm_%28DSIII%29.png/revision/latest?cb=20160614100101",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2452000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2452000.webp",
+          "alt": "In-game menu icon of Fire Whip in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Fire Whip.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Fire_Whip_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9d/Fire_Whip_%28DSIII%29.png/revision/latest?cb=20160614100731",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2453000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2453000.webp",
+          "alt": "In-game menu icon of Black Flame in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Flame_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/58/Black_Flame_%28DSIII%29.png/revision/latest?cb=20160614095812",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2455000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2455000.webp",
+          "alt": "In-game menu icon of Profaned Flame in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Profaned Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Profaned_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/08/Profaned_Flame.png/revision/latest?cb=20160614102407",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2456000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2456000.webp",
+          "alt": "In-game menu icon of Chaos Bed Vestiges in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Chaos Bed Vestiges.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Chaos_Bed_Vestiges",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/Chaos_Bed_Vestiges.png/revision/latest?cb=20160517124259",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2457000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2457000.webp",
+          "alt": "In-game menu icon of Floating Chaos in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Floating Chaos.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Floating_Chaos",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/67/Floating_Chaos.png/revision/latest?cb=20171025040104",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2458000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2458000.webp",
+          "alt": "In-game menu icon of Flame Fan in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Flame Fan.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Flame_Fan",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/39/Flame_Fan.png/revision/latest?cb=20170405071901",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2470000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2470000.webp",
+          "alt": "In-game menu icon of Warmth in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Warmth.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Warmth_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/59/Warmth_%28DSIII%29.png/revision/latest?cb=20160614103327",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2562000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2562000.webp",
+          "alt": "In-game menu icon of Profuse Sweat in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Profuse Sweat.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Profuse_Sweat",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/d2/Profuse_Sweat.png/revision/latest?cb=20160614102407",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2610000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2610000.webp",
+          "alt": "In-game menu icon of Black Fire Orb in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Black Fire Orb.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Black_Fire_Orb",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/86/Black_Fire_Orb.png/revision/latest?cb=20160614095811",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2620000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2620000.webp",
+          "alt": "In-game menu icon of Bursting Fireball in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bursting Fireball.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bursting_Fireball",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a8/Bursting_Fireball.png/revision/latest?cb=20160614100058",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2630000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2630000.webp",
+          "alt": "In-game menu icon of Boulder Heave in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Boulder Heave.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Boulder_Heave",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0c/Boulder_Heave.png/revision/latest?cb=20160614095813",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2640000.webp",
+          "alt": "In-game menu icon of Sacred Flame in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sacred Flame.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sacred_Flame",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e6/Sacred_Flame.png/revision/latest?cb=20160614102409",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2650000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2650000.webp",
+          "alt": "In-game menu icon of Carthus Beacon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Carthus Beacon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Carthus_Beacon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/75/Carthus_Beacon.png/revision/latest?cb=20160614100059",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_2660000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_2660000.webp",
+          "alt": "In-game menu icon of Seething Chaos in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Seething Chaos.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Seething_Chaos",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/16/Seething_Chaos.png/revision/latest?cb=20170405063211",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3490000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3490000.webp",
+          "alt": "In-game menu icon of Heal Aid in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heal Aid.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heal_Aid",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/80/Heal_Aid.png/revision/latest?cb=20160614101645",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3500000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3500000.webp",
+          "alt": "In-game menu icon of Heal in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Heal.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Heal_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/19/Heal_%28DSIII%29.png/revision/latest?cb=20160614101645",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3501000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3501000.webp",
+          "alt": "In-game menu icon of Med Heal in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Med Heal.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Med_Heal_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5d/Med_Heal_%28DSIII%29.png/revision/latest?cb=20160614102040",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3502000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3502000.webp",
+          "alt": "In-game menu icon of Great Heal in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Heal.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Heal_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/fa/Great_Heal_%28DSIII%29.png/revision/latest?cb=20160614101153",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3503000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3503000.webp",
+          "alt": "In-game menu icon of Soothing Sunlight in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Soothing Sunlight.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Soothing_Sunlight_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c3/Soothing_Sunlight_%28DSIII%29.png/revision/latest?cb=20160614103119",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3504000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3504000.webp",
+          "alt": "In-game menu icon of Replenishment in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Replenishment.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Replenishment_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1b/Replenishment_%28DSIII%29.png/revision/latest?cb=20160614102408",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3505000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3505000.webp",
+          "alt": "In-game menu icon of Bountiful Sunlight in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bountiful Sunlight.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bountiful_Sunlight_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1c/Bountiful_Sunlight_%28DSIII%29.png/revision/latest?cb=20160614100058",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3507000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3507000.webp",
+          "alt": "In-game menu icon of Bountiful Light in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Bountiful Light.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Bountiful_Light",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/8/84/Bountiful_Light.png/revision/latest?cb=20160614095813",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3508000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3508000.webp",
+          "alt": "In-game menu icon of Caressing Tears in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Caressing Tears.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Caressing_Tears",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0e/Caressing_Tears.png/revision/latest?cb=20160614100059",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3509000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3509000.webp",
+          "alt": "In-game menu icon of Lightning Arrow in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Arrow.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lightning_Arrow_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/54/Lightning_Arrow_%28DSIII%29.png/revision/latest?cb=20171025041054",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3520000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3520000.webp",
+          "alt": "In-game menu icon of Tears of Denial in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Tears of Denial.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Tears_of_Denial",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/da/Tears_of_Denial.png/revision/latest?cb=20160614103122",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3521000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3521000.webp",
+          "alt": "In-game menu icon of Homeward in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Homeward.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Homeward_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/42/Homeward_%28DSIII%29.png/revision/latest?cb=20160614101647",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3530000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3530000.webp",
+          "alt": "In-game menu icon of Force in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Force.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Force_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c0/Force_%28DSIII%29.png/revision/latest?cb=20160614100732",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3531000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3531000.webp",
+          "alt": "In-game menu icon of Wrath of the Gods in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Wrath of the Gods.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Wrath_of_the_Gods_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/93/Wrath_of_the_Gods_%28DSIII%29.png/revision/latest?cb=20160614103328",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3532000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3532000.webp",
+          "alt": "In-game menu icon of Emit Force in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Emit Force.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Emit_Force_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b4/Emit_Force_%28DSIII%29.png/revision/latest?cb=20160614100326",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3540000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3540000.webp",
+          "alt": "In-game menu icon of Seek Guidance in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Seek Guidance.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Seek_Guidance_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a5/Seek_Guidance_%28DSIII%29.png/revision/latest?cb=20160614102409",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3550000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3550000.webp",
+          "alt": "In-game menu icon of Lightning Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lightning_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Lightning_Spear_%28DSIII%29.png/revision/latest?cb=20160614102037",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3551000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3551000.webp",
+          "alt": "In-game menu icon of Great Lightning Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Lightning Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Lightning_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/73/Great_Lightning_Spear_%28DSIII%29.png/revision/latest?cb=20160614101154",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3552000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3552000.webp",
+          "alt": "In-game menu icon of Sunlight Spear in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sunlight Spear.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sunlight_Spear_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/3/3e/Sunlight_Spear_%28DSIII%29.png/revision/latest?cb=20160614103121",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3553000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3553000.webp",
+          "alt": "In-game menu icon of Lightning Storm in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Storm.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lightning_Storm",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/9/9a/Lightning_Storm.png/revision/latest?cb=20160614102038",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3554000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3554000.webp",
+          "alt": "In-game menu icon of Gnaw in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Gnaw.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Gnaw",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/7/78/Gnaw.png/revision/latest?cb=20160614100733",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3555000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3555000.webp",
+          "alt": "In-game menu icon of Dorhys' Gnawing in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dorhys' Gnawing.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dorhys%27_Gnawing",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/be/Dorhys%27_Gnawing.png/revision/latest?cb=20160614100326",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3556000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3556000.webp",
+          "alt": "In-game menu icon of Way of White Corona in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Way of White Corona.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Way_of_White_Corona",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/f/f9/Way_of_White_Corona.png/revision/latest?cb=20171025040516",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3557000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3557000.webp",
+          "alt": "In-game menu icon of Projected Heal in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Projected Heal.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Projected_Heal",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/6/61/Projected_Heal.png/revision/latest?cb=20171025041003",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3560000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3560000.webp",
+          "alt": "In-game menu icon of Magic Barrier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Magic Barrier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Magic_Barrier_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/d/dc/Magic_Barrier_%28DSIII%29.png/revision/latest?cb=20160614102039",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3561000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3561000.webp",
+          "alt": "In-game menu icon of Great Magic Barrier in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Great Magic Barrier.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Great_Magic_Barrier_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/17/Great_Magic_Barrier_%28DSIII%29.png/revision/latest?cb=20160614101155",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3563000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3563000.webp",
+          "alt": "In-game menu icon of Sacred Oath in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Sacred Oath.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Sacred_Oath_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/4/4e/Sacred_Oath_%28DSIII%29.png/revision/latest?cb=20160614102409",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3581000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3581000.webp",
+          "alt": "In-game menu icon of Vow of Silence in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Vow of Silence.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Vow_of_Silence_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/cd/Vow_of_Silence_%28DSIII%29.png/revision/latest?cb=20160614103327",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3590000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3590000.webp",
+          "alt": "In-game menu icon of Lightning Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lightning_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/2/2b/Lightning_Blade.png/revision/latest?cb=20160614102036",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3591000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3591000.webp",
+          "alt": "In-game menu icon of Darkmoon Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Darkmoon Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Darkmoon_Blade_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/e/e1/Darkmoon_Blade_%28DSIII%29.png/revision/latest?cb=20160614100324",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3640000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3640000.webp",
+          "alt": "In-game menu icon of Dark Blade in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dark Blade.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dark_Blade",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/a0/Dark_Blade.png/revision/latest?cb=20160614100322",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3700000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3700000.webp",
+          "alt": "In-game menu icon of Dead Again in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Dead Again.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Dead_Again_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/c/c2/Dead_Again_%28DSIII%29.png/revision/latest?cb=20160614100324",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3710000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3710000.webp",
+          "alt": "In-game menu icon of Lightning Stake in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lightning Stake.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lightning_Stake",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/5/5e/Lightning_Stake.png/revision/latest?cb=20160614102038",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3720000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3720000.webp",
+          "alt": "In-game menu icon of Divine Pillars of Light in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Divine Pillars of Light.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Divine_Pillars_of_Light",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b2/Divine_Pillars_of_Light.png/revision/latest?cb=20160614100325",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3730000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3730000.webp",
+          "alt": "In-game menu icon of Lifehunt Scythe in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Lifehunt Scythe.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Lifehunt_Scythe_(Dark_Souls_III)",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/1/1e/Lifehunt_Scythe_%28DSIII%29.png/revision/latest?cb=20160614102036",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3760000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3760000.webp",
+          "alt": "In-game menu icon of Blessed Weapon in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Blessed Weapon.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Blessed_Weapon",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/0/0f/Blessed_Weapon.png/revision/latest?cb=20160614095812",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3770000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3770000.webp",
+          "alt": "In-game menu icon of Deep Protection in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Deep Protection.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Deep_Protection",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/b/b8/Deep_Protection.png/revision/latest?cb=20160614100324",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    },
+    "ds3_magic_3780000": {
+      "images": [
+        {
+          "file": "assets/img/items/ds3/ds3_magic_3780000.webp",
+          "alt": "In-game menu icon of Atonement in Dark Souls III",
+          "caption": "Authentic Dark Souls III in-game menu icon for Atonement.",
+          "game": "Dark Souls III",
+          "source_name": "Dark Souls Wiki (Fandom)",
+          "source_url": "https://darksouls.fandom.com/wiki/Atonement",
+          "original_url": "https://static.wikia.nocookie.net/darksouls/images/a/ae/Atonement.png/revision/latest?cb=20160614095811",
+          "kind": "icon",
+          "width": 200,
+          "height": 200
+        }
+      ]
+    }
+  }
+}
